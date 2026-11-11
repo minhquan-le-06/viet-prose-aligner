@@ -160,6 +160,9 @@ def export(workdir: Path, out: Path) -> None:
 def cmd_bundle(args) -> int:
     workdir, out = Path(args.workdir), Path(args.out)
     files = sorted((workdir / "ocr").glob("vi_*.json")) + sorted((workdir / "ocr_alt").glob("*/vi_*.json"))
+    if args.pages:       # only these PDF pages, e.g. one collaborator's share
+        keep = set(render.parse_pages(args.pages, 10**6))
+        files = [f for f in files if int(f.stem.split("_")[1]) in keep]
     job = workdir / "job.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
@@ -256,6 +259,7 @@ def main(argv: list[str] | None = None) -> None:
     p = sub.add_parser("bundle", help="zip the results for another machine")
     p.add_argument("out")
     p.add_argument("--workdir", default="work")
+    p.add_argument("--pages", help='only these pages, e.g. "48-88"; default: all')
     p.set_defaults(fn=cmd_bundle)
 
     p = sub.add_parser("import", help="unzip a bundle into the workdir")

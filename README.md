@@ -6,25 +6,6 @@ cho người soát.
 
 **Cộng tác viên: đọc [docs/HUONG_DAN.md](docs/HUONG_DAN.md)** (phân công trang, OCR, review, nộp bài).
 
-## Chạy nhanh
-
-Kaggle (khuyến nghị, cần GPU T4 x2):
-
-1. `ocr-vi pack kaggle_upload --pdf sach_vi.pdf --pages 1-300` rồi tải `kaggle_upload/` lên làm dataset riêng tư.
-2. Chạy `notebooks/kaggle_ocr_vi.ipynb` với dataset đó (GPU T4 x2, Internet bật, *Save & Run All*). Ô ước lượng
-   in số giờ dự kiến trước khi đọc.
-3. Tải `bundle_vi.zip` về: `ocr-vi import bundle_vi.zip --workdir work`, rồi `ocr-vi export --workdir work --out out`.
-
-Máy cục bộ:
-
-1. `pip install -e ".[ocr]"`
-2. `ocr-vi run --pdf sach_vi.pdf --pages 7-11 --workdir work` (không có GPU thì chỉ chạy bản `vietocr`).
-3. `ocr-vi export --workdir work --out out`
-
-Chọn trang bằng `--pages "7-11,20"` (số trang PDF, từ 1; bỏ trống = cả file), chọn bản đọc bằng
-`--readers vietocr,hunyuan`. Trên Kaggle có thể ghi đè `PAGES`, `READERS`, `MAX_HOURS` ở ô đầu notebook.
-Xem trước thời gian: `ocr-vi estimate --pdf sach_vi.pdf --pages 1-300 --hours 11`.
-
 ## Vì sao không dùng một engine
 
 Bộ gióng hàng cắt hàng theo dấu kết câu, nên OCR Việt phải đúng dấu câu, ngoặc kép, chữ hoa tên riêng và
@@ -67,49 +48,9 @@ Chạy model trên máy (không bắt buộc, Kaggle tự cài):
 pip install -e ".[ocr]"
 ```
 
-## Chạy trên Kaggle (khuyến nghị)
+## Chạy OCR
 
-`hunyuan` và `qwen` cần GPU (Kaggle T4 x2). Máy không có GPU chỉ chạy được `vietocr`, khoảng 4 phút/trang.
-Kaggle (Python 3.13) không có bản Paddle cho GPU, nên PP-OCR chạy bằng CPU ở đó; notebook tự cài đúng gói.
-
-1. Đóng gói PDF và khoảng trang:
-   ```bash
-   ocr-vi pack kaggle_upload --pdf sach_vi.pdf --pages 1-300
-   ```
-2. Tải thư mục `kaggle_upload/` lên Kaggle thành dataset **riêng tư**. Bằng Kaggle CLI: tạo
-   `kaggle_upload/dataset-metadata.json` với nội dung `{"title": "ocr-vi-upload", "id": "<user>/ocr-vi-upload", "licenses": [{"name": "other"}]}`
-   rồi chạy `kaggle datasets create -p kaggle_upload` (lần sau: `kaggle datasets version -p kaggle_upload -m "..."`).
-3. Mở `notebooks/kaggle_ocr_vi.ipynb` trên Kaggle, gắn dataset, chọn **GPU T4 x2**, bật Internet, *Save & Run All*.
-   Notebook không cần sửa: trang, DPI, danh sách bản đọc lấy từ `job.json` trong dataset.
-4. Tải `bundle_vi.zip` ở tab Output về máy:
-   ```bash
-   ocr-vi import bundle_vi.zip --workdir work
-   ```
-   ```bash
-   ocr-vi export --workdir work --out out
-   ```
-
-Duyệt các dòng nghi ngờ bằng `ocr-vi review` (trang web local): xem [docs/HUONG_DAN.md](docs/HUONG_DAN.md).
-
-Sách dài:
-- Mỗi trang được lưu ngay khi một bản đọc xong. Notebook tự dừng sau `MAX_HOURS` (11 giờ) và vẫn ghi bundle.
-- Chạy tiếp: gắn output của lần trước (hoặc tải `bundle_vi.zip` lên làm dataset) rồi chạy lại; trang đã xong được bỏ qua.
-- Chia cho nhiều tài khoản: mỗi tài khoản `pack` một khoảng `--pages` khác nhau, về máy `import` lần lượt từng bundle.
-
-Tốc độ đo trên Kaggle T4 x2 (12 trang): `vietocr` và `hunyuan` chạy hai tiến trình, mỗi GPU một nửa số trang
-(khoảng 18 và 25 giây/trang); `qwen` cần cả hai GPU để chứa model nên đọc từng trang (75 giây/trang). Tổng khoảng
-2 phút/trang: một phiên 11 giờ đọc được khoảng 330 trang, sách 850 trang cần khoảng 28 giờ (chia 3 phiên hoặc 3
-tài khoản). Bỏ `qwen` (`--readers vietocr,hunyuan`) còn khoảng 43 giây/trang, 850 trang trong khoảng 10 giờ, WER
-đo được 1.6–2.0 % thay vì 0.7–0.9 %. Notebook in ước lượng trước khi đọc và thời gian thật ở ô cuối.
-
-## Chạy trên máy
-
-```bash
-ocr-vi run --pdf sach_vi.pdf --pages 7-11 --workdir work
-```
-
-Không có GPU thì `hunyuan` và `qwen` bị bỏ qua; kết quả là bản `vietocr`. Nếu sau đó `import` bundle có hai
-bản đọc kia, chạy lại lệnh `run` để ghép (không đọc lại trang đã có).
+Kaggle / máy cục bộ, `pack`, `import`, `review`: xem [docs/HUONG_DAN.md](docs/HUONG_DAN.md).
 
 ## Đầu ra
 
