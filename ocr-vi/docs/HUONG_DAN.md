@@ -2,6 +2,7 @@
 
 Sách: `Hoan Châu Ký_vi.pdf` (bản tiếng Việt, 129 trang). Số trang là số trang PDF (bắt đầu từ 1).
 Hiện trang 7–70 đã OCR (chưa review), trang 71–129 chưa OCR.
+Mọi lệnh bên dưới chạy trong thư mục `ocr-vi/` của repo.
 
 ## Phân công
 
