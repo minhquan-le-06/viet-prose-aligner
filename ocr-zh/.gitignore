@@ -13,3 +13,4 @@ kaggle_upload/
 *.pdf
 *.zip
 notebooks/kernel-metadata.json
+.samples_backup/

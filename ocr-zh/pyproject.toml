@@ -7,7 +7,7 @@ name = "ocr-zh"
 version = "0.1.0"
 description = "Hán OCR for scanned vertical book pages: column readers voted per character, punctuation first"
 requires-python = ">=3.10"
-dependencies = ["pymupdf>=1.24", "pillow>=10.0", "numpy>=1.24"]
+dependencies = ["pymupdf>=1.24", "pillow>=10.0", "numpy>=1.24", "opencc>=1.1"]
 
 [project.optional-dependencies]
 # Models. On Kaggle the notebook installs the GPU builds itself.

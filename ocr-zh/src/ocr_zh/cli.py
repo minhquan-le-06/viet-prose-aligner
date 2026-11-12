@@ -136,6 +136,9 @@ def cmd_export(args) -> int:
     workdir, out = Path(args.workdir), Path(args.out)
     (out / "text").mkdir(parents=True, exist_ok=True)
     pages = _pages(workdir)
+    if getattr(args, "pages", None):
+        keep = set(render.parse_pages(args.pages, max(pages) if pages else 10**6))
+        pages = [p for p in pages if p in keep]
     use = tuple(r for r in readers.READERS if r != "cols")
     raw = readers.merge_pages(workdir, pages, use=(), post=False, save=False)
     merged = readers.merge_pages(workdir, pages, use=use, save=not args.dry, glossary=_glossary(args))
@@ -309,6 +312,7 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--dry", action="store_true", help="do not rewrite work/ocr")
     p.add_argument("--glossary", help="the book's table of misread characters (wrong<TAB>right)")
     p.add_argument("--reviews", default="review", help="folder of review/<name>.json whose finished corrections are applied")
+    p.add_argument("--pages", help='only these pages, e.g. "56-102"')
     p.set_defaults(fn=cmd_export)
     p = sub.add_parser("variants", help="page texts of every reader and merge step, for eval_zh.py")
     p.add_argument("--workdir", default="work")
