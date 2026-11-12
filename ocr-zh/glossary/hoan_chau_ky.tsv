@@ -1,0 +1,4 @@
+# Hoan Châu Ký: chữ mà mọi reader đều đọc sai. Mỗi dòng: các chữ đọc sai <TAB> chữ đúng.
+# Tên 灝 (阮景灝): bản scan mờ, reader ra 瀕 瀦 瀡 瀾 瀲 瀬. Team chốt 灝 (OCR_CONTEXT, mục HAN).
+# Lưu ý: 瀾 và 瀕 là chữ có thật; nếu sách dùng chúng ở nghĩa khác thì dòng có cờ char_glossary cần soát lại.
+瀕瀦瀡瀾瀲瀬	灝

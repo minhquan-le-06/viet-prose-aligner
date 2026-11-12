@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocr-zh"
+version = "0.1.0"
+description = "Hán OCR for scanned vertical book pages: column readers voted per character, punctuation first"
+requires-python = ">=3.10"
+dependencies = ["pymupdf>=1.24", "pillow>=10.0", "numpy>=1.24"]
+
+[project.optional-dependencies]
+# Models. On Kaggle the notebook installs the GPU builds itself.
+ocr = ["paddlepaddle>=3.3", "paddleocr>=3.7", "setuptools<81", "transformers>=5.13", "accelerate", "torch>=2.2"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+ocr-zh = "ocr_zh.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"ocr_zh.review" = ["review.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
