@@ -63,9 +63,15 @@ def load_engine(book: str, work: Path, review: Path, reviewer: str, fit: bool = 
     if fit and sig.exists():
         from auto_aligner import signals
         fitter = Fitter(signals.load_saved(sig))
+    cpu = None
+    try:
+        from auto_aligner.cpu import cpu_potentials
+        cpu = lambda sec, ov, atoms, stale: cpu_potentials(work, sec, overrides=ov, atoms=atoms, stale_mt=stale)
+    except ImportError:
+        print("auto_aligner.cpu not found: using the local fallback scorer", file=sys.stderr)
     secs = {}
     for sec in sorted(order, key=lambda s: [int(x) for x in s.split(".")]):
         o = order[sec]
         fn = (lambda sec=sec: fitter.pot(sec)) if fitter else None
         secs[sec] = SecData(sec, o["zh"], o["vi"], fn)
-    return Engine(book, secs, units, base, Path(review), reviewer, triage, mt), fitter
+    return Engine(book, secs, units, base, Path(review), reviewer, triage, mt, cpu), fitter

@@ -76,10 +76,11 @@ function render(){
   S.zh.forEach((u,n)=>{u._n=n;U.zh[u.id]=u});S.vi.forEach((u,n)=>{u._n=n;U.vi[u.id]=u});S._U=U;
   const lo=Math.max(0,k-2),hi=Math.min(S.beads.length-1,k+2);let h="";
   for(let x=lo;x<=hi;x++){const b=S.beads[x];
-    const j=x==k&&b.judge&&b.judge.label!="ok"?`<div class="judge">judge ${esc(b.judge.label)}: ${esc(b.judge.reason||"")}</div>`:"";
+    const j=x==k&&b.judge&&b.judge.label!="ok"?`<div class="judge">judge ${esc(b.judge.label)}: ${esc(b.judge.reason||"")}</div>`:""
+    const sp=x==k&&b.semi_split?`<div class="judge" style="color:var(--acc)">；gợi ý tách: ${b.semi_split.map(q=>`Hán[${q.zh_span[0]}–${q.zh_span[1]}] ↔ ${q.vi.length} mệnh đề (p ${q.posterior})`).join(" · ")}</div>`:"";
     const loc=b.local?`<br><span title="local score for edited text (no embeddings${b.local.mt?"":", MT ignored"})">local ${b.local.p.toFixed(2)}</span>`:"";
     h+=`<div class="row ${x==k?"f":""}" data-x="${x}"><div class="meta"><span class="t">#${x+1}</span> ${b.type}<br><span class="badge b-${b.status}">${b.status}</span>${b.edited?'<span class="badge b-llm">edited</span>':""}<br>P ${b.posterior.toFixed(3)}${loc}${b.tag?"<br><b style='color:var(--bad)'>"+b.tag+"</b>":""}</div>
-     <div class="zh" data-side="zh">${unitHtml(U.zh,b.zh,true)}</div><div class="mt">${mtHtml(U.zh,b.zh)}</div><div class="vi" data-side="vi">${unitHtml(U.vi,b.vi,false)}</div>${j}</div>`}
+     <div class="zh" data-side="zh">${unitHtml(U.zh,b.zh,true)}</div><div class="mt">${mtHtml(U.zh,b.zh)}</div><div class="vi" data-side="vi">${unitHtml(U.vi,b.vi,false)}</div>${j}${sp}</div>`}
   $("#rows").innerHTML=h;document.querySelectorAll(".row").forEach(e=>{e.onclick=()=>{if(editing)return;k=+e.dataset.x;render()};e.ondblclick=()=>{k=+e.dataset.x;render();startEdit()}});
   const done=S.beads.filter(b=>b.locked).length,hum=S.beads.filter(b=>b.status=="human").length;
   $("#stat").textContent=`tiết ${S.sec}: bead ${k+1}/${S.beads.length} · fixed ${done} · uncertain ${hum}${S.reviewed?" · REVIEWED":""} · undo ${S.undo}`;

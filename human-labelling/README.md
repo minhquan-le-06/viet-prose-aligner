@@ -69,3 +69,11 @@ Sửa không có đường khả dĩ (ví dụ bead khoá nằm ngoài dải ±3
 ```bash
 .venv/Scripts/python -m pytest -q
 ```
+
+## Chấm điểm văn bản đã sửa
+
+Khi tiết có `edits`/`splits`, Engine gọi `auto_aligner.cpu.cpu_potentials(work, sec, overrides, atoms, stale_mt)`
+(scorer không embedding; bead chạm câu Hán cũ MT dùng `nomt`) để tính lại thế năng cho cả tiết; kết quả được cache theo
+trạng thái overlay (~4 giây lần đầu). Điểm hiển thị ở dòng "local". Nếu không import được `auto_aligner.cpu` thì dùng
+`local.py` (dự phòng). Dòng triage có `semi_split` hiển thị gợi ý tách theo `；` khi trỏ vào dòng đó; dấu ‖ trong ô Việt
+đánh dấu ranh giới câu (`sent`).

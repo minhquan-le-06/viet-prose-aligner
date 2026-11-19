@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import difflib
 import json
+import math
 import os
 import threading
 from datetime import datetime, timezone
@@ -134,7 +135,7 @@ class Engine:
     """
 
     def __init__(self, book: str, secs: dict[str, SecData], units: dict[str, dict], base_rows: list[dict],
-                 review_dir: Path, reviewer: str, triage_rows: list[dict] | None = None, mt: dict | None = None):
+                 review_dir: Path, reviewer: str, triage_rows: list[dict] | None = None, mt: dict | None = None, cpu=None):
         self.book, self.orig, self.units, self.mt = book, secs, units, mt or {}
         self.dir = Path(review_dir)
         self.reviewer = reviewer
@@ -150,6 +151,8 @@ class Engine:
         self.secs: dict[str, SecData] = {}  # effective sections (after atom splits)
         self.cache: dict[str, list[dict]] = {}
         self._ov = None
+        self.cpu = cpu  # callable(sec, overrides, atoms, stale_mt) -> {"pot", "model"} or None (fallback: local.py)
+        self._cpu_cache: dict[str, tuple] = {}
         self.dir.mkdir(parents=True, exist_ok=True)
         for sec in secs:
             self.state[sec] = self._load(sec)
@@ -212,8 +215,30 @@ class Engine:
                 raise UserError(f"{self.path(sec)}: saved fix {lk['b']} no longer matches the units (corpus re-prepped?)")
 
     def _rebuild(self, sec: str) -> None:
-        self.secs[sec], _ = apply_splits(self.orig[sec], self.state[sec]["splits"])
+        sd, _ = apply_splits(self.orig[sec], self.state[sec]["splits"])
+        st = self.state[sec]
+        if self.cpu and (st["edits"] or st["splits"]):
+            sd = SecData(sec, sd.zids, sd.vids, lambda sec=sec: self._cpu_pot(sec)["pot"])
+        self.secs[sec] = sd
         self.cache.pop(sec, None)
+
+    def _cpu_pot(self, sec: str) -> dict:
+        """auto_aligner.cpu potentials for the effective (edited/split) section, cached per overlay state."""
+        st, sd = self.state[sec], self.secs[sec]
+        key = json.dumps([st["edits"], st["splits"]], sort_keys=True, ensure_ascii=False)
+        hit = self._cpu_cache.get(sec)
+        if hit and hit[0] == key:
+            return hit[1]
+        def atoms(side, ids):
+            out = []
+            for x in ids:
+                u = self._unit(sec, x)
+                out.append({k: v for k, v in u.items() if k not in ("text",)} | {"id": x, "text": self.text(sec, x)})
+            return out
+        r = self.cpu(sec, dict(st["edits"]), {"zh": atoms("zh", sd.zids), "vi": atoms("vi", sd.vids)},
+                     sorted(self.stale_zh(sec)))
+        self._cpu_cache[sec] = (key, r)
+        return r
 
     def _save(self, sec: str) -> None:
         st = self.state[sec]
@@ -247,9 +272,20 @@ class Engine:
                 status = "auto" if p >= HUMAN_POST else "human"
             row = {"i": i, "j": j, "a": a, "b": b, "zh": zh, "vi": vi, "type": f"{a}-{b}",
                    "posterior": round(p, 4), "locked": lk is not None, "tag": (lk or {}).get("tag"),
-                   "status": status, "region": (t or {}).get("region"), "judge": (t or {}).get("judge"),
+                   "status": status, "region": (t or {}).get("region"), "judge": (t or {}).get("judge"), "semi_split": (t or {}).get("semi_split"),
                    "edited": bool(touched & set(zh + vi)), "mt_stale": bool(stale & set(zh)), "local": None}
-            if row["edited"]:
+            if row["edited"] and self.cpu:
+                try:
+                    r = self._cpu_pot(sd.sec)
+                    lg = r["pot"].get(bd)
+                    if lg is not None:
+                        row["local"] = {"logit": round(lg, 3), "p": round(1 / (1 + math.exp(-lg)), 3),
+                                        "model": r["model"].get(bd), "mt": not row["mt_stale"]}
+                except UserError:
+                    raise
+                except Exception:
+                    row["local"] = None
+            if row["edited"] and row["local"] is None:
                 if ratio is None:
                     ratio = local.section_ratio([self.text(sd.sec, x) for x in sd.zids],
                                                 [self.text(sd.sec, x) for x in sd.vids])
