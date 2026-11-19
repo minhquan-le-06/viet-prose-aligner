@@ -97,6 +97,24 @@ def cmd_align(a: argparse.Namespace) -> None:
           f" -> {work / '05_align.jsonl'}, {work / 'align_report.md'}")
 
 
+def cmd_triage_requests(a: argparse.Namespace) -> None:
+    from . import triage
+    work = Path(a.work)
+    reqs, regions = triage.build_requests(work, a.tau)
+    write_jsonl(work / "llm_requests.jsonl", reqs)
+    print(f"{len(reqs)} requests ({len(regions)} regions) -> {work / 'llm_requests.jsonl'}")
+
+
+def cmd_triage(a: argparse.Namespace) -> None:
+    from . import triage
+    work = Path(a.work)
+    out, stats = triage.apply(work, a.tau, a.null_pot)
+    (work / "triage_report.md").write_text(triage.render_report(work, out, stats, a.tau), encoding="utf-8")
+    c = Counter(r["status"] for r in out)
+    print(f"{len(out)} beads: " + ", ".join(f"{k} {c[k]}" for k in ("auto", "llm", "human")) +
+          f" -> {work / '06_triage.jsonl'}, {work / 'triage_report.md'}")
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(prog="auto-aligner")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -117,6 +135,15 @@ def main(argv=None) -> None:
     p.add_argument("--null-pot", type=float, default=-5.0, help="potential of 0-1 / 1-0 beads")
     p.add_argument("--no-ablation", action="store_true")
     p.set_defaults(func=cmd_align)
+    p = sub.add_parser("triage-requests", help="05_align -> llm_requests.jsonl (judge + region prompts) for Kaggle")
+    p.add_argument("--work", required=True)
+    p.add_argument("--tau", type=float, default=0.9, help="τ_auto: posterior below it starts a region")
+    p.set_defaults(func=cmd_triage_requests)
+    p = sub.add_parser("triage", help="llm_raw.jsonl -> 06_triage.jsonl (auto/llm/human), triage_report.md")
+    p.add_argument("--work", required=True)
+    p.add_argument("--tau", type=float, default=0.9, help="τ_auto (use the same value as triage-requests)")
+    p.add_argument("--null-pot", type=float, default=-5.0, help="must match the align run")
+    p.set_defaults(func=cmd_triage)
     a = ap.parse_args(argv)
     a.func(a)
 

@@ -8,3 +8,4 @@ out/
 work/*/emb.npz
 work/*/04_signals.npz
 kaggle_upload/*.jsonl
+kaggle_upload_llm/*.jsonl

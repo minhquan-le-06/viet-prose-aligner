@@ -1,0 +1,15 @@
+{
+  "id": "lmcu000/aa-llm",
+  "title": "aa-llm",
+  "code_file": "llm.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["lmcu000/aa-llm-requests"],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}
