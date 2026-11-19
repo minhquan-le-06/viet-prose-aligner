@@ -1,17 +1,24 @@
-"""Steps 2–3: group cleaned lines into sections and paragraphs, then cut paragraphs into small units.
+"""Steps 2–3: group cleaned lines into sections and paragraphs, then cut paragraphs into atoms.
 
-Units are deliberately small (one sentence, or one clause ended by ； / ;). The aligner decides
-what to merge. Paragraph and verse-block boundaries are hard unit boundaries.
+Hán atom = one sentence (ended by 。！？); the offsets just after each ； are kept as `semi`, a hint for
+splitting a row further. Việt atom = one clause: every sentence is cut at , ; : . ? ! … (not inside
+brackets, numbers or abbreviations; quoted speech is cut too, since the Hán side splits it into sentences; clauses under 2 syllables are merged into a neighbour), and
+each clause keeps `sent`, the number of its sentence in the section. Rows are driven by Hán sentences;
+the aligner decides how many Việt clauses each one takes. Paragraph and verse-block boundaries are hard.
 Each unit keeps `src`: [[page, idx, start, end], ...] character ranges in the OCR lines.
 """
 from __future__ import annotations
 
-ZH_TERM = set("。！？；")
+ZH_TERM = set("。！？")
+ZH_SEMI = "；"
 ZH_CLOSE = set("」』）)》〉”’")
 VI_TERM = set(".?!;…")
 VI_CLOSE = set("”\"’)»]")
 VI_OPEN = set("“\"‘(«[-–—")
 VI_ABBR = {"v.v", "tr", "Tp", "TS", "ThS", "St", "Ng"}
+VI_CUT = set(",;:.?!…")
+VI_PAIRS = {"(": ")", "[": "]"}  # no clause cut inside brackets (translator notes, years)
+MIN_SYL = 2
 
 UNIT_ROLES = ("body", "verse")
 
@@ -95,6 +102,73 @@ def split_vi(text: str) -> list[tuple[int, int]]:
     return spans
 
 
+def zh_semi(text: str) -> list[int]:
+    """Offsets right after each inner ；(and its closing quotes): places where a Hán row may be split."""
+    out = []
+    for k, ch in enumerate(text):
+        if ch == ZH_SEMI:
+            j = k + 1
+            while j < len(text) and text[j] in ZH_CLOSE:
+                j += 1
+            if text[j:].strip():
+                out.append(j)
+    return out
+
+
+def _syllables(text: str) -> int:
+    return sum(1 for w in text.split() if any(ch.isalpha() or ch.isdigit() for ch in w))
+
+
+def split_vi_clauses(text: str, a: int = 0, b: int | None = None) -> list[tuple[int, int]]:
+    """Cut the sentence text[a:b] into clauses at , ; : . ? ! … (with any closing quotes after them).
+
+    No cut inside (…) or […], between digits (1,5 / 1.000), or after an abbreviation. Quoted speech
+    (“…”) is cut like plain text: Hán splits dialogue into sentences, so the Việt side must be able to follow. Clauses with fewer than MIN_SYL syllables are merged into the previous clause (the
+    next one at the start of the sentence).
+    """
+    b = len(text) if b is None else b
+    cuts, stack = [], []
+    i = a
+    while i < b:
+        ch = text[i]
+        if ch in VI_PAIRS:
+            stack.append(VI_PAIRS[ch])
+        elif stack and ch == stack[-1]:
+            stack.pop()
+        elif ch in VI_CUT and not stack:
+            digit = ch in ",." and 0 < i < b - 1 and text[i - 1].isdigit() and text[i + 1].isdigit()
+            abbr = ch == "." and _vi_abbrev(text, i)
+            j = i + 1
+            while j < b and (text[j] in VI_CUT or text[j] in VI_CLOSE):
+                j += 1
+            if not digit and not abbr and j < b and text[j] == " ":
+                cuts.append(j)
+                i = j
+                continue
+        i += 1
+    bounds = [a] + cuts + [b]
+    spans = []
+    for x, y in zip(bounds, bounds[1:]):
+        while x < y and text[x].isspace():
+            x += 1
+        while y > x and text[y - 1].isspace():
+            y -= 1
+        if x < y:
+            spans.append([x, y])
+    k = 0
+    while len(spans) > 1 and k < len(spans):
+        x, y = spans[k]
+        if _syllables(text[x:y]) < MIN_SYL:
+            if k > 0:
+                spans[k - 1][1] = y
+            else:
+                spans[1][0] = x
+            del spans[k]
+        else:
+            k += 1
+    return [tuple(sp) for sp in spans]
+
+
 def _src(cmap: list, a: int, b: int) -> list[list[int]]:
     out: list[list[int]] = []
     for pos in range(a, b):
@@ -109,9 +183,11 @@ def _src(cmap: list, a: int, b: int) -> list[list[int]]:
     return out
 
 
-def units(lines: list[dict], side: str) -> list[dict]:
+def units(lines: list[dict], side: str, clauses: bool = True) -> list[dict]:
+    """Hán: one unit per sentence (+ `semi`). Việt: one unit per clause (+ `sent`); clauses=False keeps
+    whole Việt sentences (used by the prep checks)."""
     sep, split = ("", split_zh) if side == "zh" else (" ", split_vi)
-    out, counters, para_no = [], {}, {}
+    out, counters, para_no, sents = [], {}, {}, {}
     for p in paragraphs(lines):
         sec = p["sec"]
         para_no[sec] = para_no.get(sec, -1) + 1
@@ -123,8 +199,15 @@ def units(lines: list[dict], side: str) -> list[dict]:
                 b -= 1
             if a == b:
                 continue
-            counters[sec] = counters.get(sec, 0) + 1
-            out.append({"id": f"{side}{sec}-{counters[sec]:04d}", "side": side, "sec": sec,
-                        "para": para_no[sec], "kind": "verse" if p["kind"] == "verse" else "prose",
-                        "text": text[a:b], "src": _src(cmap, a, b)})
+            sents[sec] = sents.get(sec, 0) + 1
+            for x, y in ([(a, b)] if side == "zh" or not clauses else split_vi_clauses(text, a, b)):
+                counters[sec] = counters.get(sec, 0) + 1
+                u = {"id": f"{side}{sec}-{counters[sec]:04d}", "side": side, "sec": sec,
+                     "para": para_no[sec], "kind": "verse" if p["kind"] == "verse" else "prose",
+                     "text": text[x:y], "src": _src(cmap, x, y)}
+                if side == "zh":
+                    u["semi"] = zh_semi(u["text"])
+                else:
+                    u["sent"] = sents[sec]
+                out.append(u)
     return out

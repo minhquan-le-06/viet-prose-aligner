@@ -1,6 +1,7 @@
 """align: fit the scorer, align every section, write 05_align.jsonl and align_report.md (+ ablation)."""
 from __future__ import annotations
 
+import json
 import random
 from collections import Counter
 from pathlib import Path
@@ -11,8 +12,9 @@ from . import scorer
 from .io import read_jsonl, write_jsonl
 from .signals import NAMES
 
-FULL = ["len", "emb", "mt", "hv"]
-ABLATION = [["len"], ["len", "emb"], ["len", "emb", "mt"], ["len", "hv"], FULL]
+FULL = scorer.FULL
+ABLATION = [["len", "shape"], scorer.NOMT, scorer.NOEMB, ["len", "emb", "mtemb", "shape"], FULL]
+SAVED = {"full": FULL, "noemb": scorer.NOEMB, "nomt": scorer.NOMT}  # -> scorer.json
 NOTES = "<!-- notes: everything below this line is kept when the report is regenerated -->"
 
 
@@ -48,21 +50,90 @@ def summary(rows):
     return {"beads": len(rows), "ge90": float((P >= 0.9).mean()), "ge95": float((P >= 0.95).mean())}
 
 
-def run_align(work: Path, secs, null_pot: float, rounds: int, ablation: bool = True):
-    model, results, stats = scorer.fit_align(secs, FULL, rounds=rounds, null_pot=null_pot)
+def run_align(work: Path, secs, null_pot: float, rounds: int, ablation: bool = True,
+              merge_pen: float = scorer.MERGE_PEN, cut_relief: float = scorer.CUT_RELIEF):
+    kw = {"rounds": rounds, "null_pot": null_pot, "merge_pen": merge_pen, "cut_relief": cut_relief}
+    model, results, stats = scorer.fit_align(secs, FULL, **kw)
     rows = beads_out(secs, results, model)
+    models, abl = {"full": model}, []
+    for g in ABLATION if ablation else [g for g in SAVED.values() if g != FULL]:
+        if g == FULL:
+            r2 = rows
+        else:
+            m2, res2, _ = scorer.fit_align(secs, g, **kw)
+            r2 = beads_out(secs, res2, m2)
+            models.update({k: m2 for k, v in SAVED.items() if v == g})
+        abl.append((g, summary(r2), f1(bead_keys(r2), bead_keys(rows)), f1(links(r2), links(rows))))
+    scorer.save_models(work / "scorer.json", models, null_pot, groups=SAVED,
+                       ratio={s["sec"]: s["ratio"] for s in secs},
+                       width_vi={s["sec"]: s.get("width_vi") for s in secs})
+    from .refine import refine_semi
+    units = {u["id"]: u for u in read_jsonl(work / "02_units.jsonl")}
+    mt_rows = {r["id"]: r for r in read_jsonl(work / "mt_vi.jsonl")} if (work / "mt_vi.jsonl").exists() else {}
+    stats.append({"refine": refine_semi(rows, units, mt_rows, models["noemb"], {s["sec"]: s["ratio"] for s in secs},
+                                        null_pot)})
     write_jsonl(work / "05_align.jsonl", rows)
-    abl = []
-    if ablation:
-        for g in ABLATION:
-            if g == FULL:
-                r2 = rows
-            else:
-                m2, res2, _ = scorer.fit_align(secs, g, rounds=rounds, null_pot=null_pot)
-                r2 = beads_out(secs, res2, m2)
-            abl.append((g, summary(r2), f1(bead_keys(r2), bead_keys(rows)), f1(links(r2), links(rows))))
     (work / "align_report.md").write_text(render(work, rows, model, stats, abl, null_pot), encoding="utf-8")
     return rows
+
+
+def _group(t: str) -> str:
+    a, b = map(int, t.split("-"))
+    return "null (1-0, 0-1)" if 0 in (a, b) else ("1-x (một câu Hán)" if a == 1 else "2-x, 3-x (gộp câu Hán)")
+
+
+def compare_types(work: Path, rows) -> list[str]:
+    path = work / "baseline_types.json"
+    if not path.exists():
+        return []
+    base = json.loads(path.read_text(encoding="utf-8"))
+    now = Counter(_group(r["type"]) for r in rows)
+    cols = [k for k in ("align", "triage") if k in base]
+    old = {k: Counter() for k in cols}
+    for k in cols:
+        for t, n in base[k].items():
+            old[k][_group(t)] += n
+    out = ["## So với căn câu × câu (trước khi đổi)", "", base.get("note", ""), "",
+           "| nhóm kiểu | " + " | ".join(f"trước ({k})" for k in cols) + " | sau (align) |",
+           "|---|" + "---|" * (len(cols) + 1)]
+    for g in ("1-x (một câu Hán)", "2-x, 3-x (gộp câu Hán)", "null (1-0, 0-1)"):
+        out.append(f"| {g} | " + " | ".join(str(old[k][g]) for k in cols) + f" | {now[g]} |")
+    out.append("| **tổng** | " + " | ".join(str(sum(old[k].values())) for k in cols) + f" | {len(rows)} |")
+    return out + [""]
+
+
+def mid_cuts(rows, units, mt, k: int = 20) -> list[str]:
+    """Rows whose Việt span starts or ends inside a sentence (on a clause boundary)."""
+    def sent(v):
+        return (units[v]["sec"], units[v].get("sent"))
+    bysent = {}
+    for v, u in units.items():
+        if u["side"] == "vi":
+            bysent.setdefault(sent(v), []).append(v)
+    cut = []
+    for r in rows:
+        if not r["vi"]:
+            continue
+        s0, s1 = bysent[sent(r["vi"][0])], bysent[sent(r["vi"][-1])]
+        if s0[0] != r["vi"][0] or s1[-1] != r["vi"][-1]:
+            cut.append(r)
+    nz = sum(1 for r in rows if r["vi"])
+    out = [f"## Cắt giữa câu Việt", "",
+           f"{len(cut)}/{nz} hàng có Việt ({len(cut) / max(nz, 1):.1%}) bắt đầu hoặc kết thúc giữa một câu Việt "
+           "(ở dấu phẩy / chấm phẩy / hai chấm).", "",
+           f"### {min(k, len(cut))} ví dụ (ngẫu nhiên, seed 0) — `|` = ranh giới vế, **đậm** = phần thuộc hàng", ""]
+    rng = random.Random(0)
+    for r in sorted(rng.sample(cut, min(k, len(cut))), key=lambda r: r["zh"][0] if r["zh"] else r["vi"][0]):
+        out.append(f"**{r['sec']} {r['type']}** p={r['posterior']:.3f}")
+        for z in r["zh"]:
+            out.append(f"- 漢 `{z}` {units[z]['text']}")
+            if z in mt:
+                out.append(f"  - MT: {mt[z]}")
+        mine = set(r["vi"])
+        ss = list(dict.fromkeys(v for x in r["vi"] for v in bysent[sent(x)]))
+        out.append("- Vi: " + " | ".join(f"**{units[v]['text']}**" if v in mine else units[v]["text"] for v in ss))
+        out.append("")
+    return out
 
 
 def render(work: Path, rows, model, stats, abl, null_pot) -> str:
@@ -71,19 +142,31 @@ def render(work: Path, rows, model, stats, abl, null_pot) -> str:
     mt = {r["id"]: r["mt_vi"] for r in read_jsonl(mt_path)} if mt_path.exists() else {}
     s = summary(rows)
     out = ["# align report", "",
-           f"Scorer tự giám sát, {len(stats)} vòng; potential bead null (0-1, 1-0) = {null_pot}. "
+           f"Scorer tự giám sát, {sum('round' in x for x in stats)} vòng; potential bead null (0-1, 1-0) = {null_pot}. "
            "Chưa có gold nên posterior **chưa hiệu chỉnh**; mọi con số dưới đây là của mô hình, không phải độ đúng.", ""]
     out += ["## Huấn luyện", "", "| vòng | dương | âm |", "|---|---|---|"]
-    out += [f"| {x['round']} | {x['pos']} | {x['neg']} |" for x in stats]
+    out += [f"| {x['round']} | {x['pos']} | {x['neg']} |" for x in stats if "round" in x]
     out += ["", "Trọng số (đặc trưng đã chuẩn hoá): " +
-            ", ".join(f"`{NAMES[c]}` {w:+.2f}" for c, w in zip(model.cols, model.w)) + f", bias {model.w[-1]:+.2f}", ""]
+            ", ".join(f"`{NAMES[c]}` {w:+.2f}" for c, w in zip(model.cols, model.w)) + f", bias {model.w[-1]:+.2f}", "",
+            "Prior Hán-first cố định (cộng vào logit, đơn vị thô): " +
+            ", ".join(f"`{f}` {w:+.2f}" for f, w in model.prior.items()) +
+            " — self-supervision không học được hai chi phí này (dương lấy từ chính đường MAP vốn ít cắt giữa câu).", ""]
 
     tc = Counter(r["type"] for r in rows)
-    out += ["## Kiểu bead (đường MAP)", "", "| kiểu | số | tỉ lệ | posterior TB |", "|---|---|---|---|"]
+    out += ["## Kiểu bead (đường MAP)", "", "Hàng = câu Hán (a) × vế Việt (b).", "",
+            "| kiểu | số | tỉ lệ | posterior TB |", "|---|---|---|---|"]
     for t, n in tc.most_common():
         pm = np.mean([r["posterior"] for r in rows if r["type"] == t])
         out.append(f"| {t} | {n} | {n / len(rows):.1%} | {pm:.3f} |")
     out.append("")
+    out += compare_types(work, rows)
+    ref = next((x["refine"] for x in stats if "refine" in x), None)
+    if ref:
+        out += ["## Tách thêm ở ；", "",
+                f"Hàng có câu Hán chứa ； bên trong: {ref['rows_with_semi']}; thử tách (1 câu Hán, ≥ 2 vế Việt): "
+                f"{ref['tried']}; nhận đề xuất `semi_split` (mọi bead con posterior ≥ 0.9 trên HMM cục bộ): "
+                f"**{ref['accepted']}**.", ""]
+    out += mid_cuts(rows, units, mt)
 
     P = np.array([r["posterior"] for r in rows])
     edges = [0, .1, .2, .3, .4, .5, .6, .7, .8, .9, .95, .99, 1.0001]

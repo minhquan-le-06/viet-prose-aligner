@@ -76,3 +76,21 @@ def test_inconsistent_links_raise():
     pot = {bd: 0.0 for bd in band_beads(3, 3, 10)}
     with pytest.raises(ValueError):
         run(3, 3, pot, links=[(1, 2), (2, 1)])
+
+
+def test_crossing_hans_follow_clauses():
+    """Hán A spans Việt sentence 1 and the first clause of sentence 2; Hán B is the rest of sentence 2.
+    With clause atoms the lattice can give A <-> v1 + v2a and B <-> v2b instead of merging A+B."""
+    from auto_aligner import hanviet as hv
+    from auto_aligner import scorer, signals
+    zh = [{"id": "z0", "text": "天地人和。"}, {"id": "z1", "text": "山高水長。"}]
+    vi = [{"id": "v0", "text": "Thiên địa sinh ra.", "sent": 1}, {"id": "v1", "text": "Nhân hòa đều tốt,", "sent": 2},
+          {"id": "v2", "text": "sơn cao thủy trường.", "sent": 2}]
+    ov = hv.Overlap([u["text"] for u in vi])
+    f = signals.section_features("t", [0, 1], [0, 1, 2], zh, vi, {}, None, ov, width=5, max_d=99)
+    groups = ["len", "hv", "shape"]
+    lg = scorer.heuristic(f["X"], groups)
+    pot = {tuple(map(int, bd)): float(v) for bd, v in zip(f["beads"], lg)}
+    pot.update({tuple(map(int, bd)): -5.0 for bd in f["nulls"]})
+    path = run(2, 3, pot)["path"]
+    assert path == [(0, 0, 1, 2), (1, 2, 1, 1)]

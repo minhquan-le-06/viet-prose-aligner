@@ -9,3 +9,7 @@ work/*/emb.npz
 work/*/04_signals.npz
 kaggle_upload/*.jsonl
 kaggle_upload_llm/*.jsonl
+kaggle_upload_mt/*.jsonl
+work/*/_mt_refresh_out/
+work/*/mt_requests.jsonl
+work/*/mt_stale.json

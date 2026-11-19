@@ -28,7 +28,8 @@ auto-aligner prep --book hoan-chau-ky \
 | File | Nội dung |
 |---|---|
 | `work/<sách>/01_lines.jsonl` | Mọi dòng OCR của hai bên, kèm `role` (`body`, `verse`, `hoi`, `tiet`, `title`, `phien_am`, `connective`, `drop`) và `reason` khi bị bỏ |
-| `work/<sách>/02_units.jsonl` | Đơn vị để gióng: `id`, `side`, `sec` (hồi.tiết), `para`, `kind` (`prose`/`verse`), `text`, `src` (`[page, idx, start, end]`, vị trí trong `text` của `01_lines`) |
+| `work/<sách>/02_units.jsonl` | Đơn vị để gióng (Hán = câu, Việt = vế): `id`, `side`, `sec` (hồi.tiết), `para`, `kind` (`prose`/`verse`), `text`, `src` (`[page, idx, start, end]`, vị trí trong `text` của `01_lines`); Hán thêm `semi` (vị trí ngay sau mỗi `；` bên trong câu), Việt thêm `sent` (số thứ tự câu Việt trong tiết) |
+| `work/<sách>/mt_vi.jsonl` | MT được chuyển sang câu Hán mới (remap-mt, không chạy lại Hy-MT2): `id`, `mt_vi`, `parts` (MT của từng vế `；` cũ), `zh` (câu Hán mà MT được dịch từ đó) |
 | `work/<sách>/prep_report.md` | Kiểm tra, số đơn vị theo tiết, danh sách chú thích / đề mục / phiên âm đã bỏ |
 | `out/<sách>/03_text_sach/han.txt`, `viet.txt` | Văn bản sạch, một đơn vị mỗi dòng |
 
@@ -45,10 +46,15 @@ Những gì prep sửa và bỏ:
   - Bỏ câu đối đề mục dưới mỗi `TIẾT`.
   - Bỏ khối **phiên âm** của thơ và dòng `Nghĩa là:`; giữ bản dịch thơ.
   - Đánh dấu đầu đoạn theo thụt lề.
-- **Cắt đơn vị:**
-  - Hán cắt theo `。！？；`; Việt cắt theo `.?!;…` khi câu sau mở bằng chữ hoa.
+- **Cắt đơn vị** (hàng do câu Hán dẫn, theo Guideline: `1–n` = một đơn vị Hán ↔ nhiều câu Việt):
+  - **Hán = câu**, cắt theo `。！？` (kèm dấu đóng ngoặc). `；` không cắt nữa; vị trí của nó lưu ở `semi` làm gợi ý cho bước tách thêm.
+  - **Việt = vế.** Trước hết cắt câu theo `.?!;…` khi câu sau mở bằng chữ hoa (như cũ), rồi cắt mỗi câu tại `, ; : . ? ! …`. Chặn:
+    - không cắt trong ngoặc `(…)` / `[…]`, giữa chữ số (`1,5`, `1.000`), sau chữ viết tắt;
+    - lời thoại trong `“…”` vẫn cắt, vì bên Hán cũng tách lời thoại thành câu;
+    - vế dưới 2 âm tiết được gộp vào vế bên cạnh.
   - Không cắt qua đoạn hoặc qua khối thơ.
-  - Cắt nhỏ trước; việc gộp do bước align quyết định.
+  - Prep kiểm tra: 16/16 tiết; câu Hán không còn `。！？` bên trong; mọi vế Việt khớp lại `src`; ghép các vế của mỗi câu = câu Việt cũ.
+- **remap-mt** (trong prep): một câu Hán mới là một dãy đơn vị cũ (cắt ở `；`) liền nhau, nên MT của nó là các MT cũ ghép theo thứ tự. Khớp cũ → mới qua `src`. Chạy lại prep là an toàn (mới → mới là ánh xạ đồng nhất).
 
 ## signals (Kaggle, GPU T4×2)
 
@@ -56,23 +62,24 @@ Những gì prep sửa và bỏ:
 
 Notebook làm hai việc:
 - **MT:** `tencent/Hy-MT2-7B` dịch từng đơn vị Hán sang Việt, kèm 2 đơn vị trước làm ngữ cảnh → `mt_vi.jsonl`.
-- **Embedding:** BGE-M3 cho span 1–4 đơn vị liền nhau (Hán, Việt, MT) → `emb.npz`.
+  Mặc định `EMB_ONLY = True` (đầu `kaggle/signals.py`): bỏ bước này, đọc `mt_vi.jsonl` có sẵn trong dataset.
+- **Embedding:** BGE-M3 cho span 1–3 câu Hán (và MT) và 1–8 vế Việt liền nhau → `emb.npz` (`zh`/`mt` `[n, 3, 1024]`, `vi` `[m, 8, 1024]`).
 
 ```bash
-cp work/hoan-chau-ky/02_units.jsonl kaggle_upload/
+cp work/hoan-chau-ky/02_units.jsonl work/hoan-chau-ky/mt_vi.jsonl kaggle_upload/
 kaggle datasets version -p kaggle_upload -m "units"   # lần đầu: kaggle datasets create -p kaggle_upload
-kaggle kernels push -p kaggle --accelerator NvidiaTeslaT4
+python kaggle/build_nb.py signals && kaggle kernels push -p kaggle --accelerator NvidiaTeslaT4
 kaggle kernels output lmcu000/aa-signals -p work/hoan-chau-ky
 ```
 
-Thời gian chạy khoảng 22 phút.
+Chỉ embedding: khoảng 4 phút; có MT: khoảng 22 phút.
 - `mt_vi.jsonl` được commit.
 - `emb.npz` (50 MB) bị gitignore; tải lại bằng lệnh cuối ở trên.
 
 ## signals-local + align
 
 ```bash
-auto-aligner signals-local --work work/hoan-chau-ky   # -> 04_signals.npz (gitignore, ~20 s)
+auto-aligner signals-local --work work/hoan-chau-ky   # -> 04_signals.npz (gitignore, ~1.8M bead, ~1 phút)
 auto-aligner align --work work/hoan-chau-ky           # -> 05_align.jsonl, align_report.md (~2 phút có ablation)
 ```
 
@@ -85,18 +92,54 @@ Nguồn chính là bảng của ph0ngp (MIT); chữ còn thiếu lấy từ Unih
 - chrF dạng tập n-gram ký tự 2–4 giữa MT và câu Việt;
 - độ trùng âm Hán-Việt có trọng số IDF;
 - thực thể khớp/lệch: chuỗi Việt viết hoa ↔ chuỗi chữ Hán, và số;
+- `cut_mid`: số đầu mút của span Việt nằm giữa một câu Việt (0–2); `a_gt1`: số câu Hán gộp thêm (a − 1);
 - one-hot kiểu bead.
+
+Nhóm đặc trưng (`signals.GROUPS`): `len`, `emb` (BGE Hán–Việt), `mtemb` (BGE MT–Việt), `chrf`, `hv`, `shape`.
 
 **Scorer:** hồi quy logistic tự giám sát, 2 vòng.
 - Dương: bead trên đường MAP mà mọi tín hiệu đồng ý, hoặc có neo thực thể.
-- Âm: bead dịch ±1/±2 đơn vị, hoặc thừa/thiếu một đơn vị.
+- Âm: bead dịch ±1/±2 vế; thừa/thiếu một vế ở đầu hoặc cuối; ±1 câu Hán; và cùng các lỗi đó ở mức câu Việt (để `cut_mid` không thành dấu hiệu "âm").
+- **Prior Hán-first** cố định cộng vào logit: −`merge_pen` (3.0) mỗi câu Hán gộp thêm, +`cut_relief` (1.5) mỗi đầu mút cắt giữa câu. Self-supervision không học được hai chi phí này: dương lấy từ chính đường MAP vốn hiếm khi cắt giữa câu, nên trọng số học được của `cut_mid` quá nặng và HMM gộp câu Hán thay vì cắt. Chỉnh bằng `align --merge-pen / --cut-relief`.
+- `align` lưu ba scorer vào `work/<sách>/scorer.json`: `full`, `noemb` (len + chrF + Hán-Việt + shape) và `nomt` (len + Hán-Việt + shape), kèm `null_pot`, `ratio` và `width_vi` từng tiết.
 
-**Gióng:** HMM trên bead `{1-1, 1-2, 2-1, 1-3, 3-1, 2-2, 0-1, 1-0}` trong dải ±30 đơn vị quanh đường chéo.
+**Gióng:** HMM trên bead a câu Hán × b vế Việt, a ∈ 1..3, b ∈ 1..8, cộng `0-1`, `1-0` (`align.BEADS`).
+- Dải quanh đường chéo: `signals-local --width 12` câu, đổi sang số vế theo tỉ lệ vế/câu của từng tiết; bỏ bead có |d| Gale–Church > `--max-d 4`.
 - Chạy forward–backward để có posterior từng bead, rồi lấy đường Viterbi.
-- `align.run(..., links=[(p, q)])` nhận ràng buộc cứng: đường gióng phải đi qua điểm lưới (p, q). Bước review sẽ dùng chỗ này.
+- `align.run(..., links=[(p, q)])` nhận ràng buộc cứng: đường gióng phải đi qua điểm lưới (p, q). Bước review dùng chỗ này.
 
-Mỗi dòng `05_align.jsonl` gồm `sec`, `type`, `zh`, `vi` (id đơn vị), `posterior`, `logit`, `features`.
+**Tách thêm ở `；`** (`refine.py`): hàng 1 câu Hán có `；` bên trong và ≥ 2 vế Việt được thử tách thành các phần Hán × dãy vế, chấm bằng scorer `noemb` (MT của từng phần lấy từ `parts`) trên HMM cục bộ của riêng hàng đó. Nhận khi đường MAP có ≥ 2 bead, không bead null và mọi bead con có posterior ≥ 0.9. Kết quả là đề xuất `semi_split` trên hàng (id và ranh giới hàng không đổi).
+
+Mỗi dòng `05_align.jsonl` gồm `sec`, `type`, `zh`, `vi` (id đơn vị), `posterior`, `logit`, `features`, và `semi_split` nếu có.
+`align_report.md` so sánh kiểu bead với lần gióng câu × câu trước (`baseline_types.json`) và liệt kê 20 hàng cắt giữa câu Việt.
 Posterior **chưa hiệu chỉnh**; cần gold.
+
+### Scorer CPU cho văn bản đã sửa (review UI)
+
+```python
+from auto_aligner.cpu import cpu_potentials
+r = cpu_potentials(work, sec, overrides=None, atoms=None, stale_mt=None, only=None, max_d=4.0)
+# r = {"n", "m", "zids", "vids", "pot": {(i, j, a, b): float}, "model": {(i, j, a, b): "noemb" | "nomt" | "null"}}
+res = align.run(r["n"], r["m"], r["pot"], links=...)
+```
+
+- `work`: `work/<sách>` (cần `02_units.jsonl`, `mt_vi.jsonl`, `scorer.json`); `sec`: ví dụ `"1.1"`.
+- `overrides`: `{atom_id: text_mới}`, văn bản đã sửa của các đơn vị có sẵn.
+- `atoms`: tuỳ chọn `{"zh": [unit, ...], "vi": [unit, ...]}`, danh sách đơn vị đầy đủ của tiết theo thứ tự, thay cho `02_units` (dùng khi đã tách đơn vị, ví dụ `vi1.1-0007a`/`b`). Mỗi unit cần `id`, `text`; vế Việt nên có `sent`.
+- `stale_mt`: id câu Hán có MT không còn đúng; mặc định = câu Hán bị sửa hoặc chưa có MT.
+- `only`: tuỳ chọn, chỉ trả bead chạm một trong các id này.
+- Bead chạm câu Hán có MT cũ dùng scorer `nomt`; bead khác dùng `noemb`; bead null nhận `null_pot` đã lưu. Không dùng embedding, không chạy MT. Một tiết mất khoảng 4 giây (tính đặc trưng cả tiết, vì đặc trưng margin cần cả hàng/cột). Trên tiết 1.1, đường MAP của `noemb` trùng 74% bead với mô hình `full`.
+- Chỉ số i/j đếm đơn vị của tiết theo thứ tự đã cho, giống `05_align` và `align.run`.
+
+### mt-refresh (MT cho câu Hán đã sửa)
+
+```bash
+auto-aligner mt-refresh --work work/hoan-chau-ky --review ../human-labelling/review/hoan-chau-ky          # liệt kê
+auto-aligner mt-refresh --work work/hoan-chau-ky --review ../human-labelling/review/hoan-chau-ky --push   # gửi Kaggle
+auto-aligner mt-refresh --work work/hoan-chau-ky --pull                                                  # gộp kết quả
+```
+
+Câu Hán **cũ MT** khi văn bản hiện tại (02_units, phủ `edits` của file review) khác `zh` trong `mt_vi.jsonl`, hoặc chưa có MT. Lệnh ghi `mt_requests.jsonl` và `mt_stale.json`; `--push` đưa lô lên dataset `lmcu000/aa-mt-requests` và chạy kernel `lmcu000/aa-mt` (`kaggle/mt.py` → `kaggle/mt/`, Hy-MT2-7B, cùng prompt với signals); `--pull` tải `mt_refresh.jsonl` và thay các dòng tương ứng trong `mt_vi.jsonl`. Luôn truyền `--review` khi liệt kê, vì sau khi pull, `zh` của dòng MT là văn bản đã sửa.
 
 ## triage (Kaggle LLM, GPU T4×2)
 
@@ -116,11 +159,10 @@ Hai loại yêu cầu:
 - **Judge** mỗi bead trên đường MAP: nhãn `ok` / `OMISSION` / `ADDITION` / `MISSING` kèm lý do ngắn.
   Bead 0-1 / 1-0 không hỏi LLM: gán thẳng `ADDITION` / `OMISSION`.
 - **Gióng lại vùng bất định.** Vùng là dải bead liên tiếp có posterior < τ hoặc là bead null, nới thêm 1 bead mỗi bên.
-  LLM nhận câu Hán (kèm MT) và câu Việt, trả về các nhóm đơn điệu, mỗi nhóm có nhãn.
-  - Câu trả lời sai luật được sửa:
-    - bỏ chỉ số dùng lại hoặc ngoài khoảng;
-    - bỏ nhóm không liền hoặc bắt chéo;
-    - câu còn sót thành bead một vế.
+  LLM nhận các câu Hán H1..Hn (kèm MT) và đoạn Việt với các vế đánh số `[1] … [m]`, trả về với mỗi câu Hán số của vế Việt cuối cùng thuộc câu đó, cùng một nhãn: `{"ends": [...], "labels": [...]}` (`triage.parse_ends`).
+  - Câu Hán k nhận các vế (ends[k−1], ends[k]]. Dải rỗng: nhãn `ok` → gộp vào hàng trước; nhãn khác → bead 1-0. Vế sau số cuối → bead 0-1 `ADDITION`.
+  - Câu trả lời sai luật được sửa: bỏ giá trị không phải số, kẹp vào 0..m, cắt/bù cho đủ n số, số giảm thì nâng bằng số trước.
+  - Câu trả lời dạng cũ `{"groups": [...]}` vẫn đọc được (`parse_groups`, có sửa: bỏ chỉ số dùng lại/ngoài khoảng, bỏ nhóm không liền/bắt chéo, câu sót thành bead một vế).
   - Nhóm đúng một kiểu bead thì thành đúng bead đó. Nhóm khác (1-4, 3-2, …) được tách theo đường tốt nhất của scorer.
   - `p_llm` (trong `features`) = posterior của bead khi thả hai ranh giới của nhóm nó, giữ các nhóm bên cạnh.
 

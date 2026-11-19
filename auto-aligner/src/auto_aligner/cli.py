@@ -21,16 +21,35 @@ def cmd_prep(a: argparse.Namespace) -> None:
 
     zh_units = segment.units(zh_lines, "zh")
     vi_units = segment.units(vi_lines, "vi")
+    remap_note = remap_step(work, zh_units)
     write_jsonl(work / "02_units.jsonl", zh_units + vi_units)
     write_lines(out / "03_text_sach" / "han.txt", (u["text"] for u in zh_units))
     write_lines(out / "03_text_sach" / "viet.txt", (u["text"] for u in vi_units))
 
-    report = render_report(cfg, zh_lines, vi_lines, zh_units, vi_units, zh_rep, vi_rep)
+    report = render_report(cfg, zh_lines, vi_lines, zh_units, vi_units, zh_rep, vi_rep,
+                           segment.units(vi_lines, "vi", clauses=False), remap_note)
     (work / "prep_report.md").write_text(report, encoding="utf-8")
     print(report.split("\n## Chi tiết")[0])
 
 
-def render_report(cfg, zh_lines, vi_lines, zh_units, vi_units, zh_rep, vi_rep) -> str:
+def remap_step(work: Path, zh_units: list[dict]) -> str:
+    """remap-mt: move mt_vi.jsonl from the previous Hán units (still in 02_units.jsonl) to the new ones."""
+    from .remap import remap_mt
+    old_p, mt_p = work / "02_units.jsonl", work / "mt_vi.jsonl"
+    if not (old_p.exists() and mt_p.exists()):
+        return "remap-mt: không có 02_units/mt_vi cũ, bỏ qua"
+    old_zh = [u for u in read_jsonl(old_p) if u["side"] == "zh"]
+    rows, st = remap_mt(old_zh, zh_units, read_jsonl(mt_p))
+    write_jsonl(mt_p, rows)
+    return (f"remap-mt: {st['old']} đơn vị Hán cũ -> {st['new']} câu mới; cũ không ghép được: "
+            f"{len(st['missing_old'])}; câu mới không có MT: {len(st['empty_new'])} {st['empty_new'][:5]}")
+
+
+def _srctext(lines_by_key: dict, src) -> str:
+    return "".join(lines_by_key[(p, i)]["text"][a:b] for p, i, a, b in src)
+
+
+def render_report(cfg, zh_lines, vi_lines, zh_units, vi_units, zh_rep, vi_rep, vi_sents=None, remap_note="") -> str:
     out = ["# prep report", ""]
     checks = []
     for side, rep in (("zh", zh_rep), ("vi", vi_rep)):
@@ -41,6 +60,23 @@ def render_report(cfg, zh_lines, vi_lines, zh_units, vi_units, zh_rep, vi_rep) -
     checks.append(f"- [{'x' if same else ' '}] cùng thứ tự tiết hai bên")
     left = sum(1 for u in zh_units if "校勘記" in u["text"])
     checks.append(f"- [{'x' if left == 0 else ' '}] 0 đơn vị Hán chứa 校勘記 (còn {left})")
+    inner = sum(1 for u in zh_units if any(ch in segment.ZH_TERM for ch in u["text"].rstrip("".join(segment.ZH_CLOSE) + "".join(segment.ZH_TERM))))
+    checks.append(f"- [{'x' if inner == 0 else ' '}] câu Hán không chứa 。！？ bên trong (còn {inner})")
+    by_key = {(ln["page"], ln["idx"]): ln for ln in zh_lines + vi_lines}
+    bad_src = sum(1 for u in vi_units if _srctext(by_key, u["src"]).replace(" ", "") != u["text"].replace(" ", ""))
+    checks.append(f"- [{'x' if bad_src == 0 else ' '}] mọi vế Việt khớp lại `src` (lệch {bad_src})")
+    if vi_sents is not None:
+        joined = {}
+        for u in vi_units:
+            joined.setdefault((u["sec"], u["sent"]), []).append(u["text"])
+        sent_text = [" ".join(t.split()) for t in (" ".join(v) for v in joined.values())]
+        ok = sent_text == [" ".join(u["text"].split()) for u in vi_sents]
+        checks.append(f"- [{'x' if ok else ' '}] ghép các vế của mỗi câu Việt = câu cũ ({len(vi_sents)} câu, "
+                      f"{len(vi_units)} vế, {len(vi_units) / max(len(vi_sents), 1):.2f} vế/câu)")
+    semis = sum(len(u.get("semi", [])) for u in zh_units)
+    checks.append(f"- [x] {len(zh_units)} câu Hán; {semis} chỗ ； bên trong (gợi ý tách, `semi`)")
+    if remap_note:
+        checks.append(f"- {remap_note}")
     out += ["## Kiểm tra", *checks, ""]
 
     def roles(lines):
@@ -82,7 +118,7 @@ def cmd_signals_local(a: argparse.Namespace) -> None:
     ct, t, ck, k = hanviet.coverage(u["text"] for u in zh)
     print(f"Han-Viet coverage: {ct}/{t} char types, {ck}/{k} tokens ({ck / k:.2%})")
     print(f"MT: {len(mt)}/{len(zh)} units; embeddings: {'yes' if emb is not None else 'no (emb.npz missing)'}")
-    secs = signals.build(work, width=a.width)
+    secs = signals.build(work, width=a.width, max_d=a.max_d)
     signals.save(secs, work / "04_signals.npz")
     print(f"{sum(len(s['beads']) for s in secs)} candidate beads -> {work / '04_signals.npz'}")
 
@@ -91,7 +127,8 @@ def cmd_align(a: argparse.Namespace) -> None:
     from . import report, signals
     work = Path(a.work)
     secs = signals.load_saved(work / "04_signals.npz")
-    rows = report.run_align(work, secs, null_pot=a.null_pot, rounds=a.rounds, ablation=not a.no_ablation)
+    rows = report.run_align(work, secs, null_pot=a.null_pot, rounds=a.rounds, ablation=not a.no_ablation,
+                            merge_pen=a.merge_pen, cut_relief=a.cut_relief)
     s = report.summary(rows)
     print(f"{s['beads']} beads, posterior >= 0.9: {s['ge90']:.1%}, >= 0.95: {s['ge95']:.1%}"
           f" -> {work / '05_align.jsonl'}, {work / 'align_report.md'}")
@@ -115,6 +152,22 @@ def cmd_triage(a: argparse.Namespace) -> None:
           f" -> {work / '06_triage.jsonl'}, {work / 'triage_report.md'}")
 
 
+def cmd_mt_refresh(a: argparse.Namespace) -> None:
+    import json
+    from . import mtrefresh
+    work = Path(a.work)
+    if a.pull:
+        print(f"merged {mtrefresh.pull(work)} new MT rows -> {work / 'mt_vi.jsonl'}")
+        return
+    reqs = mtrefresh.stale(work, Path(a.review) if a.review else None)
+    write_jsonl(work / "mt_requests.jsonl", reqs)
+    (work / "mt_stale.json").write_text(json.dumps([r["id"] for r in reqs]), encoding="utf-8")
+    print(f"{len(reqs)} stale Hán sentences -> {work / 'mt_requests.jsonl'}, {work / 'mt_stale.json'}")
+    if a.push and reqs:
+        mtrefresh.push(reqs)
+        print("pushed; when the kernel is COMPLETE run: auto-aligner mt-refresh --work ... --pull")
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(prog="auto-aligner")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -127,13 +180,18 @@ def main(argv=None) -> None:
     p.set_defaults(func=cmd_prep)
     p = sub.add_parser("signals-local", help="bead features from units + Kaggle cache -> 04_signals.npz")
     p.add_argument("--work", required=True)
-    p.add_argument("--width", type=int, default=30, help="band half-width around the diagonal, in units")
+    p.add_argument("--width", type=float, default=12,
+                   help="band half-width around the diagonal, in sentences (converted to Việt clauses per section)")
+    p.add_argument("--max-d", type=float, default=4.0, help="prune beads with |Gale–Church length d| above this")
     p.set_defaults(func=cmd_signals_local)
     p = sub.add_parser("align", help="scorer + HMM forward-backward -> 05_align.jsonl, align_report.md")
     p.add_argument("--work", required=True)
     p.add_argument("--rounds", type=int, default=2)
     p.add_argument("--null-pot", type=float, default=-5.0, help="potential of 0-1 / 1-0 beads")
     p.add_argument("--no-ablation", action="store_true")
+    p.add_argument("--merge-pen", type=float, default=3.0, help="Hán-first prior: penalty per extra Hán sentence")
+    p.add_argument("--cut-relief", type=float, default=1.5,
+                   help="added back per Việt span end inside a sentence (offsets the learnt cut_mid bias)")
     p.set_defaults(func=cmd_align)
     p = sub.add_parser("triage-requests", help="05_align -> llm_requests.jsonl (judge + region prompts) for Kaggle")
     p.add_argument("--work", required=True)
@@ -144,6 +202,12 @@ def main(argv=None) -> None:
     p.add_argument("--tau", type=float, default=0.9, help="τ_auto (use the same value as triage-requests)")
     p.add_argument("--null-pot", type=float, default=-5.0, help="must match the align run")
     p.set_defaults(func=cmd_triage)
+    p = sub.add_parser("mt-refresh", help="re-translate stale Hán sentences (edited / no MT) in one Kaggle batch")
+    p.add_argument("--work", required=True)
+    p.add_argument("--review", help="human-labelling/review/<book>: overlay its `edits` on the Hán text")
+    p.add_argument("--push", action="store_true", help="upload the batch and run kernel aa-mt on Kaggle")
+    p.add_argument("--pull", action="store_true", help="fetch the kernel output and merge it into mt_vi.jsonl")
+    p.set_defaults(func=cmd_mt_refresh)
     a = ap.parse_args(argv)
     a.func(a)
 

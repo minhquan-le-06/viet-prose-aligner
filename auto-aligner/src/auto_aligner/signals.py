@@ -1,7 +1,11 @@
 """Local bead features (CPU), from 02_units + the Kaggle cache (mt_vi.jsonl, emb.npz).
 
-For every section, every candidate bead (i, j, a, b) in a band around the diagonal (null beads 0-1/1-0
-included) gets one feature row. Null beads have no features: the scorer gives them a constant potential.
+Atoms: Hán sentences (i) × Việt clauses (j). For every section, every candidate bead (i, j, a, b) —
+a ∈ 1..3 Hán sentences, b ∈ 1..8 Việt clauses — in a band around the diagonal gets one feature row.
+The band half-width is given in sentences and converted to clauses per section (clauses per sentence);
+beads whose length is far off (|Gale–Church d| > max_d) are pruned. Null beads (0-1, 1-0) have no
+features: the scorer gives them a constant potential.
+`cut_mid` counts the ends of the Việt span that fall inside a sentence; `a_gt1` = a - 1 (Hán merges).
 """
 from __future__ import annotations
 
@@ -20,13 +24,15 @@ from .io import read_jsonl
 
 TYPES = [t for t in BEADS if 0 not in t]
 BASE = ["len_d2", "len_abs", "emb", "emb_m", "mt", "mt_m", "chrf", "chrf_m", "hv", "hv_m", "hv_mass",
-        "ent_hit", "ent_miss", "num_hit", "num_miss"]
+        "ent_hit", "ent_miss", "num_hit", "num_miss", "cut_mid", "a_gt1"]
 NAMES = BASE + [f"t{a}{b}" for a, b in TYPES]
-GROUPS = {  # feature groups for ablation
+GROUPS = {  # feature groups (ablation, and the CPU-only scorers)
     "len": ["len_d2", "len_abs"],
-    "emb": ["emb", "emb_m"],
-    "mt": ["mt", "mt_m", "chrf", "chrf_m"],
+    "emb": ["emb", "emb_m"],          # BGE-M3 Hán <-> Việt
+    "mtemb": ["mt", "mt_m"],          # BGE-M3 MT <-> Việt
+    "chrf": ["chrf", "chrf_m"],       # MT <-> Việt char n-grams (CPU)
     "hv": ["hv", "hv_m", "hv_mass", "ent_hit", "ent_miss", "num_hit", "num_miss"],
+    "shape": ["cut_mid", "a_gt1"],
 }
 LETTER = re.compile(r"[^\W\d_]", re.UNICODE)
 
@@ -82,22 +88,43 @@ def margin(vals: np.ndarray, beads: np.ndarray) -> np.ndarray:
     return out
 
 
-def section_features(sec, zidx, vidx, zh, vi, mt, emb, ov: hv.Overlap, width: int):
+def vi_width(width: float, vi_units: list[dict]) -> int:
+    """Band half-width in Việt clauses for `width` sentences (clauses per sentence of the section)."""
+    sents = len({u.get("sent", k) for k, u in enumerate(vi_units)}) or 1
+    return max(4, math.ceil(width * len(vi_units) / sents))
+
+
+def candidate_beads(n, m, width_vi, cz, cv, c, max_d):
+    beads = []
+    for bd in band_beads(n, m, width_vi):
+        i, j, a, b = bd
+        if a and b:
+            Lz, Lv = cz[i + a] - cz[i], cv[j + b] - cv[j]
+            if abs(Lv - c * Lz) / (c * math.sqrt(Lz)) <= max_d:
+                beads.append(bd)
+    nulls = list(band_beads(n, m, width_vi, types=[(0, 1), (1, 0)]))
+    return beads, nulls
+
+
+def section_features(sec, zidx, vidx, zh, vi, mt, emb, ov: hv.Overlap, width: float, max_d: float = 4.0,
+                     ratio: float | None = None, width_vi: int | None = None):
+    """zh/vi: unit dicts (vi with `sent`); mt: {zh id: text} (a missing id = stale MT: no chrF / MT cos);
+    emb: span cache or None (then the emb/mt-cos columns stay 0)."""
     n, m = len(zidx), len(vidx)
     zt = [zh[k]["text"] for k in zidx]
     vt = [vi[k]["text"] for k in vidx]
-    beads = [bd for bd in band_beads(n, m, width) if 0 not in bd[2:]]
-    nulls = [bd for bd in band_beads(n, m, width) if 0 in bd[2:]]
-    B = np.array(beads, dtype=np.int32)
-    K = len(beads)
-    X = np.zeros((K, len(NAMES)), dtype=np.float32)
     col = {nm: c for c, nm in enumerate(NAMES)}
 
     # length (Gale–Church style; ratio estimated per section)
     lz = np.array([len(hv.han_chars(t)) or 1 for t in zt], dtype=np.float64)
     lv = np.array([len(LETTER.findall(t)) for t in vt], dtype=np.float64)
-    c = lv.sum() / lz.sum()
+    c = ratio if ratio is not None else lv.sum() / lz.sum()
     cz, cv = np.concatenate([[0], np.cumsum(lz)]), np.concatenate([[0], np.cumsum(lv)])
+    width_vi = width_vi or vi_width(width, [vi[k] for k in vidx])
+    beads, nulls = candidate_beads(n, m, width_vi, cz, cv, c, max_d)
+    B = np.array(beads, dtype=np.int32).reshape(-1, 4)
+    K = len(beads)
+    X = np.zeros((K, len(NAMES)), dtype=np.float32)
     i, j, a, b = B.T
     Lz, Lv = cz[i + a] - cz[i], cv[j + b] - cv[j]
     d = (Lv - c * Lz) / (c * np.sqrt(Lz))
@@ -167,16 +194,23 @@ def section_features(sec, zidx, vidx, zh, vi, mt, emb, ov: hv.Overlap, width: in
         X[r, col["num_hit"]] = min(len(Nz & Nv), 3)
         X[r, col["num_miss"]] = min(len(Nz ^ Nv), 3)
 
+    # sentence shape: ends of the Việt span that fall inside a sentence; extra Hán sentences
+    sent = [vi[k].get("sent", k) for k in vidx]
+    at_sent = np.array([q in (0, m) or sent[q - 1] != sent[q] for q in range(m + 1)])  # grid boundary q
+    X[:, col["cut_mid"]] = (~at_sent[j]).astype(np.float32) + (~at_sent[j + b]).astype(np.float32)
+    X[:, col["a_gt1"]] = a - 1
+
     for t, (ta, tb) in enumerate(TYPES):
         X[:, len(BASE) + t] = (a == ta) & (b == tb)
     return {"sec": sec, "n": n, "m": m, "zids": [zh[k]["id"] for k in zidx], "vids": [vi[k]["id"] for k in vidx],
-            "beads": B, "X": X, "nulls": np.array(nulls, dtype=np.int32), "ratio": c}
+            "beads": B, "X": X, "nulls": np.array(nulls, dtype=np.int32).reshape(-1, 4), "ratio": float(c),
+            "width_vi": width_vi, "vsent": sent}
 
 
-def build(work: Path, width: int = 30) -> list[dict]:
+def build(work: Path, width: float = 12, max_d: float = 4.0) -> list[dict]:
     zh, vi, mt, emb = load(work)
     ov = hv.Overlap([u["text"] for u in vi])
-    return [section_features(s, zi, vj, zh, vi, mt, emb, ov, width) for s, zi, vj in sections(zh, vi)]
+    return [section_features(s, zi, vj, zh, vi, mt, emb, ov, width, max_d) for s, zi, vj in sections(zh, vi)]
 
 
 def save(secs: list[dict], path: Path) -> None:
@@ -185,7 +219,8 @@ def save(secs: list[dict], path: Path) -> None:
         for key in ("beads", "X", "nulls"):
             arrs[f"{k}_{key}"] = s[key]
     meta = [{"sec": s["sec"], "n": s["n"], "m": s["m"], "zids": s["zids"], "vids": s["vids"],
-             "ratio": float(s["ratio"])} for s in secs]
+             "ratio": float(s["ratio"]), "width_vi": int(s.get("width_vi", 0)), "vsent": s.get("vsent")}
+            for s in secs]
     np.savez_compressed(path, meta=np.array([json.dumps(meta, ensure_ascii=False)]), names=np.array(NAMES), **arrs)
 
 

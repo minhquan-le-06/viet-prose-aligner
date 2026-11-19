@@ -10,7 +10,9 @@ from __future__ import annotations
 import math
 from collections import defaultdict
 
-BEADS = [(1, 1), (1, 2), (2, 1), (1, 3), (3, 1), (2, 2), (0, 1), (1, 0)]
+MAX_ZH, MAX_VI = 3, 8  # Hán sentences / Việt clauses per bead
+BEADS = [(a, b) for a in range(1, MAX_ZH + 1) for b in range(1, MAX_VI + 1)] + [(0, 1), (1, 0)]
+SENT_BEADS = [(1, 1), (1, 2), (2, 1), (1, 3), (3, 1), (2, 2), (0, 1), (1, 0)]  # the old sentence×sentence set
 NEG = -math.inf
 
 

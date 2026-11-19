@@ -107,3 +107,34 @@ def test_parse_groups_repair_drops_noncontiguous_after_dedupe():
     g = parse_groups(s, 3, 3, repair=True)
     # 2nd group loses H2 -> {H1, H3} not contiguous -> dropped; H1 cannot go before H2 anyway
     assert [(h, v) for h, v, _, _ in g] == [([0], []), ([], [0]), ([1], [1]), ([2], []), ([], [2])]
+
+
+# ---- region answers in the "ends" format (clause each Hán sentence ends on)
+
+def test_parse_ends_basic_merge_omission_and_trailing():
+    from auto_aligner.triage import parse_ends, parse_region
+    g = parse_ends('{"ends": [2, 3, 3, 4], "labels": ["ok", "ok", "ok", "OMISSION"]}', 4, 5)
+    # H3 has an empty range with label ok -> merged into H2's group; V5 left over -> ADDITION
+    assert [(h, v) for h, v, _, _ in g] == [([0], [0, 1]), ([1, 2], [2]), ([3], [3]), ([], [4])]
+    assert [lab for _, _, lab, _ in g] == ["ok", "ok", "OMISSION", "ADDITION"]
+    g = parse_ends('{"ends": [0, 2], "labels": ["ok", "ok"]}', 2, 2)
+    assert [(h, v, lab) for h, v, lab, _ in g] == [([0], [], "OMISSION"), ([1], [0, 1], "ok")]
+    assert parse_region('{"ends": [1, 2], "labels": ["ok", "ok"]}', 2, 2) == parse_ends(
+        '{"ends": [1, 2], "labels": ["ok", "ok"]}', 2, 2)
+    assert parse_region('{"groups": [{"h": [1], "v": [1], "label": "ok"}]}', 1, 1) == [([0], [0], "ok", "")]
+
+
+@pytest.mark.parametrize("s", ['{"ends": [2, 1]}', '{"ends": [1]}', '{"ends": [1, 9]}', '{"ends": ["x", 2]}', "no"])
+def test_parse_ends_strict_rejects(s):
+    from auto_aligner.triage import parse_ends
+    assert parse_ends(s, 2, 3) is None
+
+
+def test_parse_ends_repair():
+    from auto_aligner.triage import parse_ends
+    info = {}
+    g = parse_ends('{"ends": [2, 1, 9], "labels": ["ok", "ok", "ok"]}', 3, 3, repair=True, info=info)
+    assert info["dropped"] == 2  # 1 raised to 2, 9 clamped to 3
+    assert [(h, v) for h, v, _, _ in g] == [([0, 1], [0, 1]), ([2], [2])]
+    g = parse_ends('{"ends": [1], "labels": ["ok"]}', 2, 2, repair=True)  # padded with the last value
+    assert [(h, v) for h, v, _, _ in g] == [([0], [0]), ([1], []), ([], [1])]  # no label for H2 -> 1-0

@@ -8,7 +8,13 @@ Region = maximal run of MAP beads with posterior < tau or of null type (0-1 / 1-
 on each side; overlapping regions are merged. Its outer grid points lie on confident beads, so it can be
 re-grouped on its own sub-lattice ("box").
 
-The LLM returns monotone groups with a label each. The groups become hard links on the box lattice:
+Region prompt: the Hán sentences H1..Hn (with MT) and the Việt text with its clauses numbered [1]..[m];
+the LLM answers, for every Hán sentence, the number of the clause it ends on ({"ends": [...]}, one integer
+per sentence, non-decreasing) plus a label per sentence. Hán k takes clauses (ends[k-1], ends[k]]; an
+empty range means Hán k shares the previous row (label ok: merged into it) or is untranslated (1-0);
+clauses after the last end are additions (0-x). parse_ends() turns that into groups; the older
+{"groups": [...]} answer format is still accepted (parse_groups).
+The groups become hard links on the box lattice:
   - a group whose shape is a bead type becomes exactly that bead; any other group (e.g. 1-4, 0-2, 3-2)
     is split by the best path of the scorer inside the group;
   - `p_llm` of a bead = its posterior when the links at its own group's two ends are released
@@ -46,14 +52,15 @@ JUDGE_SYS = (
 )
 
 REGION_SYS = (
-    "Bạn gióng hàng câu Hán–Việt. Nhận một đoạn gồm các câu Hán H1..Hn (kèm bản dịch máy để tham khảo) và "
-    "các câu Việt V1..Vm theo đúng thứ tự trong sách. Hãy chia thành các nhóm theo thứ tự: mỗi nhóm gồm một "
-    "số câu Hán liền nhau và một số câu Việt liền nhau là bản dịch của nhau. Thứ tự nhóm phải tăng dần ở cả "
-    "hai bên (không bắt chéo). Mỗi câu thuộc nhiều nhất một nhóm. Câu Việt không có trong bản Hán (lời thêm "
-    "của người dịch) thì để nhóm chỉ có V; câu Hán không được dịch thì để nhóm chỉ có H. Nhóm càng nhỏ càng "
-    "tốt, miễn đúng nghĩa.\n"
-    "Mỗi nhóm có nhãn: ok, OMISSION (Việt thiếu ý của Hán), ADDITION (Việt thêm ý), MISSING (một vế trống).\n"
-    'Chỉ trả lời JSON: {"groups": [{"h": [1], "v": [1, 2], "label": "ok", "reason": "<= 15 từ"}, ...]}'
+    "Bạn gióng hàng Hán–Việt theo từng câu Hán. Nhận các câu Hán H1..Hn (kèm bản dịch máy để tham khảo nghĩa, "
+    "có thể sai tên riêng) và đoạn Việt tương ứng, đã chia thành các vế đánh số [1], [2], ... theo đúng thứ tự "
+    "trong sách. Bản Việt dịch lần lượt từng câu Hán; một câu Hán có thể ứng với một hay nhiều vế Việt, và có "
+    "thể kết thúc ở giữa một câu Việt (ở dấu phẩy).\n"
+    "Với mỗi câu Hán, cho biết số của vế Việt cuối cùng thuộc về câu đó. Các số phải không giảm. Câu Hán k "
+    "gồm các vế sau vế cuối của câu k-1 đến hết vế đã nêu. Nếu câu Hán không có vế Việt riêng thì lặp lại số "
+    "của câu trước (nhãn ok nếu nó được dịch gộp trong các vế của câu trước, OMISSION nếu không được dịch).\n"
+    "Nhãn từng câu: ok, OMISSION (Việt thiếu ý đáng kể), ADDITION (Việt thêm ý đáng kể), MISSING (không tương ứng).\n"
+    'Chỉ trả lời JSON: {"ends": [số vế cuối của H1, của H2, ...], "labels": ["ok", ...]}'
 )
 
 
@@ -88,8 +95,9 @@ def find_regions(rows: list[dict], tau: float) -> list[tuple[int, int]]:
 # ---------------------------------------------------------------- prompts
 
 def judge_messages(zh: list[str], mt: list[str], vi: list[str]) -> list[dict]:
+    """zh: Hán sentences, vi: Việt clauses (joined back into running text)."""
     user = ("HÁN:\n" + ("\n".join(zh) or "(trống)") + "\n\nDỊCH MÁY:\n" + ("\n".join(mt) or "(trống)") +
-            "\n\nVIỆT:\n" + ("\n".join(vi) or "(trống)"))
+            "\n\nVIỆT:\n" + (" ".join(vi) or "(trống)"))
     return [{"role": "system", "content": JUDGE_SYS}, {"role": "user", "content": user}]
 
 
@@ -97,8 +105,8 @@ def region_messages(zh: list[str], mt: list[str], vi: list[str]) -> list[dict]:
     lines = []
     for k, (z, m) in enumerate(zip(zh, mt), 1):
         lines.append(f"H{k}: {z}\n    (dịch máy: {m})")
-    lines.append("")
-    lines += [f"V{k}: {v}" for k, v in enumerate(vi, 1)]
+    lines += ["", "VIỆT: " + " ".join(f"[{k}] {v}" for k, v in enumerate(vi, 1)), "",
+              f"Trả lời {len(zh)} số trong \"ends\" (từ 0 đến {len(vi)}) và {len(zh)} nhãn."]
     return [{"role": "system", "content": REGION_SYS}, {"role": "user", "content": "\n".join(lines)}]
 
 
@@ -117,7 +125,7 @@ def build_requests(work: Path, tau: float) -> tuple[list[dict], list[tuple[int, 
     for g, (s, e) in enumerate(regions):
         zh = [z for r in rows[s:e] for z in r["zh"]]
         vi = [v for r in rows[s:e] for v in r["vi"]]
-        reqs.append({"key": f"region:{g}", "max_tokens": 120 + 60 * (len(zh) + len(vi)),
+        reqs.append({"key": f"region:{g}", "max_tokens": 80 + 16 * len(zh),
                      "messages": region_messages([text[z] for z in zh], [mt[z] for z in zh], [text[v] for v in vi])})
     return reqs, regions
 
@@ -231,6 +239,72 @@ def parse_groups(s: str, n: int, m: int, repair: bool = False, info: dict | None
     return out
 
 
+def parse_ends(s: str, n: int, m: int, repair: bool = False, info: dict | None = None):
+    """{"ends": [e1..en], "labels": [...]} -> groups (zh idx list, vi idx list, label, reason), as parse_groups.
+
+    strict: None unless there are n integers in 0..m, non-decreasing. repair=True: drop non-integers, clamp
+    to 0..m, cut or pad (with the last value) to n, and replace a decrease by the running maximum;
+    `info["dropped"]` counts the fixed entries. A Hán sentence with an empty range joins the previous group
+    when its label is ok (merge), else becomes a 1-0 group; clauses before H1's range cannot occur (H1 starts
+    at clause 1), clauses after the last end become 0-1 ADDITION groups. None if there is no "ends" list."""
+    j = extract_json(s)
+    if not isinstance(j, dict) or not isinstance(j.get("ends"), list):
+        return None
+    fixed = 0
+    ends = []
+    for x in j["ends"]:
+        try:
+            e = int(x)
+        except (TypeError, ValueError):
+            if not repair:
+                return None
+            fixed += 1
+            continue
+        if not 0 <= e <= m:
+            if not repair:
+                return None
+            fixed += 1
+            e = min(max(e, 0), m)
+        ends.append(e)
+    if len(ends) != n:
+        if not repair or not ends:
+            return None
+        fixed += abs(len(ends) - n)
+        ends = ends[:n] + [ends[-1]] * (n - len(ends))
+    for k in range(1, n):
+        if ends[k] < ends[k - 1]:
+            if not repair:
+                return None
+            fixed += 1
+            ends[k] = ends[k - 1]
+    raw = j.get("labels") if isinstance(j.get("labels"), list) else []
+    norm = {x.lower(): x for x in LABELS}
+    labels = [norm.get(str(raw[k]).strip().lower(), "unparsed") if k < len(raw) else "unparsed" for k in range(n)]
+    reason = str(j.get("reason", "")).strip()[:300]
+    if info is not None:
+        info["dropped"] = fixed
+    groups, prev = [], 0
+    for k in range(n):
+        v = list(range(prev, ends[k]))
+        if v or not groups or labels[k] != "ok" or not groups[-1][1]:
+            groups.append(([k], v, labels[k] if v else ("OMISSION" if labels[k] in ("ok", "unparsed") else labels[k]),
+                           reason))
+        else:  # empty range, label ok: translated together with the previous sentence
+            h, v0, lab, rs = groups[-1]
+            groups[-1] = (h + [k], v0, lab, rs)
+        prev = ends[k]
+    groups += [([], [q], "ADDITION", "vế Việt sau câu Hán cuối của vùng") for q in range(prev, m)]
+    return groups
+
+
+def parse_region(s: str, n: int, m: int, repair: bool = False, info: dict | None = None):
+    """Region answer in either format: {"ends": ...} (current prompt) or {"groups": ...} (older one)."""
+    j = extract_json(s)
+    if isinstance(j, dict) and "ends" in j:
+        return parse_ends(s, n, m, repair, info)
+    return parse_groups(s, n, m, repair, info)
+
+
 # ---------------------------------------------------------------- status
 
 def status(null: bool, posterior: float, judge: str, region_ok: bool, on_map: bool, p_llm: float | None,
@@ -329,7 +403,11 @@ def apply(work: Path, tau: float, null_pot: float = -5.0) -> tuple[list[dict], d
     regions = find_regions(rows, tau)
 
     secs = signals.load_saved(work / "04_signals.npz")
-    model, _, _ = scorer.fit_align(secs, FULL, null_pot=null_pot)
+    if (work / "scorer.json").exists():  # the model saved by `align` (same potentials as 05_align)
+        models, meta = scorer.load_models(work / "scorer.json")
+        model, null_pot = models["full"], meta["null_pot"]
+    else:
+        model, _, _ = scorer.fit_align(secs, FULL, null_pot=null_pot)
     info = {s["sec"]: s for s in secs}
     pots = section_pots(secs, model, null_pot)
     feat_row = {s["sec"]: {tuple(map(int, bd)): r for r, bd in enumerate(s["beads"])} for s in secs}
@@ -358,14 +436,16 @@ def apply(work: Path, tau: float, null_pot: float = -5.0) -> tuple[list[dict], d
         i1, j1 = starts[e - 1][0] + len(rows[e - 1]["zh"]), starts[e - 1][1] + len(rows[e - 1]["vi"])
         zids, vids, X = info[sec]["zids"], info[sec]["vids"], info[sec]["X"]
         out_g = raw.get(f"region:{g}", "")
-        groups = parse_groups(out_g, i1 - i0, j1 - j0)
+        groups = parse_region(out_g, i1 - i0, j1 - j0)
         if groups is None:
             rep = {}
-            groups = parse_groups(out_g, i1 - i0, j1 - j0, repair=True, info=rep)
+            groups = parse_region(out_g, i1 - i0, j1 - j0, repair=True, info=rep)
             if groups is not None:
                 stats["repaired"] += 1
                 stats["dropped"] += rep["dropped"]
         beads = regroup(pots[sec], (i0, j0, i1, j1), groups) if groups else None
+        if groups and beads is None:
+            stats["no_path"] = stats.get("no_path", 0) + 1
         map_beads = {(starts[x][0], starts[x][1], len(rows[x]["zh"]), len(rows[x]["vi"])): x for x in range(s, e)}
         if beads is None:
             for x in range(s, e):
@@ -419,10 +499,13 @@ def render_report(work: Path, out: list[dict], stats: dict, tau: float) -> str:
     L = ["# triage report", "",
          f"τ_auto = {tau} (chưa hiệu chỉnh trên gold). LLM: `{stats['engine']}`.",
          f"Vùng bất định: {stats['regions']}, trả lời LLM dùng được: {stats['parsed']} "
-         f"({stats['parsed'] - stats['repaired']} đúng luật ngay, {stats['repaired']} phải sửa: bỏ chỉ số dùng lại / "
-         f"ngoài khoảng, bỏ {stats['dropped']} nhóm bắt chéo hoặc không liền). LLM đổi cách nhóm: {stats['changed']}.",
-         "", "Nhóm bị bỏ khi sửa: các câu của nhóm đó thành bead một vế → `human`. Nhóm còn lại vẫn phải qua "
-         "judge `ok` và (trùng MAP hoặc `p_llm` ≥ τ) mới thành `llm`.", "",
+         f"({stats['parsed'] - stats['repaired']} đúng luật ngay, {stats['repaired']} phải sửa, {stats['dropped']} giá trị/nhóm "
+         f"bị sửa hoặc bỏ; {stats.get('no_path', 0)} trả lời đọc được nhưng không có đường trên lưới của vùng). "
+         f"LLM đổi cách nhóm: {stats['changed']}.",
+         "", "Prompt vùng: câu Hán H1..Hn (kèm MT) và đoạn Việt chia vế `[1]..[m]`; LLM trả số vế cuối của mỗi câu Hán "
+         "(`{\"ends\": [...], \"labels\": [...]}`). Sửa: kẹp vào 0..m, cắt/bù cho đủ n số, số giảm thì nâng bằng số trước. "
+         "Vùng không dùng được giữ bead MAP với trạng thái theo luật thường. Nhóm của LLM vẫn phải qua judge `ok` và "
+         "(trùng MAP hoặc `p_llm` ≥ τ) mới thành `llm`.", "",
          "## Trạng thái", "", "| status | bead | đv Hán | đv Việt |", "|---|---|---|---|"]
     for st in ("auto", "llm", "human"):
         rs = [r for r in out if r["status"] == st]
