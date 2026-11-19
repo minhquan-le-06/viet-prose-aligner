@@ -24,7 +24,7 @@ header b{font-size:16px}.tab{padding:3px 10px;border:1px solid var(--line);borde
 .judge{grid-column:2/5;font-size:13px;color:var(--warn)}.sb{color:var(--acc);margin:0 3px}.ed{border-bottom:2px solid var(--acc)}
 textarea{width:100%;font:inherit;border:1px solid var(--acc);border-radius:6px;background:var(--bg);color:var(--fg);padding:4px;resize:vertical}textarea.zhta{font-size:19px}
 #imgs{margin-top:10px;display:none;gap:16px}#imgs.on{display:flex}#imgs>div{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px;overflow:auto}
-.zhimgs{display:flex;flex-direction:row-reverse;gap:6px;justify-content:flex-end;overflow:hidden}.zhimgs img{max-height:150px;width:auto;border:1px solid var(--line);background:#fff}.row.f .zhimgs img{max-height:260px}.viimgs img{max-width:100%;display:block;margin-bottom:3px;border:1px solid var(--line);background:#fff}.zhimgs:empty,.viimgs:empty{display:none}
+.zc{display:flex;gap:10px;align-items:flex-start}.zc .zh{flex:1;min-width:0}.zhimgs{display:flex;flex-direction:row-reverse;gap:4px;flex:none;max-width:45%;overflow:hidden}.zhimgs img{max-height:220px;width:auto;border:1px solid var(--line);background:#fff}.row.f .zhimgs img{max-height:380px}.viimgs{grid-column:4}.viimgs img{max-width:100%;display:block;margin-bottom:3px;border:1px solid var(--line);background:#fff}.zhimgs:empty,.viimgs:empty{display:none}
 #help{padding:6px 14px;color:var(--mut);font-size:12px}kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;font-size:11px;background:var(--card)}
 #tagmenu{display:none;position:fixed;right:20px;bottom:20px;background:var(--card);border:1px solid var(--acc);border-radius:8px;padding:10px}
 </style></head><body>
@@ -80,7 +80,7 @@ function render(){
     const sp=x==k&&b.semi_split?`<div class="judge" style="color:var(--acc)">；gợi ý tách: ${b.semi_split.map(q=>`Hán[${q.zh_span[0]}–${q.zh_span[1]}] ↔ ${q.vi.length} mệnh đề (p ${q.posterior})`).join(" · ")}</div>`:"";
     const loc=b.local?`<br><span title="local score for edited text (no embeddings${b.local.mt?"":", MT ignored"})">local ${b.local.p.toFixed(2)}</span>`:"";
     h+=`<div class="row ${x==k?"f":""}" data-x="${x}"><div class="meta"><span class="t">#${x+1}</span> ${b.type}<br><span class="badge b-${b.status}">${b.status}</span>${b.edited?'<span class="badge b-llm">edited</span>':""}<br>P ${b.posterior.toFixed(3)}${loc}${b.tag?"<br><b style='color:var(--bad)'>"+b.tag+"</b>":""}</div>
-     <div class="zh" data-side="zh">${unitHtml(U.zh,b.zh,true)}</div><div class="mt">${mtHtml(U.zh,b.zh)}</div><div class="vi" data-side="vi">${unitHtml(U.vi,b.vi,false)}</div>${showImg?`<div></div><div class="zhimgs rzi"></div><div></div><div class="viimgs rvi"></div>`:""}${j}${sp}</div>`}
+     <div class="zc">${showImg?`<div class="zhimgs rzi"></div>`:""}<div class="zh" data-side="zh">${unitHtml(U.zh,b.zh,true)}</div></div><div class="mt">${mtHtml(U.zh,b.zh)}</div><div class="vi" data-side="vi">${unitHtml(U.vi,b.vi,false)}</div>${showImg?`<div class="viimgs rvi"></div>`:""}${j}${sp}</div>`}
   $("#rows").innerHTML=h;document.querySelectorAll(".row").forEach(e=>{e.onclick=()=>{if(editing)return;k=+e.dataset.x;render()};e.ondblclick=()=>{k=+e.dataset.x;render();startEdit()}});
   const done=S.beads.filter(b=>b.locked).length,hum=S.beads.filter(b=>b.status=="human").length;
   $("#stat").textContent=`tiết ${S.sec}: bead ${k+1}/${S.beads.length} · fixed ${done} · uncertain ${hum}${S.reviewed?" · REVIEWED":""} · undo ${S.undo}`;
