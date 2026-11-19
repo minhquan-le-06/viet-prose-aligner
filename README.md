@@ -18,7 +18,7 @@ với `<sách>` là `hoan-chau-ky` hoặc `kien-van-luc`.
 | Sách | Bản Việt (`ocr-vi`) | Bản Hán (`ocr-zh`) |
 |---|---|---|
 | Hoan Châu Ký (Việt 129 trang, Hán 103 trang PDF) | **Xong.** Trang 7–129 đã OCR và review (0 dòng còn cờ); `export` ra 3.928 dòng thân bài | Trang 56–102 đã OCR và review xong. Trang 8–12 đã OCR, còn 31 dòng có cờ chưa review. **Trang 13–55 chưa OCR** |
-| Kiến Văn Lục (Việt 110 trang PDF) | Trang 73–74 đã OCR thử trên Kaggle (chưa review), còn lại chưa OCR. Phạm vi trang 6–108 (tựa 6–21, truyện 22–108), chia 3 người: [ocr-vi/docs/HUONG_DAN.md](ocr-vi/docs/HUONG_DAN.md) | Chưa OCR. PDF `ocr-zh/docs/pdf/kien_van_luc_han.pdf` = trang 1–87 của tập 15 《越南漢文小説集成》; OCR trang **17–81** (tựa 17–24, truyện 25–81; bỏ 提要, 目録, 補編 82–87), 1 người làm: [ocr-zh/docs/HUONG_DAN.md](ocr-zh/docs/HUONG_DAN.md) |
+| Kiến Văn Lục (Việt 110 trang PDF) | Phạm vi trang 6–108 (tựa 6–21, truyện 22–108), chia 3 người: [ocr-vi/docs/HUONG_DAN.md](ocr-vi/docs/HUONG_DAN.md). Trang **61–108** đã OCR và review xong (0 dòng còn cờ; `export` ra 1.067 dòng thân bài), gồm cả 61–72 vốn thuộc khoảng của người 2. **Trang 6–60 chưa OCR** | Chưa OCR. PDF `ocr-zh/docs/pdf/kien_van_luc_han.pdf` = trang 1–87 của tập 15 《越南漢文小説集成》; OCR trang **17–81** (tựa 17–24, truyện 25–81; bỏ 提要, 目録, 補編 82–87), 1 người làm: [ocr-zh/docs/HUONG_DAN.md](ocr-zh/docs/HUONG_DAN.md) |
 
 Tên file trang chỉ theo số trang (`vi_NNNN`, `han_NNNN`), nên mỗi sách phải có thư mục làm việc riêng; trong
 cả `ocr-vi` lẫn `ocr-zh`, các đường dẫn thư mục (`--workdir`, `--out`, …) là bắt buộc để không ghi nhầm sang sách khác.
