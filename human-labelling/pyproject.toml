@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "human-labelling"
+version = "0.1.0"
+description = "Human review UI for the Han-Viet aligner (queue / section review, hard links, gold export)"
+requires-python = ">=3.10"
+dependencies = ["auto-aligner", "numpy>=1.26"]
+
+[project.optional-dependencies]
+images = ["pymupdf", "pillow"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+human-labelling = "human_labelling.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+human_labelling = ["review.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

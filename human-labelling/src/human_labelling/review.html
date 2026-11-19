@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Hán–Việt review</title>
+<style>
+:root{--bg:#f6f5f1;--fg:#1d1d1b;--mut:#6d6b63;--line:#d9d6cc;--card:#fff;--acc:#1f5fbf;--ok:#2d7a3e;--warn:#b45309;--bad:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1a18;--fg:#e8e6df;--mut:#9a978c;--line:#3a3935;--card:#242422;--acc:#6ea0ff;--ok:#6fcf86;--warn:#f0a35a;--bad:#ff8a80}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,Segoe UI,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header b{font-size:16px}.tab{padding:3px 10px;border:1px solid var(--line);border-radius:6px;cursor:pointer;background:var(--bg)}
+.tab.on{background:var(--acc);color:#fff;border-color:var(--acc)}select,button{font:inherit;padding:2px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);cursor:pointer}
+.stat{color:var(--mut);font-size:13px}#msg{margin-left:auto;font-size:13px}.err{color:var(--bad)}
+#wrap{display:flex;gap:12px;padding:12px 14px}
+#side{width:250px;flex:none;max-height:calc(100vh - 70px);overflow:auto;display:none}
+#side .reg{padding:6px 8px;border:1px solid var(--line);border-radius:6px;margin-bottom:6px;background:var(--card);cursor:pointer;font-size:13px}
+#side .reg.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+#main{flex:1;min-width:0}
+.row{display:grid;grid-template-columns:92px 1fr 1fr;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;margin-bottom:6px;background:var(--card);opacity:.72}
+.row.f{opacity:1;border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.meta{font-size:12px;color:var(--mut)}.meta .t{font-weight:700;color:var(--fg)}
+.zh{font:19px/1.7 "Noto Serif CJK SC","SimSun","Songti SC",serif}
+.vi{font-size:16px}.u{display:inline}.u sub{color:var(--mut);font-size:10px;margin-right:2px}.sep{color:var(--line)}
+.badge{display:inline-block;padding:0 6px;border-radius:9px;font-size:11px;color:#fff;margin-right:3px}
+.b-done{background:var(--ok)}.b-auto{background:var(--mut)}.b-llm{background:var(--acc)}.b-human{background:var(--warn)}
+.empty{color:var(--mut);font-style:italic}.gloss{grid-column:2/4;font-size:13px;color:var(--mut);border-top:1px dashed var(--line);padding-top:4px}
+.gloss i{color:var(--fg)}.judge{grid-column:2/4;font-size:13px;color:var(--warn)}
+#imgs{margin-top:10px;display:none;gap:16px}#imgs.on{display:flex}#imgs>div{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px;overflow:auto}
+.zhimgs{display:flex;flex-direction:row-reverse;gap:6px;justify-content:flex-end}.zhimgs img{max-height:300px}.viimgs img{max-width:100%;display:block;margin-bottom:4px}
+#help{padding:6px 14px;color:var(--mut);font-size:12px}kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;font-size:11px;background:var(--card)}
+#tagmenu{display:none;position:fixed;right:20px;bottom:20px;background:var(--card);border:1px solid var(--acc);border-radius:8px;padding:10px}
+</style></head><body>
+<header>
+ <b>Hán–Việt review</b>
+ <span class="tab" id="tq">Queue</span><span class="tab" id="ts">Section</span>
+ <select id="sec"></select>
+ <span class="stat" id="stat"></span>
+ <button id="rev" title="F: mark whole section reviewed (locks every bead, exports gold)">Mark section reviewed</button>
+ <span id="msg" class="stat"></span>
+</header>
+<div id="help"><kbd>↑</kbd><kbd>↓</kbd> bead · <kbd>a</kbd>/<kbd>Enter</kbd> accept · <kbd>←</kbd><kbd>→</kbd> move zh boundary to next bead (−/+1 unit) ·
+ <kbd>Shift</kbd>+<kbd>←</kbd><kbd>→</kbd> same on vi · <kbd>m</kbd> merge with next · <kbd>s</kbd> split · <kbd>e</kbd> error type · <kbd>u</kbd> undo ·
+ <kbd>n</kbd>/<kbd>p</kbd> next/prev uncertain · <kbd>i</kbd> images · <kbd>Tab</kbd> queue/section · <kbd>F</kbd> section reviewed</div>
+<div id="wrap"><div id="side"></div><div id="main"><div id="rows"></div><div id="imgs"><div class="zhimgs" id="zi"></div><div class="viimgs" id="vi"></div></div></div></div>
+<div id="tagmenu"></div>
+<script>
+const $=s=>document.querySelector(s);
+const TAGS=["OMISSION","ADDITION","MISSING","MISALIGN","OTHER"];
+let ST=null,S=null,k=0,mode=localStorage.hlmode||"section",Q=[],qi=-1,showImg=false,tagOpen=false;
+const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+async function api(path,body){
+  const r=await fetch(path,body?{method:"POST",body:JSON.stringify(body),headers:{"Content-Type":"application/json"}}:{});
+  const j=await r.json(); if(j.error){msg(j.error,true);return null} return j}
+function msg(t,bad){const m=$("#msg");m.textContent=t;m.className="stat"+(bad?" err":"")}
+async function init(){
+  ST=await api("/api/state");
+  $("#sec").innerHTML=ST.sections.map(s=>`<option value="${s.sec}">tiết ${s.sec} · ${s.locked}/${s.beads}${s.reviewed?" ✓":""}</option>`).join("");
+  const first=location.hash.slice(1)||ST.sections[0].sec; $("#sec").value=first;
+  await loadSec(first,0); await loadQueue(); setMode(mode,true);
+  msg(`${ST.reviewer} · images ${ST.images.zh?"zh ":""}${ST.images.vi?"vi":""}${!ST.images.zh&&!ST.images.vi?"unavailable":""}`);
+}
+async function loadSec(sec,focus){S=await api("/api/section?sec="+sec);if(!S)return;k=Math.max(0,Math.min(focus,S.beads.length-1));location.hash=sec;render()}
+async function loadQueue(){Q=await api("/api/queue")||[];renderQueue()}
+function setMode(m,noJump){mode=m;localStorage.hlmode=m;$("#tq").classList.toggle("on",m=="queue");$("#ts").classList.toggle("on",m=="section");
+  $("#side").style.display=m=="queue"?"block":"none";renderQueue();if(m=="queue"&&!noJump&&Q.length&&qi<0)gotoRegion(0)}
+function renderQueue(){
+  $("#side").innerHTML=`<div class="stat" style="margin-bottom:6px">${Q.length} uncertain regions</div>`+Q.map((r,x)=>
+   `<div class="reg ${x==qi?"on":""}" data-x="${x}"><b>tiết ${r.sec}</b> · beads ${r.start+1}–${r.end+1} · ${r.n}<br>min P ${r.min_post.toFixed(2)}${r.reasons.length?"<br><span style='color:var(--warn)'>"+esc(r.reasons[0].slice(0,70))+"</span>":""}</div>`).join("");
+  document.querySelectorAll(".reg").forEach(e=>e.onclick=()=>gotoRegion(+e.dataset.x))}
+async function gotoRegion(x){if(x<0||x>=Q.length)return;qi=x;const r=Q[x];
+  if(S.sec!=r.sec){$("#sec").value=r.sec;await loadSec(r.sec,r.start)}else{k=r.start;render()} renderQueue()}
+function unitHtml(units,ids,zh){return ids.length?ids.map(id=>{const u=units[id];return `<span class="u"><sub>${u._n+1}</sub>${esc(u.text)}</span>`}).join(zh?"":" "):`<span class="empty">(none)</span>`}
+function render(){
+  if(!S)return;const U={zh:{},vi:{}};
+  S.zh.forEach((u,n)=>{u._n=n;U.zh[u.id]=u});S.vi.forEach((u,n)=>{u._n=n;U.vi[u.id]=u});S._U=U;
+  const lo=Math.max(0,k-2),hi=Math.min(S.beads.length-1,k+2);let h="";
+  for(let x=lo;x<=hi;x++){const b=S.beads[x];
+    const g=x==k?b.zh.map(id=>U.zh[id].mt).filter(Boolean).map(esc).join(" ／ "):"";
+    const j=x==k&&b.judge&&b.judge.label!="ok"?`<div class="judge">judge ${esc(b.judge.label)}: ${esc(b.judge.reason||"")}</div>`:"";
+    h+=`<div class="row ${x==k?"f":""}" data-x="${x}"><div class="meta"><span class="t">#${x+1}</span> ${b.type}<br><span class="badge b-${b.status}">${b.status}</span><br>P ${b.posterior.toFixed(3)}${b.tag?"<br><b style='color:var(--bad)'>"+b.tag+"</b>":""}</div>
+     <div class="zh">${unitHtml(U.zh,b.zh,true)}</div><div class="vi">${unitHtml(U.vi,b.vi,false)}</div>${j}${g?`<div class="gloss">MT: <i>${g}</i></div>`:""}</div>`}
+  $("#rows").innerHTML=h;document.querySelectorAll(".row").forEach(e=>e.onclick=()=>{k=+e.dataset.x;render()});
+  const done=S.beads.filter(b=>b.locked).length,hum=S.beads.filter(b=>b.status=="human").length;
+  $("#stat").textContent=`tiết ${S.sec}: bead ${k+1}/${S.beads.length} · fixed ${done} · uncertain ${hum}${S.reviewed?" · REVIEWED":""} · undo ${S.undo}`;
+  $("#rev").textContent=S.reviewed?"Unmark reviewed":"Mark section reviewed";
+  if(showImg)loadImgs()}
+function loadImgs(){
+  const b=S.beads[k],U=S._U;$("#imgs").classList.add("on");
+  const fill=(side,ids,el)=>{const seen=new Set();el.innerHTML="";ids.forEach(id=>(U[side][id].src||[]).forEach(([p,i])=>{const key=p+"_"+i;if(seen.has(key))return;seen.add(key);
+    const im=new Image();im.title=`p${p} #${i}`;im.src=`/api/crop?side=${side}&page=${p}&idx=${i}`;im.onerror=()=>im.remove();el.appendChild(im)}))};
+  fill("zh",b.zh,$("#zi"));fill("vi",b.vi,$("#vi"))}
+async function op(body,after){const r=await api("/api/op",{sec:S.sec,k,...body});if(!r)return;
+  S=r;k=after!==undefined?Math.min(after(r),r.beads.length-1):r.focus;render();await loadQueue();refreshSel();msg(`${body.op} ok`)}
+async function refreshSel(){const st=await api("/api/state");if(!st)return;ST=st;const v=$("#sec").value;
+  $("#sec").innerHTML=st.sections.map(s=>`<option value="${s.sec}">tiết ${s.sec} · ${s.locked}/${s.beads}${s.reviewed?" ✓":""}</option>`).join("");$("#sec").value=v}
+function nextUnc(dir){
+  if(mode=="queue"){if(Q.length){gotoRegion(Math.max(0,Math.min(Q.length-1,(qi<0?(dir>0?0:Q.length-1):qi+dir))))}return}
+  for(let x=k+dir;x>=0&&x<S.beads.length;x+=dir){const b=S.beads[x];if(b.status=="human"&&!b.locked){k=x;render();return}}msg("no more uncertain beads in this section")}
+$("#sec").onchange=async e=>{await loadSec(e.target.value,0)};
+$("#tq").onclick=()=>setMode("queue");$("#ts").onclick=()=>setMode("section");
+$("#rev").onclick=async()=>{const r=await api("/api/reviewed",{sec:S.sec,value:!S.reviewed});if(r){S=r;render();refreshSel();msg(S.reviewed?"section reviewed; gold.jsonl exported":"unmarked")}};
+function tagMenu(on){tagOpen=on;const m=$("#tagmenu");m.style.display=on?"block":"none";
+  m.innerHTML="<b>Error type</b><br>"+TAGS.map((t,i)=>`<kbd>${i+1}</kbd> ${t}`).join("<br>")+"<br><kbd>0</kbd> clear · <kbd>Esc</kbd>"}
+document.addEventListener("keydown",async e=>{
+  if(!S||e.target.tagName=="SELECT"||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(tagOpen){e.preventDefault();tagMenu(false);if(e.key>="1"&&e.key<="5")op({op:"tag",tag:TAGS[+e.key-1]},()=>k);else if(e.key=="0")op({op:"tag",tag:null},()=>k);return}
+  const key=e.key,sh=e.shiftKey;let h=true;
+  if(key=="ArrowDown"&&!sh){k=Math.min(S.beads.length-1,k+1);render()}
+  else if(key=="ArrowUp"&&!sh){k=Math.max(0,k-1);render()}
+  else if(key=="a"||key=="Enter"){await op({op:"accept"},()=>k+1)}
+  else if(key=="ArrowLeft"||key=="ArrowRight"){await op({op:"shift",side:sh?"vi":"zh",d:key=="ArrowRight"?1:-1},()=>k)}
+  else if(key=="m"){await op({op:"merge"},()=>k)}
+  else if(key=="s"){const b=S.beads[k];const v=prompt(`Split bead #${k+1} (${b.a} zh, ${b.b} vi). First part takes: "zh_count,vi_count"`,`${Math.min(1,b.a)},${Math.min(1,b.b)}`);
+    if(v){const [s,t]=v.split(",").map(x=>parseInt(x));await op({op:"split",s,t},()=>k)}}
+  else if(key=="e"){tagMenu(true)}
+  else if(key=="u"){await op({op:"undo"})}
+  else if(key=="n"){nextUnc(1)}else if(key=="p"){nextUnc(-1)}
+  else if(key=="i"){showImg=!showImg;if(showImg)loadImgs();else $("#imgs").classList.remove("on")}
+  else if(key=="Tab"){setMode(mode=="queue"?"section":"queue")}
+  else if(key=="F"){$("#rev").click()}
+  else h=false;
+  if(h)e.preventDefault()});
+init();
+</script></body></html>
