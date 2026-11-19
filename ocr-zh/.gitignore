@@ -4,10 +4,10 @@ __pycache__/
 .pytest_cache/
 build/
 dist/
-work/pages/
-work/ocr/
-work/kaggle_out/
-work/*.tmp
+work/*/pages/
+work/*/ocr/
+work/*/kaggle_out/
+work/*/*.tmp
 out/
 kaggle_upload/
 *.pdf

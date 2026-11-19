@@ -1,4 +1,4 @@
-"""Local review server:  python -X utf8 -m ocr_zh.review [--out out] [--work work] [--port 8766]
+"""Local review server:  python -X utf8 -m ocr_zh.review --out out/<book> --work work/<book> [--state review/<book>/<name>.json]
 
 Shows each flagged column (crop of the page image) next to its editable text. Corrections go to
 <out>/review_state.json; lines.jsonl is never touched. Needs Pillow (already a dependency)."""
@@ -94,10 +94,10 @@ def make_handler(rv: Review, work: Path):
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="ocr_zh.review", description=__doc__.split("\n")[0])
-    ap.add_argument("--out", default="out")
-    ap.add_argument("--work", default="work")
+    ap.add_argument("--out", required=True, help="the book's export folder, e.g. out/kien-van-luc")
+    ap.add_argument("--work", required=True, help="the book's workdir (page images), e.g. work/kien-van-luc")
     ap.add_argument("--port", type=int, default=8766)
-    ap.add_argument("--state", help="file for the corrections; collaborators use review/<name>.json (default <out>/review_state.json)")
+    ap.add_argument("--state", help="file for the corrections; collaborators use review/<book>/<name>.json (default <out>/review_state.json)")
     ap.add_argument("--no-browser", action="store_true")
     ap.add_argument("--export", action="store_true", help="only write out/review_text/*.txt and exit")
     a = ap.parse_args(argv)

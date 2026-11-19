@@ -85,7 +85,7 @@ def page_rows(lines: list[dict]) -> list[str]:
 class Review:
     def __init__(self, out: Path, work: Path, state: Path | None = None):
         """state: where the corrections are kept. Default out/review_state.json (not in git); a collaborator
-        passes review/<name>.json, which is committed and applied again by `ocr-zh export --reviews review`."""
+        passes review/<book>/<name>.json, which is committed and applied again by `ocr-zh export --reviews review/<book>`."""
         self.out, self.work = Path(out), Path(work)
         self.lines = load_lines(self.out)
         self.by_key = {key_of(l["page"], l["idx"]): l for l in self.lines}

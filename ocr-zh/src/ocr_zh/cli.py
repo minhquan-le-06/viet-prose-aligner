@@ -1,11 +1,13 @@
 """ocr-zh command line: run the readers, move results between machines, export for the aligner.
 
-    ocr-zh pack kaggle_upload --pdf <book>_han.pdf --pages 8-12     laptop → Kaggle dataset folder
-    ocr-zh run --pdf han.pdf --pages 8-12 --workdir work            GPU machine
-    ocr-zh bundle bundle_han.zip / ocr-zh import bundle_han.zip      results back to the laptop
-    ocr-zh render --pdf <book>_han.pdf --pages 8-39                  page images for the review UI
-    ocr-zh export --workdir work --out out                          lines.jsonl + one text file per page; applies review/*.json
-    ocr-zh variants --workdir work --out out/variants               every reader and merge step, for eval_zh.py
+    One folder per book (page files are named by page number only): work/<book>, out/<book>, review/<book>.
+    ocr-zh pack kaggle_upload --pdf docs/pdf/<book>_han.pdf --pages 15-81        laptop → Kaggle dataset folder
+    ocr-zh run --pdf han.pdf --pages 15-81 --workdir work/<book>                 GPU machine
+    ocr-zh bundle bundle_han.zip --workdir work/<book>                           results back to the laptop
+    ocr-zh import bundle_han.zip --workdir work/<book> --review-dir review/<book>
+    ocr-zh render --pdf docs/pdf/<book>_han.pdf --pages 15-81 --workdir work/<book>   page images for the review UI
+    ocr-zh export --workdir work/<book> --out out/<book> --reviews review/<book>      lines.jsonl + page texts; applies review/<book>/*.json
+    ocr-zh variants --workdir work/<book> --out out/<book>/variants              every reader and merge step, for eval_zh.py
 """
 
 from __future__ import annotations
@@ -298,42 +300,42 @@ def main(argv: list[str] | None = None) -> None:
 
     p = sub.add_parser("run", help="render + read + merge (needs a GPU)")
     p.add_argument("--pdf", required=True)
-    p.add_argument("--workdir", default="work")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
     p.add_argument("--force", action="store_true")
     job_args(p)
     p.set_defaults(fn=cmd_run)
     p = sub.add_parser("status", help="pages and seconds per page of every reader")
-    p.add_argument("--workdir", default="work")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
     p.add_argument("--require", type=int, default=0)
     p.set_defaults(fn=cmd_status)
     p = sub.add_parser("export", help="lines.jsonl, one text file per page, review list")
-    p.add_argument("--workdir", default="work")
-    p.add_argument("--out", default="out")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
+    p.add_argument("--out", required=True, help="e.g. out/kien-van-luc")
     p.add_argument("--dry", action="store_true", help="do not rewrite work/ocr")
     p.add_argument("--glossary", help="the book's table of misread characters (wrong<TAB>right)")
-    p.add_argument("--reviews", default="review", help="folder of review/<name>.json whose finished corrections are applied")
+    p.add_argument("--reviews", required=True, help="the book's folder of review/<book>/<name>.json (a missing folder applies nothing) whose finished corrections are applied")
     p.add_argument("--pages", help='only these pages, e.g. "56-102"')
     p.set_defaults(fn=cmd_export)
     p = sub.add_parser("variants", help="page texts of every reader and merge step, for eval_zh.py")
-    p.add_argument("--workdir", default="work")
-    p.add_argument("--out", default="out/variants")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
+    p.add_argument("--out", required=True, help="e.g. out/kien-van-luc/variants")
     p.add_argument("--glossary", help="adds the +gloss configurations")
     p.set_defaults(fn=cmd_variants)
     p = sub.add_parser("bundle", help="zip the results for another machine")
     p.add_argument("out")
-    p.add_argument("--workdir", default="work")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
     p.add_argument("--pages", help='only these pages, e.g. "8-39"')
     p.add_argument("--review", action="append", help="review/<name>.json to add (repeatable)")
     p.set_defaults(fn=cmd_bundle)
     p = sub.add_parser("import", help="unzip a bundle into the workdir")
     p.add_argument("src")
-    p.add_argument("--workdir", default="work")
-    p.add_argument("--review-dir", default="review", help="where review files of the bundle go")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
+    p.add_argument("--review-dir", required=True, help="where review files of the bundle go: review/<book>")
     p.set_defaults(fn=cmd_import)
     p = sub.add_parser("render", help="page images for the review UI")
     p.add_argument("--pdf", required=True)
     p.add_argument("--pages", help='e.g. "8-39"; default: every page')
-    p.add_argument("--workdir", default="work")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
     p.add_argument("--dpi", type=int, default=200)
     p.add_argument("--force", action="store_true")
     p.set_defaults(fn=cmd_render)
