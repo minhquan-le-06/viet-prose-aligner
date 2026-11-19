@@ -31,13 +31,9 @@ Các ví dụ dưới đây dùng Kiến Văn Lục; với Hoan Châu Ký thay c
 
 `Hoan Châu Ký_han.pdf` (103 trang, scan in dọc). Số trang là số trang PDF (bắt đầu từ 1).
 Trang 1–7 là bìa và mục lục, trang 103 là trang bản quyền (chữ ngang): không OCR. Nội dung là trang **8–102**.
-Trang 56–102 đã OCR và review; trang 8–12 đã OCR (còn dòng có cờ chưa review); trang 13–55 chưa OCR.
-
-| Người | Khoảng trang | Đã OCR sẵn (chỉ review) | Chưa OCR (OCR rồi review) |
-|---|---|---|---|
-| 1 | 8–39 | 8–12 | 13–39 |
-| 2 | 40–71 | không | 40–71 |
-| 3 | 72–102 | xong | xong |
+**Xong**: trang 8–102 đã OCR (đủ 3 bản đọc) và review, 0 dòng còn cờ; `export` ra 1.441 dòng thân bài và tiêu đề.
+Bài review: `review/hoan-chau-ky/GiaHuy.json` (56–102), `bach.json` (8–55), `MinhQuan.json` (xoá số trang 三二一 bị
+xếp nhầm vào thân bài ở trang 55).
 
 ### Kiến Văn Lục (見聞録)
 
