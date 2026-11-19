@@ -28,24 +28,47 @@ WINDOW_SLACK = 4      # words of page text kept on each side of the anchored lin
 FLAGS = ("ocr_disagree", "ocr_fallback")
 REVIEWED = "reviewed"
 PAD_X, PAD_Y = 40, 25
+CONTEXT = 2          # lines shown above and below a flagged line when the context switch is on
 HTML = Path(__file__).with_name("review.html")
 
 
 # ---------------- data ----------------
-def load_items(workdir: Path) -> list[dict]:
-    """Flagged lines (and lines already reviewed), in page order. `idx` is the line index used by lines.jsonl."""
-    items = []
+def load_lines(workdir: Path) -> tuple[list[dict], dict[str, dict]]:
+    """Review items in page order (top to bottom) and every line of every page by key.
+
+    Items are the flagged body/heading lines and lines already reviewed (the anchors), plus, marked `ctx`, the
+    CONTEXT lines of any kind (header, footnote, …) above and below each anchor on the same page. Every line
+    carries `around`: the keys of its CONTEXT neighbours. `idx` is the line index used by lines.jsonl."""
+    items, by_key = [], {}
     for p in cli._done_pages(workdir):
         lines, raws, _ = cli.page_lines(workdir, p)
+        recs = []
         for i, (ln, merged) in enumerate(zip(lines, raws)):
-            if ln.kind not in ("body", "heading"):
-                continue
             flags = [f for f in ln.flags if f in FLAGS]
-            if flags or REVIEWED in ln.flags:
-                items.append({"key": f"{p}:{i}", "page": p, "idx": i, "kind": ln.kind, "flags": flags,
-                              "text": ln.text, "merged": merged, "box": [ln.x0, ln.y0, ln.x1, ln.y1],
-                              "reviewed": REVIEWED in ln.flags})
-    return items
+            recs.append({"key": f"{p}:{i}", "page": p, "idx": i, "kind": ln.kind, "flags": flags,
+                         "text": ln.text, "merged": merged, "box": [ln.x0, ln.y0, ln.x1, ln.y1],
+                         "reviewed": REVIEWED in ln.flags, "ctx": False, "anchors": []})
+        recs.sort(key=lambda r: (r["box"][1] + r["box"][3]) / 2)     # reading position, whatever the kind
+        for pos, r in enumerate(recs):
+            r["before"] = [x["key"] for x in recs[max(0, pos - CONTEXT):pos]]
+            r["after"] = [x["key"] for x in recs[pos + 1:pos + 1 + CONTEXT]]
+            r["around"] = r["before"] + r["after"]
+            by_key[r["key"]] = r
+        anchor = {r["key"] for r in recs
+                  if r["kind"] in ("body", "heading") and (r["flags"] or r["reviewed"])}
+        for r in recs:
+            if r["key"] in anchor:
+                items.append(r)
+            else:
+                r["anchors"] = [k for k in r["around"] if k in anchor]
+                if r["anchors"]:
+                    r["ctx"] = True
+                    items.append(r)
+    return items, by_key
+
+
+def load_items(workdir: Path) -> list[dict]:
+    return load_lines(workdir)[0]
 
 
 def overlap(a: list[float], b: list[float]) -> float:
@@ -197,20 +220,20 @@ class Review:
         self.lock = threading.Lock()
         self.cache = read_cache(workdir)
         self.cache["pdf"] = pdf.as_posix()
-        self.items = load_items(workdir)
-        self.by_key = {it["key"]: it for it in self.items}
+        self.items, self.by_key = load_lines(workdir)
         self.readings: dict[str, dict] = {}
 
+    def row(self, it: dict) -> dict:
+        c = self.cache["items"].get(it["key"], {})
+        # a line reviewed on another machine (flag `reviewed` in <workdir>/ocr) counts as done without a cache entry
+        done = it["reviewed"] and not c
+        return {"key": it["key"], "page": it["page"], "idx": it["idx"], "kind": it["kind"], "ctx": it["ctx"],
+                "anchors": it["anchors"], "flags": it["flags"] or ([c["flag"]] if c.get("flag") else []),
+                "text": it["text"], "saved": it["text"] if done else c.get("text"),
+                "status": "ok" if done else c.get("status"), "applied": done or bool(c.get("applied"))}
+
     def state(self) -> dict:
-        rows = []
-        for it in self.items:
-            c = self.cache["items"].get(it["key"], {})
-            # a line reviewed on another machine (flag `reviewed` in <workdir>/ocr) counts as done without a cache entry
-            done = it["reviewed"] and not c
-            rows.append({"key": it["key"], "page": it["page"], "idx": it["idx"], "flags": it["flags"] or
-                         [c.get("flag", "")], "text": it["text"], "saved": it["text"] if done else c.get("text"),
-                         "status": "ok" if done else c.get("status"), "applied": done or bool(c.get("applied"))})
-        return {"pdf": self.pdf.as_posix(), "items": rows}
+        return {"pdf": self.pdf.as_posix(), "context": CONTEXT, "items": [self.row(it) for it in self.items]}
 
     def item(self, key: str) -> dict | None:
         it = self.by_key.get(key)
@@ -219,7 +242,9 @@ class Review:
         with self.lock:
             if key not in self.readings:
                 self.readings[key] = readings(self.workdir, it)
-        return {"key": key, "box": it["box"], "merged": it["text"], "readings": self.readings[key]}
+        return {"key": key, "box": it["box"], "merged": it["text"], "readings": self.readings[key],
+                "before": [self.row(self.by_key[k]) for k in it["before"]],
+                "after": [self.row(self.by_key[k]) for k in it["after"]]}
 
     def save(self, key: str, text: str | None) -> bool:
         it = self.by_key.get(key)
@@ -243,10 +268,9 @@ class Review:
             write_cache(self.workdir, self.cache)
             if res["applied"]:
                 cli.export(self.workdir, self.out)
-        self.items = load_items(self.workdir)
-        self.by_key = {it["key"]: it for it in self.items}
+        self.items, self.by_key = load_lines(self.workdir)
         self.readings.clear()
-        res["left"] = sum(1 for it in self.items if it["flags"])
+        res["left"] = sum(1 for it in self.items if it["flags"] and not it["ctx"])
         return res
 
     def png(self, kind: str, key: str) -> bytes | None:
