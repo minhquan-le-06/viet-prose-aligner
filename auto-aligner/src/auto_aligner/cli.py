@@ -168,6 +168,22 @@ def cmd_mt_refresh(a: argparse.Namespace) -> None:
         print("pushed; when the kernel is COMPLETE run: auto-aligner mt-refresh --work ... --pull")
 
 
+def cmd_export(a: argparse.Namespace) -> None:
+    from . import export
+    work = Path(a.work)
+    book = a.book or work.name
+    out, failures = export.run(book, work, Path(a.review) if a.review else None, Path(a.out))
+    print(f"export {book} -> {out}  (REPORT.md, {book}_parallel.tsv/.xlsx, 03_text_sach/)")
+    if failures:
+        print("!" * 60)
+        print("SELF-CHECK FAILED:")
+        for f in failures:
+            print("  -", f)
+        print("!" * 60)
+        raise SystemExit(1)
+    print("self-checks passed (no gold, no audit has been done)")
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(prog="auto-aligner")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -208,6 +224,13 @@ def main(argv=None) -> None:
     p.add_argument("--push", action="store_true", help="upload the batch and run kernel aa-mt on Kaggle")
     p.add_argument("--pull", action="store_true", help="fetch the kernel output and merge it into mt_vi.jsonl")
     p.set_defaults(func=cmd_mt_refresh)
+
+    p = sub.add_parser("export", help="aligned rows -> <MA>_parallel.tsv/.xlsx, clean texts, REPORT.md")
+    p.add_argument("--work", required=True)
+    p.add_argument("--review", help="human-labelling/review/<book>: use reviewed sections (locks, edits, splits)")
+    p.add_argument("--out", required=True, help="e.g. out/<book>")
+    p.add_argument("--book", help="file prefix MA (default: name of the work dir)")
+    p.set_defaults(func=cmd_export)
     a = ap.parse_args(argv)
     a.func(a)
 
