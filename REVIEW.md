@@ -24,6 +24,7 @@ cd ../human-labelling && python -m venv .venv \
 
 - Ảnh crop cần `ocr-vi/out/hoan-chau-ky/lines.jsonl`, `ocr-zh/out/hoan-chau-ky/lines.jsonl` và hai PDF trang (`ocr-vi/docs/pdf`, `ocr-zh/docs/pdf`; không có trong git, xin bản chia sẻ riêng). Thiếu PDF thì giao diện vẫn chạy, chỉ không có ảnh.
 - Cần `auto-aligner/work/hoan-chau-ky/` có `02_units.jsonl`, `05_align.jsonl`, `06_triage.jsonl`, `mt_vi.jsonl`, `04_signals.npz`.
+  `04_signals.npz` (72 MB) không có trong git: xin bản chia sẻ riêng, hoặc tự tạo bằng `kaggle kernels output lmcu000/aa-signals -p work/hoan-chau-ky` rồi `auto-aligner signals-local --work work/hoan-chau-ky`. Thiếu file này thì vẫn xem và duyệt được, nhưng không gióng lại được sau khi sửa.
 
 ## 2. Chạy
 
