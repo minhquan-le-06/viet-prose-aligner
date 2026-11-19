@@ -24,7 +24,7 @@ header b{font-size:16px}.tab{padding:3px 10px;border:1px solid var(--line);borde
 .judge{grid-column:2/5;font-size:13px;color:var(--warn)}.sb{color:var(--acc);margin:0 3px}.ed{border-bottom:2px solid var(--acc)}
 textarea{width:100%;font:inherit;border:1px solid var(--acc);border-radius:6px;background:var(--bg);color:var(--fg);padding:4px;resize:vertical}textarea.zhta{font-size:19px}
 #imgs{margin-top:10px;display:none;gap:16px}#imgs.on{display:flex}#imgs>div{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px;overflow:auto}
-.zhimgs{display:flex;flex-direction:row-reverse;gap:6px;justify-content:flex-end}.zhimgs img{max-height:300px}.viimgs img{max-width:100%;display:block;margin-bottom:4px}
+.zhimgs{display:flex;flex-direction:row-reverse;gap:6px;justify-content:flex-end;overflow:hidden}.zhimgs img{max-height:150px;width:auto;border:1px solid var(--line);background:#fff}.row.f .zhimgs img{max-height:260px}.viimgs img{max-width:100%;display:block;margin-bottom:3px;border:1px solid var(--line);background:#fff}.zhimgs:empty,.viimgs:empty{display:none}
 #help{padding:6px 14px;color:var(--mut);font-size:12px}kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;font-size:11px;background:var(--card)}
 #tagmenu{display:none;position:fixed;right:20px;bottom:20px;background:var(--card);border:1px solid var(--acc);border-radius:8px;padding:10px}
 </style></head><body>
@@ -44,7 +44,7 @@ textarea{width:100%;font:inherit;border:1px solid var(--acc);border-radius:6px;b
 <script>
 const $=s=>document.querySelector(s);
 const TAGS=["OMISSION","ADDITION","MISSING","MISALIGN","OTHER"];
-let editing=false,ST=null,S=null,k=0,mode=localStorage.hlmode||"section",Q=[],qi=-1,showImg=false,tagOpen=false;
+let editing=false,ST=null,S=null,k=0,mode=localStorage.hlmode||"section",Q=[],qi=-1,showImg=localStorage.hlimg!="0",tagOpen=false;
 const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 async function api(path,body){
   const r=await fetch(path,body?{method:"POST",body:JSON.stringify(body),headers:{"Content-Type":"application/json"}}:{});
@@ -80,17 +80,17 @@ function render(){
     const sp=x==k&&b.semi_split?`<div class="judge" style="color:var(--acc)">；gợi ý tách: ${b.semi_split.map(q=>`Hán[${q.zh_span[0]}–${q.zh_span[1]}] ↔ ${q.vi.length} mệnh đề (p ${q.posterior})`).join(" · ")}</div>`:"";
     const loc=b.local?`<br><span title="local score for edited text (no embeddings${b.local.mt?"":", MT ignored"})">local ${b.local.p.toFixed(2)}</span>`:"";
     h+=`<div class="row ${x==k?"f":""}" data-x="${x}"><div class="meta"><span class="t">#${x+1}</span> ${b.type}<br><span class="badge b-${b.status}">${b.status}</span>${b.edited?'<span class="badge b-llm">edited</span>':""}<br>P ${b.posterior.toFixed(3)}${loc}${b.tag?"<br><b style='color:var(--bad)'>"+b.tag+"</b>":""}</div>
-     <div class="zh" data-side="zh">${unitHtml(U.zh,b.zh,true)}</div><div class="mt">${mtHtml(U.zh,b.zh)}</div><div class="vi" data-side="vi">${unitHtml(U.vi,b.vi,false)}</div>${j}${sp}</div>`}
+     <div class="zh" data-side="zh">${unitHtml(U.zh,b.zh,true)}</div><div class="mt">${mtHtml(U.zh,b.zh)}</div><div class="vi" data-side="vi">${unitHtml(U.vi,b.vi,false)}</div>${showImg?`<div></div><div class="zhimgs rzi"></div><div></div><div class="viimgs rvi"></div>`:""}${j}${sp}</div>`}
   $("#rows").innerHTML=h;document.querySelectorAll(".row").forEach(e=>{e.onclick=()=>{if(editing)return;k=+e.dataset.x;render()};e.ondblclick=()=>{k=+e.dataset.x;render();startEdit()}});
   const done=S.beads.filter(b=>b.locked).length,hum=S.beads.filter(b=>b.status=="human").length;
   $("#stat").textContent=`tiết ${S.sec}: bead ${k+1}/${S.beads.length} · fixed ${done} · uncertain ${hum}${S.reviewed?" · REVIEWED":""} · undo ${S.undo}`;
   $("#rev").textContent=S.reviewed?"Unmark reviewed":"Mark section reviewed";
   if(showImg)loadImgs()}
 function loadImgs(){
-  const b=S.beads[k],U=S._U;$("#imgs").classList.add("on");
-  const fill=(side,ids,el)=>{const seen=new Set();el.innerHTML="";ids.forEach(id=>(U[side][id].src||[]).forEach(([p,i])=>{const key=p+"_"+i;if(seen.has(key))return;seen.add(key);
-    const im=new Image();im.title=`p${p} #${i}`;im.src=`/api/crop?side=${side}&page=${p}&idx=${i}`;im.onerror=()=>im.remove();el.appendChild(im)}))};
-  fill("zh",b.zh,$("#zi"));fill("vi",b.vi,$("#vi"))}
+  const U=S._U;
+  const fill=(side,ids,el)=>{if(!el)return;const seen=new Set();ids.forEach(id=>(U[side][id].src||[]).forEach(([p,i])=>{const key=p+"_"+i;if(seen.has(key))return;seen.add(key);
+    const im=new Image();im.title=`p${p} #${i}`;im.loading="lazy";im.src=`/api/crop?side=${side}&page=${p}&idx=${i}`;im.onerror=()=>im.remove();el.appendChild(im)}))};
+  document.querySelectorAll(".row").forEach(r=>{const b=S.beads[+r.dataset.x];fill("zh",b.zh,r.querySelector(".rzi"));fill("vi",b.vi,r.querySelector(".rvi"))})}
 async function op(body,after){const r=await api("/api/op",{sec:S.sec,k,...body});if(!r)return;
   S=r;k=after!==undefined?Math.min(after(r),r.beads.length-1):r.focus;render();await loadQueue();refreshSel();msg(`${body.op} ok`)}
 async function refreshSel(){const st=await api("/api/state");if(!st)return;ST=st;const v=$("#sec").value;
@@ -126,7 +126,7 @@ document.addEventListener("keydown",async e=>{
   else if(key=="t"){tagMenu(true)}
   else if(key=="u"){await op({op:"undo"})}
   else if(key=="n"){nextUnc(1)}else if(key=="p"){nextUnc(-1)}
-  else if(key=="i"){showImg=!showImg;if(showImg)loadImgs();else $("#imgs").classList.remove("on")}
+  else if(key=="i"){showImg=!showImg;localStorage.hlimg=showImg?"1":"0";render()}
   else if(key=="Tab"){setMode(mode=="queue"?"section":"queue")}
   else if(key=="F"){$("#rev").click()}
   else h=false;
