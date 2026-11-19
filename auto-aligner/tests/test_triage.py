@@ -88,3 +88,22 @@ def test_regroup_follows_llm_and_splits_unrepresentable_groups():
     # a 1-4 group is not a bead type: it is split by the constrained path, still inside its group
     out = regroup(pot, (1, 1, 3, 6), [([0], [0, 1, 2, 3], "ok", ""), ([1], [4], "ok", "")])
     assert [b["group"] for b in out][-1] == 1 and sum(b["bead"][3] for b in out if b["group"] == 0) == 4
+
+
+def test_parse_groups_repair():
+    # V2 reused by the 2nd group: dropped from it; crossing group dropped; out-of-range index ignored
+    s = ('{"groups": [{"h": [1], "v": [1, 2], "label": "ok"}, {"h": [2], "v": [2, 3], "label": "ok"},'
+         ' {"h": [4], "v": [9], "label": "ok"}, {"h": [3], "v": [1], "label": "ok"}]}')
+    assert parse_groups(s, 4, 3) is None
+    info = {}
+    g = parse_groups(s, 4, 3, repair=True, info=info)
+    assert [(h, v) for h, v, _, _ in g] == [([0], [0, 1]), ([1], [2]), ([2], []), ([3], [])]
+    assert info["dropped"] == 1  # the crossing H3-V1 group
+    assert parse_groups("no json", 2, 2, repair=True) is None
+
+
+def test_parse_groups_repair_drops_noncontiguous_after_dedupe():
+    s = '{"groups": [{"h": [2], "v": [2]}, {"h": [1, 2, 3], "v": [3]}]}'
+    g = parse_groups(s, 3, 3, repair=True)
+    # 2nd group loses H2 -> {H1, H3} not contiguous -> dropped; H1 cannot go before H2 anyway
+    assert [(h, v) for h, v, _, _ in g] == [([0], []), ([], [0]), ([1], [1]), ([2], []), ([], [2])]

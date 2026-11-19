@@ -1,21 +1,23 @@
 # triage report
 
 τ_auto = 0.9 (chưa hiệu chỉnh trên gold). LLM: `vllm:Qwen/Qwen3-14B-AWQ`.
-Vùng bất định: 110, trả lời LLM đọc được: 59, LLM đổi cách nhóm: 31.
+Vùng bất định: 110, trả lời LLM dùng được: 110 (59 đúng luật ngay, 51 phải sửa: bỏ chỉ số dùng lại / ngoài khoảng, bỏ 28 nhóm bắt chéo hoặc không liền). LLM đổi cách nhóm: 77.
+
+Nhóm bị bỏ khi sửa: các câu của nhóm đó thành bead một vế → `human`. Nhóm còn lại vẫn phải qua judge `ok` và (trùng MAP hoặc `p_llm` ≥ τ) mới thành `llm`.
 
 ## Trạng thái
 
 | status | bead | đv Hán | đv Việt |
 |---|---|---|---|
-| auto | 1342 (64.5%) | 1472 | 1472 |
-| llm | 111 (5.3%) | 112 | 135 |
-| human | 629 (30.2%) | 709 | 795 |
+| auto | 1267 (57.5%) | 1382 | 1390 |
+| llm | 185 (8.4%) | 189 | 213 |
+| human | 752 (34.1%) | 722 | 799 |
 
 ## Judge trên bead posterior ≥ 0.9
 
-329/1752 (18.8%) bị judge chấm khác `ok`: OMISSION 279, ADDITION 41, MISSING 9
+317/1723 (18.4%) bị judge chấm khác `ok`: OMISSION 272, ADDITION 37, MISSING 8
 
-Nhãn judge trên toàn bộ bead: ok 1582, OMISSION 359, ADDITION 101, MISSING 40
+Nhãn judge trên toàn bộ bead: ok 1659, OMISSION 350, ADDITION 148, MISSING 47
 
 ### 10 ví dụ posterior cao nhưng judge không ok
 
@@ -28,15 +30,9 @@ Nhãn judge trên toàn bộ bead: ok 1582, OMISSION 359, ADDITION 101, MISSING 
 - **1.1 1-2** p=0.998 OMISSION: Thiếu thông tin về tổ tiên đời đầu và tên Nguyễn Cảnh Cường
   - 漢 却說景律阮景强初祖從父居玉山村，以針灸爲業。
   - Vi Luật theo cha cư ngụ tại xóm Ngọc Sơn. Đến khi cha mất, Luật mang bầu giác và kim chích đi làm nghề châm cứu.
-- **1.1 2-1** p=0.991 ADDITION: Bản Việt thêm thông tin về 'Luật' và 'Rú Nguộc' không có trong văn Hán.
-  - 漢 其性和善，人多愛之。因結屋於山下。
-  - Vi Vốn tính hiền lành, được xóm giềng nhiều người yêu mến, Luật nhân đó dựng túp nhà dưới chân Rú Nguộc để ở.
 - **1.1 1-1** p=0.996 ADDITION: Bản Việt thêm ý 'chẳng phải là... đó sao?' không có trong văn Hán.
   - 漢 遂引入那處，指之曰：「此爾先人亡身處也。」
   - Vi Đoạn dẫn Cảnh vào eo Chó Đẻ chỉ tay nói: “Đây chẳng phải là nơi tiên nhân của anh hóa thân đó sao?”
-- **1.1 3-1** p=0.978 OMISSION: Thiếu thông tin về tên nhân vật và tính cách trong bản dịch Việt.
-  - 漢 却說男子諱灝體貌温和，其性樂善。學得醫方，每好濟生度物，施藥療病，一方長幼，咸受其賜。常入南峯採藥，途經大同社，入宿友家。
-  - Vi Giàu lòng nhân đức, ông lên núi hái thuốc và thường vào Nam Phong lấy các loại thuốc như hậu phác, ngũ gia bì, ty giải, thổ phục linh v.v... Một hôm, đến xứ Long Tinh lấy mẫu đơn, hoắc hương, trần bì, hương phụ, khi quay về đến xã Đại Đồng, ông rẽ vào nghỉ tại nhà một người bạn.
 - **1.1 1-1** p=1.000 ADDITION: Thêm 'sao vàng' và 'chỗ đau' không có trong văn Hán
   - 漢 又令以黑豆牛膝煎湯，擦塗其外。
   - Vi Lại cho đem hắc đậu và ngưu tất sao vàng, sắc lấy nước bôi lên chỗ đau.
@@ -49,6 +45,12 @@ Nhãn judge trên toàn bộ bead: ok 1582, OMISSION 359, ADDITION 101, MISSING 
 - **1.1 1-1** p=1.000 OMISSION: Thiếu thông tin về 'phong vị' và tên 'Thời Hạo' trong bản dịch Việt.
   - 漢 客微顧灝家，的是寒酸風味。
   - Vi Khách chỉ nhìn qua cảnh nhà là biết thầy thuốc nghèo túng.
+- **1.1 1-2** p=0.981 OMISSION: Thiếu ý 'không định giá quá cao' và 'ngạc nhiên hỏi' trong bản dịch Việt.
+  - 漢 而前日賣藥，竟不濫價，因怪問曰：「家居勤苦，須要探囊以給日用。
+  - Vi Vậy mà hôm trước khi bốc thuốc, thầy lấy rất ít tiền. Khách ngạc nhiên hỏi: “Gia đình thầy vất vả, khổ sở, chỉ dựa vào túi tiền để chi dụng qua ngày.
+- **1.1 1-1** p=0.970 OMISSION: Thiếu ý 'đáng tiếc' và 'viết toa thuốc' trong bản dịch Việt.
+  - 漢 奈昨者爲我施頒方，又作辭錢意；
+  - Vi Vậy mà hôm trước bốc thuốc, thầy lại cứ từ chối lấy nhiều tiền.
 
 ## 15 vùng LLM đổi cách nhóm
 
@@ -65,6 +67,82 @@ MAP: 1-1 p=0.99 · 0-1 p=0.58 · 1-1 p=0.59 · 1-1 p=1.00
 - **1-1 → human** (OMISSION)
   - 漢 生得一男，諱景律。
   - Vi Cụ tổ sinh hạ được một người con trai tên là Luật.
+
+### vùng 1 (tiết 1.1)
+MAP: 2-1 p=0.99 · 0-1 p=0.93 · 1-2 p=0.72 · 0-1 p=0.78 · 0-1 p=1.00 · 0-1 p=1.00 · 0-1 p=0.99 · 1-1 p=0.97 · 0-1 p=0.73 · 1-1 p=0.73 · 1-2 p=0.84 · 1-1 p=1.00
+
+- **1-1 → human** (ok)
+  - 漢 其性和善，人多愛之。
+  - Vi Vốn tính hiền lành, được xóm giềng nhiều người yêu mến, Luật nhân đó dựng túp nhà dưới chân Rú Nguộc để ở.
+- **0-1 → human** (ADDITION)
+  - Vi Khổ nổi sau cơn loạn lạc, lại xẩy ra mất mùa, phương dân đói kém, hàng nghìn dặm ruộng nương không được cấy trồng.
+- **1-1 → human** (ok)
+  - 漢 因結屋於山下。
+  - Vi Sống dưới chân Ngọc Sơn được dăm năm, một hôm Luật vất bầu giác lên vai đi về phía xóm Sạ Lương, xã Đông Liệt để hành nghề.
+- **1-2 → human** (ok)
+  - 漢 經五載餘，一日往東烈社乍梁村，纔到腰狂庭處，忽爲虎所傷，其虎仍以爪掘地埋之。
+  - Vi Vừa tới eo Chó Đẻ, ngước thấy rừng cây um tùm, đường sá hoang vắng.
+  - Vi Đi chưa được mấy bước, bỗng nghe tiếng gầm vang, rồi Sơn tinh nhảy xổ ra, Nguyễn Luật ngã lăn xuống, hổ không nỡ ăn thịt, chỉ dùng chân bới đất lấp kín thi hài.
+- **0-1 → human** (ADDITION)
+  - Vi Năm mất không thấy ghi (chỉ biết về sau, khi con cháu có công lớn với bản triều, Luật được phong tặng là khai quốc suy trung dương nghĩa phụ quốc công thần, quản lĩnh Thiết đột trung thánh dục tướng Diễn Phúc hầu.
+- **0-1 → human** (ADDITION)
+  - Vi Đến khoảng niên hiệu Hoàng Định (1601 1619), lại được phong làm Á quận công).
+- **0-1 → human** (ADDITION)
+  - Vi Ông sinh được một người con trai lớn tên là Cảnh.
+- **1-1 → llm** (ok)
+  - 漢 男子灝見父不還，求卜於市。
+  - Vi Cảnh thấy cha không về, vội vàng chạy ra chợ xem bói.
+- **0-1 → human** (ADDITION)
+  - Vi Thầy bói vốn là người thạo về Dịch lý, đã gieo tiền xin âm dương, được quẻ “Kỷ tị nhật thần, đắc Chấn chi nhị”.
+- **1-1 → llm** (ok)
+  - 漢 卜人善推《易》理，具以虎葬語之。
+  - Vi Thầy bói dựa vào quẻ bói, đã kể lại hết cho Cảnh nghe chuyện hồ vừa mai táng Luật.
+- **1-2 → human** (OMISSION)
+  - 漢 男子灝因直到乍梁村細問，忽逢村中老叟謂曰：「昨有灸公遇此，不幸爲老翁俗號虎爲老翁所害，棄其瓢篋，人共知之。」
+  - Vi Cảnh tạ ơn gạt lệ trở về, rồi đi thẳng đến thôn Sạ Lương hỏi thăm tin tức.
+  - Vi Bỗng gặp một ông lão trong thôn cho biết: “Hôm qua có thầy châm cứu tới đây, không may bị lão ông (tục gọi hổ là lão ông) hại chết, vứt cả túi bầu giác ra đó, mọi người đều biết cả”.
+- **1-1 → human** (ADDITION)
+  - 漢 遂引入那處，指之曰：「此爾先人亡身處也。」
+  - Vi Đoạn dẫn Cảnh vào eo Chó Đẻ chỉ tay nói: “Đây chẳng phải là nơi tiên nhân của anh hóa thân đó sao?”
+
+### vùng 2 (tiết 1.1)
+MAP: 1-1 p=1.00 · 1-0 p=0.99 · 2-2 p=0.88 · 1-1 p=0.82 · 1-0 p=0.84 · 3-1 p=0.98 · 1-1 p=0.55 · 1-1 p=0.53 · 1-1 p=0.98
+
+- **1-1 → llm** (ok)
+  - 漢 因傳示子孫，認爲祖墓。
+  - Vi Bèn cho con cháu nhận đó là ngôi mộ tổ.
+- **0-1 → human** (ADDITION)
+  - Vi Cảnh dáng vẻ khoan hòa, thích làm việc thiện.
+- **0-1 → human** (ADDITION)
+  - Vi Học được nghề y, ông thường có ý bốc thuốc chữa bệnh để cứu giúp người đời.
+- **0-1 → human** (ADDITION)
+  - Vi Già trẻ một vùng đều chịu ơn ông.
+- **1-1 → human** (ok)
+  - 漢 至後世子孫有大功於國，加封阮景律爲開國推忠揚義輔國功臣，管領鐵突忠聖翊將演福侯。
+  - Vi Giàu lòng nhân đức, ông lên núi hái thuốc và thường vào Nam Phong lấy các loại thuốc như hậu phác, ngũ gia bì, ty giải, thổ phục linh v.v... Một hôm, đến xứ Long Tinh lấy mẫu đơn, hoắc hương, trần bì, hương phụ, khi quay về đến xã Đại Đồng, ông rẽ vào nghỉ tại nhà một người bạn.
+- **1-0 → human** (MISSING)
+  - 漢 弘定年間，復加贈亞郡公。
+- **1-0 → human** (MISSING)
+  - 漢 其父考景呂蒙贈肇先侯。
+- **1-0 → human** (MISSING)
+  - 漢 人皆謂此地之鍾靈云。
+- **1-0 → human** (MISSING)
+  - 漢 所生一男，諱灝。
+- **1-0 → human** (OMISSION)
+  - 漢 却說男子諱灝體貌温和，其性樂善。
+- **1-0 → human** (OMISSION)
+  - 漢 學得醫方，每好濟生度物，施藥療病，一方長幼，咸受其賜。
+- **1-0 → human** (ADDITION)
+  - 漢 常入南峯採藥，途經大同社，入宿友家。
+- **1-1 → human** (ADDITION)
+  - 漢 時有鄰叟年老，偶攖足疾，已經一載。
+  - Vi Cạnh nhà, có một ông lão thuộc hạng khá giả, con cháu đông đúc, tuổi ngoại 60, ốm từ một năm rồi mà nay vẫn chưa khỏi.
+- **1-1 → human** (OMISSION)
+  - 漢 聞得藥師阮灝係是名醫，即使人延之。
+  - Vi Nghe Cảnh là danh y, ông lão liền cho người sang mời.
+- **1-1 → llm** (ok)
+  - 漢 此老叟具酒殽款待，已而出錢緍，請爲施藥。
+  - Vi Khách vào nhà vừa ngồi, ông lão đã sai dọn cơm rượu thiết đãi, rồi bỏ luôn ra năm quan tiền nhờ xem bệnh cho thuốc.
 
 ### vùng 4 (tiết 1.1)
 MAP: 1-2 p=1.00 · 1-1 p=0.57 · 1-1 p=0.57 · 1-1 p=0.99 · 1-1 p=0.85 · 2-2 p=0.80 · 1-0 p=0.69 · 1-3 p=0.87 · 1-1 p=1.00
@@ -101,6 +179,29 @@ MAP: 1-2 p=1.00 · 1-1 p=0.57 · 1-1 p=0.57 · 1-1 p=0.99 · 1-1 p=0.85 · 2-2 p
   - 漢 耕者曰：「吾鄉人也。」
 - **0-1 → human** (ADDITION)
   - Vi Người thợ cày đáp: “Tôi người làng này”.
+
+### vùng 6 (tiết 1.1)
+MAP: 1-1 p=0.99 · 2-2 p=0.85 · 1-2 p=0.49 · 1-0 p=0.51 · 1-1 p=0.99
+
+- **1-1 → llm** (ok)
+  - 漢 要當殺鷄飯，以半分預先告祭，一可以先爲孝，二得助老翁父子千里飢勞。」
+  - Vi Ta cứ đồ xôi và giết gà đi, lấy một nửa cúng gia tiên, vừa giữ tròn đạo hiếu, vừa có cái để tiếp cha con vị khách đường xa chắc đang đói và mệt lắm.
+- **0-1 → human** (ADDITION)
+  - Vi Nửa xôi và thịt còn lại sẽ dùng để cúng gia tiên chính thức vào ngày mai”.
+- **1-1 → human** (ok)
+  - 漢 時老翁父子卧在廬外，假作行勞鼾睡，以窺其意思。
+  - Vi Bấy giờ hai cha con cụ già tuy đang nằm ở phòng ngoài vờ ngáy to lên, kỳ thực họ vẫn chú ý theo dõi đầy đủ câu chuyện.
+- **1-1 → human** (ok)
+  - 漢 只聽得家主傳餐，令以糯米半勺，黑豆一斗煮飯。
+  - Vi Bàn định xong đâu đấy, gia đình người thợ cày cứ thế mà làm.
+- **1-1 → human** (ok)
+  - 漢 又烹割鷄觜一半既熟，盛以竹編盤，拜告祖先嘗。
+  - Vi Sau khi cúng gia tiên, chủ nhà đem đồ cúng ra mời khách.
+- **1-0 → human** (OMISSION)
+  - 漢 禮畢，後捧出廬外間撫起老翁父子，始以進食。
+- **1-1 → llm** (ok)
+  - 漢 須臾，茶闌芙接，老翁請家主吐實姓名、世業。
+  - Vi Ăn xong, trong khi trà thuốc, cụ già xin gia chủ cho biết rõ gốc gác, tính danh.
 
 ### vùng 7 (tiết 1.1)
 MAP: 1-3 p=1.00 · 1-1 p=0.89 · 1-1 p=0.88 · 1-1 p=0.87 · 2-1 p=0.89 · 1-1 p=1.00 · 2-2 p=0.51 · 1-1 p=0.99
@@ -169,6 +270,165 @@ MAP: 1-1 p=0.99 · 2-2 p=0.65 · 0-1 p=0.64 · 1-2 p=0.95 · 2-1 p=0.76 · 1-1 p
 - **1-0 → human** (OMISSION)
   - 漢 來者不是別人，便爲昨夜投宿老翁者也。
 
+### vùng 11 (tiết 1.2)
+MAP: 3-1 p=1.00 · 2-1 p=0.59 · 1-1 p=0.97
+
+- **1-1 → human** (ok)
+  - 漢 初娶憲朗女，生暖。
+  - Vi Hồi đầu ông lấy người con gái ở Hiến Lãng sinh ra Noãn, sau đến Đô Lương, lấy thêm người con gái nhà họ Thái tên là Tế mới mười ba tuổi (sinh năm Mậu Thìn, 1508), nhân đó làm luôn nhà tại Đô Lương để ở.
+- **1-0 → human** (OMISSION)
+  - 漢 後到都梁，娶蔡氏女諱細也，年十三戊辰年生。
+- **1-0 → human** (ok)
+  - 漢 因結屋於都梁。
+- **1-1 → human** (ok)
+  - 漢 明年辛己應熊羆之兆，蔡氏懷胎。
+  - Vi Đến năm Tân Tị (1521) ứng điểm hùng bi bà họ Thái có mang và đến tháng 12 thì sinh nở.
+- **1-0 → human** (ok)
+  - 漢 冬十二月，即生下孩兒。
+- **1-1 → llm** (ok)
+  - 漢 時當昭宗光紹六年。
+  - Vi Bấy giờ là thời vua Chiêu Tông, niên hiệu Quang Thiệu thứ sáu.
+
+### vùng 12 (tiết 1.2)
+MAP: 1-1 p=0.91 · 2-1 p=0.43 · 2-1 p=0.72 · 1-2 p=0.48 · 1-1 p=0.98
+
+- **1-1 → llm** (ok)
+  - 漢 是日，會選丁壯，得數百餘人，俱備器械，設屯所以防禦之。
+  - Vi Ngay ngày hôm ấy tổ chức tuyển dinh tráng, được hơn vài trăm người có đầy đủ khí giới, lập đồn sở để phòng chống giặc.
+- **1-1 → human** (ok)
+  - 漢 時鑒伏者漫山。
+  - Vi Lúc ấy bọn Mỹ Tích tự cho mình là hùng mạnh, ngầm sai thủ hạ hơn ba mươi tên trà trộn vào đám người ứng tuyển để gây rối.
+- **1-0 → human** (OMISSION)
+  - 漢 有渠盜美積者，自負勇健，潛心詐作刺客，唤將手下，猖鯁者三十餘人，陰議到募選所與丁壯雜處，以亂內軍。
+- **1-1 → human** (ok)
+  - 漢 又報他賊俱爲救應，以成內攻外擊之勢。
+  - Vi Lại liên kết với các nhóm giặc khác để ứng cứu cho nhau, hình thành thế nội công ngoại kích, thừa sơ hở đột nhập vào đồn trại...
+- **1-0 → human** (OMISSION)
+  - 漢 因此，遂與其黨奔入總屯寨所不提。
+- **1-1 → human** (ADDITION)
+  - 漢 却说阮暉方以牛酒犒軍，一時快飲，不暇他顧，各向飽醉。
+  - Vi Lại nói chuyện Nguyễn Huy giết trâu khao quân, trong khi ăn uống thoải mái, không ai để ý để phòng.
+- **0-1 → human** (ADDITION)
+  - Vi Mọi người vui say cho đến lúc trời gần xế bóng.
+- **1-1 → llm** (ok)
+  - 漢 日晡，忽見鄉中紅燄起，路上塵飛。
+  - Vi Bỗng thấy trong làng bốc lửa, ngoài đường bụi bay...
+
+### vùng 13 (tiết 1.2)
+MAP: 2-1 p=1.00 · 1-2 p=0.76 · 2-1 p=0.79 · 1-1 p=1.00
+
+- **1-1 → llm** (ok)
+  - 漢 暉即轉兵大破衙泊賊黨，拿得賊渠殺之，梟首於辣市。
+  - Vi Huy lập tức cho quân quay lại cản phá giặc Nha Bạc, bắt được tướng giặc dem giết đi, bêu đầu ở chợ Lạt, rồi thu quân tiến đánh Đại Đồng.
+- **0-1 → human** (ADDITION)
+  - Vi Mới đi được một quãng, bỗng nghe tiền quân hô rằng: “Có giặc đang chặn lối”.
+- **0-1 → human** (ADDITION)
+  - Vi Tình huống thật bất ngờ.
+- **0-1 → human** (ADDITION)
+  - Vi Huy bèn khua chiêng cho quân dừng lại, sai người đi dò xét, biết đấy là bọn Thàng Bật người xã Đông Liệt và Nguyễn Bá Cao người xã Đại Đồng.
+- **1-1 → human** (ok)
+  - 漢 遂收軍進攻大同。
+  - Vi Ngay ngày hôm đó, ông ra lệnh hạ trại để chống giữ.
+- **1-0 → human** (OMISSION)
+  - 漢 纔得一道段，忽聞前軍呼曰：「有賊阻攔，其勢難測。」
+- **1-0 → human** (OMISSION)
+  - 漢 即令鳴鉦止旅，遣人偵探。
+- **1-0 → human** (OMISSION)
+  - 漢 知賊帥乃東烈人，名繩弼，及大同人阮伯高輩也。
+- **1-0 → human** (ok)
+  - 漢 即日，令結寨柵以防禦之。
+
+### vùng 14 (tiết 1.2)
+MAP: 1-1 p=0.96 · 1-1 p=0.77 · 3-1 p=0.46 · 0-1 p=0.39 · 1-1 p=0.70 · 1-1 p=1.00
+
+- **1-1 → human** (OMISSION)
+  - 漢 衆皆曰：「諾。」
+  - Vi Mọi người răm rắp nghe theo.
+- **1-1 → human** (OMISSION)
+  - 漢 遂移清漳，到中林社，掃衙莊地界。
+  - Vi Bèn dời quân về đóng ở huyện Thanh Chương.
+- **1-1 → human** (ok)
+  - 漢 只見隴源膏潤，榔圃青芩；
+  - Vi Vừa đến địa đầu trang Tảo Nha thuộc xã Trung Lâm đã thấy một miền thung lũng đất đai màu mỡ, vườn cau xanh tốt, dân cư đông đúc ở kín núi đồi, hoa màu đủ loại đầy nương rẫy, thật là một cảnh ruộng vườn đáng yêu.
+- **1-0 → human** (ADDITION)
+  - 漢 人家稠密滿山林，花穀碩稀光壟鄰，一景田園終可愛也。
+- **1-1 → human** (ok)
+  - 漢 從者曰：「伊何此地，自可畜養？」
+  - Vi Những người đi theo đều nói dựa vào miền đất này có thể nuôi sống mình được.
+- **1-1 → llm** (ok)
+  - 漢 弘休子托輞衣而攬曰：「那地乃吾老母之貫塢也。」
+  - Vi Ông Hoàng Hưu vén rèm xe nhìn ra nói: “Vùng thung lũng này là quê mẹ của ta”.
+- **1-1 → human** (ADDITION)
+  - 漢 因入鄉中，與父老接見，乃吐實以本貫，却被盗賊攔破事由，故舉邑跋涉程途，俱往親鄉倚據，乞父老廣念恤及崎嶇提携之旅。
+  - Vi Nhân đó vào trong làng gặp gỡ các bậc phụ lão, kể hết sự tình cho bà con hay rằng vì giặc cướp phá, nên cả làng phải lặn lội đến đây tìm nơi nương tựa, xin các cụ rộng lòng thương đến số anh em quân lính đang gặp bước gian truân này”.
+
+### vùng 15 (tiết 1.2)
+MAP: 1-2 p=0.96 · 1-1 p=0.79 · 2-1 p=0.67 · 2-1 p=0.64 · 1-1 p=0.64 · 1-1 p=1.00
+
+- **1-2 → llm** (ok)
+  - 漢 汝老賊既廢巢穴，遠竄江邊，今復又來，將擾一方民乎？」
+  - Vi Thằng giặc già kia!
+  - Vi Ngươi đã phải bỏ sào huyệt chạy ra tận ven sông, có sao nay lại trở về quấy nhiễu dân chúng?”
+- **1-1 → llm** (ok)
+  - 漢 弘休子曰：「吾以仁義自處，不意强賊辯説欺人，以求困我耶？」
+  - Vi Hoàng Hưu tử nói: “Ta lấy điều nhân nghĩa để xử sự, không dè lũ hung bạo chúng bay dùng lời lẽ đối trá để bắt bẻ ta!”
+- **1-1 → human** (ok)
+  - 漢 遂催兵大鬪。
+  - Vi Nói xong liền thúc quân xông tới đánh được vài hiệp, đã bao vây bọn giặc, chém chết Hạc Lâm, đem đầu bêu ở xứ Thạch Trúc.
+- **1-0 → human** (ok)
+  - 漢 纔得數合，將賊黨圍在陣中，斬獲鶴林，以首梟於石竹處。
+- **1-1 → human** (ok)
+  - 漢 此時，弘休子與衆子驩、昕等，起兵於招募村，掃除凶醜，自是地方稍平，人民復業。
+  - Vi Hồi bấy giờ Hoàng Hưu tử cùng các con tên là Hoan và Hân khởi binh ở thôn Chiêu Quả, tiểu trừ lũ hung bao, cả vùng do đó được yên tĩnh, nhân dân trở về nghề cũ cày cấy làm ăn, đây khỏi phải bàn thêm.
+- **1-1 → human** (ok)
+  - 漢 一向耕種常事不提。
+  - Vi Lại nói đến Nguyễn Kim người xã Gia Miêu, huyện Tống Sơn dò tìm được người con của Quang Thiệu đế tên là Lê Ninh lập lên làm vua lưu vong trên đất Ai Lao, đổi niên hiệu là Nguyên Hòa, tức Trang Tông Dụ Hoàng đế.
+- **1-1 → human** (ok)
+  - 漢 却說宋山嘉苗人阮淦，訪得光紹帝之子黎寧，立於哀牢，改元元和，是爲莊宗裕皇帝。
+  - Vi Các hào kiệt miền Tây nghe tin, phần nhiều đều theo về, được Thái sư Nguyễn Kim thu dụng cả.
+- **1-0 → human** (ok)
+  - 漢 西土豪傑聞之，率多歸附，太師阮淦悉皆收納。
+
+### vùng 16 (tiết 1.2)
+MAP: 2-2 p=1.00 · 0-1 p=0.89 · 3-1 p=0.88 · 1-1 p=1.00
+
+- **1-1 → human** (ok)
+  - 漢 丙申歲，阮暉父子俱詣岑州行在，來謁於太師，由是升聞於朝。
+  - Vi Năm Bính Thân (1536), cha con Nguyễn Huy đến Sầm Châu là nơi vua ở để yết kiến Thái sư, nhờ Thái sư tâu lên triều đình, được vua vời vào yết kiến, phong cho Huy tước Bình Dương hầu, con của Huy là Hoan tước Dương Đường hầu.
+- **1-2 → human** (ok)
+  - 漢 帝召見之，賜暉爲平陽侯，及子驩爲揚堂侯，各掌兵權，以防差撥各事，記者不提。
+  - Vi Cả hai cha con đều nắm binh quyền để phòng khi có việc sai phái.
+  - Vi Ở đây ký giả xin miễn nhắc tới.
+- **1-1 → human** (ok)
+  - 漢 後暉卒。
+  - Vi Sau đó Huy mất, không nhớ là vào năm nào, hưởng thọ 61 tuổi, chôn ở xã Nùng Bang (nay do tránh tên húy của vua Anh Tông là Duy Bang nên đổi là Nùng Sơn), gần xứ chùa thôn Nùng, đặt tên thụy là Huệ Nhật Phú Quân (ngày 26 tháng giêng, mùa xuân, niên hiệu Thuận Bình thứ nhất, 1549, nhân khi lên ngôi, Trung Tông Vũ Hoàng đế truy phong các vị cựu công thần, có gia phong cho Nguyễn Huy là Dương Vũ dực vận tán trị công thần, hành hạ Nghệ An đạo đô tổng binh sứ ty tổng binh sứ thiêm sự, quản Tri binh dân sự Bình Dương hầu, tặng Phúc Khánh quận công).
+- **1-0 → human** (OMISSION)
+  - 漢 卒年不記，享齡六十四歲，葬於濃邦社今避英宗諱維邦，乃改曰濃山社也濃村寺處，謚惠曰府君。
+- **1-0 → human** (ADDITION)
+  - 漢 順平元年春，正月二十六日中宗武皇帝以初即位，追會舊勳臣，加封阮暉揚武翊運贊治功臣行下乂安道都總兵使司都總兵使僉事，管知兵民事務平陽侯，贈福慶郡公。
+- **1-1 → llm** (ok)
+  - 漢 生五男一女。
+  - Vi Ông sinh hạ được năm người con trai, một người con gái.
+
+### vùng 18 (tiết 1.3)
+MAP: 1-1 p=1.00 · 2-1 p=0.78 · 3-1 p=1.00
+
+- **1-1 → llm** (ok)
+  - 漢 二人正與籌議進兵，會有莫主福源遣使賫詔書來。
+  - Vi Hai người đang bàn bạc kế hoạch tiến quân thì có viên sứ do chúa Mạc Phúc Nguyên sai mang chiếu thư tới.
+- **1-1 → human** (ok)
+  - 漢 阮敬捧詔書讀之。
+  - Vi Nguyễn Kính đỡ lấy chiếu thư đọc:
+- **1-1 → human** (ok)
+  - 漢 其詞曰：
+  - Vi “Trẫm nối dòng chính thống của tiên đế, mới lên cầm quyền, nghĩ tới dân một phương đang gặp cảnh binh loạn, lòng rất lo lắng, đã đặc biệt sai người là Tây quận công đưa quân đến đó đánh dẹp cốt làm cho trong cõi được yên.
+- **1-0 → human** (OMISSION)
+  - 漢 朕以先帝嫡嗣，新御洪圖。
+- **1-0 → human** (OMISSION)
+  - 漢 念方寨弄兵，深存燕慮。
+- **1-0 → human** (OMISSION)
+  - 漢 故特命汝西郡公提兵進討，務使蕩平阿
+
 ### vùng 19 (tiết 1.3)
 MAP: 1-1 p=1.00 · 1-2 p=0.69 · 2-2 p=0.38 · 1-1 p=1.00
 
@@ -188,207 +448,4 @@ MAP: 1-1 p=1.00 · 1-2 p=0.69 · 2-2 p=0.38 · 1-1 p=1.00
   - Vi Ngày hôm sau, Nguyễn Kính đốc thúc quân đội làm cầu đường, chia quân đi đánh.
 - **1-0 → human** (MISSING)
   - 漢 明日，阮敬督軍各除橋路，分道襲擊。
-
-### vùng 20 (tiết 1.3)
-MAP: 1-1 p=0.97 · 2-2 p=0.65 · 1-1 p=1.00
-
-- **1-1 → llm** (ok)
-  - 漢 帝復列象排兵，發令炮聲，大推衝擊。
-  - Vi Vua lại dàn voi bày trận, nổ pháo hiệu thúc quân xông lên.
-- **1-1 → human** (ok)
-  - 漢 賊始擺開軍勢，與之交攻。
-  - Vi Giặc chuẩn bị nghênh chiến thì bỗng nghe phía sau có tiếng sưng lớn vọng tới.
-- **1-1 → human** (ok)
-  - 漢 忽聞陣後有大噉一聲遠響，不覺太師督諸軍將兵已渡河矣。
-  - Vi Không dè Thái sư đã đốc thúc quân sĩ vượt sông sang.
-- **1-1 → llm** (ok)
-  - 漢 二道夾攻，阮敬腹背受敵，乃引兵退去。
-  - Vi Hai đạo cùng giáp công, Nguyễn Kính trước mặt sau lưng đều bị đánh bèn dẫn quân tháo chạy.
-
-### vùng 24 (tiết 1.4)
-MAP: 1-1 p=1.00 · 1-1 p=0.86 · 1-2 p=0.84 · 2-1 p=0.99
-
-- **1-1 → llm** (ok)
-  - 漢 議決，遂下令班師。
-  - Vi Bàn xong, bèn hạ lệnh kéo quân về.
-- **1-1 → llm** (ok)
-  - 漢 十四日，大軍過月老江，渡入昇龍城，大開宴筵慰勞將士，一時歡飲。
-  - Vi Ngày 14, đại quân qua sông Nguyệt Lão, về đến Thăng Long, mở tiệc lớn úy lao tướng sĩ, ăn uống linh đình.
-- **1-2 → human** (ok)
-  - 漢 正是：沿河洗甲舒兵力，滿几提盃唱捷歌。
-  - Vi Thật là:
-  - Vi Ven sông gươm rửa ngừng chinh chiến, Đẩy tiệc chén mừng cất tiếng ca.
-- **1-1 → human** (ok)
-  - 漢 此日論功行賞，太師以晉郡公多有戰功，加升都督級。
-  - Vi Ngày hôm ấy bình công ban thưởng, Thái sư thấy Tấn quận công có nhiều chiến tích, gia thăng cho chức Đô đốc, số còn lại đều được phong thưởng theo thứ bậc khác nhau.
-- **1-0 → human** (MISSING)
-  - 漢 餘皆受職有差。
-
-### vùng 26 (tiết 1.4)
-MAP: 1-1 p=0.95 · 2-2 p=0.82 · 1-1 p=1.00
-
-- **1-1 → llm** (ok)
-  - 漢 莫兵不敢進，退守筆剛江。
-  - Vi Quân Mạc không dám tiến, lui về giữ sông Bút Cương.
-- **1-0 → human** (MISSING)
-  - 漢 退守筆剛江。
-- **1-2 → human** (ok)
-  - 漢 英宗命造浮橋於安烈江，與左相統大兵渡江，進至金紫，徑逾淳祐，以武師鑠爲先鋒，挑戰於雷津。
-  - Vi Anh Tông sai làm cầu phao ở sông An Liệt, cùng Tả tướng thống lĩnh đại quân qua sông, tiến đến xã Kim Tử, tắt qua Thuần Hựu.
-  - Vi Lấy Võ sư Thước làm Tiên phong, khiêu chiến ở Lôi Tân.
-- **1-1 → llm** (ok)
-  - 漢 其左右兩路諸將進攻之，多致克捷。
-  - Vi Các tướng ở hai bên tả hữu cùng tiến công giặc, phần nhiều đều thu được thắng lợi.
-
-### vùng 32 (tiết 2.1)
-MAP: 1-1 p=0.98 · 2-1 p=0.80 · 1-1 p=0.82 · 1-1 p=1.00
-
-- **1-1 → llm** (ok)
-  - 漢 事機既迫，即披甲登象。
-  - Vi Nhưng cơ sự đã bức bách, không còn cách lựa chọn nào khác là mặc vội áo giáp trèo lên mình voi.
-- **1-1 → human** (ok)
-  - 漢 望見莫兵猥目，乃督水步鏖戰一場。
-  - Vi Trông thấy quân Mạc đông nghịt, Lai quận công bèn đốc thúc quân thủy bộ đánh thục mạng, tả xung hữu đột.
-- **1-1 → human** (ok)
-  - 漢 左衝右突，勢不能出。
-  - Vi Nhưng xem chừng không thoát nổi, Lai quận công cho các tướng dồn quân về một phía, quyết tử chiến.
-- **1-1 → human** (ok)
-  - 漢 復喚衆將聚兵一面，期以死戰殺發。
-  - Vi Thế là ai nấy đều chen nhau xông lên, làm cho quân địch phải chùn lại.
-- **1-0 → human** (OMISSION)
-  - 漢 衆皆激烈輻輳驅進，敵兵將退。
-
-### vùng 37 (tiết 2.2)
-MAP: 1-2 p=1.00 · 2-2 p=0.48 · 1-1 p=0.54 · 1-2 p=1.00
-
-- **1-2 → human** (OMISSION)
-  - 漢 語畢，忽聞小卒飛報晉郡兵已到同倫地界，倦即收兵轉作陣勢，乘其高險以待防之。
-  - Vi Nói vừa dứt lời, bỗng có tiểu tốt cấp báo quân của Tấn quận công đã đến địa giới Đồng Luân.
-  - Vi Quyện vội vàng thu quân bày lại trận thế, chiếm các cao điểm quan trọng để đối phó với quân ta.
-- **1-1 → human** (ok)
-  - 漢 屯駐嚴整，因題詩句以挑。
-  - Vi Sau khi đồn trại đã bố trí xong xuôi, Quyện nhân đề mấy câu thơ gửi sang cho Tấn quận công để khiêu khích.
-- **1-0 → human** (MISSING)
-  - 漢 遺晉公之意曰：
-- **0-1 → human** (ADDITION)
-  - Vi Lời thơ rằng:
-- **1-1 → llm** (ok)
-  - 漢 驩州着脚路崔嵬，萬里行征酒涸疊；
-  - Vi Hoan Châu đường sá khá lôi thôi, Muôn dặm hành quân rượu cạn rồi.
-- **1-2 → llm** (ok)
-  - 漢 將識以何封致晉，南無兩字晉如萊。
-  - Vi Nào biết lấy chi phong Tấn nhi?
-  - Vi “Nam vô” hai chữ Tấn như Lai!
-
-### vùng 41 (tiết 2.3)
-MAP: 1-1 p=1.00 · 2-1 p=0.80 · 1-2 p=0.81 · 1-1 p=1.00
-
-- **1-1 → llm** (ok)
-  - 漢 阮倦由是以手筆一通，書遺晉公曰：
-  - Vi Nguyễn Quyện do vậy tự tay viết một bức thư gửi tới Tấn quận công, nội dung như sau:
-- **1-1 → human** (ok)
-  - 漢 南道將掌扶南衛石郡公阮手筆，至書驩州晉公。
-  - Vi “Tướng Nam đạo chưởng Phù nam vệ, Thạch quận công Nguyễn xin tự tay viết thư gửi tới Tấn quận công ở Hoan Châu rằng:
-- **1-0 → human** (MISSING)
-  - 漢 曰：
-- **1-1 → human** (ok)
-  - 漢 大哉家兄，忠義一心，固無慚負。
-  - Vi Cao cả thay, đại huynh!
-- **1-2 → human** (ADDITION)
-  - 漢 但背暗投明之理，尚未留心。
-  - Vi Một lòng trung nghĩa, vốn không chút thẹn!
-  - Vi Nhưng cái lẽ bỏ chỗ tối, theo chỗ sáng chưa được đại huynh để ý tới.
-
-### vùng 47 (tiết 2.3)
-MAP: 1-1 p=1.00 · 2-1 p=0.71 · 1-3 p=0.35 · 1-1 p=1.00 · 1-3 p=0.78 · 0-1 p=0.87 · 1-1 p=0.96
-
-- **1-1 → llm** (ok)
-  - 漢 是月十六日，晉郡公鄭模被陷而亡，享齡五十七歲。
-  - Vi Ngày 16 tháng đó, Tấn quận công Trịnh Mô bị hãm hại, hưởng thọ 57 tuổi.
-- **2-1 → llm** (ok)
-  - 漢 石郡公深感念同時英雄名將，有追奬之曰：「忠義剛烈，世所罕有。
-  - 漢 後必爲大神。」
-  - Vi Thạch quận công bùi ngùi về số phận một anh hùng danh tướng cùng thời, có làm câu khen tặng rằng: “Trung nghĩa, cương liệt, đời hiếm hoi, sau đây át sẽ thành thần lớn”.
-- **1-3 → human** (OMISSION)
-  - 漢 因具棺材衾歛，阮倦并將佐軍士，親送晉公靈柩至東津處。
-  - Vi Bèn sai sắm quan tài khâm liệm và xin chúa Mạc cho đưa thi hài về táng ở Hoan Châu.
-  - Vi Chúa Mạc đồng ý.
-  - Vi Thạch quận công thân hành đưa linh cữu Tấn quận công đến bến Đông, đặt ngay ngắn trên một chiếc thuyền chiến, rồi gọi bọn lái buôn Hoan Châu tới lĩnh nhận để chuyển về quê quán.
-- **1-1 → human** (OMISSION)
-  - 漢 時商人名浪川，名翁黑，名婆企助等奉載靈柩越海而歸。
-  - Vi Bấy giờ trong đám khách buôn có tên Lãng Xuyên, ông Trùm Hắc và bà Trùm Trợ phụng đưa linh cữu Tấn quận công vượt biển mà về.
-- **1-3 → human** (OMISSION)
-  - 漢 會得浪平風順，不過數日，船到丹涯海門，安駐殯所既定，乃使人詣安場訃告。
-  - Vi May gặp lúc trời yên gió thuận chỉ qua vài ngày, thuyền đã đến cửa biển Đan Nhai.
-  - Vi Đám khách buôn đỗ thuyền lại, cho người về cấp báo với bà con thân quyến cùng bè bạn của Tấn quận công.
-  - Vi Khi linh cữu rước về tới quê nhà, bèn dựng trại để cử hành tang lễ.
-- **0-1 → human** (ADDITION)
-  - Vi Chuẩn bị xong đâu đấy, cho người đến Yên Trường cáo phó.
-- **0-1 → human** (MISSING)
-  - Vi Phủ tiết chế Trưởng quốc công nghe tin, tiếc thương vô hạn.
-- **1-0 → human** (OMISSION)
-  - 漢 太王聞之，痛哭，愛惜殊甚。
-
-### vùng 48 (tiết 2.3)
-MAP: 1-2 p=0.97 · 1-1 p=0.86 · 2-2 p=0.59 · 1-1 p=1.00
-
-- **1-2 → llm** (ok)
-  - 漢 因謂朝臣曰：「晉國公爲人嚴明勇義，屢有勳勞，奉守驩州之地，克振驩州之勢，驅逐阮倦自三岐江至丹涯海口，一毫不犯，允是有功於朝廷，不幸死於國事，甚可哀也。
-  - Vi Ông bèn bảo triều thần rằng: “Tấn quận công là người nghiêm minh dũng nghĩa, có nhiều công lao, vâng mệnh giữ đất Hoan Châu để tăng cường thế lực cho Ái Châu, từng đuổi Nguyễn Quyện chạy dài từ sông Tam Kỳ đến cửa biển Đan Nhai.
-  - Vi Tài sản nhân dân tơ hào không xâm phạm, Tấn quận công thật là người từ lâu có công lớn với triều đình, không may mất vì việc nước, thực đáng thương tiếc.
-- **1-1 → llm** (ok)
-  - 漢 今委朝廷僉議，加贈爵秩，以彰大節。
-  - Vi Nay ủy cho triều đình bàn bạc, gia phong tước trật để nêu cao khí tiết”.
-- **1-1 → human** (ok)
-  - 漢 以表精忠。
-  - Vi Thật là:
-- **1-1 → human** (ok)
-  - 漢 正是：鞠躬盡力終時己，追奬封君累世加。
-  - Vi Cúc cung tận tụy cho đến phút chót, Truy tặng Tấn quận phẩm trật đời đời.
-- **1-1 → llm** (ok)
-  - 漢 不知贈品如何，且看下文便見。
-  - Vi Chưa biết truy tặng phẩm trật như thế nào, xem tiết sau sẽ rõ.
-
-### vùng 49 (tiết 2.4)
-MAP: 1-1 p=0.96 · 2-2 p=0.75 · 1-1 p=1.00
-
-- **1-1 → llm** (ok)
-  - 漢 次日，朝堂議加封故協謀功臣特進金紫榮祿大夫兵部尚書太傅晉郡公鄭模，爲協謀楊武威勇翊運贊治功臣，特進金紫榮祿大夫兵部尚書晉國公，賜謚雄毅。
-  - Vi Ngày hôm sau triều đình họp bàn, gia phong cho cô Hiệp mưu công thần Đặc tiến kim tử vinh lộc đại phu Bình bộ Thượng thư thái phó Tấn quận công Trịnh Mô làm Hiệp mưu dương vò uy dũng Dực vận tán trị công thần Đặc tiến kim tử vinh lộc đại phu Bình bộ thượng thư Tấn quốc công, ban tên thụy là Hùng Nghị, sai quân mang sắc văn đến làm lễ phong tặng.
-- **1-1 → human** (ok)
-  - 漢 仍差官具賚敕文祭儀，致行封贈禮。
-  - Vi Khi tiến hành lễ phong tặng, Hoàng thượng tuy còn ít tuổi, vẫn lắng nghe ý kiến bề tôi, ra lệnh nghỉ chầu ba ngày.
-- **1-1 → human** (ok)
-  - 漢 時皇上雖在幼冲，廣聽下言，命輟朝三日，遣使賚敕，贈爲行下義安道官，并具以金子十二笏，銀子一百笏重加祭物，同在晉國貫第，以吊慰之。
-  - Vi Lại sai sứ mang phong tặng Tấn quốc công làm Hành hạ Nghệ An đạo quan, cùng mười hai nén vàng, một tràm nén bạc và các đồ tế lễ đến tận nhà Tấn quốc công phúng viếng.
-- **1-1 → llm** (ok)
-  - 漢 至弘定二年哲王想念前朝勳舊，加封爵品。
-  - Vi (Đến năm Hoàng Định thứ hai (1602), Triết vương tưởng nhớ đến các bậc công huân triều trước, đã phong thêm tước phẩm cho Tấn quốc công.
-
-### vùng 53 (tiết 2.4)
-MAP: 1-1 p=1.00 · 2-2 p=0.62 · 1-1 p=0.98 · 1-2 p=0.41 · 1-1 p=0.68 · 1-1 p=1.00
-
-- **1-1 → llm** (ok)
-  - 漢 兵出西都，循廣平，過天關，途經美良，俱是鳥跡羊腸之地。
-  - Vi Quân xuất phát từ Tây Đô, men theo huyện Quảng Bình qua đường Thiên Quan đến Mỹ Lương, đây đều là những nơi khi ho cò gáy.
-- **1-1 → human** (ok)
-  - 漢 乃鑿山開路，穿樹鑽林，涉溪踰險，日夜兼行。
-  - Vi Quan quân phải phá núi mở đường, băng ngàn vượt suối, đi suốt đêm ngày.
-- **1-1 → human** (ok)
-  - 漢 旬逾，糧絕。
-  - Vi Hành quân được khoảng mười hôm thì lương cạn.
-- **1-1 → llm** (ok)
-  - 漢 時值隆冬，三軍忍饑冒寒而進。
-  - Vi Bấy giờ gặp tiết trời lạnh, ba quân đi trong đói rét.
-- **1-1 → human** (ok)
-  - 漢 及至馬鞍山脚，遇糧，始駐兵馬三日夜。
-  - Vi Khi đến chân núi Mã Yên, được tiếp tế lương thực, bèn trú quân lại ba ngày.
-- **0-1 → human** (ADDITION)
-  - Vi Sau đó tiếp tục hành quân.
-- **1-1 → llm** (ok)
-  - 漢 後，復進至吴山寺一云吾山寺休兵息旅，慰勞官軍，困頓陰探，以觀動静。
-  - Vi Đến chùa Ngô Sơn (có bản không chép “Ngô” là họ Ngô, mà chép “ngô” là ta) quan quân bèn dừng lại nghỉ ngơi, úy lạo binh sĩ, đồng thời cho người bí mật đi dò la tung tích của địch.
-- **1-1 → llm** (ok)
-  - 漢 遂差鎮義營先進粉上，列兵安頓。
-  - Vi Sai doanh Trấn Nghĩa đến Phấn Thượng trước để bày binh bố trận, đâu đấy sắn sàng.
 

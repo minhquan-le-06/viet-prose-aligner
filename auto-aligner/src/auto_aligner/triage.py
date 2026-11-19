@@ -145,42 +145,71 @@ def parse_judge(s: str) -> dict:
     return {"label": norm or "unparsed", "reason": str(j.get("reason", "")).strip()[:300]}
 
 
-def parse_groups(s: str, n: int, m: int):
+def parse_groups(s: str, n: int, m: int, repair: bool = False, info: dict | None = None):
     """LLM grouping -> list of (zh idx list, vi idx list, label, reason) covering 0..n-1 / 0..m-1 in order.
 
-    Unmentioned units become single-sided groups at their place. Returns None if the output is not
-    valid JSON, uses an index twice or out of range, has a non-contiguous group, or crosses."""
+    Unmentioned units become single-sided groups at their place.
+    strict (repair=False): None if the output is not valid JSON, uses an index twice or out of range,
+    has a non-contiguous group, or crosses.
+    repair=True: keep the groups in the order given; drop bad / out-of-range / already used indices, then
+    drop a group that is left non-contiguous or would cross an earlier kept group. Its units fall back to
+    single-sided groups (-> human). `info["dropped"]` counts dropped groups. None only if no JSON."""
     j = extract_json(s)
     if not isinstance(j, dict) or not isinstance(j.get("groups"), list):
         return None
     groups, used_h, used_v = [], set(), set()
+    last_h = last_v = -1
+    dropped = 0
+
+    def ints(xs, hi):
+        out = []
+        for x in xs if isinstance(xs, list) else []:
+            try:
+                k = int(x) - 1
+            except (TypeError, ValueError):
+                if not repair:
+                    raise
+                continue
+            if not 0 <= k < hi:
+                if not repair:
+                    raise ValueError
+                continue
+            out.append(k)
+        return sorted(out)
+
     for g in j["groups"]:
         if not isinstance(g, dict):
-            return None
+            if not repair:
+                return None
+            dropped += 1
+            continue
         try:
-            h = sorted(int(x) - 1 for x in g.get("h", []) or [])
-            v = sorted(int(x) - 1 for x in g.get("v", []) or [])
+            h, v = ints(g.get("h", []) or [], n), ints(g.get("v", []) or [], m)
         except (TypeError, ValueError):
             return None
+        clash = used_h & set(h) or used_v & set(v) or len(set(h)) != len(h) or len(set(v)) != len(v)
+        if clash and not repair:
+            return None
+        h = sorted(set(h) - used_h)
+        v = sorted(set(v) - used_v)
         if not h and not v:
+            dropped += bool(g.get("h") or g.get("v"))
             continue
-        if any(x < 0 or x >= n for x in h) or any(x < 0 or x >= m for x in v):
-            return None
-        if used_h & set(h) or used_v & set(v) or len(set(h)) != len(h) or len(set(v)) != len(v):
-            return None
-        if (h and h[-1] - h[0] + 1 != len(h)) or (v and v[-1] - v[0] + 1 != len(v)):
-            return None
+        bad = ((h and h[-1] - h[0] + 1 != len(h)) or (v and v[-1] - v[0] + 1 != len(v))
+               or (h and h[0] <= last_h) or (v and v[0] <= last_v))
+        if bad:
+            if not repair:
+                return None
+            dropped += 1
+            continue
         used_h |= set(h)
         used_v |= set(v)
+        last_h = h[-1] if h else last_h
+        last_v = v[-1] if v else last_v
         lab = {x.lower(): x for x in LABELS}.get(str(g.get("label", "")).strip().lower(), "unparsed")
         groups.append((h, v, lab, str(g.get("reason", "")).strip()[:300]))
-    # monotone: sort by first index on each side and check both orders agree
-    def key(g):
-        return (g[0][0] if g[0] else None, g[1][0] if g[1] else None)
-    lh = [g for g in groups if g[0]]
-    lv = [g for g in groups if g[1]]
-    if lh != sorted(lh, key=lambda g: g[0][0]) or lv != sorted(lv, key=lambda g: g[1][0]):
-        return None
+    if info is not None:
+        info["dropped"] = dropped
     # insert unmentioned units as single-sided groups and produce one sequence
     out, hi, vi = [], 0, 0
     for h, v, lab, rs in groups:
@@ -311,7 +340,7 @@ def apply(work: Path, tau: float, null_pot: float = -5.0) -> tuple[list[dict], d
         starts.append(p)
         pos[r["sec"]] = (p[0] + len(r["zh"]), p[1] + len(r["vi"]))
 
-    stats = {"regions": len(regions), "parsed": 0, "changed": 0, "examples": [], "engine": engine}
+    stats = {"regions": len(regions), "parsed": 0, "repaired": 0, "dropped": 0, "changed": 0, "examples": [], "engine": engine}
     reg_of = {k: g for g, (s, e) in enumerate(regions) for k in range(s, e)}
     out, k = [], 0
     while k < len(rows):
@@ -328,7 +357,14 @@ def apply(work: Path, tau: float, null_pot: float = -5.0) -> tuple[list[dict], d
         i0, j0 = starts[s]
         i1, j1 = starts[e - 1][0] + len(rows[e - 1]["zh"]), starts[e - 1][1] + len(rows[e - 1]["vi"])
         zids, vids, X = info[sec]["zids"], info[sec]["vids"], info[sec]["X"]
-        groups = parse_groups(raw.get(f"region:{g}", ""), i1 - i0, j1 - j0)
+        out_g = raw.get(f"region:{g}", "")
+        groups = parse_groups(out_g, i1 - i0, j1 - j0)
+        if groups is None:
+            rep = {}
+            groups = parse_groups(out_g, i1 - i0, j1 - j0, repair=True, info=rep)
+            if groups is not None:
+                stats["repaired"] += 1
+                stats["dropped"] += rep["dropped"]
         beads = regroup(pots[sec], (i0, j0, i1, j1), groups) if groups else None
         map_beads = {(starts[x][0], starts[x][1], len(rows[x]["zh"]), len(rows[x]["vi"])): x for x in range(s, e)}
         if beads is None:
@@ -382,8 +418,11 @@ def render_report(work: Path, out: list[dict], stats: dict, tau: float) -> str:
     text = {u["id"]: u["text"] for u in read_jsonl(work / "02_units.jsonl")}
     L = ["# triage report", "",
          f"τ_auto = {tau} (chưa hiệu chỉnh trên gold). LLM: `{stats['engine']}`.",
-         f"Vùng bất định: {stats['regions']}, trả lời LLM đọc được: {stats['parsed']}, LLM đổi cách nhóm: "
-         f"{stats['changed']}.", "",
+         f"Vùng bất định: {stats['regions']}, trả lời LLM dùng được: {stats['parsed']} "
+         f"({stats['parsed'] - stats['repaired']} đúng luật ngay, {stats['repaired']} phải sửa: bỏ chỉ số dùng lại / "
+         f"ngoài khoảng, bỏ {stats['dropped']} nhóm bắt chéo hoặc không liền). LLM đổi cách nhóm: {stats['changed']}.",
+         "", "Nhóm bị bỏ khi sửa: các câu của nhóm đó thành bead một vế → `human`. Nhóm còn lại vẫn phải qua "
+         "judge `ok` và (trùng MAP hoặc `p_llm` ≥ τ) mới thành `llm`.", "",
          "## Trạng thái", "", "| status | bead | đv Hán | đv Việt |", "|---|---|---|---|"]
     for st in ("auto", "llm", "human"):
         rs = [r for r in out if r["status"] == st]

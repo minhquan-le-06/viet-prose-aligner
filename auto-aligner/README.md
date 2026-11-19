@@ -8,7 +8,7 @@ Pipeline (mỗi bước đọc file của bước trước, ghi vào `work/<sác
 prep (clean → structure → segment) → signals (Kaggle) → scorer → align → triage → review → export
 ```
 
-Hiện có: **prep**, **signals** (Kaggle + local), **align** (scorer + HMM posterior).
+Hiện có: **prep**, **signals** (Kaggle + local), **align** (scorer + HMM posterior), **triage** (LLM judge + gióng lại vùng bất định).
 
 ## Cài đặt
 
@@ -97,6 +97,40 @@ Nguồn chính là bảng của ph0ngp (MIT); chữ còn thiếu lấy từ Unih
 
 Mỗi dòng `05_align.jsonl` gồm `sec`, `type`, `zh`, `vi` (id đơn vị), `posterior`, `logit`, `features`.
 Posterior **chưa hiệu chỉnh**; cần gold.
+
+## triage (Kaggle LLM, GPU T4×2)
+
+```bash
+auto-aligner triage-requests --work work/hoan-chau-ky --tau 0.9   # -> llm_requests.jsonl
+cp work/hoan-chau-ky/llm_requests.jsonl kaggle_upload_llm/
+kaggle datasets version -p kaggle_upload_llm -m "requests"         # lần đầu: kaggle datasets create
+python kaggle/build_nb.py llm && kaggle kernels push -p kaggle/llm --accelerator NvidiaTeslaT4
+kaggle kernels output lmcu000/aa-llm -p work/hoan-chau-ky        # -> llm_raw.jsonl (~16 phút)
+auto-aligner triage --work work/hoan-chau-ky --tau 0.9            # -> 06_triage.jsonl, triage_report.md
+```
+
+**LLM:** `kaggle/llm.py` chạy vLLM + `Qwen/Qwen3-14B-AWQ` (TP=2, fp16, tắt thinking) trong venv riêng.
+Nếu vLLM lỗi thì dùng transformers + `Qwen/Qwen3-8B`. Engine thực sự dùng được ghi trong `llm_raw.jsonl`.
+
+Hai loại yêu cầu:
+- **Judge** mỗi bead trên đường MAP: nhãn `ok` / `OMISSION` / `ADDITION` / `MISSING` kèm lý do ngắn.
+  Bead 0-1 / 1-0 không hỏi LLM: gán thẳng `ADDITION` / `OMISSION`.
+- **Gióng lại vùng bất định.** Vùng là dải bead liên tiếp có posterior < τ hoặc là bead null, nới thêm 1 bead mỗi bên.
+  LLM nhận câu Hán (kèm MT) và câu Việt, trả về các nhóm đơn điệu, mỗi nhóm có nhãn.
+  - Câu trả lời sai luật được sửa:
+    - bỏ chỉ số dùng lại hoặc ngoài khoảng;
+    - bỏ nhóm không liền hoặc bắt chéo;
+    - câu còn sót thành bead một vế.
+  - Nhóm đúng một kiểu bead thì thành đúng bead đó. Nhóm khác (1-4, 3-2, …) được tách theo đường tốt nhất của scorer.
+  - `p_llm` (trong `features`) = posterior của bead khi thả hai ranh giới của nhóm nó, giữ các nhóm bên cạnh.
+
+**Luật trạng thái** (`triage.status`):
+- bead null → `human`;
+- bead trong vùng, nhãn nhóm `ok`, judge `ok`, và (trùng MAP hoặc `p_llm` ≥ τ) → `llm`;
+- posterior ≥ τ và judge `ok` → `auto`;
+- còn lại → `human`.
+
+`06_triage.jsonl` = mọi trường của `05_align.jsonl` cộng `status` (`auto`/`llm`/`human`), `region` (số vùng hoặc `null`) và `judge` `{label, reason}`.
 
 ## Test
 
