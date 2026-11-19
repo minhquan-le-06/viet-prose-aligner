@@ -18,7 +18,7 @@ Mỗi bước là một module trong repo này, nối nhau bằng file dữ li�
 | Sách | Bản Việt (`ocr-vi`) | Bản Hán (`ocr-zh`) |
 |---|---|---|
 | Hoan Châu Ký (Việt 129 trang, Hán 103 trang PDF) | **Xong.** Trang 7–129 đã OCR và review (0 dòng còn cờ); `export` ra 3.928 dòng thân bài | Trang 56–102 đã OCR và review xong. Trang 8–12 đã OCR, còn 31 dòng có cờ chưa review. **Trang 13–55 chưa OCR** |
-| Kiến Văn Lục (Việt 110 trang PDF) | Chưa OCR. Phạm vi trang 6–108 (tựa 6–21, truyện 22–108), chia 3 người: [ocr-vi/docs/HUONG_DAN.md](ocr-vi/docs/HUONG_DAN.md) | Chưa bắt đầu (để sau; cần tách `ocr-zh/work/` theo sách trước) |
+| Kiến Văn Lục (Việt 110 trang PDF) | Trang 73–74 đã OCR thử trên Kaggle (chưa review), còn lại chưa OCR. Phạm vi trang 6–108 (tựa 6–21, truyện 22–108), chia 3 người: [ocr-vi/docs/HUONG_DAN.md](ocr-vi/docs/HUONG_DAN.md) | Chưa bắt đầu (để sau; cần tách `ocr-zh/work/` theo sách trước) |
 
 Tên file trang chỉ theo số trang (`vi_NNNN`, `han_NNNN`), nên mỗi sách phải có thư mục làm việc riêng; trong
 `ocr-vi`, `--workdir` và `--out` là bắt buộc để không ghi nhầm sang sách khác.

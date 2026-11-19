@@ -9,7 +9,7 @@ Mỗi sách có thư mục làm việc riêng vì file trang chỉ đặt tên t
 | Sách | Thư mục làm việc (`--workdir`) | Kết quả (`--out`) | Trạng thái |
 |---|---|---|---|
 | Hoan Châu Ký | `work/hoan-chau-ky` | `out/hoan-chau-ky` | Xong (trang 7–129). Không sửa |
-| Kiến Văn Lục | `work/kien-van-luc` | `out/kien-van-luc` | Chưa OCR |
+| Kiến Văn Lục | `work/kien-van-luc` | `out/kien-van-luc` | Trang 73–74 đã OCR thử (chưa review); còn lại chưa OCR |
 
 **Luôn ghi rõ `--workdir work/kien-van-luc`** (lệnh sẽ báo lỗi nếu thiếu). Nhầm thư mục, nhất là khi
 `import` bundle, sẽ ghi đè trang cùng số của sách khác.
@@ -25,7 +25,7 @@ Bỏ trang 1 (bìa), 2–3 (lời giới thiệu của nhà xuất bản), 4–5
 | 2 | 39–72 | Quyển I truyện 7–13 + Quyển II truyện 1–5 (Truyện tình ở Thanh Trì … Bà đồng) |
 | 3 | 73–108 | Quyển II truyện 6–22 (Bà Lan Quận Công … Động Hải Sơn) |
 
-Ranh giới trùng trang mở đầu truyện (39: truyện 7 Quyển I, 73: truyện 6 Quyển II). Mỗi người làm cả OCR lẫn review khoảng của mình. Các khoảng không chồng nhau nên merge không xung đột.
+Ranh giới trùng trang mở đầu truyện (39: truyện 7 Quyển I, 73: truyện 6 Quyển II). Mỗi người làm cả OCR lẫn review khoảng của mình. Trang 73–74 đã OCR sẵn (bản chạy thử): người 3 chỉ cần review hai trang này và OCR 75–108. Các khoảng không chồng nhau nên merge không xung đột.
 Không sửa trang của người khác.
 
 ## Chuẩn bị (một lần)
@@ -43,7 +43,7 @@ Không sửa trang của người khác.
 
 ## 1. OCR
 
-Dưới đây ví dụ người 2 (trang 39–72); thay bằng khoảng của bạn.
+Dưới đây ví dụ người 2 (trang 39–72); thay bằng khoảng của bạn (người 3: `--pages 75-108`).
 
 ### Cách A: Kaggle (khuyến nghị, GPU T4 x2, đủ cả ba bản đọc)
 
