@@ -75,6 +75,28 @@ def render_report(cfg, zh_lines, vi_lines, zh_units, vi_units, zh_rep, vi_rep) -
     return "\n".join(out) + "\n"
 
 
+def cmd_signals_local(a: argparse.Namespace) -> None:
+    from . import hanviet, signals
+    work = Path(a.work)
+    zh, vi, mt, emb = signals.load(work)
+    ct, t, ck, k = hanviet.coverage(u["text"] for u in zh)
+    print(f"Han-Viet coverage: {ct}/{t} char types, {ck}/{k} tokens ({ck / k:.2%})")
+    print(f"MT: {len(mt)}/{len(zh)} units; embeddings: {'yes' if emb is not None else 'no (emb.npz missing)'}")
+    secs = signals.build(work, width=a.width)
+    signals.save(secs, work / "04_signals.npz")
+    print(f"{sum(len(s['beads']) for s in secs)} candidate beads -> {work / '04_signals.npz'}")
+
+
+def cmd_align(a: argparse.Namespace) -> None:
+    from . import report, signals
+    work = Path(a.work)
+    secs = signals.load_saved(work / "04_signals.npz")
+    rows = report.run_align(work, secs, null_pot=a.null_pot, rounds=a.rounds, ablation=not a.no_ablation)
+    s = report.summary(rows)
+    print(f"{s['beads']} beads, posterior >= 0.9: {s['ge90']:.1%}, >= 0.95: {s['ge95']:.1%}"
+          f" -> {work / '05_align.jsonl'}, {work / 'align_report.md'}")
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(prog="auto-aligner")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -85,6 +107,16 @@ def main(argv=None) -> None:
     p.add_argument("--work", required=True, help="e.g. work/<book>")
     p.add_argument("--out", required=True, help="e.g. out/<book>")
     p.set_defaults(func=cmd_prep)
+    p = sub.add_parser("signals-local", help="bead features from units + Kaggle cache -> 04_signals.npz")
+    p.add_argument("--work", required=True)
+    p.add_argument("--width", type=int, default=30, help="band half-width around the diagonal, in units")
+    p.set_defaults(func=cmd_signals_local)
+    p = sub.add_parser("align", help="scorer + HMM forward-backward -> 05_align.jsonl, align_report.md")
+    p.add_argument("--work", required=True)
+    p.add_argument("--rounds", type=int, default=2)
+    p.add_argument("--null-pot", type=float, default=-5.0, help="potential of 0-1 / 1-0 beads")
+    p.add_argument("--no-ablation", action="store_true")
+    p.set_defaults(func=cmd_align)
     a = ap.parse_args(argv)
     a.func(a)
 

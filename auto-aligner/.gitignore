@@ -4,3 +4,7 @@ __pycache__/
 .pytest_cache/
 # work/<book>/ is committed (input of the Kaggle steps, and the record of what was dropped); out/ is derived
 out/
+# large caches: emb.npz comes from the Kaggle run (kaggle kernels output lmcu000/aa-signals), 04_signals.npz from signals-local
+work/*/emb.npz
+work/*/04_signals.npz
+kaggle_upload/*.jsonl

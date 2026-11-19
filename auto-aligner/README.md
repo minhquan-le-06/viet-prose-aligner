@@ -8,7 +8,7 @@ Pipeline (mỗi bước đọc file của bước trước, ghi vào `work/<sác
 prep (clean → structure → segment) → signals (Kaggle) → scorer → align → triage → review → export
 ```
 
-Hiện có: **prep**.
+Hiện có: **prep**, **signals** (Kaggle + local), **align** (scorer + HMM posterior).
 
 ## Cài đặt
 
@@ -49,6 +49,54 @@ Những gì prep sửa và bỏ:
   - Hán cắt theo `。！？；`; Việt cắt theo `.?!;…` khi câu sau mở bằng chữ hoa.
   - Không cắt qua đoạn hoặc qua khối thơ.
   - Cắt nhỏ trước; việc gộp do bước align quyết định.
+
+## signals (Kaggle, GPU T4×2)
+
+`kaggle/signals.py` là nguồn của notebook. Build notebook bằng `python kaggle/build_nb.py`.
+
+Notebook làm hai việc:
+- **MT:** `tencent/Hy-MT2-7B` dịch từng đơn vị Hán sang Việt, kèm 2 đơn vị trước làm ngữ cảnh → `mt_vi.jsonl`.
+- **Embedding:** BGE-M3 cho span 1–4 đơn vị liền nhau (Hán, Việt, MT) → `emb.npz`.
+
+```bash
+cp work/hoan-chau-ky/02_units.jsonl kaggle_upload/
+kaggle datasets version -p kaggle_upload -m "units"   # lần đầu: kaggle datasets create -p kaggle_upload
+kaggle kernels push -p kaggle --accelerator NvidiaTeslaT4
+kaggle kernels output lmcu000/aa-signals -p work/hoan-chau-ky
+```
+
+Thời gian chạy khoảng 22 phút.
+- `mt_vi.jsonl` được commit.
+- `emb.npz` (50 MB) bị gitignore; tải lại bằng lệnh cuối ở trên.
+
+## signals-local + align
+
+```bash
+auto-aligner signals-local --work work/hoan-chau-ky   # -> 04_signals.npz (gitignore, ~20 s)
+auto-aligner align --work work/hoan-chau-ky           # -> 05_align.jsonl, align_report.md (~2 phút có ablation)
+```
+
+**Bảng âm Hán-Việt:** `data/hanviet/hanviet.tsv`, build bằng `python -I data/hanviet/fetch_unihan.py`.
+Nguồn chính là bảng của ph0ngp (MIT); chữ còn thiếu lấy từ Unihan `kVietnamese`, rồi từ biến thể chữ trong Unihan.
+
+**Đặc trưng của mỗi bead:**
+- độ dài kiểu Gale–Church, tỉ lệ ước lượng riêng từng tiết;
+- cos BGE-M3 Hán–Việt và MT–Việt, mỗi loại kèm bản margin (trừ trung bình hàng/cột);
+- chrF dạng tập n-gram ký tự 2–4 giữa MT và câu Việt;
+- độ trùng âm Hán-Việt có trọng số IDF;
+- thực thể khớp/lệch: chuỗi Việt viết hoa ↔ chuỗi chữ Hán, và số;
+- one-hot kiểu bead.
+
+**Scorer:** hồi quy logistic tự giám sát, 2 vòng.
+- Dương: bead trên đường MAP mà mọi tín hiệu đồng ý, hoặc có neo thực thể.
+- Âm: bead dịch ±1/±2 đơn vị, hoặc thừa/thiếu một đơn vị.
+
+**Gióng:** HMM trên bead `{1-1, 1-2, 2-1, 1-3, 3-1, 2-2, 0-1, 1-0}` trong dải ±30 đơn vị quanh đường chéo.
+- Chạy forward–backward để có posterior từng bead, rồi lấy đường Viterbi.
+- `align.run(..., links=[(p, q)])` nhận ràng buộc cứng: đường gióng phải đi qua điểm lưới (p, q). Bước review sẽ dùng chỗ này.
+
+Mỗi dòng `05_align.jsonl` gồm `sec`, `type`, `zh`, `vi` (id đơn vị), `posterior`, `logit`, `features`.
+Posterior **chưa hiệu chỉnh**; cần gold.
 
 ## Test
 
