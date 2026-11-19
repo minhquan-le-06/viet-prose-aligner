@@ -13,7 +13,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
-from .core import Review
+from .core import CONTEXT, Review
 
 HTML = Path(__file__).with_name("review.html")
 PAD = 40
@@ -61,7 +61,7 @@ def make_handler(rv: Review, work: Path):
                 if u.path == "/":
                     self._send(200, HTML.read_bytes(), "text/html; charset=utf-8")
                 elif u.path == "/api/items":
-                    self._json({"items": rv.items()})
+                    self._json({"context": CONTEXT, "items": rv.items()})
                 elif u.path == "/api/item":
                     d = rv.detail(key)
                     self._json(d, 200) if d else self._json({"error": "unknown key"}, 404)
@@ -109,6 +109,7 @@ def main(argv: list[str] | None = None) -> int:
     items = rv.items()
     srv = ThreadingHTTPServer(("127.0.0.1", a.port), make_handler(rv, Path(a.work)))
     url = f"http://127.0.0.1:{a.port}/"
+    items = [i for i in items if not i["ctx"]]
     print(f"review: {len(items)} flagged lines, {sum(i['done'] for i in items)} done -> {url}   Ctrl+C to stop")
     if not a.no_browser:
         webbrowser.open(url)

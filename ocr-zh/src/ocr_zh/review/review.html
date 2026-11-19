@@ -59,6 +59,23 @@
   button.pri:hover { background:#1a5fcc; } button.small { padding:2px 8px; font-size:12px; }
   #msg { font-size:13px; } .err { color:var(--bad); }
   select { font:inherit; font-size:13px; }
+  /* context switch: lines before/after a flagged column */
+  .row.ctx { background:#f7f7f2; color:var(--mute); padding-left:22px; }
+  .row.ctx:hover { background:#eef1f5; } .row.ctx.cur { background:#dbe9ff; }
+  .row.ctx .t { color:#666; }
+  .badge.kind { background:#eceae2; }
+  button.on { background:#e7f0ff; border-color:var(--acc); color:var(--acc); }
+  #around { display:flex; flex-direction:row-reverse; justify-content:flex-end; gap:6px; align-items:flex-start;
+            max-height:430px; overflow:auto; border:1px solid var(--line); background:#fafaf7; padding:6px; margin-bottom:8px; }
+  .nb { display:flex; flex-direction:row-reverse; gap:3px; cursor:pointer; border:1px solid transparent; border-radius:4px; padding:2px; flex:none; }
+  .nb:hover { border-color:var(--line); background:#fff; }
+  .nb.me { border:2px solid var(--acc); cursor:default; background:#fff; }
+  .nb.flat { flex-direction:column; }
+  .nb img { display:block; background:#fff; }
+  .nb .v { writing-mode:vertical-rl; font-size:17px; line-height:1.15; }
+  .nb .h { font-size:15px; max-width:240px; }
+  .nb small { color:var(--mute); font-size:10.5px; writing-mode:horizontal-tb; }
+  .nb.done small { color:var(--ok); }
 </style>
 </head>
 <body>
@@ -67,6 +84,7 @@
   <span id="summary"></span>
   <span class="grow"></span>
   <span id="msg"></span>
+  <button id="ctx" title="Chen 2 dòng trước và 2 dòng sau mỗi cột có cờ (mọi loại dòng, cùng trang, phải sang trái); các dòng đó sửa và Apply được">Ngữ cảnh: tắt</button>
   <label class="hint">Người soát <input id="who"></label>
   <button id="export" title="Ghi out/review_text/han_NNNN.txt từ bản đã sửa (không đụng lines.jsonl)">Xuất trang đã sửa</button>
   <button class="pri" id="apply" title="Ghi các cột đã xong vào out/lines.jsonl, review_flags.tsv, text/ (lines.jsonl.bak giữ bản cũ)">Apply</button>
@@ -96,20 +114,43 @@ const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','
 const say = (t, bad) => { $('#msg').textContent = t; $('#msg').className = bad ? 'err' : ''; };
 $('#who').value = localStorage.who || ''; $('#who').onchange = () => localStorage.who = $('#who').value;
 
-const visible = () => S.items.filter(it =>
+let ctxOn = false;
+try { ctxOn = localStorage.ctx === '1'; } catch (e) {}
+const keep = it =>
   (filter === 'all' || (filter === 'todo') === !it.done) &&
-  (!$('#ft').value || it.type === $('#ft').value) && (!$('#fm').checked || it.must));
+  (!$('#ft').value || it.type === $('#ft').value) && (!$('#fm').checked || it.must);
+// flagged columns that pass the filters; with the context switch on, also the context lines around them
+const visible = () => {
+  const shown = new Set(S.items.filter(it => !it.ctx && keep(it)).map(it => it.key));
+  return S.items.filter(it => shown.has(it.key) || (ctxOn && it.ctx && it.anchors.some(k => shown.has(k))));
+};
+function ctxButton() {
+  $('#ctx').textContent = `Ngữ cảnh: ${ctxOn ? 'bật' : 'tắt'}`; $('#ctx').classList.toggle('on', ctxOn);
+}
 
 function renderList() {
-  const done = S.items.filter(i => i.done).length;
-  $('#summary').textContent = `${S.items.length} cột · xong ${done} · còn ${S.items.length - done} · đã apply ${S.items.filter(i => i.applied).length}`;
+  const main = S.items.filter(i => !i.ctx), done = main.filter(i => i.done).length;
+  $('#summary').textContent = `${main.length} cột · xong ${done} · còn ${main.length - done} · đã apply ${main.filter(i => i.applied).length}`;
   document.querySelectorAll('#filters button').forEach(b => b.style.fontWeight = b.dataset.f === filter ? '700' : '400');
   $('#list').innerHTML = visible().map(it => {
     const st = it.applied ? '<span class="badge applied">đã apply</span>' : it.done ? '<span class="badge ok">xong</span>' : it.saved !== null ? '<span class="badge draft">nháp</span>'
-      : `<span class="badge ${it.must ? 'must' : 'flag'}">${it.type}${it.must ? ' !' : ''}</span>`;
-    return `<div class="row ${it.key === cur ? 'cur' : ''}" data-k="${it.key}" title="${esc(it.flags.join(', '))}">`
-      + `<span class="k">tr.${it.page} · cột ${it.idx}</span><span></span>${st}<span class="t han">${esc(it.saved ?? it.text)}</span></div>`;
+      : it.ctx ? '' : `<span class="badge ${it.must ? 'must' : 'flag'}">${it.type}${it.must ? ' !' : ''}</span>`;
+    return `<div class="row ${it.ctx ? 'ctx' : ''} ${it.key === cur ? 'cur' : ''}" data-k="${it.key}" title="${esc(it.ctx ? 'ngữ cảnh: ' + it.kind : it.flags.join(', '))}">`
+      + `<span class="k">tr.${it.page} · ${it.ctx ? 'dòng' : 'cột'} ${it.idx}</span>`
+      + `<span>${it.ctx ? `<span class="badge kind">${it.kind}</span>` : ''}</span>${st}<span class="t han">${esc(it.saved ?? it.text)}</span></div>`;
   }).join('') || '<p class="hint" style="padding:10px">Không có cột nào.</p>';
+}
+
+// context strip: the lines before (right) and after (left) the current one, laid out as on the page
+function aroundHtml() {
+  const cell = (n, me) => {
+    const [x0, y0, x1, y1] = n.box, flat = (x1 - x0) > (y1 - y0);
+    const img = `<img src="/img/crop?key=${encodeURIComponent(n.key)}" style="width:${flat ? 220 : 52}px" alt="">`;
+    const lab = `<small>${me ? 'đang xét' : n.kind}${n.done ? ' ✓' : ''}</small>`;
+    return `<div class="nb ${me ? 'me' : ''} ${flat ? 'flat' : ''} ${n.done ? 'done' : ''}" ${me ? '' : `data-go="${n.key}"`} title="tr.${n.page} · dòng ${n.idx} · ${n.kind}">`
+      + `${img}<div class="han ${flat ? 'h' : 'v'}">${lab} ${esc(n.text)}</div></div>`;
+  };
+  return D.before.map(n => cell(n)).join('') + cell({...D, text: $('#t') ? $('#t').value : D.text}, true) + D.after.map(n => cell(n)).join('');
 }
 
 // ---- image viewer (zoom) ----
@@ -140,10 +181,12 @@ const isMust = e => e.kind === 'disagree' || e.kind === 'extra';
 
 async function show(key) {
   cur = key; renderList();
-  const it = S.items.find(i => i.key === key);
-  if (!it) { $('#detail').innerHTML = '<p class="hint">Hết cột trong bộ lọc này.</p>'; return; }
+  if (!key) { $('#detail').innerHTML = '<p class="hint">Hết cột trong bộ lọc này.</p>'; return; }
   try { D = await api('/api/item?key=' + encodeURIComponent(key)); } catch (e) { say(e.message, true); return; }
   if (cur !== key) return;
+  const it = D;    // a context line may lie outside the list (a neighbour of a neighbour): everything comes from the detail
+  const note = D.anchor ? esc(it.flags.join(', '))
+    : `<b>dòng ngữ cảnh (${esc(D.kind)})</b> — không có chữ đánh dấu, sửa trực tiếp cả dòng`;
   $('#detail').innerHTML = `
     <div id="viewer">
       <div id="vbar">
@@ -155,7 +198,8 @@ async function show(key) {
       <div class="hint">Ctrl+cuộn: zoom</div>
     </div>
     <div id="ed">
-      <div class="hint">Trang ${it.page} · cột ${it.idx} · ${esc(it.flags.join(', '))}${it.applied ? ' · <b>đã apply</b>' : ''}${it.done ? ` · <b>xong</b> (${esc(it.by)}, ${esc(it.at)})` : ''}</div>
+      ${ctxOn ? '<div id="around"></div>' : ''}
+      <div class="hint">Trang ${it.page} · ${D.anchor ? 'cột' : 'dòng'} ${it.idx} · ${note}${it.applied ? ' · <b>đã apply</b>' : ''}${it.done ? ` · <b>xong</b> (${esc(it.by)}, ${esc(it.at)})` : ''}</div>
       <div id="prev" class="han"></div>
       <textarea id="t" class="han" spellcheck="false">${esc(D.text)}</textarea>
       <div class="punct-bar" id="punct"></div>
@@ -183,6 +227,11 @@ async function show(key) {
   $('#chips').onclick = e => { const b = e.target.closest('[data-pos]'); if (!b) return;
     const a = [...t.value]; a[+b.dataset.pos] = b.dataset.c; t.value = a.join(''); redraw(); };
   t.oninput = redraw; redraw(); t.focus();
+  if (ctxOn) {
+    $('#around').innerHTML = aroundHtml();
+    $('#around').onclick = e => { const b = e.target.closest('[data-go]'); if (b) show(b.dataset.go); };
+    const me = $('#around .me'); if (me) me.scrollIntoView({block: 'nearest', inline: 'center'});
+  }
   $('#save').onclick = () => save(true); $('#draft').onclick = () => save(false);
   $('#skip').onclick = () => move(1); $('#reset').onclick = reset;
   t.onkeydown = e => {
@@ -232,6 +281,11 @@ $('#export').onclick = async () => { try { const r = await api('/api/export', {}
 document.querySelectorAll('#filters button').forEach(b => b.onclick = () => { filter = b.dataset.f; renderList(); const v = visible(); if (v.length) show(v[0].key); });
 for (const id of ['#ft', '#fm']) $(id).onchange = () => { renderList(); const v = visible(); if (v.length) show(v[0].key); };
 $('#list').onclick = e => { const r = e.target.closest('.row'); if (r) show(r.dataset.k); };
+ctxButton();
+$('#ctx').onclick = () => {
+  ctxOn = !ctxOn; try { localStorage.ctx = ctxOn ? '1' : '0'; } catch (e) {}
+  ctxButton(); renderList(); if (cur) show(cur);
+};
 (async () => {
   await refresh(); renderList();
   const v = visible(); if (v.length) show(v[0].key); else $('#detail').innerHTML = '<p class="hint">Không có cột nào cần duyệt.</p>';

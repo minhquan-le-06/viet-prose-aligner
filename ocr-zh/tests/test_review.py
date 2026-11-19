@@ -1,7 +1,11 @@
 import json
 
 from ocr_zh.cli import page_rows
-from ocr_zh.review.core import Review, flag_type
+from ocr_zh.review.core import Review, flag_type, reading_order
+
+
+def _flagged(rv):
+    return [i for i in rv.items() if not i["ctx"]]
 
 
 def _lines():
@@ -31,12 +35,12 @@ def test_save_reload_and_never_touch_lines(tmp_path):
     out = _setup(tmp_path)
     before = (out / "lines.jsonl").read_bytes()
     rv = Review(out, tmp_path / "work")
-    items = rv.items()
+    items = _flagged(rv)
     assert len(items) == 1 and items[0]["type"] == "both" and items[0]["must"] and not items[0]["done"]
     assert rv.save("1:1", "大地。", True, "quan")
     assert not rv.save("9:9", "x", True, "quan")
     rv2 = Review(out, tmp_path / "work")           # reload from the sidecar
-    it = rv2.items()[0]
+    it = _flagged(rv2)[0]
     assert it["done"] and it["saved"] == "大地。" and it["by"] == "quan"
     assert rv2.detail("1:1")["text"] == "大地。"
     assert (out / "lines.jsonl").read_bytes() == before
@@ -69,10 +73,65 @@ def test_apply_writes_lines_and_conflicts(tmp_path):
     assert rows[1]["text"] == "大地。" and rows[1]["flags"] == ["reviewed"]
     assert (out / "text" / "han_0001.txt").read_text(encoding="utf-8") == "# 第一回\n\n大地。\n後世。\n"
     assert (out / "review_flags.tsv").read_text(encoding="utf-8").count("\n") == 1   # header only
-    it = Review(out, tmp_path / "work").items()[0]          # still listed, applied, original flags kept
+    it = _flagged(Review(out, tmp_path / "work"))[0]          # still listed, applied, original flags kept
     assert it["applied"] and it["done"] and it["flags"] == ["char_disagree", "marker_removed"]
     assert rv.apply()["applied"] == 0
     # a new export changes the line under the review -> conflict
     rv.save("1:1", "地地。", True, "q")
     rv.lines[1]["text"] = "別的。"
     assert rv.apply()["conflicts"] == ["1:1"]
+
+
+def _page():
+    """One page as the layout writes it: body columns right to left, then the margins."""
+    def ln(idx, kind, text, box, flags=()):
+        return {"page": 5, "idx": idx, "kind": kind, "text": text, "flags": list(flags), "edits": [], "para": False, "box": box}
+    return [
+        ln(0, "body", "甲", [900, 100, 960, 1000]),
+        ln(1, "body", "乙", [800, 100, 860, 1000]),
+        ln(2, "body", "丙", [700, 100, 760, 1000], ["punct_added"]),
+        ln(3, "body", "丁", [600, 100, 660, 1000]),
+        ln(4, "body", "戊", [500, 100, 560, 1000]),
+        ln(5, "body", "己", [400, 100, 460, 1000]),
+        ln(6, "header", "越南漢文小說集成", [300, 10, 700, 40]),      # horizontal, top of the page
+        ln(7, "page_no", "一三", [50, 900, 80, 1000]),                 # vertical, bottom left
+        ln(8, "noise", "印", [30, 500, 60, 560], ["low_conf"]),
+    ]
+
+
+def _setup_page(tmp_path):
+    out = tmp_path / "out"
+    out.mkdir()
+    (out / "lines.jsonl").write_text("\n".join(json.dumps(l, ensure_ascii=False) for l in _page()), encoding="utf-8")
+    return out
+
+
+def test_reading_order_right_to_left_header_first():
+    assert [l["idx"] for l in reading_order(_page())] == [6, 0, 1, 2, 3, 4, 5, 7, 8]
+
+
+def test_context_lines_around_a_flagged_column(tmp_path):
+    rv = Review(_setup_page(tmp_path), tmp_path / "work")
+    rows = rv.items()
+    assert [(r["idx"], r["ctx"]) for r in rows] == [(0, True), (1, True), (2, False), (3, True), (4, True)]
+    assert rows[0]["anchors"] == ["5:2"] and rows[0]["kind"] == "body"
+    d = rv.detail("5:2")
+    assert [n["key"] for n in d["before"]] == ["5:0", "5:1"] and [n["key"] for n in d["after"]] == ["5:3", "5:4"]
+    assert d["anchor"] and not rv.detail("5:3")["anchor"]
+    d = rv.detail("5:0")                                   # first column: the running title comes before it
+    assert [n["key"] for n in d["before"]] == ["5:6"]
+    assert [n["key"] for n in rv.detail("5:8")["before"]] == ["5:5", "5:7"]
+
+
+def test_context_line_edit_and_apply(tmp_path):
+    out = _setup_page(tmp_path)
+    rv = Review(out, tmp_path / "work")
+    assert rv.save("5:1", "乙。", True, "quan")              # a context body line, no chips: the whole line
+    assert rv.save("5:8", "", True, "quan")                  # a noise line outside the list can be cleared too
+    res = rv.apply()
+    assert res["applied"] == 2 and res["left"] == 1          # only the flagged column is left
+    lines = {l["idx"]: l for l in map(json.loads, (out / "lines.jsonl").read_text(encoding="utf-8").splitlines())}
+    assert lines[1]["text"] == "乙。" and lines[1]["flags"] == ["reviewed"] and lines[8]["text"] == ""
+    rows = {r["key"]: r for r in Review(out, tmp_path / "work").items()}
+    assert rows["5:1"]["ctx"] and rows["5:1"]["applied"] and not rows["5:2"]["ctx"]
+    assert [r["key"] for r in rows.values() if not r["ctx"]] == ["5:2"]   # a corrected context line stays context
