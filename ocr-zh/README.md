@@ -44,14 +44,16 @@ Model chỉ chạy trên Kaggle (GPU T4 x2); máy bạn không cần cài. Muố
 Kaggle (`pack`, `import`), `render`, `review`, nộp bài: xem [docs/HUONG_DAN.md](docs/HUONG_DAN.md). Tóm tắt:
 
 ```bash
-ocr-zh pack kaggle_upload --pdf "docs/pdf/*_han.pdf" --pages 40-71      # rồi chạy notebooks/kaggle_ocr_zh.ipynb
-ocr-zh import bundle_han.zip --workdir work
-ocr-zh render --pdf "docs/pdf/*_han.pdf" --pages 40-71 --workdir work
-ocr-zh export --workdir work --out out --glossary glossary/hoan_chau_ky.tsv
-python -X utf8 -m ocr_zh.review --out out --work work --state review/<tên-bạn>.json
+# mỗi sách một thư mục: work/<sách>, out/<sách>, review/<sách> (hoan-chau-ky, kien-van-luc); các đường dẫn là bắt buộc
+ocr-zh pack kaggle_upload --pdf docs/pdf/kien_van_luc_han.pdf --pages 17-81      # rồi chạy notebooks/kaggle_ocr_zh.ipynb
+ocr-zh import bundle_han.zip --workdir work/kien-van-luc --review-dir review/kien-van-luc
+ocr-zh render --pdf docs/pdf/kien_van_luc_han.pdf --pages 17-81 --workdir work/kien-van-luc
+ocr-zh export --workdir work/kien-van-luc --out out/kien-van-luc --reviews review/kien-van-luc
+python -X utf8 -m ocr_zh.review --out out/kien-van-luc --work work/kien-van-luc --state review/kien-van-luc/<tên-bạn>.json
 ```
 
-Trên PowerShell luôn dùng `python -X utf8` khi gọi module; tên PDF có dấu thì viết dạng `"docs/pdf/*_han.pdf"`.
+Trên PowerShell luôn dùng `python -X utf8` khi gọi module; tên PDF có dấu thì viết dạng `"docs/pdf/Hoan*_han.pdf"`.
+Hoan Châu Ký: thay bằng `work/hoan-chau-ky`, `out/hoan-chau-ky`, `review/hoan-chau-ky`, `--glossary glossary/hoan_chau_ky.tsv`.
 
 ## Giao diện review
 
@@ -59,12 +61,15 @@ Mở `http://127.0.0.1:8766/`. Bên trái: danh sách dòng có cờ (lọc `pun
 `char_disagree`/`char_extra`, ẩn dòng đã xong). Giữa: ảnh cột (khung theo `box`) cạnh ô sửa chữ; chữ có
 `edits` được tô vàng, mỗi edit có nút chữ gốc / chữ hiện tại / chữ của `hpage`, `qwen` để bấm thay một lần.
 Nút `。，、；：？！「」『』《》（）` chèn tại con trỏ. `Xong ✔` lưu và sang dòng kế (Ctrl+Enter).
+Nút "Ngữ cảnh: tắt/bật" (nhớ trong localStorage) chen 2 dòng trước/sau mỗi cột có cờ (mọi loại dòng, cùng trang,
+theo `reading_order`: dòng ngang trước, rồi cột phải sang trái) vào danh sách và thêm dải ảnh + chữ của chúng; các
+dòng đó sửa nguyên dòng (không có chip) và Apply được như dòng có cờ.
 
-- Mỗi lần lưu ghi ngay vào file `--state` (mặc định `out/review_state.json`; cộng tác viên dùng `review/<tên>.json`,
+- Mỗi lần lưu ghi ngay vào file `--state` (mặc định `out/<sách>/review_state.json`; cộng tác viên dùng `review/<sách>/<tên>.json`,
   file này được commit). Mỗi dòng page:idx: `orig`, `text`, `done`, `by`, `at`.
-- `ocr-zh export` tự áp lại mọi `review/*.json` (chỉ dòng "xong") lên kết quả vừa ghép; dòng có chữ máy khác với `orig`
-  lúc review thì để nguyên và ghi vào `out/review_conflicts.tsv`. Hai người cùng sửa một dòng: lần sau thắng.
-- Nút **Apply** (như `ocr-vi`): ghi các cột đã xong vào `out/lines.jsonl` (cờ → `reviewed`; bản cũ ở `lines.jsonl.bak`),
+- `ocr-zh export` tự áp lại mọi `review/<sách>/*.json` (thư mục `--reviews`) (chỉ dòng "xong") lên kết quả vừa ghép; dòng có chữ máy khác với `orig`
+  lúc review thì để nguyên và ghi vào `out/<sách>/review_conflicts.tsv`. Hai người cùng sửa một dòng: lần sau thắng.
+- Nút **Apply** (như `ocr-vi`): ghi các cột đã xong vào `out/<sách>/lines.jsonl` (cờ → `reviewed`; bản cũ ở `lines.jsonl.bak`),
   bỏ dòng đó khỏi `review_flags.tsv` và viết lại `out/text/han_NNNN.txt`. Chỉ ảnh hưởng `out/` của máy bạn.
 - Nút "Xuất trang đã sửa" hoặc `python -X utf8 -m ocr_zh.review --export` ghi `out/review_text/han_NNNN.txt`.
 - Vị trí `pos` của edit theo văn bản gốc; nếu chèn/xóa chữ làm lệch độ dài cột thì nút có thể trỏ sai chữ: thay chữ
@@ -121,8 +126,8 @@ Chữ (`type = char`), chi tiết từng chỗ nằm trong trường `edits`:
 
 Dòng đã review có cờ `reviewed`. Bảng thay chữ: `glossary/<sách>.tsv`, mỗi dòng `các chữ đọc sai<TAB>chữ đúng`.
 
-Trong `work/`: `ocr_alt/<bản đọc>/han_NNNN.json` (từng bản đọc, **commit**, đủ để ghép lại), `ocr/` (kết quả ghép, sinh lại
-được, không commit), `pages/` (ảnh trang, không commit). `review/<tên>.json` ở thư mục gốc của module (commit).
+Trong `work/<sách>/`: `ocr_alt/<bản đọc>/han_NNNN.json` (từng bản đọc, **commit**, đủ để ghép lại), `ocr/` (kết quả ghép, sinh lại
+được, không commit), `pages/` (ảnh trang, không commit). `review/<sách>/<tên>.json` ở thư mục gốc của module (commit).
 
 ## Cấu trúc code
 
@@ -134,7 +139,7 @@ Trong `work/`: `ocr_alt/<bản đọc>/han_NNNN.json` (từng bản đọc, **co
 | `src/ocr_zh/variants.py` | So dị thể (OpenCC t2s), bảng thay chữ theo sách. |
 | `src/ocr_zh/post_zh.py` | Chuẩn hóa dấu, xóa số chú thích, `。` cuối đoạn, kiểm cân ngoặc. |
 | `src/ocr_zh/split_zh.py` | Tách câu; định dạng trang văn bản. |
-| `src/ocr_zh/review/` | Giao diện review, lưu trạng thái, áp lại `review/*.json`. |
+| `src/ocr_zh/review/` | Giao diện review, lưu trạng thái, áp lại `review/<sách>/*.json`. |
 | `src/ocr_zh/cli.py` | Lệnh `run`, `export`, `status`, `pack`, `bundle`, `import`, `render`, `variants`. |
 | `eval/eval_zh.py` | Chấm dấu câu và lỗi chữ so với `eval/ref/` (bản chuẩn pp.8–9). |
 | `tests/` | `pytest` cho phần xử lý văn bản và review (không cần model). |
