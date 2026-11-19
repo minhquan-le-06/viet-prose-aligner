@@ -1,0 +1,93 @@
+"""auto-aligner command line. Paths are required so one book never overwrites another."""
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+from pathlib import Path
+
+from . import clean, segment
+from .books import book_config
+from .io import read_jsonl, write_jsonl, write_lines
+
+
+def cmd_prep(a: argparse.Namespace) -> None:
+    cfg = book_config(a.book)
+    work, out = Path(a.work), Path(a.out)
+    vi_lines, vi_rep = clean.clean_vi(read_jsonl(a.vi), cfg["vi_pages"])
+    zh_lines, zh_rep = clean.clean_zh(read_jsonl(a.zh), cfg["zh_pages"])
+
+    keep = ("side", "page", "idx", "role", "reason", "sec", "para", "text")
+    write_jsonl(work / "01_lines.jsonl", ({k: ln[k] for k in keep} for ln in zh_lines + vi_lines))
+
+    zh_units = segment.units(zh_lines, "zh")
+    vi_units = segment.units(vi_lines, "vi")
+    write_jsonl(work / "02_units.jsonl", zh_units + vi_units)
+    write_lines(out / "03_text_sach" / "han.txt", (u["text"] for u in zh_units))
+    write_lines(out / "03_text_sach" / "viet.txt", (u["text"] for u in vi_units))
+
+    report = render_report(cfg, zh_lines, vi_lines, zh_units, vi_units, zh_rep, vi_rep)
+    (work / "prep_report.md").write_text(report, encoding="utf-8")
+    print(report.split("\n## Chi tiết")[0])
+
+
+def render_report(cfg, zh_lines, vi_lines, zh_units, vi_units, zh_rep, vi_rep) -> str:
+    out = ["# prep report", ""]
+    checks = []
+    for side, rep in (("zh", zh_rep), ("vi", vi_rep)):
+        secs = rep["sections"]
+        ok = len(secs) == cfg["sections"] and len(set(secs)) == len(secs)
+        checks.append(f"- [{'x' if ok else ' '}] {side}: {len(secs)} tiết, khác nhau: {len(set(secs))}")
+    same = zh_rep["sections"] == vi_rep["sections"]
+    checks.append(f"- [{'x' if same else ' '}] cùng thứ tự tiết hai bên")
+    left = sum(1 for u in zh_units if "校勘記" in u["text"])
+    checks.append(f"- [{'x' if left == 0 else ' '}] 0 đơn vị Hán chứa 校勘記 (còn {left})")
+    out += ["## Kiểm tra", *checks, ""]
+
+    def roles(lines):
+        c = Counter(ln["role"] if ln["role"] != "drop" else f"drop:{ln['reason']}" for ln in lines)
+        return ", ".join(f"{k} {v}" for k, v in sorted(c.items()))
+    out += ["## Dòng", f"- Hán: {roles(zh_lines)}", f"- Việt: {roles(vi_lines)}", ""]
+
+    out += ["## Đơn vị theo tiết", "",
+            "| tiết | Hán đv | Việt đv | Hán đoạn | Việt đoạn | Hán ký tự | Việt ký tự | Việt/Hán ký tự |",
+            "|---|---|---|---|---|---|---|---|"]
+    tot = [0] * 6
+    for sec in zh_rep["sections"]:
+        zu = [u for u in zh_units if u["sec"] == sec]
+        vu = [u for u in vi_units if u["sec"] == sec]
+        row = [len(zu), len(vu), len({u["para"] for u in zu}), len({u["para"] for u in vu}),
+               sum(len(u["text"]) for u in zu), sum(len(u["text"]) for u in vu)]
+        tot = [a + b for a, b in zip(tot, row)]
+        ratio = row[5] / row[4] if row[4] else 0
+        out.append(f"| {sec} | " + " | ".join(map(str, row)) + f" | {ratio:.2f} |")
+    out.append("| **tổng** | " + " | ".join(map(str, tot)) + f" | {tot[5] / max(tot[4], 1):.2f} |")
+    out.append("")
+
+    warn = zh_rep["warnings"] + vi_rep["warnings"]
+    out += ["## Cảnh báo", *(f"- {w}" for w in warn or ["(không có)"]), ""]
+    out += ["## Chi tiết", "", f"Hán: 校勘記 ở {len(zh_rep['jiaokanji'])} trang, bỏ {zh_rep['running_heads']} tiêu đề chạy lề.", "",
+            "### Việt: vùng chú thích bị nhãn `body`"]
+    out += [f"- p{p} idx {i}: {t}" for p, i, t in vi_rep["footnote_zones"]]
+    out += ["", "### Việt: câu đối đề mục tiết (bỏ)"]
+    out += [f"- p{p} {h}: {t}" for p, h, t in vi_rep["titles"]]
+    out += ["", "### Việt: khối phiên âm (bỏ khỏi vế Việt)"]
+    out += [f"- p{p} ({n} dòng): {t}" for p, n, t in vi_rep["phien_am"]]
+    return "\n".join(out) + "\n"
+
+
+def main(argv=None) -> None:
+    ap = argparse.ArgumentParser(prog="auto-aligner")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("prep", help="clean + structure + segment: lines.jsonl -> units")
+    p.add_argument("--book", required=True)
+    p.add_argument("--vi", required=True, help="ocr-vi/out/<book>/lines.jsonl")
+    p.add_argument("--zh", required=True, help="ocr-zh/out/<book>/lines.jsonl")
+    p.add_argument("--work", required=True, help="e.g. work/<book>")
+    p.add_argument("--out", required=True, help="e.g. out/<book>")
+    p.set_defaults(func=cmd_prep)
+    a = ap.parse_args(argv)
+    a.func(a)
+
+
+if __name__ == "__main__":
+    main()
