@@ -38,11 +38,21 @@ Mỗi dòng hiện bead hiện tại ±2 bead lân cận, Hán và Việt cạnh
 | `Shift`+`←` `→` | như trên, phía Việt |
 | `m` | gộp với bead sau |
 | `s` | tách (nhập `số đv Hán,số đv Việt` của phần đầu) |
-| `e` rồi `1–5` | gán loại lỗi: OMISSION, ADDITION, MISSING, MISALIGN, OTHER (`0` xoá) |
+| `t` rồi `1–5` | gán loại lỗi: OMISSION, ADDITION, MISSING, MISALIGN, OTHER (`0` xoá) |
+| `e` / double-click | gõ lại chữ của hàng: ô Hán và ô Việt thành textarea; `Enter` lưu, `Esc` huỷ, `Tab` đổi ô |
+| `Alt`+`Shift`+`←` `→` | dời ranh giới Việt cả một câu (theo `sent` của đơn vị; không có `sent` thì một đơn vị) |
 | `u` | hoàn tác |
 | `n` `p` | vùng / bead bất định kế tiếp / trước |
 | `i` | bật ảnh crop |
 | `F` | đánh dấu cả tiết đã duyệt (hoặc bỏ dấu) |
+
+## Dải ngữ cảnh và gõ chữ
+
+- Dải ngữ cảnh: hàng k−2…k+2, mỗi hàng có Hán | MT (từng câu Hán một dòng) | Việt, kèm trạng thái và posterior. Hàng lân cận mờ; bấm vào để dời con trỏ. `‖` đánh dấu ranh giới câu (`sent`) trong một hàng.
+- **Gõ chữ:** sửa là **lớp phủ** trong JSON review (`edits: {id đơn vị: chữ mới}`, `splits`: đơn vị bị tách thành `…a`/`…b`); `02_units.jsonl` không bị ghi. Hàng sửa thành khoá cứng. Nếu chữ gõ vào ô là **tiền tố** của văn bản hai hàng liền nhau (xoá đuôi, hoặc gõ thêm phần đầu hàng sau) thì ranh giới dời tới đó và đơn vị bị cắt giữa chừng được tách thành hai nguyên tử. Bỏ trống ô để dời hết sang hàng sau.
+- Sau khi tách, các bead chưa khoá vẫn dùng điểm cũ (ánh xạ chỉ số); bead nằm trong vùng đã sửa có điểm cục bộ `local` (CPU, không embedding: độ dài + trùng âm Hán-Việt + thực thể/số; thêm chrF với MT khi MT còn đúng). Đây là bản dự phòng đến khi auto-aligner mở hàm chấm không-embedding.
+- Sửa chữ **Hán**: MT của câu đó bị đánh dấu cũ (nhãn **MT cũ**), `local` bỏ chrF/MT. Sửa chữ **Việt**: MT vẫn đúng. Không chạy lại Hy-MT2 ở đây.
+- `gold.jsonl` đọc lớp phủ (thêm `edited`, `mt_stale`). `u` hoàn tác cả chữ lẫn khoá.
 
 ## Cách sửa thành ràng buộc
 
