@@ -1,12 +1,13 @@
 """ocr-vi command line.
 
-  ocr-vi run --pdf vi.pdf --pages 7-11 --workdir work      render, read, merge  -> work/ocr/vi_NNNN.json
-  ocr-vi export --workdir work --out out                    text files + lines.jsonl for the aligner
-  ocr-vi review --workdir work --out out --pdf vi.pdf       web page: check flagged lines, Apply writes them back
-  ocr-vi estimate --pdf vi.pdf --pages 1-300                time a Kaggle T4 x2 session needs
-  ocr-vi status --workdir work                              pages per reader, disputed words
-  ocr-vi pack kaggle_upload --pdf vi.pdf --pages 1-300      folder to upload as a private Kaggle dataset
-  ocr-vi bundle out.zip --workdir work / ocr-vi import out.zip --workdir work
+  ocr-vi run --pdf vi.pdf --pages 7-11 --workdir work/<book>         render, read, merge -> <workdir>/ocr/vi_NNNN.json
+  ocr-vi export --workdir work/<book> --out out/<book>               text files + lines.jsonl for the aligner
+  ocr-vi review --workdir work/<book> --out out/<book> --pdf vi.pdf  web page: check flagged lines, Apply writes them back
+  ocr-vi estimate --pdf vi.pdf --pages 1-300 --workdir work/<book>   time a Kaggle T4 x2 session needs
+  ocr-vi status --workdir work/<book>                                pages per reader, disputed words
+  ocr-vi pack kaggle_upload --pdf vi.pdf --pages 1-300               folder to upload as a private Kaggle dataset
+  ocr-vi bundle out.zip --workdir work/<book> / ocr-vi import out.zip --workdir work/<book>
+One workdir per book (work/hoan-chau-ky, work/kien-van-luc): page files are named by page number only.
 """
 
 from __future__ import annotations
@@ -225,7 +226,7 @@ def main(argv: list[str] | None = None) -> None:
 
     p = sub.add_parser("run", help="render + read + merge")
     p.add_argument("--pdf", required=True)
-    p.add_argument("--workdir", default="work")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
     p.add_argument("--device", choices=["auto", "cuda", "cpu"], default="auto")
     p.add_argument("--force", action="store_true", help="read the pages again")
     job_args(p)
@@ -233,38 +234,38 @@ def main(argv: list[str] | None = None) -> None:
 
     p = sub.add_parser("estimate", help="hours a Kaggle T4 x2 session needs for the pages not read yet")
     p.add_argument("--pdf", required=True)
-    p.add_argument("--workdir", default="work")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
     p.add_argument("--hours", type=float, default=0, help="warn when the estimate is longer than this session")
     job_args(p)
     p.set_defaults(fn=cmd_estimate)
 
     p = sub.add_parser("status", help="progress as one JSON line")
-    p.add_argument("--workdir", default="work")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
     p.add_argument("--require", type=int, default=0, help="exit 1 unless at least N pages are merged")
     p.set_defaults(fn=cmd_status)
 
     p = sub.add_parser("export", help="raw text, clean text, lines.jsonl, review list")
-    p.add_argument("--workdir", default="work")
-    p.add_argument("--out", default="out")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
+    p.add_argument("--out", required=True, help="e.g. out/kien-van-luc")
     p.set_defaults(fn=cmd_export)
 
     p = sub.add_parser("review", help="web page to check the flagged lines against the PDF")
-    p.add_argument("--workdir", default="work")
-    p.add_argument("--out", default="out")
-    p.add_argument("--pdf", help="PDF path, relative to the current folder (remembered in work/review.json)")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
+    p.add_argument("--out", required=True, help="e.g. out/kien-van-luc")
+    p.add_argument("--pdf", help="PDF path, relative to the current folder (remembered in <workdir>/review.json)")
     p.add_argument("--port", type=int, default=8765)
     p.add_argument("--no-browser", action="store_true")
     p.set_defaults(fn=cmd_review)
 
     p = sub.add_parser("bundle", help="zip the results for another machine")
     p.add_argument("out")
-    p.add_argument("--workdir", default="work")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
     p.add_argument("--pages", help='only these pages, e.g. "48-88"; default: all')
     p.set_defaults(fn=cmd_bundle)
 
     p = sub.add_parser("import", help="unzip a bundle into the workdir")
     p.add_argument("src")
-    p.add_argument("--workdir", default="work")
+    p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
     p.set_defaults(fn=cmd_import)
 
     p = sub.add_parser("pack", help="build the Kaggle dataset folder")

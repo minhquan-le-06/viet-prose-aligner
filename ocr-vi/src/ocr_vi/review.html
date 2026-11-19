@@ -49,7 +49,7 @@
   <span id="summary"></span>
   <span class="grow"></span>
   <span id="msg"></span>
-  <button class="pri" id="apply" title="Ghi các dòng đã sửa/xác nhận vào work/ocr rồi chạy lại export">Apply</button>
+  <button class="pri" id="apply" title="Ghi các dòng đã sửa/xác nhận vào thư mục ocr của sách rồi chạy lại export">Apply</button>
 </header>
 <main>
   <div id="side">
@@ -161,7 +161,7 @@ async function clear() {
 $('#apply').onclick = async () => {
   const n = S.items.filter(i => i.status && !i.applied).length;
   if (!n) { say('Chưa có dòng nào để apply'); return; }
-  if (!confirm(`Apply ${n} dòng vào work/ocr và chạy lại export?`)) return;
+  if (!confirm(`Apply ${n} dòng vào thư mục ocr của sách và chạy lại export?`)) return;
   try {
     const r = await api('/api/apply', {});
     await refresh();

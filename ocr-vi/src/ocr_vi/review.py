@@ -1,6 +1,6 @@
 """Local web page for checking the lines the OCR vote flagged (`ocr_disagree`, `ocr_fallback`).
 
-  ocr-vi review --workdir work --out out --pdf docs/pdf/sach_vi.pdf
+  ocr-vi review --workdir work/<book> --out out/<book> --pdf docs/pdf/sach_vi.pdf
 
 Shows each flagged line as an image crop next to what every reader read. Corrections are cached at once in
 <workdir>/review.json; the Apply button writes them into <workdir>/ocr/vi_NNNN.json (flags removed, `reviewed`
@@ -127,7 +127,7 @@ def same_box(a: list[float], b: list[float]) -> bool:
 
 
 def apply_reviews(workdir: Path, cache: dict) -> dict:
-    """Write the cached corrections into work/ocr/vi_NNNN.json. The line is found by its box (the line index of
+    """Write the cached corrections into <workdir>/ocr/vi_NNNN.json. The line is found by its box (the line index of
     the export can differ from the order in the file). Returns {"applied": n, "conflicts": [...]}."""
     todo: dict[int, list[tuple[str, dict]]] = {}
     for key, it in cache["items"].items():
@@ -205,7 +205,7 @@ class Review:
         rows = []
         for it in self.items:
             c = self.cache["items"].get(it["key"], {})
-            # a line reviewed on another machine (flag `reviewed` in work/ocr) counts as done without a cache entry
+            # a line reviewed on another machine (flag `reviewed` in <workdir>/ocr) counts as done without a cache entry
             done = it["reviewed"] and not c
             rows.append({"key": it["key"], "page": it["page"], "idx": it["idx"], "flags": it["flags"] or
                          [c.get("flag", "")], "text": it["text"], "saved": it["text"] if done else c.get("text"),

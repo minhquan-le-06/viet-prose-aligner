@@ -54,7 +54,7 @@ Kaggle / máy cục bộ, `pack`, `import`, `review`: xem [docs/HUONG_DAN.md](do
 
 ## Đầu ra
 
-`ocr-vi export` ghi vào `out/`:
+`ocr-vi export` ghi vào `out/<sách>/`:
 
 | File | Nội dung |
 |---|---|
@@ -85,7 +85,8 @@ thống nhất (`vietocr` đọc "nghi", `hunyuan` đọc "nghĩ"). Cờ `ocr_di
 
 Dòng vẫn là dòng in trên trang: nối dòng thành câu, ghép câu qua trang và tách câu là việc của `auto-aligner`.
 
-Trong `work/`: `ocr/vi_NNNN.json` (kết quả ghép từng trang), `ocr_alt/<bản đọc>/vi_NNNN.json` (từng bản đọc,
+Mỗi sách một thư mục `work/<sách>/` (`work/hoan-chau-ky`, `work/kien-van-luc`; `--workdir`/`--out` là bắt buộc)
+vì file trang chỉ đặt tên theo số trang. Trong đó: `ocr/vi_NNNN.json` (kết quả ghép từng trang), `ocr_alt/<bản đọc>/vi_NNNN.json` (từng bản đọc,
 giữ lại để ghép lại hoặc đối chiếu), `pages/` (ảnh trang).
 
 ## Cấu trúc code

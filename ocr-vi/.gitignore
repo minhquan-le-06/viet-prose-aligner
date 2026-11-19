@@ -4,11 +4,10 @@ __pycache__/
 .pytest_cache/
 build/
 dist/
-# OCR results in work/ocr and work/ocr_alt ARE committed; everything else under work/ and out/ is local or derived
-work/pages/
-work/review.json
-work/*.tmp
-work/ocr/*.tmp
+# one folder per book: work/<book>/ocr and work/<book>/ocr_alt ARE committed; everything else under work/ and out/ is local or derived
+work/*/pages/
+work/*/review.json
+work/**/*.tmp
 out/
 kaggle_upload/
 # source PDFs are shared outside git (docs/HUONG_DAN.md)
