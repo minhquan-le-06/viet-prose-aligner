@@ -29,7 +29,7 @@ def _book(work: str):
 
 
 def cpu_potentials(work, sec: str, overrides: dict | None = None, atoms: dict | None = None,
-                   stale_mt=None, only=None, max_d: float = 4.0) -> dict:
+                   stale_mt=None, only=None, max_d: float | None = None) -> dict:
     """Bead potentials for one section from CPU features only.
 
     work      -- work/<book> (needs 02_units.jsonl, mt_vi.jsonl, scorer.json)
@@ -41,6 +41,9 @@ def cpu_potentials(work, sec: str, overrides: dict | None = None, atoms: dict | 
     stale_mt  -- Hán atom ids whose MT is not valid; default = Hán ids that are overridden or have no MT
     only      -- optional iterable of atom ids: return only beads that touch one of them
     Returns {"n", "m", "zids", "vids", "pot": {(i, j, a, b): float}, "model": {(i, j, a, b): "noemb"|"nomt"|"null"}}.
+    max_d     -- length-pruning threshold; default = the work dir's scorer.json (`max_d`, v1: 4.0). The other grid /
+                 prior parameters (max_vi, max_d_short, null_ctx_*, quote_w ...) are read from scorer.json as well;
+                 a key missing there means the v1 value, so v1 work dirs behave as before.
     Grid indices i/j count atoms of this section in the given order (as in 05_align / align.run).
     """
     units, mt_all, models, meta, ov = _book(str(work))
@@ -53,9 +56,12 @@ def cpu_potentials(work, sec: str, overrides: dict | None = None, atoms: dict | 
         stale_mt = {u["id"] for u in zh if u["id"] in overrides or u["id"] not in mt_all}
     stale_mt = set(stale_mt)
     mt = {u["id"]: mt_all[u["id"]] for u in zh if u["id"] in mt_all and u["id"] not in stale_mt}
+    prm = scorer.params_from(meta)
     f = signals.section_features(sec, list(range(len(zh))), list(range(len(vi))), zh, vi, mt, None, ov,
-                                 width=12, max_d=max_d, ratio=meta.get("ratio", {}).get(sec),
-                                 width_vi=(meta.get("width_vi") or {}).get(sec))
+                                 width=12, max_d=prm["max_d"] if max_d is None else max_d,
+                                 ratio=meta.get("ratio", {}).get(sec),
+                                 width_vi=(meta.get("width_vi") or {}).get(sec), max_vi=prm["max_vi"],
+                                 max_d_short=prm["max_d_short"], short_zh=prm["short_zh"])
     B, X = f["beads"], f["X"]
     stale_idx = np.array([u["id"] in stale_mt for u in zh] + [False], dtype=bool)
     cs = np.concatenate([[0], np.cumsum(stale_idx[:-1])])
@@ -65,8 +71,9 @@ def cpu_potentials(work, sec: str, overrides: dict | None = None, atoms: dict | 
     for bd, v, st in zip(map(tuple, B.tolist()), lg, touches_stale):
         pot[bd] = float(v)
         which[bd] = "nomt" if st else "noemb"
+    nulls = scorer.add_nulls(dict(pot), f["nulls"], len(zh), float(meta["null_pot"]), scorer.null_ctx_of(prm))
     for bd in map(tuple, f["nulls"].tolist()):
-        pot[bd] = float(meta["null_pot"])
+        pot[bd] = nulls[bd]
         which[bd] = "null"
     if only is not None:
         only = set(only)

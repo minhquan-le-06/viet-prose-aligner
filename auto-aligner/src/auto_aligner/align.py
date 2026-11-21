@@ -10,8 +10,18 @@ from __future__ import annotations
 import math
 from collections import defaultdict
 
-MAX_ZH, MAX_VI = 3, 8  # Hán sentences / Việt clauses per bead
+MAX_ZH, MAX_VI = 3, 12  # Hán sentences / Việt clauses per bead: the feature layout (the lattice may use fewer)
+DEFAULT_MAX_VI = 8      # Việt clauses per bead offered to the lattice unless a caller / scorer.json says otherwise (v1 grid)
 BEADS = [(a, b) for a in range(1, MAX_ZH + 1) for b in range(1, MAX_VI + 1)] + [(0, 1), (1, 0)]
+ACTIVE_MAX_ZH = 1  # Hán sentences per bead actually offered to the lattice (--max-zh); BEADS keeps the feature layout
+
+
+def bead_types(max_zh: int | None = None, max_vi: int | None = None) -> list[tuple[int, int]]:
+    mz = ACTIVE_MAX_ZH if max_zh is None else max_zh
+    mv = DEFAULT_MAX_VI if max_vi is None else max_vi
+    return [t for t in BEADS if t[0] <= mz and t[1] <= mv]
+
+
 SENT_BEADS = [(1, 1), (1, 2), (2, 1), (1, 3), (3, 1), (2, 2), (0, 1), (1, 0)]  # the old sentence×sentence set
 NEG = -math.inf
 
@@ -73,8 +83,9 @@ def run(n: int, m: int, pot: dict[tuple, float], links=()) -> dict:
     return {"logz": logz, "post": post, "path": path[::-1], "score": vit[(n, m)][0]}
 
 
-def band_beads(n: int, m: int, width: int, types=BEADS):
+def band_beads(n: int, m: int, width: int, types=None):
     """All beads whose start lies within `width` units of the diagonal j = i*m/n."""
+    types = bead_types() if types is None else types
     for i in range(n + 1):
         centre = i * m / max(n, 1)
         for j in range(max(0, int(centre - width)), min(m, int(centre + width)) + 1):

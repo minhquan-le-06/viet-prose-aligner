@@ -93,3 +93,50 @@ def test_vi_clause_units_rejoin_to_sentence():
         by.setdefault(u["sent"], []).append(u["text"])
     assert [" ".join(v) for v in by.values()] == [u["text"] for u in units(lines, "vi", clauses=False)]
     assert [len(v) for v in by.values()] == [3, 2]
+
+
+# ---- unterminated titles / dates / closings are units of their own
+
+def _zl(idx, text, alone=None, para=False):
+    return {"page": 1, "idx": idx, "text": text, "role": "body", "para": para, "sec": "1.1", "alone": alone}
+
+
+def _zt(lines):
+    return [u["text"] for u in units(lines, "zh")]
+
+
+def test_zh_demoted_heading_is_own_unit():
+    lines = [_zl(0, "（第四回第三節成祖書招）", "heading", para=True), _zl(1, "成祖遣使。")]
+    assert _zt(lines) == ["（第四回第三節成祖書招）", "成祖遣使。"]
+
+
+def test_zh_split_date_is_one_unit_and_cut_from_closing():
+    lines = [_zl(0, "不可緩忽。兹書", "closing", para=True), _zl(1, "崇康十一年", "date"), _zl(2, "月", "date"),
+             _zl(3, "日", "date"), _zl(4, "晉公拆而讀之，怒曰：")]
+    assert _zt(lines) == ["不可緩忽。", "兹書", "崇康十一年月日", "晉公拆而讀之，怒曰："]
+
+
+def test_zh_closing_without_date_still_cuts():
+    lines = [_zl(0, "伏候聖旨。謹表", "closing", para=True), _zl(1, "臣某頓首。")]
+    assert _zt(lines) == ["伏候聖旨。", "謹表", "臣某頓首。"]
+
+
+def test_zh_wrapped_column_mid_sentence_not_cut():
+    lines = [_zl(0, "「我可戰乎？」雄國", para=True), _zl(1, "公曰：「可。」")]
+    assert _zt(lines) == ["「我可戰乎？」", "雄國公曰：「可。」"]
+
+
+def test_clean_flags_alone_and_junk():
+    from auto_aligner.clean import clean_zh
+    raw = [{"page": 9, "idx": i, "text": t, "kind": k, "box": [0, 0, 10, 10]} for i, (t, k) in enumerate([
+        ("第一回", "heading"), ("第一節", "heading"), ("勸其無讓。兹書", "body"), ("永定元年", "body"), ("月日。", "body"),
+        ("二八五", "body"), ("好學", "body"), ("顺化鎮好學近平知PD", "body"), ("我可戰乎？雄國", "body"), ("日", "body")])]
+    lines, rep = clean_zh(raw, (1, 99))
+    by = {ln["text"]: ln for ln in lines}
+    assert by["勸其無讓。兹書"]["alone"] == "closing"
+    assert by["永定元年"]["alone"] == "date" and by["月日。"]["alone"] == "date"
+    assert by["二八五"]["reason"] == "ocr_page_no" and by["好學"]["reason"] == "watermark"
+    assert "顺化鎮" in by and by["顺化鎮"]["role"] == "body" and by["顺化鎮"]["alone"] is None
+    assert by["我可戰乎？雄國"]["alone"] is None
+    assert by["日"]["alone"] is None  # a bare 日 not after a date line is not a date
+    assert len(rep["junk"]["page_no"]) == 1 and len(rep["junk"]["watermark"]) == 2

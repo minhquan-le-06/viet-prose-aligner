@@ -6,9 +6,9 @@
 #   emb.npz      zh/mt: float16 [n_zh, SPAN_ZH, 1024]; vi: float16 [n_vi, SPAN_VI, 1024];
 #                [k, L-1] = span of L atoms starting at k (same section only; zero rows where the span
 #                leaves the section); ids_zh, ids_vi
-# Atoms: Hán sentences (spans 1..3), Việt clauses (spans 1..8).
+# Atoms: Hán sentences (spans 1..3), Việt clauses (spans 1..SPAN_VI).
 EMB_ONLY = True   # --emb-only: reuse mt_vi.jsonl from the input dataset, skip Hy-MT2
-SPAN_ZH, SPAN_VI = 3, 8
+SPAN_ZH, SPAN_VI = 3, 12  # v2 grid: up to 12 Việt clauses per bead (8 = v1 cache; signals.span_vi reads the width)
 
 # %%
 import subprocess, sys

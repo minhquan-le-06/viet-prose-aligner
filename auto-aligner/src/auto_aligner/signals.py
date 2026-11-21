@@ -6,6 +6,8 @@ The band half-width is given in sentences and converted to clauses per section (
 beads whose length is far off (|Gale–Church d| > max_d) are pruned. Null beads (0-1, 1-0) have no
 features: the scorer gives them a constant potential.
 `cut_mid` counts the ends of the Việt span that fall inside a sentence; `a_gt1` = a - 1 (Hán merges).
+`quote_agree` = +1 if the last Hán sentence ends with 」/』 and the last Việt clause with ” , -1 if exactly one does,
+0 if neither (used as a fixed prior, not learnt). `b_lin`, `b_sq` = smooth functions of b (type prior "smooth").
 """
 from __future__ import annotations
 
@@ -19,12 +21,14 @@ from pathlib import Path
 import numpy as np
 
 from . import hanviet as hv
+from . import align
 from .align import BEADS, band_beads
 from .io import read_jsonl
 
 TYPES = [t for t in BEADS if 0 not in t]
 BASE = ["len_d2", "len_abs", "emb", "emb_m", "mt", "mt_m", "chrf", "chrf_m", "hv", "hv_m", "hv_mass",
-        "ent_hit", "ent_miss", "num_hit", "num_miss", "cut_mid", "a_gt1"]
+        "ent_hit", "ent_miss", "num_hit", "num_miss", "cut_mid", "a_gt1",
+        "quote_agree", "b_lin", "b_sq"]
 NAMES = BASE + [f"t{a}{b}" for a, b in TYPES]
 GROUPS = {  # feature groups (ablation, and the CPU-only scorers)
     "len": ["len_d2", "len_abs"],
@@ -34,6 +38,8 @@ GROUPS = {  # feature groups (ablation, and the CPU-only scorers)
     "hv": ["hv", "hv_m", "hv_mass", "ent_hit", "ent_miss", "num_hit", "num_miss"],
     "shape": ["cut_mid", "a_gt1"],
 }
+ZH_CLOSEQ, VI_CLOSEQ = "」』", "”"
+EMB_SPAN_VI = 8  # span length of the Kaggle cache for Việt; longer spans are approximated (see span_vi)
 LETTER = re.compile(r"[^\W\d_]", re.UNICODE)
 
 
@@ -94,20 +100,42 @@ def vi_width(width: float, vi_units: list[dict]) -> int:
     return max(4, math.ceil(width * len(vi_units) / sents))
 
 
-def candidate_beads(n, m, width_vi, cz, cv, c, max_d):
+def candidate_beads(n, m, width_vi, cz, cv, c, max_d, max_vi=None, max_d_short=None, short_zh=20,
+                    max_d_long=None, long_vi=8):
+    """Beads in the band whose length is plausible. A Hán span shorter than `short_zh` characters may be
+    paraphrased at length, so it is pruned at `max_d_short` (default = max_d) instead of `max_d`; a bead
+    with at least `long_vi` Việt clauses (an expanded / annotated translation) at `max_d_long`."""
     beads = []
-    for bd in band_beads(n, m, width_vi):
+    for bd in band_beads(n, m, width_vi, types=align.bead_types(max_vi=max_vi)):
         i, j, a, b = bd
         if a and b:
             Lz, Lv = cz[i + a] - cz[i], cv[j + b] - cv[j]
-            if abs(Lv - c * Lz) / (c * math.sqrt(Lz)) <= max_d:
+            lim = max(max_d, max_d_short) if (max_d_short and Lz <= short_zh) else max_d
+            if max_d_long and b >= long_vi:
+                lim = max(lim, max_d_long)
+            if abs(Lv - c * Lz) / (c * math.sqrt(Lz)) <= lim:
                 beads.append(bd)
     nulls = list(band_beads(n, m, width_vi, types=[(0, 1), (1, 0)]))
     return beads, nulls
 
 
+def span_vi(vi_emb: np.ndarray, g: np.ndarray, b: np.ndarray) -> np.ndarray:
+    """Việt span vectors for global clause starts g and lengths b. The cache holds spans up to EMB_SPAN_VI;
+    a longer span is approximated by the normalised sum of its first EMB_SPAN_VI clauses and the rest
+    (same section, so the neighbours exist)."""
+    S = int(vi_emb.shape[1])  # EMB_SPAN_VI for the v1 cache; a SPAN_VI = 12 cache needs no approximation
+    out = vi_emb[g, np.minimum(b, S) - 1].astype(np.float32)
+    long = b > S
+    if long.any():
+        v = out[long] + vi_emb[g[long] + S, b[long] - S - 1].astype(np.float32)
+        out[long] = v / np.maximum(np.linalg.norm(v, axis=1, keepdims=True), 1e-9)
+    return out
+
+
 def section_features(sec, zidx, vidx, zh, vi, mt, emb, ov: hv.Overlap, width: float, max_d: float = 4.0,
-                     ratio: float | None = None, width_vi: int | None = None):
+                     ratio: float | None = None, width_vi: int | None = None, max_vi: int | None = None,
+                     max_d_short: float | None = None, short_zh: int = 20, max_d_long: float | None = None,
+                     long_vi: int = 8):
     """zh/vi: unit dicts (vi with `sent`); mt: {zh id: text} (a missing id = stale MT: no chrF / MT cos);
     emb: span cache or None (then the emb/mt-cos columns stay 0)."""
     n, m = len(zidx), len(vidx)
@@ -121,7 +149,8 @@ def section_features(sec, zidx, vidx, zh, vi, mt, emb, ov: hv.Overlap, width: fl
     c = ratio if ratio is not None else lv.sum() / lz.sum()
     cz, cv = np.concatenate([[0], np.cumsum(lz)]), np.concatenate([[0], np.cumsum(lv)])
     width_vi = width_vi or vi_width(width, [vi[k] for k in vidx])
-    beads, nulls = candidate_beads(n, m, width_vi, cz, cv, c, max_d)
+    beads, nulls = candidate_beads(n, m, width_vi, cz, cv, c, max_d, max_vi, max_d_short, short_zh, max_d_long,
+                                   long_vi)
     B = np.array(beads, dtype=np.int32).reshape(-1, 4)
     K = len(beads)
     X = np.zeros((K, len(NAMES)), dtype=np.float32)
@@ -134,7 +163,7 @@ def section_features(sec, zidx, vidx, zh, vi, mt, emb, ov: hv.Overlap, width: fl
     # embeddings (span vectors from the Kaggle cache are already L2-normalised)
     if emb is not None:
         gz, gv = np.array(zidx)[i], np.array(vidx)[j]
-        vz, vv, vm = emb["zh"][gz, a - 1], emb["vi"][gv, b - 1], emb["mt"][gz, a - 1]
+        vz, vv, vm = emb["zh"][gz, a - 1], span_vi(emb["vi"], gv, b), emb["mt"][gz, a - 1]
         X[:, col["emb"]] = (vz * vv).sum(1)
         X[:, col["mt"]] = (vm * vv).sum(1)
         X[:, col["emb_m"]] = margin(X[:, col["emb"]].astype(np.float64), B)
@@ -199,6 +228,13 @@ def section_features(sec, zidx, vidx, zh, vi, mt, emb, ov: hv.Overlap, width: fl
     at_sent = np.array([q in (0, m) or sent[q - 1] != sent[q] for q in range(m + 1)])  # grid boundary q
     X[:, col["cut_mid"]] = (~at_sent[j]).astype(np.float32) + (~at_sent[j + b]).astype(np.float32)
     X[:, col["a_gt1"]] = a - 1
+    zq = np.array([t.rstrip().rstrip("。！？，；：、,.!?;: ").endswith(tuple(ZH_CLOSEQ)) or t.rstrip().endswith(tuple(ZH_CLOSEQ))
+                   for t in zt] + [False])
+    vq = np.array([t.rstrip().rstrip(".!?,;: …").endswith(VI_CLOSEQ) or t.rstrip().endswith(VI_CLOSEQ) for t in vt] + [False])
+    zl, vl = zq[i + a - 1], vq[j + b - 1]
+    X[:, col["quote_agree"]] = np.where(zl & vl, 1.0, np.where(zl != vl, -1.0, 0.0))
+    X[:, col["b_lin"]] = b
+    X[:, col["b_sq"]] = b * b / 10.0
 
     for t, (ta, tb) in enumerate(TYPES):
         X[:, len(BASE) + t] = (a == ta) & (b == tb)
@@ -207,13 +243,17 @@ def section_features(sec, zidx, vidx, zh, vi, mt, emb, ov: hv.Overlap, width: fl
             "width_vi": width_vi, "vsent": sent}
 
 
-def build(work: Path, width: float = 12, max_d: float = 4.0) -> list[dict]:
+def build(work: Path, width: float = 12, max_d: float = 4.0, max_vi: int | None = None,
+          max_d_short: float | None = None, short_zh: int = 20, max_d_long: float | None = None,
+          long_vi: int = 8) -> list[dict]:
     zh, vi, mt, emb = load(work)
     ov = hv.Overlap([u["text"] for u in vi])
-    return [section_features(s, zi, vj, zh, vi, mt, emb, ov, width, max_d) for s, zi, vj in sections(zh, vi)]
+    return [section_features(s, zi, vj, zh, vi, mt, emb, ov, width, max_d, max_vi=max_vi,
+                             max_d_short=max_d_short, short_zh=short_zh, max_d_long=max_d_long, long_vi=long_vi)
+            for s, zi, vj in sections(zh, vi)]
 
 
-def save(secs: list[dict], path: Path) -> None:
+def save(secs: list[dict], path: Path, params: dict | None = None) -> None:
     arrs = {}
     for k, s in enumerate(secs):
         for key in ("beads", "X", "nulls"):
@@ -221,11 +261,32 @@ def save(secs: list[dict], path: Path) -> None:
     meta = [{"sec": s["sec"], "n": s["n"], "m": s["m"], "zids": s["zids"], "vids": s["vids"],
              "ratio": float(s["ratio"]), "width_vi": int(s.get("width_vi", 0)), "vsent": s.get("vsent")}
             for s in secs]
-    np.savez_compressed(path, meta=np.array([json.dumps(meta, ensure_ascii=False)]), names=np.array(NAMES), **arrs)
+    np.savez_compressed(path, meta=np.array([json.dumps(meta, ensure_ascii=False)]), names=np.array(NAMES),
+                        params=np.array([json.dumps(params or {})]), **arrs)
+
+
+def load_params(path: Path) -> dict:
+    """Grid parameters the signals were built with (max_vi, max_zh, max_d, ...); {} for old files."""
+    z = np.load(path)
+    return json.loads(str(z["params"][0])) if "params" in z.files else {}
 
 
 def load_saved(path: Path) -> list[dict]:
     z = np.load(path)
     meta = json.loads(str(z["meta"][0]))
-    assert list(z["names"]) == NAMES, "feature set changed; rerun signals-local"
-    return [{**mt, "beads": z[f"{k}_beads"], "X": z[f"{k}_X"], "nulls": z[f"{k}_nulls"]} for k, mt in enumerate(meta)]
+    saved = [str(x) for x in z["names"]]
+    if saved == NAMES:
+        remap = None
+    else:  # feature set grew: map columns by name; columns the file lacks stay 0
+        remap = [(NAMES.index(n), k) for k, n in enumerate(saved) if n in NAMES]
+        assert remap, "feature set changed; rerun signals-local"
+
+    def cols(X):
+        if remap is None:
+            return X
+        out = np.zeros((len(X), len(NAMES)), dtype=X.dtype)
+        for dst, src in remap:
+            out[:, dst] = X[:, src]
+        return out
+    return [{**mt, "beads": z[f"{k}_beads"], "X": cols(z[f"{k}_X"]), "nulls": z[f"{k}_nulls"]}
+            for k, mt in enumerate(meta)]

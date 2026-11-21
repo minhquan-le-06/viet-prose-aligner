@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from collections import Counter
 from pathlib import Path
 
@@ -16,11 +17,11 @@ def cmd_prep(a: argparse.Namespace) -> None:
     vi_lines, vi_rep = clean.clean_vi(read_jsonl(a.vi), cfg["vi_pages"])
     zh_lines, zh_rep = clean.clean_zh(read_jsonl(a.zh), cfg["zh_pages"])
 
-    keep = ("side", "page", "idx", "role", "reason", "sec", "para", "text")
+    keep = ("side", "page", "idx", "role", "reason", "sec", "para", "alone", "text")
     write_jsonl(work / "01_lines.jsonl", ({k: ln[k] for k in keep} for ln in zh_lines + vi_lines))
 
     zh_units = segment.units(zh_lines, "zh")
-    vi_units = segment.units(vi_lines, "vi")
+    vi_units = segment.units(vi_lines, "vi", conj=a.conj_split)
     remap_note = remap_step(work, zh_units)
     write_jsonl(work / "02_units.jsonl", zh_units + vi_units)
     write_lines(out / "03_text_sach" / "han.txt", (u["text"] for u in zh_units))
@@ -74,6 +75,8 @@ def render_report(cfg, zh_lines, vi_lines, zh_units, vi_units, zh_rep, vi_rep, v
         checks.append(f"- [{'x' if ok else ' '}] ghép các vế của mỗi câu Việt = câu cũ ({len(vi_sents)} câu, "
                       f"{len(vi_units)} vế, {len(vi_units) / max(len(vi_sents), 1):.2f} vế/câu)")
     semis = sum(len(u.get("semi", [])) for u in zh_units)
+    checks.append(f"- [x] rác OCR Hán: {len(zh_rep['junk']['page_no'])} số trang bỏ, {len(zh_rep['junk']['watermark'])} dòng watermark; "
+                  f"{len(zh_rep['alone'])} dòng `alone` (tách riêng, xem Chi tiết)")
     checks.append(f"- [x] {len(zh_units)} câu Hán; {semis} chỗ ； bên trong (gợi ý tách, `semi`)")
     if remap_note:
         checks.append(f"- {remap_note}")
@@ -104,11 +107,34 @@ def render_report(cfg, zh_lines, vi_lines, zh_units, vi_units, zh_rep, vi_rep, v
     out += ["## Chi tiết", "", f"Hán: 校勘記 ở {len(zh_rep['jiaokanji'])} trang, bỏ {zh_rep['running_heads']} tiêu đề chạy lề.", "",
             "### Việt: vùng chú thích bị nhãn `body`"]
     out += [f"- p{p} idx {i}: {t}" for p, i, t in vi_rep["footnote_zones"]]
+    j = zh_rep["junk"]
+    out += ["", f"### Hán: rác OCR bỏ — số trang {len(j['page_no'])}, watermark {len(j['watermark'])}"]
+    out += [f"- p{p} idx {i}: {t}" for p, i, t in j["page_no"] + j["watermark"]]
+    out += ["", f"### Hán: đơn vị `alone` (không dấu kết, tách riêng) — {len(zh_rep['alone'])} dòng"]
+    out += [f"- p{p} idx {i} [{k}]: …{t}" for p, i, k, t in zh_rep["alone"]]
     out += ["", "### Việt: câu đối đề mục tiết (bỏ)"]
     out += [f"- p{p} {h}: {t}" for p, h, t in vi_rep["titles"]]
     out += ["", "### Việt: khối phiên âm (bỏ khỏi vế Việt)"]
     out += [f"- p{p} ({n} dòng): {t}" for p, n, t in vi_rep["phien_am"]]
     return "\n".join(out) + "\n"
+
+
+def cmd_resegment(a: argparse.Namespace) -> None:
+    """Re-cut the Việt units of an existing work dir from its 01_lines.jsonl (no OCR / cleaning rerun)."""
+    import shutil
+    work, out = Path(a.work), Path(a.out)
+    lines = read_jsonl(work / "01_lines.jsonl")
+    old = read_jsonl(work / "02_units.jsonl")
+    zh = [u for u in old if u["side"] == "zh"]
+    vi = segment.units([ln for ln in lines if ln["side"] == "vi"], "vi", conj=a.conj_split)
+    out.mkdir(parents=True, exist_ok=True)
+    write_jsonl(out / "02_units.jsonl", zh + vi)
+    for f in ("01_lines.jsonl", "mt_vi.jsonl"):
+        if (work / f).exists():
+            shutil.copyfile(work / f, out / f)
+    n_conj = sum(1 for u in vi if u.get("conj"))
+    print(f"{len(vi)} Việt units (was {len(old) - len(zh)}; {n_conj} pieces from conjunction cuts) -> {out / '02_units.jsonl'}")
+    print("emb.npz of the old units does not fit: run the Kaggle signals kernel (EMB_ONLY, SPAN_VI = 12) on this folder")
 
 
 def cmd_signals_local(a: argparse.Namespace) -> None:
@@ -118,17 +144,39 @@ def cmd_signals_local(a: argparse.Namespace) -> None:
     ct, t, ck, k = hanviet.coverage(u["text"] for u in zh)
     print(f"Han-Viet coverage: {ct}/{t} char types, {ck}/{k} tokens ({ck / k:.2%})")
     print(f"MT: {len(mt)}/{len(zh)} units; embeddings: {'yes' if emb is not None else 'no (emb.npz missing)'}")
-    secs = signals.build(work, width=a.width, max_d=a.max_d)
-    signals.save(secs, work / "04_signals.npz")
+    from . import align
+    align.ACTIVE_MAX_ZH = a.max_zh
+    secs = signals.build(work, width=a.width, max_d=a.max_d, max_vi=a.max_vi, max_d_short=a.max_d_short,
+                         short_zh=a.short_zh, max_d_long=a.max_d_long, long_vi=a.long_vi)
+    signals.save(secs, work / "04_signals.npz", params={"max_vi": a.max_vi, "max_zh": a.max_zh, "max_d": a.max_d,
+                                                        "max_d_short": a.max_d_short, "short_zh": a.short_zh,
+                                                        "max_d_long": a.max_d_long, "long_vi": a.long_vi})
     print(f"{sum(len(s['beads']) for s in secs)} candidate beads -> {work / '04_signals.npz'}")
 
 
 def cmd_align(a: argparse.Namespace) -> None:
     from . import report, signals
     work = Path(a.work)
+    from . import scorer
     secs = signals.load_saved(work / "04_signals.npz")
-    rows = report.run_align(work, secs, null_pot=a.null_pot, rounds=a.rounds, ablation=not a.no_ablation,
-                            merge_pen=a.merge_pen, cut_relief=a.cut_relief)
+    # precedence: command line > work/scorer.json (+ grid params of 04_signals.npz) > v1 defaults
+    meta = {}
+    if (work / "scorer.json").exists():
+        meta = json.loads((work / "scorer.json").read_text(encoding="utf-8"))
+    meta = {**meta, **signals.load_params(work / "04_signals.npz")}
+    p = scorer.params_from(meta)
+    for k in ("null_pot", "merge_pen", "cut_relief", "quote_w", "type_prior", "null_ctx_pot", "null_ctx_thr",
+              "swap_thr", "swap_k", "swap_pen", "extra_pot", "null_cut"):
+        if getattr(a, k) is not None:
+            p[k] = getattr(a, k)
+    if a.no_swap:
+        p["swap_thr"] = p["extra_pot"] = None
+    swap_keys = ("swap_thr", "swap_k", "swap_near", "swap_near_thr", "swap_pen", "swap_rounds", "extra_pot", "null_cut")
+    rows = report.run_align(work, secs, null_pot=p["null_pot"], rounds=a.rounds, ablation=not a.no_ablation,
+                            merge_pen=p["merge_pen"], cut_relief=p["cut_relief"], quote_w=p["quote_w"],
+                            type_prior=p["type_prior"], null_ctx=scorer.null_ctx_of(p),
+                            grid={k: p.get(k) for k in ("max_vi", "max_zh", "max_d", "max_d_short", "short_zh", "max_d_long", "long_vi")},
+                            swap_p={k: p[k] for k in swap_keys})
     s = report.summary(rows)
     print(f"{s['beads']} beads, posterior >= 0.9: {s['ge90']:.1%}, >= 0.95: {s['ge95']:.1%}"
           f" -> {work / '05_align.jsonl'}, {work / 'align_report.md'}")
@@ -150,6 +198,28 @@ def cmd_triage(a: argparse.Namespace) -> None:
     c = Counter(r["status"] for r in out)
     print(f"{len(out)} beads: " + ", ".join(f"{k} {c[k]}" for k in ("auto", "llm", "human")) +
           f" -> {work / '06_triage.jsonl'}, {work / 'triage_report.md'}")
+
+
+def cmd_llmfix_requests(a: argparse.Namespace) -> None:
+    from . import llmfix
+    work = Path(a.work)
+    reqs, wins = llmfix.build_requests(work, a.tau)
+    write_jsonl(work / "llmfix_requests.jsonl", reqs)
+    (work / "llmfix_windows.json").write_text(json.dumps(wins, ensure_ascii=False), encoding="utf-8")
+    why = Counter(x for w in wins for x in w["why"])
+    print(f"{len(reqs)} windows ({', '.join(f'{k} {v}' for k, v in why.most_common())}), "
+          f"{sum(len(w['zh']) for w in wins)} Hán sentences -> {work / 'llmfix_requests.jsonl'}")
+
+
+def cmd_llmfix(a: argparse.Namespace) -> None:
+    from . import llmfix
+    work = Path(a.work)
+    _, tri, stats = llmfix.apply(work, a.tau, a.tau_llm, a.raw, max_loss=a.max_loss)
+    (work / "llmfix_report.md").write_text(llmfix.render_report(work, tri, stats), encoding="utf-8")
+    c = Counter(r["status"] for r in tri)
+    print(f"{stats['parsed']}/{stats['windows']} windows used, {stats['changed']} changed; "
+          + ", ".join(f"{k} {c[k]}" for k in ("auto", "llm", "human"))
+          + f" -> {work / '05_align.jsonl'}, {work / '06_triage.jsonl'}, {work / 'llmfix_report.md'}")
 
 
 def cmd_mt_refresh(a: argparse.Namespace) -> None:
@@ -193,21 +263,50 @@ def main(argv=None) -> None:
     p.add_argument("--zh", required=True, help="ocr-zh/out/<book>/lines.jsonl")
     p.add_argument("--work", required=True, help="e.g. work/<book>")
     p.add_argument("--out", required=True, help="e.g. out/<book>")
+    p.add_argument("--conj-split", action="store_true",
+                   help="proposal 6: also cut long Việt clauses before thì / rồi / bèn (needs new embeddings)")
     p.set_defaults(func=cmd_prep)
+    p = sub.add_parser("resegment", help="re-cut Việt units from 01_lines.jsonl into another folder (proposal 6)")
+    p.add_argument("--work", required=True)
+    p.add_argument("--out", required=True)
+    p.add_argument("--conj-split", action="store_true", help="also cut long clauses before thì / rồi / bèn")
+    p.set_defaults(func=cmd_resegment)
     p = sub.add_parser("signals-local", help="bead features from units + Kaggle cache -> 04_signals.npz")
     p.add_argument("--work", required=True)
     p.add_argument("--width", type=float, default=12,
                    help="band half-width around the diagonal, in sentences (converted to Việt clauses per section)")
+    p.add_argument("--max-zh", type=int, default=1,
+                   help="Hán sentences per bead: 1 = Hán sentence is the row anchor (beads 1-b, 1-0, 0-1)")
     p.add_argument("--max-d", type=float, default=4.0, help="prune beads with |Gale–Church length d| above this")
+    p.add_argument("--max-d-short", type=float, default=None,
+                   help="looser --max-d for Hán spans of at most --short-zh characters (paraphrased, long Việt)")
+    p.add_argument("--short-zh", type=int, default=20)
+    p.add_argument("--max-vi", type=int, default=8, help="Việt clauses per bead (v2 uses 12)")
+    p.add_argument("--max-d-long", type=float, default=None,
+                   help="looser --max-d for beads of at least --long-vi Việt clauses (expanded translation)")
+    p.add_argument("--long-vi", type=int, default=8)
     p.set_defaults(func=cmd_signals_local)
     p = sub.add_parser("align", help="scorer + HMM forward-backward -> 05_align.jsonl, align_report.md")
     p.add_argument("--work", required=True)
     p.add_argument("--rounds", type=int, default=2)
-    p.add_argument("--null-pot", type=float, default=-5.0, help="potential of 0-1 / 1-0 beads")
+    p.add_argument("--null-pot", type=float, default=None, help="potential of 0-1 / 1-0 beads (default: scorer.json, else -5)")
     p.add_argument("--no-ablation", action="store_true")
-    p.add_argument("--merge-pen", type=float, default=3.0, help="Hán-first prior: penalty per extra Hán sentence")
-    p.add_argument("--cut-relief", type=float, default=1.5,
-                   help="added back per Việt span end inside a sentence (offsets the learnt cut_mid bias)")
+    p.add_argument("--merge-pen", type=float, default=None, help="Hán-first prior: penalty per extra Hán sentence (3)")
+    p.add_argument("--cut-relief", type=float, default=None,
+                   help="added back per Việt span end inside a sentence (offsets the learnt cut_mid bias) (1.5)")
+    p.add_argument("--quote-w", type=float, default=None, help="prior weight of quote_agree (0 = off)")
+    p.add_argument("--type-prior", choices=["onehot", "smooth"], default=None)
+    p.add_argument("--null-ctx-pot", type=float, default=None, help="deeper 1-0 potential when both neighbours have a good bead")
+    p.add_argument("--null-ctx-thr", type=float, default=None, help="'good bead' = best potential of a neighbour row >= this (0)")
+    p.add_argument("--swap-thr", type=float, default=None,
+                   help="proposal 5: potential a far mutual-best bead needs to become a swap link (v2: 2; absent = off)")
+    p.add_argument("--swap-k", type=int, default=None, help="... and Hán sentences it must lie off the MAP path (3)")
+    p.add_argument("--swap-pen", type=float, default=None, help="score penalty per swap link (3)")
+    p.add_argument("--null-cut", type=float, default=None,
+                   help="cost per end of a 0-1 bead that falls inside a Việt sentence (default: scorer.json, else off)")
+    p.add_argument("--extra-pot", type=float, default=None,
+                   help="0-1 potential inside a 校勘記 'Việt edition is longer' range (v2: -2; absent = null_pot)")
+    p.add_argument("--no-swap", action="store_true", help="turn swap detection and extra_pot off")
     p.set_defaults(func=cmd_align)
     p = sub.add_parser("triage-requests", help="05_align -> llm_requests.jsonl (judge + region prompts) for Kaggle")
     p.add_argument("--work", required=True)
@@ -218,6 +317,18 @@ def main(argv=None) -> None:
     p.add_argument("--tau", type=float, default=0.9, help="τ_auto (use the same value as triage-requests)")
     p.add_argument("--null-pot", type=float, default=-5.0, help="must match the align run")
     p.set_defaults(func=cmd_triage)
+    p = sub.add_parser("llmfix-requests", help="proposal 7: suspicious windows of 05_align -> llmfix_requests.jsonl")
+    p.add_argument("--work", required=True)
+    p.add_argument("--tau", type=float, default=0.8, help="a non-null row with posterior below this seeds a window")
+    p.set_defaults(func=cmd_llmfix_requests)
+    p = sub.add_parser("llmfix", help="proposal 7: llmfix_raw.jsonl -> 05_align.jsonl, 06_triage.jsonl (re-aligned windows)")
+    p.add_argument("--work", required=True)
+    p.add_argument("--raw", default="llmfix_raw.jsonl", help="Kaggle output file name inside --work")
+    p.add_argument("--tau", type=float, default=0.9, help="auto status for rows outside windows (no 06_triage yet)")
+    p.add_argument("--tau-llm", type=float, default=0.5, help="p_llm an LLM row off the MAP path needs for status llm")
+    p.add_argument("--max-loss", type=float, default=None,
+                   help="keep a window's LLM path only if its potential sum is at most this below the MAP path's")
+    p.set_defaults(func=cmd_llmfix)
     p = sub.add_parser("mt-refresh", help="re-translate stale Hán sentences (edited / no MT) in one Kaggle batch")
     p.add_argument("--work", required=True)
     p.add_argument("--review", help="human-labelling/review/<book>: overlay its `edits` on the Hán text")

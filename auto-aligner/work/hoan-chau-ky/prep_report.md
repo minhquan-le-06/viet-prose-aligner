@@ -8,11 +8,12 @@
 - [x] câu Hán không chứa 。！？ bên trong (còn 0)
 - [x] mọi vế Việt khớp lại `src` (lệch 0)
 - [x] ghép các vế của mỗi câu Việt = câu cũ (2402 câu, 5810 vế, 2.42 vế/câu)
-- [x] 2266 câu Hán; 27 chỗ ； bên trong (gợi ý tách, `semi`)
-- remap-mt: 2266 đơn vị Hán cũ -> 2266 câu mới; cũ không ghép được: 0; câu mới không có MT: 0 []
+- [x] rác OCR Hán: 5 số trang bỏ, 0 dòng watermark; 21 dòng `alone` (tách riêng, xem Chi tiết)
+- [x] 2271 câu Hán; 27 chỗ ； bên trong (gợi ý tách, `semi`)
+- remap-mt: 2271 đơn vị Hán cũ -> 2271 câu mới; cũ không ghép được: 0; câu mới không có MT: 0 []
 
 ## Dòng
-- Hán: body 1296, drop:empty 25, drop:header 181, drop:jiaokanji 97, drop:noise 45, drop:outside_pages 44, drop:page_no 58, drop:running_head 17, hoi 4, tiet 16
+- Hán: body 1291, drop:empty 25, drop:header 181, drop:jiaokanji 97, drop:noise 45, drop:ocr_page_no 5, drop:outside_pages 44, drop:page_no 58, drop:running_head 17, hoi 4, tiet 16
 - Việt: body 3488, connective 37, drop:end_mark 1, drop:footnote 498, drop:footnote_zone 86, drop:page_no 122, hoi 4, phien_am 116, tiet 16, title 72, verse 108
 
 ## Đơn vị theo tiết
@@ -21,21 +22,21 @@
 |---|---|---|---|---|---|---|---|
 | 1.1 | 147 | 423 | 17 | 27 | 2965 | 13355 | 4.50 |
 | 1.2 | 116 | 315 | 26 | 30 | 2650 | 11435 | 4.32 |
-| 1.3 | 144 | 356 | 46 | 33 | 2934 | 13096 | 4.46 |
-| 1.4 | 154 | 442 | 46 | 57 | 3346 | 15265 | 4.56 |
+| 1.3 | 145 | 356 | 48 | 33 | 2931 | 13096 | 4.47 |
+| 1.4 | 155 | 442 | 47 | 57 | 3346 | 15265 | 4.56 |
 | 2.1 | 161 | 443 | 33 | 26 | 3546 | 16238 | 4.58 |
 | 2.2 | 144 | 379 | 41 | 35 | 3042 | 13927 | 4.58 |
-| 2.3 | 144 | 401 | 31 | 38 | 3115 | 14362 | 4.61 |
-| 2.4 | 124 | 331 | 39 | 33 | 2830 | 13496 | 4.77 |
+| 2.3 | 147 | 401 | 34 | 38 | 3115 | 14362 | 4.61 |
+| 2.4 | 124 | 331 | 39 | 33 | 2827 | 13496 | 4.77 |
 | 3.1 | 138 | 316 | 24 | 24 | 2571 | 11667 | 4.54 |
 | 3.2 | 150 | 350 | 27 | 52 | 2802 | 12621 | 4.50 |
-| 3.3 | 157 | 396 | 22 | 28 | 3044 | 14119 | 4.64 |
-| 3.4 | 182 | 462 | 36 | 40 | 3516 | 16281 | 4.63 |
+| 3.3 | 157 | 396 | 22 | 28 | 3041 | 14119 | 4.64 |
+| 3.4 | 182 | 462 | 36 | 40 | 3510 | 16281 | 4.64 |
 | 4.1 | 109 | 272 | 12 | 28 | 2264 | 9940 | 4.39 |
 | 4.2 | 118 | 285 | 40 | 36 | 2410 | 11540 | 4.79 |
-| 4.3 | 149 | 343 | 40 | 29 | 2912 | 13243 | 4.55 |
-| 4.4 | 129 | 296 | 33 | 30 | 2331 | 10895 | 4.67 |
-| **tổng** | 2266 | 5810 | 513 | 546 | 46278 | 211480 | 4.57 |
+| 4.3 | 149 | 343 | 43 | 29 | 2912 | 13243 | 4.55 |
+| 4.4 | 129 | 296 | 34 | 30 | 2331 | 10895 | 4.67 |
+| **tổng** | 2271 | 5810 | 523 | 546 | 46263 | 211480 | 4.57 |
 
 ## Cảnh báo
 - (không có)
@@ -76,6 +77,36 @@ Hán: 校勘記 ở 15 trang, bỏ 17 tiêu đề chạy lề.
 - p121 idx 32: 1. Chữ “thảo” (có) nguyên bản chép nhầm là “quân”.
 - p124 idx 35: 1. Nguyên bản chép nhầm là “tổng”.
 - p126 idx 25: 1. Châu Bố Chính: Nay gồm đất huyện Quảng Trạch và
+
+### Hán: rác OCR bỏ — số trang 5, watermark 0
+- p19 idx 13: 二八五
+- p53 idx 18: 三一九
+- p67 idx 12: 三三三
+- p73 idx 18: 三三九
+- p75 idx 18: 三四一
+
+### Hán: đơn vị `alone` (không dấu kết, tách riêng) — 21 dòng
+- p19 idx 9 [date]: …永定元年
+- p19 idx 10 [date]: …月日。
+- p21 idx 10 [closing]: …納忠忱，不可緩忽。兹書
+- p21 idx 11 [date]: …永定元年月日。
+- p22 idx 10 [date]: …永定元年月日。
+- p25 idx 9 [closing]: …忱，惟伏候聖旨。謹表
+- p25 idx 10 [date]: …順平三年月日。
+- p45 idx 3 [closing]: …略陳之。晉兄既見，慎勿輕棄其策。兹詞
+- p45 idx 4 [date]: …崇康十一年
+- p45 idx 5 [date]: …月
+- p45 idx 6 [date]: …日
+- p46 idx 3 [closing]: …見也。吾志已定，汝勿復言！兹詞
+- p46 idx 4 [date]: …嘉泰四年月日。
+- p65 idx 0 [closing]: …此何義也？伏願皇帝陛下高明裁察之。謹表。
+- p65 idx 1 [date]: …萬曆二十五年十一月日
+- p89 idx 10 [date]: …永祚五年六月十九日
+- p92 idx 3 [date]: …永祚五年閏十月初五日
+- p92 idx 13 [date]: …永祚五年十一月十一日
+- p94 idx 8 [date]: …永祚七年十一月十六日
+- p95 idx 6 [date]: …永祚十一年閏四月日
+- p96 idx 14 [date]: …福泰元年十一月日
 
 ### Việt: câu đối đề mục tiết (bỏ)
 - p7 TIẾT THỨ NHẤT: Trời chuyển, đất rung...

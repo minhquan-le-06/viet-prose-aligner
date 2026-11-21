@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import getpass
+import sys
 from pathlib import Path
 
 from .loader import load_engine
@@ -16,9 +17,14 @@ def find_pdf(folder: Path, suffix: str) -> Path | None:
     return hits[0] if hits else None
 
 
+def cache_dir(a: argparse.Namespace) -> Path:
+    return Path(a.cache) if getattr(a, "cache", None) else Path(a.review).resolve().parents[1] / ".cache" / a.book
+
+
 def build(a: argparse.Namespace):
     review = Path(a.review)
-    eng, _ = load_engine(a.book, Path(a.work), review, a.reviewer, fit=a.cmd == "serve" and not a.no_fit)
+    eng, _ = load_engine(a.book, Path(a.work), review, a.reviewer, fit=a.cmd == "serve" and not a.no_fit,
+                         cache=cache_dir(a))
     return eng
 
 
@@ -29,7 +35,7 @@ def cmd_serve(a: argparse.Namespace) -> int:
     pdfs = {"vi": Path(a.vi_pdf) if a.vi_pdf else find_pdf(REPO / "ocr-vi" / "docs" / "pdf", "vi"),
             "zh": Path(a.zh_pdf) if a.zh_pdf else find_pdf(REPO / "ocr-zh" / "docs" / "pdf", "han")}
     crops = Crops({"vi": vi_lines, "zh": zh_lines}, pdfs, {"vi": a.vi_dpi, "zh": a.zh_dpi},
-                  Path(a.cache) if a.cache else Path(a.review).resolve().parents[1] / ".cache" / a.book)
+                  cache_dir(a))
     print("images:", crops.available(), flush=True)
     return serve(eng, crops, a.port, not a.no_browser)
 
@@ -40,7 +46,17 @@ def cmd_export(a: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_migrate(a: argparse.Namespace) -> int:
+    from .migrate import migrate
+    migrate(Path(a.old_work), Path(a.old_review), Path(a.new_work), Path(a.out), a.force,
+            Path(a.report) if a.report else None)
+    return 0
+
+
 def main(argv=None) -> int:
+    for f in (sys.stdout, sys.stderr):
+        if hasattr(f, "reconfigure"):
+            f.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(prog="human-labelling")
     sub = ap.add_subparsers(dest="cmd", required=True)
     for name, fn in (("serve", cmd_serve), ("export", cmd_export)):
@@ -59,6 +75,11 @@ def main(argv=None) -> int:
     p.add_argument("--vi-dpi", type=int, default=300)
     p.add_argument("--zh-dpi", type=int, default=200)
     p.add_argument("--cache", help="rendered page cache (default human-labelling/.cache/<book>)")
+    p = sub.add_parser("migrate", help="carry a section's review (locks/edits/splits/tags/junk/summary) to a new align run")
+    p.add_argument("--old-work", required=True), p.add_argument("--old-review", required=True, help="old <sec>.json")
+    p.add_argument("--new-work", required=True), p.add_argument("--out", required=True, help="new <sec>.json (never overwritten without --force)")
+    p.add_argument("--force", action="store_true"), p.add_argument("--report", help="also write the report here")
+    p.set_defaults(func=cmd_migrate)
     a = ap.parse_args(argv)
     return a.func(a)
 

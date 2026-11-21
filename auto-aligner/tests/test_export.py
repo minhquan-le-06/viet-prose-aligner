@@ -70,3 +70,25 @@ def test_export_real(tmp_path):
     assert fails == []
     n = len((out / "hoan-chau-ky_parallel.tsv").read_text(encoding="utf-8").splitlines())
     assert n > 2000
+
+
+def test_junk_rows_left_out_but_covered(tmp_path):
+    work, rev = mk(tmp_path)
+    st = json.loads((rev / "1.1.json").read_text(encoding="utf-8"))
+    st["beads"][1]["junk"] = True
+    (rev / "1.1.json").write_text(json.dumps(st), encoding="utf-8")
+    out, fails = export.run("bk", work, rev, tmp_path / "out")
+    assert fails == []
+    assert (out / "bk_parallel.tsv").read_text(encoding="utf-8").splitlines() == ["甲。\tGiáp, ất", "丙。\tĐinh."]
+    assert "Hàng đánh dấu rác (bỏ khỏi TSV/XLSX): 1" in (out / "REPORT.md").read_text(encoding="utf-8")
+
+
+def test_summary_rows_are_valid_and_counted(tmp_path):
+    work, rev = mk(tmp_path)
+    st = json.loads((rev / "1.1.json").read_text(encoding="utf-8"))
+    st["beads"][1]["summary"] = True
+    (rev / "1.1.json").write_text(json.dumps(st), encoding="utf-8")
+    out, fails = export.run("bk", work, rev, tmp_path / "out")
+    assert fails == []
+    assert len((out / "bk_parallel.tsv").read_text(encoding="utf-8").splitlines()) == 3  # kept, not dropped
+    assert "Việt tóm lược\" (bản Việt gộp nhiều câu Hán; hợp lệ, giữ nguyên trong TSV/XLSX): 1" in (out / "REPORT.md").read_text(encoding="utf-8")

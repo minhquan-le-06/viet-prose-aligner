@@ -1,5 +1,7 @@
 # Hướng dẫn review gióng hàng Hán–Việt (Hoan Châu Ký)
 
+> **Từ tiết 1.2 trở đi (bản v2b): xem [`human-labelling/REVIEW_GUIDE.md`](human-labelling/REVIEW_GUIDE.md)** (quy trình, phím, quy tắc quyết định, ví dụ từ tiết 1.1 mẫu).
+
 Giao diện review nằm ở `human-labelling/`. Máy đã gióng sẵn; bạn chỉ sửa chỗ sai, mỗi chỗ sửa thành một ràng buộc cứng và cả tiết được gióng lại ngay.
 
 ## 1. Cài đặt (một lần)
@@ -57,21 +59,29 @@ Dòng cam dưới hàng là lý do của LLM; dòng "gợi ý tách" cho biết 
 
 | Phím | Việc |
 |---|---|
-| `↑` `↓` | hàng trước / sau |
-| `a` hoặc `Enter` | hàng đúng: duyệt (khoá) rồi sang hàng sau |
-| `←` `→` | dời ranh giới **Hán** với hàng sau một câu |
-| `Shift`+`←` `→` | dời ranh giới **Việt** một vế (mệnh đề) |
+| `↑` `↓` | hàng trước / sau (cả tiết hiện một lần, bấm chuột chỉ dời con trỏ) |
+| `Shift`+`↑` `↓` | chọn một dải hàng (cho `r`); `Esc` bỏ chọn |
+| `a` hoặc `Enter` | hàng đúng: duyệt (khoá) rồi sang hàng sau (nhảy ngay, lưu chạy nền) |
+| `←` | đẩy câu **Hán** đầu của hàng này **lên** hàng trên |
+| `→` | đẩy câu **Hán** cuối của hàng này **xuống** hàng dưới. Con trỏ đi theo câu, bấm tiếp để đẩy tiếp; hàng rỗng tự biến mất |
+| `Shift`+`←` `→` | như trên, một vế **Việt** (mệnh đề) |
 | `Alt`+`Shift`+`←` `→` | dời ranh giới Việt cả một câu |
-| `m` | gộp hàng với hàng sau |
+| `m` | gộp hàng với hàng sau (hỏi lại nếu cả hai hàng đều có câu Hán: mỗi hàng chỉ nên có 1 câu Hán) |
+| `Backspace` | gộp hàng này vào hàng trên |
+| `Delete` | đánh dấu hàng **rác** (gạch ngang, bỏ khỏi TSV/XLSX khi export); bấm lại để bỏ |
 | `s` | tách hàng (nhập số đơn vị Hán, số đơn vị Việt của phần đầu) |
-| `e` hoặc double-click | gõ lại chữ Hán/Việt: `Enter` lưu, `Esc` huỷ, `Tab` đổi ô |
+| `e` hoặc double-click | gõ lại chữ Hán/Việt: `Enter` lưu (phần xoá là xoá thật), `Ctrl`+`Enter` lưu và đẩy phần bị cắt sang hàng sau, `Esc` huỷ, `Tab` đổi ô |
+| `r` | **chia lại nhiều hàng**: hàng đang chọn (hoặc dải `Shift`+`↑↓`, mặc định hàng này và hàng sau) mở thành hai ô Hán/Việt, mỗi dòng một hàng. Dời dấu xuống dòng để chia lại, dòng trống = hàng thiếu một vế, sửa chữ được luôn. `Ctrl`+`Enter` lưu, `Esc` huỷ |
+| `v` | tab **Toàn văn**: Hán, MT, Việt từng hàng thẳng nhau; sửa được như tab Tiết (`e`/double-click, mũi tên, `r`...); nút *chép* chép cả cột theo đoạn |
 | `t` rồi `1`–`5`, `0` | gán/xoá loại lỗi (xem dưới) |
 | `u` | hoàn tác (chữ và khoá cùng lúc) |
 | `n` `p` | chỗ bất định kế tiếp / trước |
 | `i` | bật ảnh trang để đối chiếu |
 | `F` | đánh dấu cả tiết đã review xong |
+| `Ctrl`+`S` / nút **Lưu** | ghi mọi thay đổi xuống file review. **Không còn tự lưu**: chưa bấm Lưu thì tắt server là mất; `● chưa lưu` trên topbar báo còn thay đổi chưa ghi |
+| nút **Khôi phục** | bỏ mọi thay đổi chưa lưu, quay về lần lưu gần nhất |
 
-**Gõ chữ để dời chữ qua hàng khác:** xoá đuôi ô Việt hàng này (hoặc gõ thêm phần đầu của hàng sau). Ranh giới tự dời tới đó; nếu cắt giữa một vế, vế được tách làm hai. Sửa lỗi OCR thì chỉ cần gõ lại chữ. Văn bản gốc (`02_units`) không bao giờ bị ghi đè; mọi sửa nằm ở lớp phủ trong file review.
+**Dời chữ qua hàng khác:** nhanh nhất là `r` (chia lại nhiều hàng). Hoặc trong `e`: xoá đuôi ô Việt rồi bấm `Ctrl`+`Enter` (chỉ `Enter` thì phần xoá bị xoá thật); ranh giới dời tới đó, cắt giữa một vế thì vế được tách làm hai. Sửa lỗi OCR thì chỉ cần gõ lại chữ. Văn bản gốc (`02_units`) không bao giờ bị ghi đè; mọi sửa nằm ở lớp phủ trong file review.
 
 **Loại lỗi** (gán bằng `t`, dùng khi hàng máy gióng không phản ánh được bằng cách dời ranh giới):
 

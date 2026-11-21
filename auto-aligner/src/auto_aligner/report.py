@@ -51,20 +51,42 @@ def summary(rows):
 
 
 def run_align(work: Path, secs, null_pot: float, rounds: int, ablation: bool = True,
-              merge_pen: float = scorer.MERGE_PEN, cut_relief: float = scorer.CUT_RELIEF):
-    kw = {"rounds": rounds, "null_pot": null_pot, "merge_pen": merge_pen, "cut_relief": cut_relief}
+              merge_pen: float = scorer.MERGE_PEN, cut_relief: float = scorer.CUT_RELIEF,
+              quote_w: float = 0.0, type_prior: str = "onehot", null_ctx: tuple | None = None,
+              grid: dict | None = None, swap_p: dict | None = None):
+    """swap_p: the proposal-5 keys of scorer.json (swap_thr, swap_k, ..., extra_pot); None / swap_thr None = off."""
+    from . import swap
+    swap_p = dict(swap_p or {})
+    swap_kw = swap.params_of(swap_p)
+    ranges = extra_ranges(work, secs) if swap_p.get("extra_pot") is not None else []
+    extra = {}
+    for sec, lo, hi, *_ in ranges:
+        extra.setdefault(sec, []).append(((lo, hi), float(swap_p["extra_pot"])))
+    kw = {"rounds": rounds, "null_pot": null_pot, "merge_pen": merge_pen, "cut_relief": cut_relief,
+          "quote_w": quote_w, "type_prior": type_prior, "null_ctx": null_ctx, "swap_kw": swap_kw, "extra": extra,
+          "null_cut": swap_p.get("null_cut")}
     model, results, stats = scorer.fit_align(secs, FULL, **kw)
     rows = beads_out(secs, results, model)
+    n_swaps = sum(len(r.get("swaps") or {}) for r in results)
+    for s, res in zip(secs, results):
+        if res.get("swaps"):
+            swap.annotate(rows, s["sec"], res["swaps"], s["zids"], s["vids"])
+    tagged = swap.label_extra(rows, [(r[0], r[4], r[5], r[3]) for r in ranges]) if ranges else 0
+    stats.append({"swaps": n_swaps, "vi_extra": tagged, "extra_ranges": [r[:4] for r in ranges]})
     models, abl = {"full": model}, []
     for g in ABLATION if ablation else [g for g in SAVED.values() if g != FULL]:
         if g == FULL:
             r2 = rows
         else:
-            m2, res2, _ = scorer.fit_align(secs, g, **kw)
+            m2, res2, _ = scorer.fit_align(secs, g, **{**kw, "swap_kw": None})
             r2 = beads_out(secs, res2, m2)
             models.update({k: m2 for k, v in SAVED.items() if v == g})
         abl.append((g, summary(r2), f1(bead_keys(r2), bead_keys(rows)), f1(links(r2), links(rows))))
-    scorer.save_models(work / "scorer.json", models, null_pot, groups=SAVED,
+    # the shared parameter set (docs: work/<book>/PARAMS.md); align / UI / cpu_potentials read it back
+    params = {"merge_pen": merge_pen, "cut_relief": cut_relief, "quote_w": quote_w, "type_prior": type_prior,
+              "null_ctx_pot": None if null_ctx is None else null_ctx[0],
+              "null_ctx_thr": None if null_ctx is None else null_ctx[1], **(grid or {}), **swap_p}
+    scorer.save_models(work / "scorer.json", models, null_pot, **params, groups=SAVED,
                        ratio={s["sec"]: s["ratio"] for s in secs},
                        width_vi={s["sec"]: s.get("width_vi") for s in secs})
     from .refine import refine_semi
@@ -75,6 +97,21 @@ def run_align(work: Path, secs, null_pot: float, rounds: int, ablation: bool = T
     write_jsonl(work / "05_align.jsonl", rows)
     (work / "align_report.md").write_text(render(work, rows, model, stats, abl, null_pot), encoding="utf-8")
     return rows
+
+
+def extra_ranges(work: Path, secs) -> list[tuple]:
+    """校勘記 ranges (swap.jiaokanji_ranges) as Hán grid points: [(sec, i_lo, i_hi, where, zh_from, zh_to)]."""
+    from . import swap
+    lp, up = work / "01_lines.jsonl", work / "02_units.jsonl"
+    if not (lp.exists() and up.exists()):
+        return []
+    zh = [u for u in read_jsonl(up) if u["side"] == "zh"]
+    pos = {z: (s["sec"], i) for s in secs for i, z in enumerate(s["zids"])}
+    out = []
+    for sec, za, zb, where in swap.jiaokanji_ranges(read_jsonl(lp), zh):
+        if za in pos and zb in pos:
+            out.append((sec, pos[za][1], pos[zb][1] + 1, where, za, zb))
+    return out
 
 
 def _group(t: str) -> str:
@@ -166,6 +203,19 @@ def render(work: Path, rows, model, stats, abl, null_pot) -> str:
                 f"Hàng có câu Hán chứa ； bên trong: {ref['rows_with_semi']}; thử tách (1 câu Hán, ≥ 2 vế Việt): "
                 f"{ref['tried']}; nhận đề xuất `semi_split` (mọi bead con posterior ≥ 0.9 trên HMM cục bộ): "
                 f"**{ref['accepted']}**.", ""]
+    sw = next((x for x in stats if "swaps" in x), None)
+    if sw is not None:
+        out += ["## Đảo thứ tự (swap) và Việt thừa (đề xuất 5)", "",
+                f"Liên kết phi đơn điệu tách khỏi DP: **{sw['swaps']}** (hàng 1-0 của câu Hán + hàng 0-1 của vế Việt, "
+                f"`tag: swap`). Vùng 校勘記 \"bản Việt dài hơn\": {len(sw['extra_ranges'])}; hàng 0-1 gắn `vi_extra`: "
+                f"{sw['vi_extra']}.", ""]
+        for r in rows:
+            if r.get("tag") == "swap" and r["zh"]:
+                out.append(f"- {r['sec']} {r['zh'][0]} ↔ {', '.join(r['swap']['vi'])} (pot {r['swap']['pot']}): "
+                           f"{''.join(units[z]['text'] for z in r['zh'])[:40]} ↔ "
+                           f"{' '.join(units[v]['text'] for v in r['swap']['vi'])[:80]}")
+        out += [f"- 校勘記 {w}: tiết {sec}, Hán lưới {lo}..{hi}" for sec, lo, hi, w in sw["extra_ranges"]]
+        out.append("")
     out += mid_cuts(rows, units, mt)
 
     P = np.array([r["posterior"] for r in rows])

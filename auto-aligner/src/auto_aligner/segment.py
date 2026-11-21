@@ -19,12 +19,31 @@ VI_ABBR = {"v.v", "tr", "Tp", "TS", "ThS", "St", "Ng"}
 VI_CUT = set(",;:.?!…")
 VI_PAIRS = {"(": ")", "[": "]"}  # no clause cut inside brackets (translator notes, years)
 MIN_SYL = 2
+# Proposal 6 (off by default: it changes the Việt units, so emb.npz must be recomputed on Kaggle):
+# also cut a long clause before a conjunction, so one Việt sentence that translates two Hán sentences
+# without a comma ("… đi một hồi thì tới chân Ngọc Sơn") can be shared by two rows.
+CONJ_SPLIT = False
+VI_CONJ = ("thì", "rồi", "bèn")
+CONJ_MIN_SYL = 12   # only clauses at least this long
+CONJ_SIDE = (4, 3)  # syllables needed before the conjunction / from it to the end of the clause
 
 UNIT_ROLES = ("body", "verse")
 
 
+def _break_between(prev: dict, ln: dict) -> bool:
+    """Lines flagged `alone` (clean.py: demoted heading, date, closing formula) are units of their own.
+    A date broken over several lines (崇康十一年 / 月 / 日) stays one unit; a closing ends its paragraph."""
+    a, b = prev.get("alone"), ln.get("alone")
+    if a in ("heading", "closing") or b == "heading":
+        return True
+    if a == "date":
+        return b != "date"
+    return b == "date"
+
+
 def paragraphs(lines: list[dict]) -> list[dict]:
-    """Consecutive body/verse lines of one section; a new paragraph on `para`, role or section change."""
+    """Consecutive body/verse lines of one section; a new paragraph on `para`, role or section change,
+    and around `alone` lines."""
     out: list[dict] = []
     cur = None
     prev_kept = None
@@ -34,7 +53,7 @@ def paragraphs(lines: list[dict]) -> list[dict]:
                 prev_kept = ln  # markers, titles, phiên âm, "Nghĩa là:" break paragraphs
             continue
         new = (cur is None or ln["para"] or ln["sec"] != cur["sec"] or ln["role"] != cur["kind"]
-               or prev_kept is not cur["lines"][-1])
+               or prev_kept is not cur["lines"][-1] or _break_between(cur["lines"][-1], ln))
         if new:
             cur = {"sec": ln["sec"], "kind": ln["role"], "lines": []}
             out.append(cur)
@@ -169,6 +188,35 @@ def split_vi_clauses(text: str, a: int = 0, b: int | None = None) -> list[tuple[
     return [tuple(sp) for sp in spans]
 
 
+def conj_cuts(text: str, a: int, b: int) -> list[int]:
+    """Offsets (start of the conjunction word) where the clause text[a:b] is cut by proposal 6."""
+    if _syllables(text[a:b]) < CONJ_MIN_SYL:
+        return []
+    words, k = [], a
+    for w in text[a:b].split(" "):
+        words.append((k, w))
+        k += len(w) + 1
+    out, last = [], a
+    for k, w in words:
+        if w.lower() in VI_CONJ and k > a:
+            if _syllables(text[last:k]) >= CONJ_SIDE[0] and _syllables(text[k:b]) >= CONJ_SIDE[1]:
+                out.append(k)
+                last = k
+    return out
+
+
+def split_conj(text: str, spans: list[tuple[int, int]]) -> list[tuple[int, int]]:
+    out = []
+    for x, y in spans:
+        cuts = conj_cuts(text, x, y)
+        bounds = [x] + cuts + [y]
+        for p, q in zip(bounds, bounds[1:]):
+            while q > p and text[q - 1].isspace():
+                q -= 1
+            out.append((p, q))
+    return out
+
+
 def _src(cmap: list, a: int, b: int) -> list[list[int]]:
     out: list[list[int]] = []
     for pos in range(a, b):
@@ -183,9 +231,11 @@ def _src(cmap: list, a: int, b: int) -> list[list[int]]:
     return out
 
 
-def units(lines: list[dict], side: str, clauses: bool = True) -> list[dict]:
+def units(lines: list[dict], side: str, clauses: bool = True, conj: bool | None = None) -> list[dict]:
     """Hán: one unit per sentence (+ `semi`). Việt: one unit per clause (+ `sent`); clauses=False keeps
-    whole Việt sentences (used by the prep checks)."""
+    whole Việt sentences (used by the prep checks). conj (default CONJ_SPLIT): proposal 6, also cut long
+    clauses before thì / rồi / bèn (the pieces get `conj: true`)."""
+    conj = CONJ_SPLIT if conj is None else conj
     sep, split = ("", split_zh) if side == "zh" else (" ", split_vi)
     out, counters, para_no, sents = [], {}, {}, {}
     for p in paragraphs(lines):
@@ -200,7 +250,11 @@ def units(lines: list[dict], side: str, clauses: bool = True) -> list[dict]:
             if a == b:
                 continue
             sents[sec] = sents.get(sec, 0) + 1
-            for x, y in ([(a, b)] if side == "zh" or not clauses else split_vi_clauses(text, a, b)):
+            pieces = [(a, b)] if side == "zh" or not clauses else split_vi_clauses(text, a, b)
+            orig = set(map(tuple, pieces))
+            if conj and side == "vi" and clauses:
+                pieces = split_conj(text, pieces)
+            for x, y in pieces:
                 counters[sec] = counters.get(sec, 0) + 1
                 u = {"id": f"{side}{sec}-{counters[sec]:04d}", "side": side, "sec": sec,
                      "para": para_no[sec], "kind": "verse" if p["kind"] == "verse" else "prose",
@@ -209,5 +263,7 @@ def units(lines: list[dict], side: str, clauses: bool = True) -> list[dict]:
                     u["semi"] = zh_semi(u["text"])
                 else:
                     u["sent"] = sents[sec]
+                    if (x, y) not in orig:
+                        u["conj"] = True
                 out.append(u)
     return out

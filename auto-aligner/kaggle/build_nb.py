@@ -1,6 +1,6 @@
 """Build <name>.ipynb from <name>.py (cells split on lines starting with '# %%').
 
-Usage: python kaggle/build_nb.py [signals|llm|mt]   (llm and mt go to kaggle/<name>/, their own kernel folders)
+Usage: python kaggle/build_nb.py [signals|llm|mt|llm_region]   (llm, mt, llm_region go to kaggle/<name>/, their own kernel folders)
 """
 import json
 import sys
@@ -23,7 +23,7 @@ nb = {
                  "language_info": {"name": "python"}},
     "nbformat": 4, "nbformat_minor": 5,
 }
-out = (here / name / f"{name}.ipynb") if name in ("llm", "mt") else (here / f"{name}.ipynb")
+out = (here / name / f"{name}.ipynb") if name in ("llm", "mt", "llm_region") else (here / f"{name}.ipynb")
 out.parent.mkdir(exist_ok=True)
 out.write_text(json.dumps(nb, ensure_ascii=False, indent=1), encoding="utf-8")
 print(out)

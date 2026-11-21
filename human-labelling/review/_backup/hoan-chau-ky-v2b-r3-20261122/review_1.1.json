@@ -1,0 +1,2947 @@
+{
+ "book": "hoan-chau-ky",
+ "sec": "1.1",
+ "reviewer": "semic",
+ "updated": "2026-11-21T10:55:08+00:00",
+ "reviewed": false,
+ "locks": [
+  {
+   "b": [
+    15,
+    40,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.1-0016"
+   ],
+   "vi": [
+    "vi1.1-0041"
+   ],
+   "tag": null,
+   "op": "move",
+   "by": "semic",
+   "ts": "2026-11-21T05:34:05+00:00"
+  },
+  {
+   "b": [
+    68,
+    198,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.1-0069"
+   ],
+   "vi": [
+    "vi1.1-0199"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T06:04:19+00:00"
+  },
+  {
+   "b": [
+    69,
+    199,
+    1,
+    8
+   ],
+   "zh": [
+    "zh1.1-0070"
+   ],
+   "vi": [
+    "vi1.1-0200",
+    "vi1.1-0201",
+    "vi1.1-0202",
+    "vi1.1-0203",
+    "vi1.1-0204",
+    "vi1.1-0205",
+    "vi1.1-0206",
+    "vi1.1-0207"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T06:04:14+00:00"
+  },
+  {
+   "b": [
+    75,
+    221,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.1-0076"
+   ],
+   "vi": [
+    "vi1.1-0222a"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T06:02:57+00:00"
+  },
+  {
+   "b": [
+    76,
+    222,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.1-0077"
+   ],
+   "vi": [
+    "vi1.1-0222b"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T06:02:57+00:00"
+  },
+  {
+   "b": [
+    77,
+    223,
+    1,
+    6
+   ],
+   "zh": [
+    "zh1.1-0078"
+   ],
+   "vi": [
+    "vi1.1-0223",
+    "vi1.1-0224",
+    "vi1.1-0225",
+    "vi1.1-0226",
+    "vi1.1-0227",
+    "vi1.1-0228"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T06:02:54+00:00"
+  },
+  {
+   "b": [
+    92,
+    270,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.1-0093"
+   ],
+   "vi": [
+    "vi1.1-0270",
+    "vi1.1-0271",
+    "vi1.1-0272"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T06:00:36+00:00"
+  },
+  {
+   "b": [
+    93,
+    273,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.1-0094"
+   ],
+   "vi": [
+    "vi1.1-0273",
+    "vi1.1-0274"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T06:00:44+00:00"
+  },
+  {
+   "b": [
+    97,
+    281,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.1-0098"
+   ],
+   "vi": [
+    "vi1.1-0281",
+    "vi1.1-0282a"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T06:00:07+00:00"
+  },
+  {
+   "b": [
+    98,
+    283,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.1-0099"
+   ],
+   "vi": [
+    "vi1.1-0282b"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T06:00:07+00:00"
+  },
+  {
+   "b": [
+    99,
+    284,
+    1,
+    5
+   ],
+   "zh": [
+    "zh1.1-0100"
+   ],
+   "vi": [
+    "vi1.1-0283",
+    "vi1.1-0284",
+    "vi1.1-0285",
+    "vi1.1-0286",
+    "vi1.1-0287"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T06:00:03+00:00"
+  },
+  {
+   "b": [
+    112,
+    335,
+    1,
+    4
+   ],
+   "zh": [
+    "zh1.1-0113"
+   ],
+   "vi": [
+    "vi1.1-0334",
+    "vi1.1-0335",
+    "vi1.1-0336",
+    "vi1.1-0337a"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T05:57:19+00:00"
+  },
+  {
+   "b": [
+    113,
+    339,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.1-0114"
+   ],
+   "vi": [
+    "vi1.1-0337b"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T05:57:19+00:00"
+  },
+  {
+   "b": [
+    130,
+    383,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.1-0131"
+   ],
+   "vi": [
+    "vi1.1-0381",
+    "vi1.1-0382",
+    "vi1.1-0383"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T05:50:32+00:00"
+  },
+  {
+   "b": [
+    131,
+    386,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.1-0132"
+   ],
+   "vi": [
+    "vi1.1-0384"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "semic",
+   "ts": "2026-11-21T05:50:37+00:00"
+  }
+ ],
+ "edits": {
+  "vi1.1-0381": "Hiềm vì Cấn Dần dùng nước phá,",
+  "vi1.1-0382": "Con gái thường hay dễ góa chồng.",
+  "vi1.1-0383": "",
+  "vi1.1-0384": "Dặn dò xong, cụ già từ biệt ra đi.",
+  "vi1.1-0334": "Lại nói Nguyễn Cảnh sau khi chữa bệnh ở Yên Lạc về được ba bốn ngày",
+  "vi1.1-0335": "",
+  "vi1.1-0336": "",
+  "vi1.1-0337": "",
+  "vi1.1-0337a": "",
+  "vi1.1-0337b": "bỗng một hôm, nhìn qua rèm thưa, thấy có một người từ xa lững thững đi tới.",
+  "vi1.1-0283": "",
+  "vi1.1-0284": "",
+  "vi1.1-0285": "Sáng hôm sau,",
+  "vi1.1-0286": "Cảnh gánh một gánh củi vào làng đổi được hai đấu gạo trắng và một chai rượu tăm mang về,",
+  "vi1.1-0287": "bảo người nhà nấu cơm và đem các thứ hôm qua còn lại để lại bày cỗ cúng.",
+  "vi1.1-0282a": "há không thổ lộ hết chân tình”.",
+  "vi1.1-0282b": "Qua cách ăn nói của gia chủ, ông cụ biết Nguyễn Cảnh rất thành thật và cho rằng đây là con người sâu sắc.",
+  "vi1.1-0270": "Gặp hồi đói kém,",
+  "vi1.1-0271": "bố mẹ đều mất sớm.",
+  "vi1.1-0272": "Vì mộ các cụ hiện còn tại Chùa Nùng",
+  "vi1.1-0273": "nên chúng tôi không nỡ rời bỏ, định cứ lưu lại đây để giữ chỗ ở cũ của tổ tiên.",
+  "vi1.1-0274": "Che chum túp nhà nho nhỏ cho vợ con ở,",
+  "vi1.1-0223": "",
+  "vi1.1-0224": "",
+  "vi1.1-0225": "Cụ già nói:",
+  "vi1.1-0226": "“Hai cha con tôi từ Sa Nam định qua An Toàn đi Hiến Lãng thuộc tổng Đại Đồng tìm thăm người bạn cũ,",
+  "vi1.1-0227": "không dè lỡ đường,",
+  "vi1.1-0228": "chưa chuẩn bị gì cả”.",
+  "vi1.1-0222a": "Chủ nhà nhường giường cho khách ngồi.",
+  "vi1.1-0222b": "Được một lúc, chủ nhà sai làm cơm.",
+  "vi1.1-0200": "",
+  "vi1.1-0201": "Cụ già nghe nói,",
+  "vi1.1-0202": "đứng tần ngần hồi lâu,",
+  "vi1.1-0203": "không biết nên đi hay nên ở.",
+  "vi1.1-0204": "Cuối cùng chau mày nói với người thợ cày rằng:",
+  "vi1.1-0205": "“Nhà bác ở đây,",
+  "vi1.1-0206": "có thể cho chúng tôi về nghỉ tạm một đêm,",
+  "vi1.1-0207": "may khỏi cảnh màn trời chiếu đất?”.",
+  "vi1.1-0199": "Sao cụ không tìm một nơi để nghỉ chân có hơn không? Tội gì mà dấn thân vào chốn núi rừng nguy hiểm?”."
+ },
+ "splits": [
+  {
+   "id": "vi1.1-0282",
+   "parts": [
+    "vi1.1-0282a",
+    "vi1.1-0282b"
+   ]
+  },
+  {
+   "id": "vi1.1-0222",
+   "parts": [
+    "vi1.1-0222a",
+    "vi1.1-0222b"
+   ]
+  },
+  {
+   "id": "vi1.1-0337",
+   "parts": [
+    "vi1.1-0337a",
+    "vi1.1-0337b"
+   ]
+  }
+ ],
+ "log": [],
+ "beads": [
+  {
+   "zh": [
+    "zh1.1-0001"
+   ],
+   "vi": [
+    "vi1.1-0001"
+   ],
+   "type": "1-1",
+   "posterior": 0.9727,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0002"
+   ],
+   "vi": [
+    "vi1.1-0002",
+    "vi1.1-0003"
+   ],
+   "type": "1-2",
+   "posterior": 0.8999,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0003"
+   ],
+   "vi": [
+    "vi1.1-0004",
+    "vi1.1-0005"
+   ],
+   "type": "1-2",
+   "posterior": 0.904,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0004"
+   ],
+   "vi": [
+    "vi1.1-0006"
+   ],
+   "type": "1-1",
+   "posterior": 0.9985,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0005"
+   ],
+   "vi": [
+    "vi1.1-0007",
+    "vi1.1-0008",
+    "vi1.1-0009",
+    "vi1.1-0010"
+   ],
+   "type": "1-4",
+   "posterior": 0.7905,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0006"
+   ],
+   "vi": [
+    "vi1.1-0011",
+    "vi1.1-0012",
+    "vi1.1-0013"
+   ],
+   "type": "1-3",
+   "posterior": 0.7312,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0007"
+   ],
+   "vi": [
+    "vi1.1-0014",
+    "vi1.1-0015",
+    "vi1.1-0016"
+   ],
+   "type": "1-3",
+   "posterior": 0.9868,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0008"
+   ],
+   "vi": [
+    "vi1.1-0017",
+    "vi1.1-0018"
+   ],
+   "type": "1-2",
+   "posterior": 0.6687,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0009"
+   ],
+   "vi": [
+    "vi1.1-0019",
+    "vi1.1-0020",
+    "vi1.1-0021"
+   ],
+   "type": "1-3",
+   "posterior": 0.6075,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0010"
+   ],
+   "vi": [
+    "vi1.1-0022",
+    "vi1.1-0023",
+    "vi1.1-0024",
+    "vi1.1-0025",
+    "vi1.1-0026",
+    "vi1.1-0027",
+    "vi1.1-0028"
+   ],
+   "type": "1-7",
+   "posterior": 0.5824,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0011"
+   ],
+   "vi": [
+    "vi1.1-0029",
+    "vi1.1-0030",
+    "vi1.1-0031"
+   ],
+   "type": "1-3",
+   "posterior": 0.9553,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0032"
+   ],
+   "type": "0-1",
+   "posterior": 0.6417,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0012"
+   ],
+   "vi": [
+    "vi1.1-0033",
+    "vi1.1-0034"
+   ],
+   "type": "1-2",
+   "posterior": 0.4917,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0013"
+   ],
+   "vi": [
+    "vi1.1-0035"
+   ],
+   "type": "1-1",
+   "posterior": 0.9979,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0014"
+   ],
+   "vi": [
+    "vi1.1-0036",
+    "vi1.1-0037",
+    "vi1.1-0038"
+   ],
+   "type": "1-3",
+   "posterior": 0.9946,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0015"
+   ],
+   "vi": [
+    "vi1.1-0039",
+    "vi1.1-0040"
+   ],
+   "type": "1-2",
+   "posterior": 0.9592,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0016"
+   ],
+   "vi": [
+    "vi1.1-0041"
+   ],
+   "type": "1-1",
+   "posterior": 0.4563,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0042"
+   ],
+   "type": "0-1",
+   "posterior": 0.4556,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0043"
+   ],
+   "type": "0-1",
+   "posterior": 0.4718,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0044"
+   ],
+   "type": "0-1",
+   "posterior": 0.508,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0045"
+   ],
+   "type": "0-1",
+   "posterior": 0.5553,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0046"
+   ],
+   "type": "0-1",
+   "posterior": 0.5244,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0047"
+   ],
+   "type": "0-1",
+   "posterior": 0.8191,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0048"
+   ],
+   "type": "0-1",
+   "posterior": 0.748,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0017"
+   ],
+   "vi": [
+    "vi1.1-0049",
+    "vi1.1-0050",
+    "vi1.1-0051",
+    "vi1.1-0052",
+    "vi1.1-0053",
+    "vi1.1-0054",
+    "vi1.1-0055",
+    "vi1.1-0056"
+   ],
+   "type": "1-8",
+   "posterior": 0.6083,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0057"
+   ],
+   "type": "0-1",
+   "posterior": 0.7426,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0058"
+   ],
+   "type": "0-1",
+   "posterior": 0.9995,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0059"
+   ],
+   "type": "0-1",
+   "posterior": 0.9994,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0060"
+   ],
+   "type": "0-1",
+   "posterior": 0.9994,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0061"
+   ],
+   "type": "0-1",
+   "posterior": 0.9994,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0018"
+   ],
+   "vi": [
+    "vi1.1-0062",
+    "vi1.1-0063"
+   ],
+   "type": "1-2",
+   "posterior": 0.9881,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0019"
+   ],
+   "vi": [
+    "vi1.1-0064",
+    "vi1.1-0065"
+   ],
+   "type": "1-2",
+   "posterior": 0.6248,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0066"
+   ],
+   "type": "0-1",
+   "posterior": 0.6386,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0067"
+   ],
+   "type": "0-1",
+   "posterior": 0.6828,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0068"
+   ],
+   "type": "0-1",
+   "posterior": 0.7109,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0069"
+   ],
+   "type": "0-1",
+   "posterior": 0.7557,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0020"
+   ],
+   "vi": [
+    "vi1.1-0070",
+    "vi1.1-0071",
+    "vi1.1-0072",
+    "vi1.1-0073",
+    "vi1.1-0074",
+    "vi1.1-0075",
+    "vi1.1-0076"
+   ],
+   "type": "1-7",
+   "posterior": 0.9468,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0021"
+   ],
+   "vi": [
+    "vi1.1-0077",
+    "vi1.1-0078"
+   ],
+   "type": "1-2",
+   "posterior": 0.9917,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0022"
+   ],
+   "vi": [
+    "vi1.1-0079",
+    "vi1.1-0080",
+    "vi1.1-0081"
+   ],
+   "type": "1-3",
+   "posterior": 0.9989,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0023"
+   ],
+   "vi": [
+    "vi1.1-0082"
+   ],
+   "type": "1-1",
+   "posterior": 0.9956,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0024"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 0.9397,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0025"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 0.9145,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0026"
+   ],
+   "vi": [
+    "vi1.1-0083",
+    "vi1.1-0084"
+   ],
+   "type": "1-2",
+   "posterior": 0.3481,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0085"
+   ],
+   "type": "0-1",
+   "posterior": 0.311,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0086"
+   ],
+   "type": "0-1",
+   "posterior": 0.2772,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0087"
+   ],
+   "type": "0-1",
+   "posterior": 0.2571,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0027"
+   ],
+   "vi": [
+    "vi1.1-0088"
+   ],
+   "type": "1-1",
+   "posterior": 0.2169,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0028"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 0.2103,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0089"
+   ],
+   "type": "0-1",
+   "posterior": 0.4687,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0029"
+   ],
+   "vi": [
+    "vi1.1-0090",
+    "vi1.1-0091",
+    "vi1.1-0092",
+    "vi1.1-0093",
+    "vi1.1-0094",
+    "vi1.1-0095"
+   ],
+   "type": "1-6",
+   "posterior": 0.2053,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0030"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 0.3387,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0031"
+   ],
+   "vi": [
+    "vi1.1-0096",
+    "vi1.1-0097",
+    "vi1.1-0098",
+    "vi1.1-0099"
+   ],
+   "type": "1-4",
+   "posterior": 0.3278,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0032"
+   ],
+   "vi": [
+    "vi1.1-0100",
+    "vi1.1-0101",
+    "vi1.1-0102",
+    "vi1.1-0103",
+    "vi1.1-0104"
+   ],
+   "type": "1-5",
+   "posterior": 0.4718,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0033"
+   ],
+   "vi": [
+    "vi1.1-0105",
+    "vi1.1-0106",
+    "vi1.1-0107"
+   ],
+   "type": "1-3",
+   "posterior": 0.4815,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0034"
+   ],
+   "vi": [
+    "vi1.1-0108",
+    "vi1.1-0109"
+   ],
+   "type": "1-2",
+   "posterior": 0.7281,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0035"
+   ],
+   "vi": [
+    "vi1.1-0110",
+    "vi1.1-0111"
+   ],
+   "type": "1-2",
+   "posterior": 0.9986,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0036"
+   ],
+   "vi": [
+    "vi1.1-0112",
+    "vi1.1-0113"
+   ],
+   "type": "1-2",
+   "posterior": 0.9994,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0037"
+   ],
+   "vi": [
+    "vi1.1-0114",
+    "vi1.1-0115"
+   ],
+   "type": "1-2",
+   "posterior": 0.9693,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0038"
+   ],
+   "vi": [
+    "vi1.1-0116",
+    "vi1.1-0117",
+    "vi1.1-0118",
+    "vi1.1-0119"
+   ],
+   "type": "1-4",
+   "posterior": 0.9711,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0039"
+   ],
+   "vi": [
+    "vi1.1-0120",
+    "vi1.1-0121"
+   ],
+   "type": "1-2",
+   "posterior": 0.9986,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0040"
+   ],
+   "vi": [
+    "vi1.1-0122",
+    "vi1.1-0123"
+   ],
+   "type": "1-2",
+   "posterior": 0.9989,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0041"
+   ],
+   "vi": [
+    "vi1.1-0124"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0042"
+   ],
+   "vi": [
+    "vi1.1-0125",
+    "vi1.1-0126",
+    "vi1.1-0127",
+    "vi1.1-0128",
+    "vi1.1-0129",
+    "vi1.1-0130"
+   ],
+   "type": "1-6",
+   "posterior": 0.9922,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0043"
+   ],
+   "vi": [
+    "vi1.1-0131",
+    "vi1.1-0132",
+    "vi1.1-0133",
+    "vi1.1-0134"
+   ],
+   "type": "1-4",
+   "posterior": 0.8933,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0044"
+   ],
+   "vi": [
+    "vi1.1-0135"
+   ],
+   "type": "1-1",
+   "posterior": 0.92,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0045"
+   ],
+   "vi": [
+    "vi1.1-0136",
+    "vi1.1-0137",
+    "vi1.1-0138"
+   ],
+   "type": "1-3",
+   "posterior": 0.9995,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0046"
+   ],
+   "vi": [
+    "vi1.1-0139",
+    "vi1.1-0140",
+    "vi1.1-0141"
+   ],
+   "type": "1-3",
+   "posterior": 0.9998,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0047"
+   ],
+   "vi": [
+    "vi1.1-0142"
+   ],
+   "type": "1-1",
+   "posterior": 0.9999,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0048"
+   ],
+   "vi": [
+    "vi1.1-0143",
+    "vi1.1-0144"
+   ],
+   "type": "1-2",
+   "posterior": 0.9655,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0049"
+   ],
+   "vi": [
+    "vi1.1-0145",
+    "vi1.1-0146"
+   ],
+   "type": "1-2",
+   "posterior": 0.9651,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0050"
+   ],
+   "vi": [
+    "vi1.1-0147",
+    "vi1.1-0148",
+    "vi1.1-0149",
+    "vi1.1-0150",
+    "vi1.1-0151",
+    "vi1.1-0152",
+    "vi1.1-0153",
+    "vi1.1-0154"
+   ],
+   "type": "1-8",
+   "posterior": 0.9998,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0051"
+   ],
+   "vi": [
+    "vi1.1-0155",
+    "vi1.1-0156"
+   ],
+   "type": "1-2",
+   "posterior": 0.9999,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0052"
+   ],
+   "vi": [
+    "vi1.1-0157",
+    "vi1.1-0158",
+    "vi1.1-0159",
+    "vi1.1-0160"
+   ],
+   "type": "1-4",
+   "posterior": 0.8511,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0053"
+   ],
+   "vi": [
+    "vi1.1-0161",
+    "vi1.1-0162",
+    "vi1.1-0163"
+   ],
+   "type": "1-3",
+   "posterior": 0.8831,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0054"
+   ],
+   "vi": [
+    "vi1.1-0164"
+   ],
+   "type": "1-1",
+   "posterior": 0.9998,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0055"
+   ],
+   "vi": [
+    "vi1.1-0165",
+    "vi1.1-0166"
+   ],
+   "type": "1-2",
+   "posterior": 0.993,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0056"
+   ],
+   "vi": [
+    "vi1.1-0167",
+    "vi1.1-0168",
+    "vi1.1-0169"
+   ],
+   "type": "1-3",
+   "posterior": 0.9917,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0057"
+   ],
+   "vi": [
+    "vi1.1-0170",
+    "vi1.1-0171"
+   ],
+   "type": "1-2",
+   "posterior": 0.9522,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0058"
+   ],
+   "vi": [
+    "vi1.1-0172",
+    "vi1.1-0173",
+    "vi1.1-0174"
+   ],
+   "type": "1-3",
+   "posterior": 0.9601,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0059"
+   ],
+   "vi": [
+    "vi1.1-0175",
+    "vi1.1-0176"
+   ],
+   "type": "1-2",
+   "posterior": 0.9829,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0060"
+   ],
+   "vi": [
+    "vi1.1-0177"
+   ],
+   "type": "1-1",
+   "posterior": 0.9775,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0061"
+   ],
+   "vi": [
+    "vi1.1-0178",
+    "vi1.1-0179",
+    "vi1.1-0180"
+   ],
+   "type": "1-3",
+   "posterior": 0.8632,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0062"
+   ],
+   "vi": [
+    "vi1.1-0181",
+    "vi1.1-0182"
+   ],
+   "type": "1-2",
+   "posterior": 0.8685,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0063"
+   ],
+   "vi": [
+    "vi1.1-0183"
+   ],
+   "type": "1-1",
+   "posterior": 0.9888,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0064"
+   ],
+   "vi": [
+    "vi1.1-0184",
+    "vi1.1-0185",
+    "vi1.1-0186",
+    "vi1.1-0187"
+   ],
+   "type": "1-4",
+   "posterior": 0.9874,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0065"
+   ],
+   "vi": [
+    "vi1.1-0188",
+    "vi1.1-0189"
+   ],
+   "type": "1-2",
+   "posterior": 0.9996,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0066"
+   ],
+   "vi": [
+    "vi1.1-0190"
+   ],
+   "type": "1-1",
+   "posterior": 0.9908,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0067"
+   ],
+   "vi": [
+    "vi1.1-0191",
+    "vi1.1-0192"
+   ],
+   "type": "1-2",
+   "posterior": 0.9908,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0068"
+   ],
+   "vi": [
+    "vi1.1-0193",
+    "vi1.1-0194",
+    "vi1.1-0195",
+    "vi1.1-0196",
+    "vi1.1-0197",
+    "vi1.1-0198"
+   ],
+   "type": "1-6",
+   "posterior": 0.9931,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0069"
+   ],
+   "vi": [
+    "vi1.1-0199"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0070"
+   ],
+   "vi": [
+    "vi1.1-0200",
+    "vi1.1-0201",
+    "vi1.1-0202",
+    "vi1.1-0203",
+    "vi1.1-0204",
+    "vi1.1-0205",
+    "vi1.1-0206",
+    "vi1.1-0207"
+   ],
+   "type": "1-8",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0071"
+   ],
+   "vi": [
+    "vi1.1-0208",
+    "vi1.1-0209",
+    "vi1.1-0210"
+   ],
+   "type": "1-3",
+   "posterior": 0.9992,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0072"
+   ],
+   "vi": [
+    "vi1.1-0211",
+    "vi1.1-0212"
+   ],
+   "type": "1-2",
+   "posterior": 0.9994,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0073"
+   ],
+   "vi": [
+    "vi1.1-0213",
+    "vi1.1-0214",
+    "vi1.1-0215",
+    "vi1.1-0216"
+   ],
+   "type": "1-4",
+   "posterior": 0.9965,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0074"
+   ],
+   "vi": [
+    "vi1.1-0217",
+    "vi1.1-0218"
+   ],
+   "type": "1-2",
+   "posterior": 0.9892,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0075"
+   ],
+   "vi": [
+    "vi1.1-0219",
+    "vi1.1-0220",
+    "vi1.1-0221"
+   ],
+   "type": "1-3",
+   "posterior": 0.9901,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0076"
+   ],
+   "vi": [
+    "vi1.1-0222a"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0077"
+   ],
+   "vi": [
+    "vi1.1-0222b"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0078"
+   ],
+   "vi": [
+    "vi1.1-0223",
+    "vi1.1-0224",
+    "vi1.1-0225",
+    "vi1.1-0226",
+    "vi1.1-0227",
+    "vi1.1-0228"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0079"
+   ],
+   "vi": [
+    "vi1.1-0229",
+    "vi1.1-0230",
+    "vi1.1-0231"
+   ],
+   "type": "1-3",
+   "posterior": 0.9687,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0080"
+   ],
+   "vi": [
+    "vi1.1-0232",
+    "vi1.1-0233"
+   ],
+   "type": "1-2",
+   "posterior": 0.9992,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0081"
+   ],
+   "vi": [
+    "vi1.1-0234",
+    "vi1.1-0235",
+    "vi1.1-0236"
+   ],
+   "type": "1-3",
+   "posterior": 0.9894,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0082"
+   ],
+   "vi": [
+    "vi1.1-0237",
+    "vi1.1-0238",
+    "vi1.1-0239",
+    "vi1.1-0240"
+   ],
+   "type": "1-4",
+   "posterior": 0.9884,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0083"
+   ],
+   "vi": [
+    "vi1.1-0241"
+   ],
+   "type": "1-1",
+   "posterior": 0.9994,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0084"
+   ],
+   "vi": [
+    "vi1.1-0242",
+    "vi1.1-0243",
+    "vi1.1-0244"
+   ],
+   "type": "1-3",
+   "posterior": 0.9834,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0085"
+   ],
+   "vi": [
+    "vi1.1-0245",
+    "vi1.1-0246",
+    "vi1.1-0247",
+    "vi1.1-0248",
+    "vi1.1-0249"
+   ],
+   "type": "1-5",
+   "posterior": 0.967,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0086"
+   ],
+   "vi": [
+    "vi1.1-0250",
+    "vi1.1-0251"
+   ],
+   "type": "1-2",
+   "posterior": 0.9868,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0087"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 0.804,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0088"
+   ],
+   "vi": [
+    "vi1.1-0252",
+    "vi1.1-0253",
+    "vi1.1-0254",
+    "vi1.1-0255"
+   ],
+   "type": "1-4",
+   "posterior": 0.549,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0089"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 0.6469,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0090"
+   ],
+   "vi": [
+    "vi1.1-0256",
+    "vi1.1-0257",
+    "vi1.1-0258",
+    "vi1.1-0259"
+   ],
+   "type": "1-4",
+   "posterior": 0.6884,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0091"
+   ],
+   "vi": [
+    "vi1.1-0260",
+    "vi1.1-0261",
+    "vi1.1-0262",
+    "vi1.1-0263",
+    "vi1.1-0264"
+   ],
+   "type": "1-5",
+   "posterior": 0.7363,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0092"
+   ],
+   "vi": [
+    "vi1.1-0265",
+    "vi1.1-0266",
+    "vi1.1-0267",
+    "vi1.1-0268",
+    "vi1.1-0269"
+   ],
+   "type": "1-5",
+   "posterior": 0.982,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0093"
+   ],
+   "vi": [
+    "vi1.1-0270",
+    "vi1.1-0271",
+    "vi1.1-0272"
+   ],
+   "type": "1-3",
+   "posterior": 0.9653,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0094"
+   ],
+   "vi": [
+    "vi1.1-0273",
+    "vi1.1-0274"
+   ],
+   "type": "1-2",
+   "posterior": 0.724,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0095"
+   ],
+   "vi": [
+    "vi1.1-0275",
+    "vi1.1-0276",
+    "vi1.1-0277"
+   ],
+   "type": "1-3",
+   "posterior": 0.7388,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0096"
+   ],
+   "vi": [
+    "vi1.1-0278"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0097"
+   ],
+   "vi": [
+    "vi1.1-0279",
+    "vi1.1-0280"
+   ],
+   "type": "1-2",
+   "posterior": 0.9946,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0098"
+   ],
+   "vi": [
+    "vi1.1-0281",
+    "vi1.1-0282a"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0099"
+   ],
+   "vi": [
+    "vi1.1-0282b"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0100"
+   ],
+   "vi": [
+    "vi1.1-0283",
+    "vi1.1-0284",
+    "vi1.1-0285",
+    "vi1.1-0286",
+    "vi1.1-0287"
+   ],
+   "type": "1-5",
+   "posterior": 0.6987,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0101"
+   ],
+   "vi": [
+    "vi1.1-0288",
+    "vi1.1-0289",
+    "vi1.1-0290"
+   ],
+   "type": "1-3",
+   "posterior": 0.9337,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0102"
+   ],
+   "vi": [
+    "vi1.1-0291",
+    "vi1.1-0292"
+   ],
+   "type": "1-2",
+   "posterior": 0.8036,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0103"
+   ],
+   "vi": [
+    "vi1.1-0293",
+    "vi1.1-0294",
+    "vi1.1-0295",
+    "vi1.1-0296"
+   ],
+   "type": "1-4",
+   "posterior": 0.925,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0104"
+   ],
+   "vi": [
+    "vi1.1-0297",
+    "vi1.1-0298",
+    "vi1.1-0299",
+    "vi1.1-0300",
+    "vi1.1-0301"
+   ],
+   "type": "1-5",
+   "posterior": 0.9904,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0105"
+   ],
+   "vi": [
+    "vi1.1-0302"
+   ],
+   "type": "1-1",
+   "posterior": 0.9992,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0106"
+   ],
+   "vi": [
+    "vi1.1-0303"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0107"
+   ],
+   "vi": [
+    "vi1.1-0304",
+    "vi1.1-0305",
+    "vi1.1-0306"
+   ],
+   "type": "1-3",
+   "posterior": 0.9995,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0108"
+   ],
+   "vi": [
+    "vi1.1-0307",
+    "vi1.1-0308"
+   ],
+   "type": "1-2",
+   "posterior": 0.9711,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0109"
+   ],
+   "vi": [
+    "vi1.1-0309",
+    "vi1.1-0310",
+    "vi1.1-0311",
+    "vi1.1-0312",
+    "vi1.1-0313",
+    "vi1.1-0314",
+    "vi1.1-0315",
+    "vi1.1-0316"
+   ],
+   "type": "1-8",
+   "posterior": 0.9325,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0110"
+   ],
+   "vi": [
+    "vi1.1-0317",
+    "vi1.1-0318",
+    "vi1.1-0319",
+    "vi1.1-0320",
+    "vi1.1-0321",
+    "vi1.1-0322",
+    "vi1.1-0323"
+   ],
+   "type": "1-7",
+   "posterior": 0.718,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0111"
+   ],
+   "vi": [
+    "vi1.1-0324",
+    "vi1.1-0325",
+    "vi1.1-0326",
+    "vi1.1-0327",
+    "vi1.1-0328",
+    "vi1.1-0329",
+    "vi1.1-0330",
+    "vi1.1-0331"
+   ],
+   "type": "1-8",
+   "posterior": 0.7558,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0112"
+   ],
+   "vi": [
+    "vi1.1-0332",
+    "vi1.1-0333"
+   ],
+   "type": "1-2",
+   "posterior": 0.9788,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0113"
+   ],
+   "vi": [
+    "vi1.1-0334",
+    "vi1.1-0335",
+    "vi1.1-0336",
+    "vi1.1-0337a"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0114"
+   ],
+   "vi": [
+    "vi1.1-0337b"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0115"
+   ],
+   "vi": [
+    "vi1.1-0338",
+    "vi1.1-0339"
+   ],
+   "type": "1-2",
+   "posterior": 0.9982,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0116"
+   ],
+   "vi": [
+    "vi1.1-0340"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0117"
+   ],
+   "vi": [
+    "vi1.1-0341",
+    "vi1.1-0342",
+    "vi1.1-0343",
+    "vi1.1-0344",
+    "vi1.1-0345",
+    "vi1.1-0346"
+   ],
+   "type": "1-6",
+   "posterior": 0.9888,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0118"
+   ],
+   "vi": [
+    "vi1.1-0347"
+   ],
+   "type": "1-1",
+   "posterior": 0.9912,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0119"
+   ],
+   "vi": [
+    "vi1.1-0348",
+    "vi1.1-0349",
+    "vi1.1-0350"
+   ],
+   "type": "1-3",
+   "posterior": 0.6527,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0120"
+   ],
+   "vi": [
+    "vi1.1-0351",
+    "vi1.1-0352",
+    "vi1.1-0353",
+    "vi1.1-0354"
+   ],
+   "type": "1-4",
+   "posterior": 0.6197,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0121"
+   ],
+   "vi": [
+    "vi1.1-0355"
+   ],
+   "type": "1-1",
+   "posterior": 0.9949,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0122"
+   ],
+   "vi": [
+    "vi1.1-0356",
+    "vi1.1-0357"
+   ],
+   "type": "1-2",
+   "posterior": 0.9997,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0123"
+   ],
+   "vi": [
+    "vi1.1-0358",
+    "vi1.1-0359",
+    "vi1.1-0360"
+   ],
+   "type": "1-3",
+   "posterior": 0.9989,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0124"
+   ],
+   "vi": [
+    "vi1.1-0361",
+    "vi1.1-0362",
+    "vi1.1-0363"
+   ],
+   "type": "1-3",
+   "posterior": 0.9955,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0125"
+   ],
+   "vi": [
+    "vi1.1-0364",
+    "vi1.1-0365"
+   ],
+   "type": "1-2",
+   "posterior": 0.9999,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0126"
+   ],
+   "vi": [
+    "vi1.1-0366",
+    "vi1.1-0367",
+    "vi1.1-0368",
+    "vi1.1-0369",
+    "vi1.1-0370"
+   ],
+   "type": "1-5",
+   "posterior": 0.9939,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0127"
+   ],
+   "vi": [
+    "vi1.1-0371",
+    "vi1.1-0372",
+    "vi1.1-0373",
+    "vi1.1-0374"
+   ],
+   "type": "1-4",
+   "posterior": 0.8374,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0128"
+   ],
+   "vi": [
+    "vi1.1-0375",
+    "vi1.1-0376"
+   ],
+   "type": "1-2",
+   "posterior": 0.847,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0129"
+   ],
+   "vi": [
+    "vi1.1-0377"
+   ],
+   "type": "1-1",
+   "posterior": 0.9996,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0130"
+   ],
+   "vi": [
+    "vi1.1-0378",
+    "vi1.1-0379",
+    "vi1.1-0380"
+   ],
+   "type": "1-3",
+   "posterior": 0.9996,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0131"
+   ],
+   "vi": [
+    "vi1.1-0381",
+    "vi1.1-0382",
+    "vi1.1-0383"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0132"
+   ],
+   "vi": [
+    "vi1.1-0384"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0133"
+   ],
+   "vi": [
+    "vi1.1-0385",
+    "vi1.1-0386"
+   ],
+   "type": "1-2",
+   "posterior": 0.9985,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0134"
+   ],
+   "vi": [
+    "vi1.1-0387",
+    "vi1.1-0388",
+    "vi1.1-0389"
+   ],
+   "type": "1-3",
+   "posterior": 0.6423,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0135"
+   ],
+   "vi": [
+    "vi1.1-0390"
+   ],
+   "type": "1-1",
+   "posterior": 0.9756,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0136"
+   ],
+   "vi": [
+    "vi1.1-0391",
+    "vi1.1-0392",
+    "vi1.1-0393",
+    "vi1.1-0394"
+   ],
+   "type": "1-4",
+   "posterior": 0.9986,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0137"
+   ],
+   "vi": [
+    "vi1.1-0395"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0138"
+   ],
+   "vi": [
+    "vi1.1-0396"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0139"
+   ],
+   "vi": [
+    "vi1.1-0397",
+    "vi1.1-0398"
+   ],
+   "type": "1-2",
+   "posterior": 0.9935,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0140"
+   ],
+   "vi": [
+    "vi1.1-0399"
+   ],
+   "type": "1-1",
+   "posterior": 0.9938,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0141"
+   ],
+   "vi": [
+    "vi1.1-0400"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0142"
+   ],
+   "vi": [
+    "vi1.1-0401"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0143"
+   ],
+   "vi": [
+    "vi1.1-0402",
+    "vi1.1-0403",
+    "vi1.1-0404",
+    "vi1.1-0405",
+    "vi1.1-0406"
+   ],
+   "type": "1-5",
+   "posterior": 0.7821,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0144"
+   ],
+   "vi": [
+    "vi1.1-0407",
+    "vi1.1-0408"
+   ],
+   "type": "1-2",
+   "posterior": 0.744,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0145"
+   ],
+   "vi": [
+    "vi1.1-0409",
+    "vi1.1-0410",
+    "vi1.1-0411",
+    "vi1.1-0412",
+    "vi1.1-0413",
+    "vi1.1-0414",
+    "vi1.1-0415",
+    "vi1.1-0416"
+   ],
+   "type": "1-8",
+   "posterior": 0.7237,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.1-0417"
+   ],
+   "type": "0-1",
+   "posterior": 0.3838,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0146"
+   ],
+   "vi": [
+    "vi1.1-0418",
+    "vi1.1-0419",
+    "vi1.1-0420",
+    "vi1.1-0421"
+   ],
+   "type": "1-4",
+   "posterior": 0.6155,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.1-0147"
+   ],
+   "vi": [
+    "vi1.1-0422",
+    "vi1.1-0423",
+    "vi1.1-0424",
+    "vi1.1-0425"
+   ],
+   "type": "1-4",
+   "posterior": 0.9742,
+   "locked": false,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ],
+ "migrated_from": "review\\hoan-chau-ky\\1.1.json"
+}

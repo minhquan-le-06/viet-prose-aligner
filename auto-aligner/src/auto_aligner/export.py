@@ -56,7 +56,7 @@ def collect(work: Path, review: Path | None) -> tuple[list[dict], dict]:
         return r.get("status") or ("auto" if r.get("posterior", 0) >= 0.9 else "human")
 
     rows, info = [], {"reviewed": [], "partial": [], "unreviewed": [], "base": base_src, "tags": Counter(),
-                      "edited_atoms": 0, "splits": 0, "order": order, "units": units}
+                      "edited_atoms": 0, "splits": 0, "order": order, "units": units, "junk": [], "covered": []}
     for sec in sorted(order, key=sec_key):
         rp = (review / f"{sec}.json") if review else None
         if rp and rp.exists():
@@ -74,11 +74,16 @@ def collect(work: Path, review: Path | None) -> tuple[list[dict], dict]:
                     src = "reviewed"
                 else:
                     src = tri.get((tuple(b["zh"]), tuple(b["vi"])), "auto" if b.get("posterior", 0) >= 0.9 else "human")
-                rows.append(_row(sec, b["zh"], b["vi"], units, edits, src, b.get("tag"), edits))
+                r = _row(sec, b["zh"], b["vi"], units, edits, src, b.get("tag"), edits)
+                r["summary"] = bool(b.get("summary"))  # "Việt tóm lược": Han rows the Viet merged into one sentence
+                # junk rows (Del in the review UI) are left out of the corpus but still cover their units
+                (info["junk"] if b.get("junk") else rows).append(r)
+                info["covered"].append(r)
         else:
             info["unreviewed"].append(sec)
             for r in by_sec.get(sec, []):
                 rows.append(_row(sec, r["zh"], r["vi"], units, {}, status_of(r), None, {}))
+                info["covered"].append(rows[-1])
     return rows, info
 
 
@@ -219,7 +224,8 @@ def check(rows: list[dict], info: dict, tsv: Path, xlsx: Path) -> list[str]:
             if t != join_side(side, r[f"{side}_parts"]):
                 bad.append(f"pair {k} {r['sec']} {side}: cell is not its atoms joined ({'' if side == 'zh' else 'space'})")
     got: dict[str, dict[str, list[str]]] = {}
-    for r in rows:
+    keep = {id(r) for r in rows + info.get("junk", [])}  # junk rows still cover their units, in bead order
+    for r in [r for r in info.get("covered", []) if id(r) in keep] or rows:
         g = got.setdefault(r["sec"], {"zh": [], "vi": []})
         g["zh"] += r["zh"]
         g["vi"] += r["vi"]
@@ -253,7 +259,8 @@ def stats(rows: list[dict], info: dict) -> dict:
     for r in rows:
         per_sec.setdefault(r["sec"], Counter())[r["source"]] += 1
     return {"pairs": n, "types": types, "source": src, "per_sec": per_sec,
-            "empty_side": sum(1 for r in rows if not r["zh_text"] or not r["vi_text"])}
+            "empty_side": sum(1 for r in rows if (not r["zh_text"] or not r["vi_text"]) and not r.get("summary")),
+            "summary": sum(1 for r in rows if r.get("summary"))}
 
 
 def render_report(book: str, rows: list[dict], info: dict, st: dict, failures: list[str]) -> str:
@@ -264,7 +271,8 @@ def render_report(book: str, rows: list[dict], info: dict, st: dict, failures: l
            "chưa có tập vàng kiểm chứng độc lập và chưa đo sai số (calibration/audit). Đừng coi các cặp là đã kiểm định.", ""]
     out += ["## Kiểm tra tự động", *(["- Tất cả đạt."] if not failures else
                                       ["- **THẤT BẠI** (xem bên dưới):", *(f"  - {f}" for f in failures)]), ""]
-    out += ["## Số liệu", "", f"- Số cặp: **{st['pairs']}**", f"- Cặp có một vế rỗng (1-0/0-1): {st['empty_side']}",
+    out += ["## Số liệu", "", f"- Số cặp: **{st['pairs']}**", f"- Cặp có một vế rỗng (1-0/0-1, không tính hàng Việt tóm lược): {st['empty_side']}",
+            f"- Hàng nhãn \"Việt tóm lược\" (bản Việt gộp nhiều câu Hán; hợp lệ, giữ nguyên trong TSV/XLSX): {st['summary']}",
             f"- Nguồn dòng chưa review: `{info['base']}`", "", "### Loại bead", "", "| Loại | Số | Tỉ lệ |", "|---|---:|---:|"]
     out += [f"| {t} | {c} | {c / n:.1%} |" for t, c in sorted(st["types"].items(), key=lambda x: (-x[1], x[0]))]
     out += ["", "### Nguồn dòng", "", "| Nguồn | Số | Tỉ lệ |", "|---|---:|---:|"]
@@ -282,12 +290,13 @@ def render_report(book: str, rows: list[dict], info: dict, st: dict, failures: l
         out.append(f"| {sec} | {sum(c.values())} | {c['reviewed']} | {c['auto']} | {c['llm']} | {c['human']} |")
     out += ["", "### Nhãn lỗi (từ các khoá trong file review)", ""]
     out += [f"- {t}: {c}" for t, c in sorted(info["tags"].items())] or ["- (chưa có nhãn)"]
-    out += ["", f"Văn bản đã sửa tay: {info['edited_atoms']} đơn vị; tách đơn vị: {info['splits']}.", ""]
+    out += ["", f"Văn bản đã sửa tay: {info['edited_atoms']} đơn vị; tách đơn vị: {info['splits']}.",
+            f"Hàng đánh dấu rác (bỏ khỏi TSV/XLSX): {len(info.get('junk', []))}.", ""]
     return "\n".join(out)
 
 
 def stat_table(book: str, st: dict, info: dict) -> list[list]:
-    t = [["Chỉ số", "Giá trị"], ["Sách", book], ["Số cặp", st["pairs"]], ["Cặp có vế rỗng", st["empty_side"]]]
+    t = [["Chỉ số", "Giá trị"], ["Sách", book], ["Số cặp", st["pairs"]], ["Cặp có vế rỗng", st["empty_side"]], ["Hàng Việt tóm lược", st["summary"]]]
     t += [[f"Loại {k}", v] for k, v in sorted(st["types"].items())]
     t += [[f"Nguồn {k}", st["source"].get(k, 0)] for k in ("reviewed", "auto", "llm", "human")]
     t += [["Tiết đã review", ", ".join(info["reviewed"])], ["Ghi chú", "Chưa có gold, chưa có audit"]]

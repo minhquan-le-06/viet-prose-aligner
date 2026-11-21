@@ -94,3 +94,11 @@ def test_crossing_hans_follow_clauses():
     pot.update({tuple(map(int, bd)): -5.0 for bd in f["nulls"]})
     path = run(2, 3, pot)["path"]
     assert path == [(0, 0, 1, 2), (1, 2, 1, 1)]
+
+
+def test_hanfirst_bead_types_have_one_zh_sentence():
+    from auto_aligner.align import band_beads, bead_types
+    assert all(a <= 1 for a, _ in bead_types())
+    assert (0, 1) in bead_types() and (1, 0) in bead_types() and (1, 8) in bead_types()
+    assert all(bd[2] <= 1 for bd in band_beads(6, 12, 12))
+    assert any(bd[2] == 2 for bd in band_beads(6, 12, 12, types=bead_types(3)))

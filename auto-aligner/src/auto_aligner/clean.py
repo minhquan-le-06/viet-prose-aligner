@@ -29,6 +29,15 @@ TIET_ZH = re.compile(r"^第([一二三四])節")
 # page numbers of the printed collection that the OCR read into the text: (二八七), (三三七。)
 ZH_PAGE_NO = re.compile(r"[(（][〇一二三四五六七八九十百]+。?[)）]")
 
+# OCR junk on the Hán side: bare page numbers (二八五) and the scan watermark 好學 / 近平知 / PDG
+ZH_NUM_LINE = re.compile(r"^[〇一二三四五六七八九十百]{1,4}$")
+ZH_WATERMARK = re.compile(r"好[學覺]|近[乎平]知|PDG|PD|[ 　]")
+ZH_WATERMARK_WORDS = ("好學", "好覺", "近乎知", "近平知", "PDG")
+# unterminated units: a date line (永定元年月日 / 崇康十一年 + 月 + 日 on separate lines) and closing formulas
+ZH_DATE = re.compile(r"^(?:[一-鿿]{1,6}年)?(?:閏?[〇一二三四五六七八九十]{0,3}月)?(?:[初〇一二三四五六七八九十]{0,3}日)?。?$")
+ZH_DATE_TAIL = re.compile(r"^(?:閏?[〇一二三四五六七八九十]{0,3}月)?(?:[初〇一二三四五六七八九十]{0,3}日)?。?$")
+ZH_CLOSING = re.compile(r"(?:[茲兹]書|[茲兹]詞|謹表|謹啟|謹啓)。?$")
+
 FOOTNOTE_GAP = 25      # px at 300 dpi: footnote block starts after a visible gap
 PARA_INDENT = 50       # px at 300 dpi: first-line indent of a Việt paragraph
 PHIEN_AM_MAX = 14      # longest poem block (lines) searched back from "Nghĩa là:"
@@ -44,7 +53,7 @@ def _nfc(s: str) -> str:
 def _base(r: dict, side: str) -> dict:
     return {"side": side, "page": r["page"], "idx": r["idx"], "text": _nfc(r["text"]),
             "kind": r["kind"], "flags": r.get("flags", []), "box": r.get("box"),
-            "role": None, "reason": None, "sec": None, "para": False}
+            "role": None, "reason": None, "sec": None, "para": False, "alone": None}
 
 
 def _drop(line: dict, reason: str) -> None:
@@ -233,7 +242,8 @@ def clean_zh(raw: list[dict], pages: tuple[int, int]) -> tuple[list[dict], dict]
     for ln, r in zip(lines, raw):
         ln["para"] = bool(r.get("para"))
     lo, hi = pages
-    report = {"jiaokanji": [], "running_heads": 0, "warnings": []}
+    report = {"jiaokanji": [], "running_heads": 0, "warnings": [],
+              "junk": {"page_no": [], "watermark": []}, "alone": []}
     for rows in _by_page(lines).values():
         # 校勘記 runs from its marker column to the left edge of the page (text reads right → left);
         # use the column position, since reading order can put note columns before the marker
@@ -251,6 +261,11 @@ def clean_zh(raw: list[dict], pages: tuple[int, int]) -> tuple[list[dict], dict]
                 _drop(ln, ln["kind"])
             elif not ln["text"]:
                 _drop(ln, "empty")
+            elif ln["kind"] == "body" and ZH_NUM_LINE.match(ln["text"]):
+                _drop(ln, "ocr_page_no")
+                report["junk"]["page_no"].append((ln["page"], ln["idx"], ln["text"]))
+            elif _is_watermark(ln, report):
+                pass
             elif ln["kind"] == "heading":
                 t = ln["text"]
                 if "回" in t and "節" in t:
@@ -261,13 +276,48 @@ def clean_zh(raw: list[dict], pages: tuple[int, int]) -> tuple[list[dict], dict]
                 elif TIET_ZH.match(t):
                     ln["role"] = "tiet"
                 else:
-                    ln["role"] = "body"
+                    ln["role"], ln["alone"] = "body", "heading"  # demoted heading: its own unit
                     report["warnings"].append(f"unrecognised heading kept as body: p{ln['page']} {t}")
             else:
                 ln["role"] = "body"
     stream = [ln for ln in lines if ln["role"] != "drop"]
+    _mark_alone(stream, report)
     _assign_sections(stream, report)
     return lines, report
+
+
+def _is_watermark(ln: dict, report: dict) -> bool:
+    """Strip the scan watermark; a line that was only watermark is dropped."""
+    t = ln["text"]
+    if not any(w in t for w in ZH_WATERMARK_WORDS):
+        return False
+    rest = ZH_WATERMARK.sub("", t)
+    report["junk"]["watermark"].append((ln["page"], ln["idx"], t))
+    if rest:
+        ln["text"] = rest  # watermark glued to real text (顺化鎮好學近平知PD)
+        return False
+    _drop(ln, "watermark")
+    return True
+
+
+def _mark_alone(stream: list[dict], report: dict) -> None:
+    """Hán lines that end without 。！？ yet are units of their own: a date line (possibly broken over
+    several lines: 崇康十一年 / 月 / 日) and a line ending in a closing formula (兹書, 謹表 ...).
+    A demoted heading was already marked in clean_zh. Wrapped mid-sentence lines are left alone."""
+    prev = None
+    for ln in stream:
+        if ln["role"] != "body":
+            prev = None
+            continue
+        t = ln["text"]
+        if ln["alone"] is None:
+            if ZH_DATE.match(t) and ("年" in t or (prev is not None and prev["alone"] == "date" and ZH_DATE_TAIL.match(t))):
+                ln["alone"] = "date"
+            elif ZH_CLOSING.search(t):
+                ln["alone"] = "closing"
+        if ln["alone"]:
+            report["alone"].append((ln["page"], ln["idx"], ln["alone"], t[-20:]))
+        prev = ln
 
 
 # ---------------------------------------------------------------- shared

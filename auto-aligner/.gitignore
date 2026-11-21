@@ -13,3 +13,9 @@ kaggle_upload_mt/*.jsonl
 work/*/_mt_refresh_out/
 work/*/mt_requests.jsonl
 work/*/mt_stale.json
+# v2/v2b run leftovers: Kaggle in/out copies, old-run backups
+work/*/kaggle_out*/
+work/*/kaggle_upload*/
+work/*/r[0-9]/
+work/*/p6_conj/
+work/*/*.npz
