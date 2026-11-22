@@ -299,7 +299,7 @@ def main(argv=None) -> None:
     p.add_argument("--cut-relief", type=float, default=None,
                    help="added back per Việt span end inside a sentence (offsets the learnt cut_mid bias) (1.5)")
     p.add_argument("--quote-w", type=float, default=None, help="prior weight of quote_agree (0 = off)")
-    p.add_argument("--type-prior", choices=["onehot", "smooth"], default=None)
+    p.add_argument("--type-prior", choices=["onehot", "smooth", "grouped"], default=None)
     p.add_argument("--null-ctx-pot", type=float, default=None, help="deeper 1-0 potential when both neighbours have a good bead")
     p.add_argument("--null-ctx-thr", type=float, default=None, help="'good bead' = best potential of a neighbour row >= this (0)")
     p.add_argument("--swap-thr", type=float, default=None,

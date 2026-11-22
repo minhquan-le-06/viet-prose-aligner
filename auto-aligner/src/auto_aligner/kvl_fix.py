@@ -26,6 +26,34 @@ VI_CTX = [
 ]
 
 
+_DE_KEEP_PREV = {"đầu", "chủ", "kỳ", "khoa"}
+_DE_KEEP_NEXT = {"thi", "bài", "mục", "tên", "tựa", "thơ", "cập", "nghị", "phòng", "kháng", "xuất", "danh", "bạt", "kỳ", "cương"}
+_BE_PREV = {"xuống", "vượt", "trên", "giữa", "bờ", "to", "ra", "thần", "dưới"}
+_KE_NEXT = {"sai", "hết", "rõ", "lại", "cho", "rằng", "chuyện", "truyện", "tội"}
+_WORD = re.compile(r"(\w+)([^\w]*)", re.U)
+
+
+def _ctx_tones(text: str) -> str:
+    """đề->để, bề->bể, kề->kể by neighbouring words (tone only). Ambiguous cases that no rule covers stay."""
+    ws = [(m.group(1), m.start(1), m.end(1), m.group(2)) for m in _WORD.finditer(text)]
+    out, last = [], 0
+    for k, (w, a, b, tail) in enumerate(ws):
+        lw = w.lower()
+        prev = ws[k - 1][0].lower() if k else ""
+        nxt = ws[k + 1][0].lower() if k + 1 < len(ws) else ""
+        new = None
+        if lw == "đề" and prev not in _DE_KEEP_PREV and nxt not in _DE_KEEP_NEXT:
+            new = "để"
+        elif lw == "bề" and prev in _BE_PREV:
+            new = "bể"
+        elif lw == "kề" and (nxt in _KE_NEXT or text[b:b + 1] == ":"):
+            new = "kể"
+        if new:
+            out.append(text[last:a] + _keep_case(w, new))
+            last = b
+    return "".join(out) + text[last:] if out else text
+
+
 def _keep_case(old: str, new: str) -> str:
     return new[0].upper() + new[1:] if old[:1].isupper() else new
 
@@ -38,6 +66,7 @@ def fix_vi_text(text: str, log: list, where) -> str:
         log.append((*where, "marker", text, out))
     for bad, good in VI_SAFE.items():
         out = re.sub(rf"\b{bad}\b", good, out, flags=re.I)
+    out = _ctx_tones(out)
     for rx, good in VI_CTX:
         if rx.groups == 2:  # keep the context word, change only the last group
             out = rx.sub(lambda m, g=good: m.group(1) + _keep_case(m.group(2), g), out)

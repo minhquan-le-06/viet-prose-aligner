@@ -116,7 +116,12 @@ def load_models(path: Path) -> tuple[dict, dict]:
 def feature_cols(groups: list[str], type_prior: str = "onehot") -> list[int]:
     """type_prior "onehot": one weight per bead type (legacy; rare types get inflated weights, e.g. 1-7 = -8 sd);
     "smooth": no per-type weight, only smooth terms in b (b, b²)."""
-    types = [f"t{a}{b}" for a, b in TYPES] if type_prior == "onehot" else ["b_lin", "b_sq"]
+    if type_prior == "onehot":
+        types = [f"t{a}{b}" for a, b in TYPES]
+    elif type_prior == "grouped":  # one weight per common type (b <= 4), smooth in b for the long tail (Kiến Văn Lục)
+        types = [f"t{a}{b}" for a, b in TYPES if b <= 4] + ["b_lin", "b_sq"]
+    else:
+        types = ["b_lin", "b_sq"]
     return [NAMES.index(f) for f in [f for g in groups for f in GROUPS[g]] + types]
 
 

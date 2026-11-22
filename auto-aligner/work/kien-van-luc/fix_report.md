@@ -15,3 +15,12 @@ Mã: `auto-aligner/src/auto_aligner/{clean,kvl_fix,books}.py`; mọi thay đổi
 Kết quả: 2.718 vế Việt (trước 2.876), 823 câu Hán, 842 bead, posterior ≥ 0,9: 63,7% (trước 54,1%).
 Phân bố: 1-2 189, 1-3 181, 1-1 112, 1-4 103, 1-5 80, 1-6 61, 1-0 39, 1-7 27, 0-1 19, 1-11 14, 1-8 11, 1-9 5, 1-12 1.
 Kiểm lại: 1.1 bead #0 (1-9), #1 (1-6) đã đúng về ranh giới; #19/#20 (1.1) vẫn posterior thấp (0,45 / 0,19), để người soát. 1.5 #0 1-3, #1 1-6.
+
+## Vòng 2 (QA c1dee4d)
+
+- **type_prior:** KVL chạy `align --type-prior smooth` (lưu trong `scorer.json`; human-labelling đọc lại từ đó; HC không đổi). Thêm lựa chọn `grouped` (onehot cho b ≤ 4 + b_lin/b_sq) vào `scorer.feature_cols`; thử smooth/grouped × cut_relief 1.5/0.75/0: không khác về 3 lỗi dưới, nên giữ smooth + mặc định.
+- **Kiểm bằng đọc 3 chỗ:** zh1.1-0020 1-9 và zh0021 1-5 **đã đúng** (trước 1-8/1-6). 1.5: zh0009 1-4 đúng (trước 1-5 ở smooth/1-4 ở c1dee4d), nhưng **zh0003 vẫn 1-6 (đúng 1-5), zh0004 1-12 (đúng 1-13), zh0010 1-12 (đúng 1-13), zh0011 1-5 (đúng 1-4)**: chưa sửa được; scorer thiếu tín hiệu ở ranh giới 1–2 vế này. Bead posterior 0,76–0,82, người soát sẽ thấy.
+- **Bead đổi ranh giới so với c1dee4d (tiết 1.1–1.5):** 1.1 zh0020/0021; 1.2 zh0005/0006; 1.4 zh0008/0009; 1.5 zh0010–0013. Đọc: 1.1, 1.2 (đúng), 1.4 (hợp lý), 1.5 zh0012 1-1 và zh0013 1-7 chưa chắc (posterior 0,53).
+- **Phân bố mới (833 bead, ≥ 0,9: 67,7%):** 1-2 182, 1-3 179, 1-4 114, 1-1 112, 1-5 81, 1-6 44, 1-0 42, 1-7 31, 1-8 16, 1-9 10, 0-1 10, 1-12 5, 1-11 5, 1-10 2 (c1dee4d: 842 bead, 63,7%).
+- **Dấu thanh theo ngữ cảnh:** đề→để (trừ sau đầu/chủ/kỳ/khoa hoặc trước thi/bài/mục/tên/…), bề→bể (sau xuống/vượt/trên/giữa/bờ/to/ra/thần/dưới), kề→kể (trước sai/hết/rõ/lại/cho/rằng/chuyện/truyện/tội hoặc "kề:"). Tổng 72 dòng đổi (xem `fix_log.tsv`, kind `tone/word`). Còn "bề"/"đề"/"kề": 3 (“đầu đề”, “chủ đề quan-hàm”, “ra đề lấy lãi” đã sửa → còn 2–3 đúng nghĩa).  Embedding Kaggle chưa tính lại cho ~50 vế Việt bị đổi dấu (id giữ nguyên, chênh lệch nhỏ); chạy lại `kaggle/build_kvl.py` + push nếu cần chính xác.
+- **Gộp đơn vị ngắt trang giữa câu:** đã làm (`_vi_story_after`): 52 chỗ sang trang trong cùng truyện, 38 chỗ dòng cuối chưa kết câu, 0 chỗ còn `para=True`.
