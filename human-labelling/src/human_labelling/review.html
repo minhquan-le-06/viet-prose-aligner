@@ -151,7 +151,7 @@ function focusRow(scroll){if(!S)return;
   const done=S.beads.filter(b=>b.locked).length,hum=S.beads.filter(b=>b.status=="human"&&!b.locked).length,junk=S.beads.filter(b=>b.junk).length,sm=S.beads.filter(b=>b.summary).length;
   $("#stat").textContent=`tiết ${S.sec}: hàng ${k+1}/${S.beads.length}${sel0!==null?` (chọn ${hi-lo+1})`:""} · đã khoá ${done} · chưa chắc ${hum}${junk?` · rác ${junk}`:""}${sm?` · tóm lược ${sm}`:""}${S.reviewed?" · ĐÃ DUYỆT":""} · hoàn tác được ${S.undo}`;
   if(mode=="text")markFull()}
-function img(side,p,i){const src=`/api/crop?side=${side}&page=${p}&idx=${i}`;let im=IMG.get(src);
+function img(side,p,i){const src=`/api/crop?side=${side}&page=${p}&idx=${i}&b=${ST?ST.book:""}`;let im=IMG.get(src);
   if(im===null)return null;if(im)return im.isConnected?im.cloneNode():im;
   im=new Image();im.loading="lazy";im.title=`p${p} #${i}`;im.onerror=()=>{IMG.set(src,null);document.querySelectorAll(`img[src="${src}"]`).forEach(e=>e.remove())};im.src=src;IMG.set(src,im);return im}
 function fillImgs(side,ids,el){if(!el||!ST||!ST.images||!ST.images[side])return;const U=S._U,seen=new Set();ids.forEach(id=>((U[side][id]||{}).src||[]).forEach(([p,i])=>{const key=p+"_"+i;if(seen.has(key))return;seen.add(key);
@@ -160,7 +160,7 @@ function fillImgs(side,ids,el){if(!el||!ST||!ST.images||!ST.images[side])return;
 let zmOpen=false;
 function zoomRow(x){if(!S||editing)return;const b=S.beads[x];if(!b)return;const U=S._U;zmOpen=true;k=x;
   const side=(sd,ids,cls)=>{const seen=new Set(),im=[];ids.forEach(id=>((U[sd][id]||{}).src||[]).forEach(([p,i])=>{const key=p+"_"+i;if(seen.has(key))return;seen.add(key);
-      if(ST&&ST.images&&ST.images[sd])im.push(`<img loading="lazy" src="/api/crop?side=${sd}&page=${p}&idx=${i}&scale=2" title="p${p} #${i}">`)}));
+      if(ST&&ST.images&&ST.images[sd])im.push(`<img loading="lazy" src="/api/crop?side=${sd}&page=${p}&idx=${i}&scale=2&b=${ST?ST.book:""}" title="p${p} #${i}">`)}));
     return `<div class="side ${sd}"><h4>${sd=="zh"?"Hán":"Việt"} · hàng #${x+1}</h4><div class="pair">${im.length?`<div class="imgs ${sd}">${im.join("")}</div>`:""}<textarea id="zm${sd}" class="${cls}" spellcheck="false"></textarea></div></div>`};
   $("#zmb").innerHTML=side("zh",b.zh,"zhta big")+side("vi",b.vi,"bigvi");
   $("#zmzh").value=rowText(b.zh,U.zh,true);$("#zmvi").value=rowText(b.vi,U.vi,false);
