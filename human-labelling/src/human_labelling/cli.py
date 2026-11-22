@@ -12,8 +12,13 @@ from .server import Crops, serve
 REPO = Path(__file__).resolve().parents[3]
 
 
-def find_pdf(folder: Path, suffix: str) -> Path | None:
-    hits = sorted(folder.glob(f"Hoan Ch*_{suffix}.pdf")) if folder.exists() else []
+PDF_GLOB = {"hoan-chau-ky": "Hoan Ch*_{suffix}.pdf", "kien-van-luc": "kien_van_luc_{suffix}.pdf"}
+
+
+def find_pdf(folder: Path, suffix: str, book: str = "hoan-chau-ky") -> Path | None:
+    """The book's own page PDF (never another book's: crops would come from the wrong pages)."""
+    pat = PDF_GLOB.get(book, book.replace("-", "_") + "_{suffix}.pdf").format(suffix=suffix)
+    hits = sorted(folder.glob(pat)) if folder.exists() else []
     return hits[0] if hits else None
 
 
@@ -32,8 +37,8 @@ def cmd_serve(a: argparse.Namespace) -> int:
     eng = build(a)
     vi_lines = Path(a.vi_lines or REPO / "ocr-vi" / "out" / a.book / "lines.jsonl")
     zh_lines = Path(a.zh_lines or REPO / "ocr-zh" / "out" / a.book / "lines.jsonl")
-    pdfs = {"vi": Path(a.vi_pdf) if a.vi_pdf else find_pdf(REPO / "ocr-vi" / "docs" / "pdf", "vi"),
-            "zh": Path(a.zh_pdf) if a.zh_pdf else find_pdf(REPO / "ocr-zh" / "docs" / "pdf", "han")}
+    pdfs = {"vi": Path(a.vi_pdf) if a.vi_pdf else find_pdf(REPO / "ocr-vi" / "docs" / "pdf", "vi", a.book),
+            "zh": Path(a.zh_pdf) if a.zh_pdf else find_pdf(REPO / "ocr-zh" / "docs" / "pdf", "han", a.book)}
     crops = Crops({"vi": vi_lines, "zh": zh_lines}, pdfs, {"vi": a.vi_dpi, "zh": a.zh_dpi},
                   cache_dir(a))
     print("images:", crops.available(), flush=True)

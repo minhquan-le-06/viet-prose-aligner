@@ -97,7 +97,7 @@ def make_handler(eng: Engine, crops: Crops):
                     if data is None:
                         self._send(404, b"no image", "text/plain")
                     else:
-                        self._send(200, data, "image/png", "max-age=86400")  # crops never change
+                        self._send(200, data, "image/png", "no-cache")  # same URL is another book's crop on the same port
                 else:
                     self._send(404, b"not found", "text/plain")
             except UserError as e:
