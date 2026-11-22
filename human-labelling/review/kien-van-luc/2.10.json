@@ -1,0 +1,4514 @@
+{
+ "book": "kien-van-luc",
+ "sec": "2.10",
+ "reviewer": "baophuc",
+ "updated": "2026-11-22T16:17:24+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    9
+   ],
+   "zh": [
+    "zh2.10-0001"
+   ],
+   "vi": [
+    "vi2.10-0001",
+    "vi2.10-0002",
+    "vi2.10-0003",
+    "vi2.10-0004",
+    "vi2.10-0005",
+    "vi2.10-0006",
+    "vi2.10-0007",
+    "vi2.10-0008",
+    "vi2.10-0009"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:06:13+00:00"
+  },
+  {
+   "b": [
+    1,
+    9,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.10-0002"
+   ],
+   "vi": [
+    "vi2.10-0010",
+    "vi2.10-0011"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:06:22+00:00"
+  },
+  {
+   "b": [
+    2,
+    11,
+    1,
+    3
+   ],
+   "zh": [
+    "zh2.10-0003"
+   ],
+   "vi": [
+    "vi2.10-0012",
+    "vi2.10-0013",
+    "vi2.10-0014"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:06:32+00:00"
+  },
+  {
+   "b": [
+    3,
+    14,
+    1,
+    4
+   ],
+   "zh": [
+    "zh2.10-0004"
+   ],
+   "vi": [
+    "vi2.10-0015",
+    "vi2.10-0016",
+    "vi2.10-0017",
+    "vi2.10-0018"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:06:36+00:00"
+  },
+  {
+   "b": [
+    4,
+    18,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.10-0005"
+   ],
+   "vi": [
+    "vi2.10-0019"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:06:45+00:00"
+  },
+  {
+   "b": [
+    5,
+    19,
+    1,
+    8
+   ],
+   "zh": [
+    "zh2.10-0006"
+   ],
+   "vi": [
+    "vi2.10-0020",
+    "vi2.10-0021",
+    "vi2.10-0022",
+    "vi2.10-0023",
+    "vi2.10-0024",
+    "vi2.10-0025",
+    "vi2.10-0026",
+    "vi2.10-0027"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:07:23+00:00"
+  },
+  {
+   "b": [
+    6,
+    27,
+    1,
+    6
+   ],
+   "zh": [
+    "zh2.10-0007"
+   ],
+   "vi": [
+    "vi2.10-0028",
+    "vi2.10-0029",
+    "vi2.10-0030",
+    "vi2.10-0031",
+    "vi2.10-0032",
+    "vi2.10-0033"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:07:40+00:00"
+  },
+  {
+   "b": [
+    7,
+    33,
+    1,
+    13
+   ],
+   "zh": [
+    "zh2.10-0008"
+   ],
+   "vi": [
+    "vi2.10-0034",
+    "vi2.10-0035",
+    "vi2.10-0036",
+    "vi2.10-0037",
+    "vi2.10-0038",
+    "vi2.10-0039",
+    "vi2.10-0040",
+    "vi2.10-0041",
+    "vi2.10-0042",
+    "vi2.10-0043",
+    "vi2.10-0044",
+    "vi2.10-0045",
+    "vi2.10-0046"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:09:54+00:00"
+  },
+  {
+   "b": [
+    8,
+    46,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.10-0009"
+   ],
+   "vi": [
+    "vi2.10-0047",
+    "vi2.10-0048"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:09:56+00:00"
+  },
+  {
+   "b": [
+    9,
+    48,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.10-0010"
+   ],
+   "vi": [
+    "vi2.10-0049",
+    "vi2.10-0050"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:09:59+00:00"
+  },
+  {
+   "b": [
+    10,
+    50,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.10-0011"
+   ],
+   "vi": [
+    "vi2.10-0051",
+    "vi2.10-0052"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:10:45+00:00"
+  },
+  {
+   "b": [
+    11,
+    52,
+    1,
+    6
+   ],
+   "zh": [
+    "zh2.10-0012"
+   ],
+   "vi": [
+    "vi2.10-0053",
+    "vi2.10-0054",
+    "vi2.10-0055",
+    "vi2.10-0056",
+    "vi2.10-0057",
+    "vi2.10-0058"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:10:47+00:00"
+  },
+  {
+   "b": [
+    12,
+    58,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.10-0013"
+   ],
+   "vi": [
+    "vi2.10-0059",
+    "vi2.10-0060"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:11:00+00:00"
+  },
+  {
+   "b": [
+    13,
+    60,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.10-0014"
+   ],
+   "vi": [
+    "vi2.10-0061"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "baophuc",
+   "ts": "2026-11-22T16:11:10+00:00"
+  }
+ ],
+ "edits": {
+  "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+  "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+  "vi2.10-0003": "Trước hôm đi thi Hội,",
+  "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+  "vi2.10-0005": "đứng xa trông lên gian giữa,",
+  "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+  "vi2.10-0007": "đeo đai ngọc,",
+  "vi2.10-0008": "cầm bút đang viết,",
+  "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+  "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+  "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+  "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+  "vi2.10-0022": "",
+  "vi2.10-0023": "",
+  "vi2.10-0024": "",
+  "vi2.10-0025": "",
+  "vi2.10-0026": "",
+  "vi2.10-0027": "",
+  "vi2.10-0028": "Ông lại gần",
+  "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+  "vi2.10-0030": "biết, nh",
+  "vi2.10-0031": "ư",
+  "vi2.10-0032": "ng không dám tiế",
+  "vi2.10-0033": "t lộ.",
+  "vi2.10-0034": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ,",
+  "vi2.10-0035": "bị trăng khuya thúc giục,",
+  "vi2.10-0036": "đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau,",
+  "vi2.10-0037": "khác nhau như thế nào.",
+  "vi2.10-0038": "Tờ chiếu phượng,",
+  "vi2.10-0039": "lộng-lẫy truyền đi từ lúc rõ sớm,",
+  "vi2.10-0040": "sao còn chưa lặn,",
+  "vi2.10-0041": "để cất dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân.",
+  "vi2.10-0042": "(Đại ý tả cảnh Vua tuần hành siêng năng và cầu hiền sốt-sắng).",
+  "vi2.10-0043": "Rực-rỡ thuyền rồng trăng đầy,",
+  "vi2.10-0044": "xem khắp nơi dân-tục dị, đồng.",
+  "vi2.10-0045": "Huy-hoàng chiếu phượng sao đưa,",
+  "vi2.10-0046": "tìm những khách hiền tài di-dật.",
+  "vi2.10-0051": "Khoa ấy ông thì hỏng,",
+  "vi2.10-0052": "rồi thi chật-vật mãi đến già chưa đỗ."
+ },
+ "splits": [],
+ "log": [
+  {
+   "ts": "2026-11-22T16:05:54+00:00",
+   "reviewer": "baophuc",
+   "op": "edit",
+   "k": 0,
+   "args": {
+    "flow": false,
+    "zh": "王用賓，嘉林名士，年二十一舉於鄉，赴禮闈前一夕，夢至一所，宫殿壯麗，遙望中間，上坐絳袍玉帶，秉筆而書，左右侍立成列。",
+    "vi": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm, năm hai mươi mốt tuồi đỗ Hương-cống. Trước hôm đi thi Hội, một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy, đứng xa trông lên gian giữa, trên có một ông mặc áo bào đỏ, đeo đai ngọc, cầm bút đang viết, các người giúp việc đứng thành hàng ở hai bên."
+   },
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [],
+    "edits": {},
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:06:13+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:05:54+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:06:22+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 1,
+   "args": {},
+   "at": [
+    1,
+    9
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:06:32+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 2,
+   "args": {},
+   "at": [
+    2,
+    11
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:06:36+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 3,
+   "args": {},
+   "at": [
+    3,
+    14
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:06:42+00:00",
+   "reviewer": "baophuc",
+   "op": "edit",
+   "k": 4,
+   "args": {
+    "flow": false,
+    "zh": "門者推出。",
+    "vi": "Người canh cửa đẩy ông ra."
+   },
+   "at": [
+    4,
+    18
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:06:45+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 4,
+   "args": {},
+   "at": [
+    4,
+    18
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:42+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:07:23+00:00",
+   "reviewer": "baophuc",
+   "op": "edit",
+   "k": 5,
+   "args": {
+    "flow": false,
+    "zh": "生顧見一人，袍笏而出，審之，亡友高生也。",
+    "vi": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra, nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh. "
+   },
+   "at": [
+    5,
+    19
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:07:40+00:00",
+   "reviewer": "baophuc",
+   "op": "edit",
+   "k": 6,
+   "args": {
+    "flow": false,
+    "zh": "生近問前程得失，高生曰：「我知之，不敢洩耳。」",
+    "vi": "Ông lại gần hỏi bước may rủi trên đường công danh sau này của mình ra sao, thì Cao-Sinh nói: Tôi biết, nhưng không dám tiết lộ. "
+   },
+   "at": [
+    6,
+    27
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": ""
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:08:12+00:00",
+   "reviewer": "baophuc",
+   "op": "edit",
+   "k": 7,
+   "args": {
+    "flow": false,
+    "zh": "生力叩之，高生授一聯云：「燦爛龍舟月泛，遍觀民俗之異同；煇煌鳳詔星傳，簡拔人中之俊彦。」",
+    "vi": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ, bị trăng khuya thúc giục, đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau, khác nhau như thế nào. Tờ chiếu phượng, lộng-lẫy truyền đi từ lúc rõ sớm, sao còn chưa lặn, để cắt dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân. (Đại ý tả cảnh Vua tuần hành siêng uăng và cầu hiền sốt-sắng). Rực-rỡ thuyền rồng trăng đầy, xem khắp nơi dân-tục dị, đồng. Huy-hoàng chiếu phượng sao đưa, tìm những khách hiền tài di-dật."
+   },
+   "at": [
+    7,
+    33
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     },
+     {
+      "b": [
+       6,
+       27,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0007"
+      ],
+      "vi": [
+       "vi2.10-0028",
+       "vi2.10-0029",
+       "vi2.10-0030",
+       "vi2.10-0031",
+       "vi2.10-0032",
+       "vi2.10-0033"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:40+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": "",
+     "vi2.10-0028": "Ông lại gần",
+     "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+     "vi2.10-0030": "biết, nh",
+     "vi2.10-0031": "ư",
+     "vi2.10-0032": "ng không dám tiế",
+     "vi2.10-0033": "t lộ."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:09:51+00:00",
+   "reviewer": "baophuc",
+   "op": "edit",
+   "k": 7,
+   "args": {
+    "flow": false,
+    "zh": "生力叩之，高生授一聯云：「燦爛龍舟月泛，遍觀民俗之異同；煇煌鳳詔星傳，簡拔人中之俊彦。」",
+    "vi": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ, bị trăng khuya thúc giục, đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau, khác nhau như thế nào. Tờ chiếu phượng, lộng-lẫy truyền đi từ lúc rõ sớm, sao còn chưa lặn, để cất dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân. (Đại ý tả cảnh Vua tuần hành siêng năng và cầu hiền sốt-sắng). Rực-rỡ thuyền rồng trăng đầy, xem khắp nơi dân-tục dị, đồng. Huy-hoàng chiếu phượng sao đưa, tìm những khách hiền tài di-dật."
+   },
+   "at": [
+    7,
+    33
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     },
+     {
+      "b": [
+       6,
+       27,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0007"
+      ],
+      "vi": [
+       "vi2.10-0028",
+       "vi2.10-0029",
+       "vi2.10-0030",
+       "vi2.10-0031",
+       "vi2.10-0032",
+       "vi2.10-0033"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:40+00:00"
+     },
+     {
+      "b": [
+       7,
+       33,
+       1,
+       13
+      ],
+      "zh": [
+       "zh2.10-0008"
+      ],
+      "vi": [
+       "vi2.10-0034",
+       "vi2.10-0035",
+       "vi2.10-0036",
+       "vi2.10-0037",
+       "vi2.10-0038",
+       "vi2.10-0039",
+       "vi2.10-0040",
+       "vi2.10-0041",
+       "vi2.10-0042",
+       "vi2.10-0043",
+       "vi2.10-0044",
+       "vi2.10-0045",
+       "vi2.10-0046"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:08:12+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": "",
+     "vi2.10-0028": "Ông lại gần",
+     "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+     "vi2.10-0030": "biết, nh",
+     "vi2.10-0031": "ư",
+     "vi2.10-0032": "ng không dám tiế",
+     "vi2.10-0033": "t lộ.",
+     "vi2.10-0034": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ,",
+     "vi2.10-0035": "bị trăng khuya thúc giục,",
+     "vi2.10-0036": "đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau,",
+     "vi2.10-0037": "khác nhau như thế nào.",
+     "vi2.10-0038": "Tờ chiếu phượng,",
+     "vi2.10-0039": "lộng-lẫy truyền đi từ lúc rõ sớm,",
+     "vi2.10-0040": "sao còn chưa lặn,",
+     "vi2.10-0041": "để cắt dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân.",
+     "vi2.10-0042": "(Đại ý tả cảnh Vua tuần hành siêng uăng và cầu hiền sốt-sắng).",
+     "vi2.10-0043": "Rực-rỡ thuyền rồng trăng đầy,",
+     "vi2.10-0044": "xem khắp nơi dân-tục dị, đồng.",
+     "vi2.10-0045": "Huy-hoàng chiếu phượng sao đưa,",
+     "vi2.10-0046": "tìm những khách hiền tài di-dật."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:09:54+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 7,
+   "args": {},
+   "at": [
+    7,
+    33
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     },
+     {
+      "b": [
+       6,
+       27,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0007"
+      ],
+      "vi": [
+       "vi2.10-0028",
+       "vi2.10-0029",
+       "vi2.10-0030",
+       "vi2.10-0031",
+       "vi2.10-0032",
+       "vi2.10-0033"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:40+00:00"
+     },
+     {
+      "b": [
+       7,
+       33,
+       1,
+       13
+      ],
+      "zh": [
+       "zh2.10-0008"
+      ],
+      "vi": [
+       "vi2.10-0034",
+       "vi2.10-0035",
+       "vi2.10-0036",
+       "vi2.10-0037",
+       "vi2.10-0038",
+       "vi2.10-0039",
+       "vi2.10-0040",
+       "vi2.10-0041",
+       "vi2.10-0042",
+       "vi2.10-0043",
+       "vi2.10-0044",
+       "vi2.10-0045",
+       "vi2.10-0046"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:51+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": "",
+     "vi2.10-0028": "Ông lại gần",
+     "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+     "vi2.10-0030": "biết, nh",
+     "vi2.10-0031": "ư",
+     "vi2.10-0032": "ng không dám tiế",
+     "vi2.10-0033": "t lộ.",
+     "vi2.10-0034": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ,",
+     "vi2.10-0035": "bị trăng khuya thúc giục,",
+     "vi2.10-0036": "đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau,",
+     "vi2.10-0037": "khác nhau như thế nào.",
+     "vi2.10-0038": "Tờ chiếu phượng,",
+     "vi2.10-0039": "lộng-lẫy truyền đi từ lúc rõ sớm,",
+     "vi2.10-0040": "sao còn chưa lặn,",
+     "vi2.10-0041": "để cất dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân.",
+     "vi2.10-0042": "(Đại ý tả cảnh Vua tuần hành siêng năng và cầu hiền sốt-sắng).",
+     "vi2.10-0043": "Rực-rỡ thuyền rồng trăng đầy,",
+     "vi2.10-0044": "xem khắp nơi dân-tục dị, đồng.",
+     "vi2.10-0045": "Huy-hoàng chiếu phượng sao đưa,",
+     "vi2.10-0046": "tìm những khách hiền tài di-dật."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:09:56+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 8,
+   "args": {},
+   "at": [
+    8,
+    46
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     },
+     {
+      "b": [
+       6,
+       27,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0007"
+      ],
+      "vi": [
+       "vi2.10-0028",
+       "vi2.10-0029",
+       "vi2.10-0030",
+       "vi2.10-0031",
+       "vi2.10-0032",
+       "vi2.10-0033"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:40+00:00"
+     },
+     {
+      "b": [
+       7,
+       33,
+       1,
+       13
+      ],
+      "zh": [
+       "zh2.10-0008"
+      ],
+      "vi": [
+       "vi2.10-0034",
+       "vi2.10-0035",
+       "vi2.10-0036",
+       "vi2.10-0037",
+       "vi2.10-0038",
+       "vi2.10-0039",
+       "vi2.10-0040",
+       "vi2.10-0041",
+       "vi2.10-0042",
+       "vi2.10-0043",
+       "vi2.10-0044",
+       "vi2.10-0045",
+       "vi2.10-0046"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:54+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": "",
+     "vi2.10-0028": "Ông lại gần",
+     "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+     "vi2.10-0030": "biết, nh",
+     "vi2.10-0031": "ư",
+     "vi2.10-0032": "ng không dám tiế",
+     "vi2.10-0033": "t lộ.",
+     "vi2.10-0034": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ,",
+     "vi2.10-0035": "bị trăng khuya thúc giục,",
+     "vi2.10-0036": "đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau,",
+     "vi2.10-0037": "khác nhau như thế nào.",
+     "vi2.10-0038": "Tờ chiếu phượng,",
+     "vi2.10-0039": "lộng-lẫy truyền đi từ lúc rõ sớm,",
+     "vi2.10-0040": "sao còn chưa lặn,",
+     "vi2.10-0041": "để cất dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân.",
+     "vi2.10-0042": "(Đại ý tả cảnh Vua tuần hành siêng năng và cầu hiền sốt-sắng).",
+     "vi2.10-0043": "Rực-rỡ thuyền rồng trăng đầy,",
+     "vi2.10-0044": "xem khắp nơi dân-tục dị, đồng.",
+     "vi2.10-0045": "Huy-hoàng chiếu phượng sao đưa,",
+     "vi2.10-0046": "tìm những khách hiền tài di-dật."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:09:59+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 9,
+   "args": {},
+   "at": [
+    9,
+    48
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     },
+     {
+      "b": [
+       6,
+       27,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0007"
+      ],
+      "vi": [
+       "vi2.10-0028",
+       "vi2.10-0029",
+       "vi2.10-0030",
+       "vi2.10-0031",
+       "vi2.10-0032",
+       "vi2.10-0033"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:40+00:00"
+     },
+     {
+      "b": [
+       7,
+       33,
+       1,
+       13
+      ],
+      "zh": [
+       "zh2.10-0008"
+      ],
+      "vi": [
+       "vi2.10-0034",
+       "vi2.10-0035",
+       "vi2.10-0036",
+       "vi2.10-0037",
+       "vi2.10-0038",
+       "vi2.10-0039",
+       "vi2.10-0040",
+       "vi2.10-0041",
+       "vi2.10-0042",
+       "vi2.10-0043",
+       "vi2.10-0044",
+       "vi2.10-0045",
+       "vi2.10-0046"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:54+00:00"
+     },
+     {
+      "b": [
+       8,
+       46,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0009"
+      ],
+      "vi": [
+       "vi2.10-0047",
+       "vi2.10-0048"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:56+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": "",
+     "vi2.10-0028": "Ông lại gần",
+     "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+     "vi2.10-0030": "biết, nh",
+     "vi2.10-0031": "ư",
+     "vi2.10-0032": "ng không dám tiế",
+     "vi2.10-0033": "t lộ.",
+     "vi2.10-0034": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ,",
+     "vi2.10-0035": "bị trăng khuya thúc giục,",
+     "vi2.10-0036": "đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau,",
+     "vi2.10-0037": "khác nhau như thế nào.",
+     "vi2.10-0038": "Tờ chiếu phượng,",
+     "vi2.10-0039": "lộng-lẫy truyền đi từ lúc rõ sớm,",
+     "vi2.10-0040": "sao còn chưa lặn,",
+     "vi2.10-0041": "để cất dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân.",
+     "vi2.10-0042": "(Đại ý tả cảnh Vua tuần hành siêng năng và cầu hiền sốt-sắng).",
+     "vi2.10-0043": "Rực-rỡ thuyền rồng trăng đầy,",
+     "vi2.10-0044": "xem khắp nơi dân-tục dị, đồng.",
+     "vi2.10-0045": "Huy-hoàng chiếu phượng sao đưa,",
+     "vi2.10-0046": "tìm những khách hiền tài di-dật."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:10:21+00:00",
+   "reviewer": "baophuc",
+   "op": "edit",
+   "k": 10,
+   "args": {
+    "flow": false,
+    "zh": "是科落第，潦倒至老。",
+    "vi": "Khoa ấy ông thì hỏng, rồi thi chật-vật mãi đến già chưa đỗ."
+   },
+   "at": [
+    10,
+    50
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     },
+     {
+      "b": [
+       6,
+       27,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0007"
+      ],
+      "vi": [
+       "vi2.10-0028",
+       "vi2.10-0029",
+       "vi2.10-0030",
+       "vi2.10-0031",
+       "vi2.10-0032",
+       "vi2.10-0033"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:40+00:00"
+     },
+     {
+      "b": [
+       7,
+       33,
+       1,
+       13
+      ],
+      "zh": [
+       "zh2.10-0008"
+      ],
+      "vi": [
+       "vi2.10-0034",
+       "vi2.10-0035",
+       "vi2.10-0036",
+       "vi2.10-0037",
+       "vi2.10-0038",
+       "vi2.10-0039",
+       "vi2.10-0040",
+       "vi2.10-0041",
+       "vi2.10-0042",
+       "vi2.10-0043",
+       "vi2.10-0044",
+       "vi2.10-0045",
+       "vi2.10-0046"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:54+00:00"
+     },
+     {
+      "b": [
+       8,
+       46,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0009"
+      ],
+      "vi": [
+       "vi2.10-0047",
+       "vi2.10-0048"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:56+00:00"
+     },
+     {
+      "b": [
+       9,
+       48,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0010"
+      ],
+      "vi": [
+       "vi2.10-0049",
+       "vi2.10-0050"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:59+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": "",
+     "vi2.10-0028": "Ông lại gần",
+     "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+     "vi2.10-0030": "biết, nh",
+     "vi2.10-0031": "ư",
+     "vi2.10-0032": "ng không dám tiế",
+     "vi2.10-0033": "t lộ.",
+     "vi2.10-0034": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ,",
+     "vi2.10-0035": "bị trăng khuya thúc giục,",
+     "vi2.10-0036": "đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau,",
+     "vi2.10-0037": "khác nhau như thế nào.",
+     "vi2.10-0038": "Tờ chiếu phượng,",
+     "vi2.10-0039": "lộng-lẫy truyền đi từ lúc rõ sớm,",
+     "vi2.10-0040": "sao còn chưa lặn,",
+     "vi2.10-0041": "để cất dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân.",
+     "vi2.10-0042": "(Đại ý tả cảnh Vua tuần hành siêng năng và cầu hiền sốt-sắng).",
+     "vi2.10-0043": "Rực-rỡ thuyền rồng trăng đầy,",
+     "vi2.10-0044": "xem khắp nơi dân-tục dị, đồng.",
+     "vi2.10-0045": "Huy-hoàng chiếu phượng sao đưa,",
+     "vi2.10-0046": "tìm những khách hiền tài di-dật."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:10:45+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 10,
+   "args": {},
+   "at": [
+    10,
+    50
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     },
+     {
+      "b": [
+       6,
+       27,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0007"
+      ],
+      "vi": [
+       "vi2.10-0028",
+       "vi2.10-0029",
+       "vi2.10-0030",
+       "vi2.10-0031",
+       "vi2.10-0032",
+       "vi2.10-0033"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:40+00:00"
+     },
+     {
+      "b": [
+       7,
+       33,
+       1,
+       13
+      ],
+      "zh": [
+       "zh2.10-0008"
+      ],
+      "vi": [
+       "vi2.10-0034",
+       "vi2.10-0035",
+       "vi2.10-0036",
+       "vi2.10-0037",
+       "vi2.10-0038",
+       "vi2.10-0039",
+       "vi2.10-0040",
+       "vi2.10-0041",
+       "vi2.10-0042",
+       "vi2.10-0043",
+       "vi2.10-0044",
+       "vi2.10-0045",
+       "vi2.10-0046"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:54+00:00"
+     },
+     {
+      "b": [
+       8,
+       46,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0009"
+      ],
+      "vi": [
+       "vi2.10-0047",
+       "vi2.10-0048"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:56+00:00"
+     },
+     {
+      "b": [
+       9,
+       48,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0010"
+      ],
+      "vi": [
+       "vi2.10-0049",
+       "vi2.10-0050"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:59+00:00"
+     },
+     {
+      "b": [
+       10,
+       50,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0011"
+      ],
+      "vi": [
+       "vi2.10-0051",
+       "vi2.10-0052"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:10:21+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": "",
+     "vi2.10-0028": "Ông lại gần",
+     "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+     "vi2.10-0030": "biết, nh",
+     "vi2.10-0031": "ư",
+     "vi2.10-0032": "ng không dám tiế",
+     "vi2.10-0033": "t lộ.",
+     "vi2.10-0034": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ,",
+     "vi2.10-0035": "bị trăng khuya thúc giục,",
+     "vi2.10-0036": "đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau,",
+     "vi2.10-0037": "khác nhau như thế nào.",
+     "vi2.10-0038": "Tờ chiếu phượng,",
+     "vi2.10-0039": "lộng-lẫy truyền đi từ lúc rõ sớm,",
+     "vi2.10-0040": "sao còn chưa lặn,",
+     "vi2.10-0041": "để cất dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân.",
+     "vi2.10-0042": "(Đại ý tả cảnh Vua tuần hành siêng năng và cầu hiền sốt-sắng).",
+     "vi2.10-0043": "Rực-rỡ thuyền rồng trăng đầy,",
+     "vi2.10-0044": "xem khắp nơi dân-tục dị, đồng.",
+     "vi2.10-0045": "Huy-hoàng chiếu phượng sao đưa,",
+     "vi2.10-0046": "tìm những khách hiền tài di-dật.",
+     "vi2.10-0051": "Khoa ấy ông thì hỏng,",
+     "vi2.10-0052": "rồi thi chật-vật mãi đến già chưa đỗ."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:10:47+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 11,
+   "args": {},
+   "at": [
+    11,
+    52
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     },
+     {
+      "b": [
+       6,
+       27,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0007"
+      ],
+      "vi": [
+       "vi2.10-0028",
+       "vi2.10-0029",
+       "vi2.10-0030",
+       "vi2.10-0031",
+       "vi2.10-0032",
+       "vi2.10-0033"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:40+00:00"
+     },
+     {
+      "b": [
+       7,
+       33,
+       1,
+       13
+      ],
+      "zh": [
+       "zh2.10-0008"
+      ],
+      "vi": [
+       "vi2.10-0034",
+       "vi2.10-0035",
+       "vi2.10-0036",
+       "vi2.10-0037",
+       "vi2.10-0038",
+       "vi2.10-0039",
+       "vi2.10-0040",
+       "vi2.10-0041",
+       "vi2.10-0042",
+       "vi2.10-0043",
+       "vi2.10-0044",
+       "vi2.10-0045",
+       "vi2.10-0046"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:54+00:00"
+     },
+     {
+      "b": [
+       8,
+       46,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0009"
+      ],
+      "vi": [
+       "vi2.10-0047",
+       "vi2.10-0048"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:56+00:00"
+     },
+     {
+      "b": [
+       9,
+       48,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0010"
+      ],
+      "vi": [
+       "vi2.10-0049",
+       "vi2.10-0050"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:59+00:00"
+     },
+     {
+      "b": [
+       10,
+       50,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0011"
+      ],
+      "vi": [
+       "vi2.10-0051",
+       "vi2.10-0052"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:10:45+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": "",
+     "vi2.10-0028": "Ông lại gần",
+     "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+     "vi2.10-0030": "biết, nh",
+     "vi2.10-0031": "ư",
+     "vi2.10-0032": "ng không dám tiế",
+     "vi2.10-0033": "t lộ.",
+     "vi2.10-0034": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ,",
+     "vi2.10-0035": "bị trăng khuya thúc giục,",
+     "vi2.10-0036": "đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau,",
+     "vi2.10-0037": "khác nhau như thế nào.",
+     "vi2.10-0038": "Tờ chiếu phượng,",
+     "vi2.10-0039": "lộng-lẫy truyền đi từ lúc rõ sớm,",
+     "vi2.10-0040": "sao còn chưa lặn,",
+     "vi2.10-0041": "để cất dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân.",
+     "vi2.10-0042": "(Đại ý tả cảnh Vua tuần hành siêng năng và cầu hiền sốt-sắng).",
+     "vi2.10-0043": "Rực-rỡ thuyền rồng trăng đầy,",
+     "vi2.10-0044": "xem khắp nơi dân-tục dị, đồng.",
+     "vi2.10-0045": "Huy-hoàng chiếu phượng sao đưa,",
+     "vi2.10-0046": "tìm những khách hiền tài di-dật.",
+     "vi2.10-0051": "Khoa ấy ông thì hỏng,",
+     "vi2.10-0052": "rồi thi chật-vật mãi đến già chưa đỗ."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:11:00+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 12,
+   "args": {},
+   "at": [
+    12,
+    58
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     },
+     {
+      "b": [
+       6,
+       27,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0007"
+      ],
+      "vi": [
+       "vi2.10-0028",
+       "vi2.10-0029",
+       "vi2.10-0030",
+       "vi2.10-0031",
+       "vi2.10-0032",
+       "vi2.10-0033"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:40+00:00"
+     },
+     {
+      "b": [
+       7,
+       33,
+       1,
+       13
+      ],
+      "zh": [
+       "zh2.10-0008"
+      ],
+      "vi": [
+       "vi2.10-0034",
+       "vi2.10-0035",
+       "vi2.10-0036",
+       "vi2.10-0037",
+       "vi2.10-0038",
+       "vi2.10-0039",
+       "vi2.10-0040",
+       "vi2.10-0041",
+       "vi2.10-0042",
+       "vi2.10-0043",
+       "vi2.10-0044",
+       "vi2.10-0045",
+       "vi2.10-0046"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:54+00:00"
+     },
+     {
+      "b": [
+       8,
+       46,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0009"
+      ],
+      "vi": [
+       "vi2.10-0047",
+       "vi2.10-0048"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:56+00:00"
+     },
+     {
+      "b": [
+       9,
+       48,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0010"
+      ],
+      "vi": [
+       "vi2.10-0049",
+       "vi2.10-0050"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:59+00:00"
+     },
+     {
+      "b": [
+       10,
+       50,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0011"
+      ],
+      "vi": [
+       "vi2.10-0051",
+       "vi2.10-0052"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:10:45+00:00"
+     },
+     {
+      "b": [
+       11,
+       52,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0012"
+      ],
+      "vi": [
+       "vi2.10-0053",
+       "vi2.10-0054",
+       "vi2.10-0055",
+       "vi2.10-0056",
+       "vi2.10-0057",
+       "vi2.10-0058"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:10:47+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": "",
+     "vi2.10-0028": "Ông lại gần",
+     "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+     "vi2.10-0030": "biết, nh",
+     "vi2.10-0031": "ư",
+     "vi2.10-0032": "ng không dám tiế",
+     "vi2.10-0033": "t lộ.",
+     "vi2.10-0034": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ,",
+     "vi2.10-0035": "bị trăng khuya thúc giục,",
+     "vi2.10-0036": "đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau,",
+     "vi2.10-0037": "khác nhau như thế nào.",
+     "vi2.10-0038": "Tờ chiếu phượng,",
+     "vi2.10-0039": "lộng-lẫy truyền đi từ lúc rõ sớm,",
+     "vi2.10-0040": "sao còn chưa lặn,",
+     "vi2.10-0041": "để cất dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân.",
+     "vi2.10-0042": "(Đại ý tả cảnh Vua tuần hành siêng năng và cầu hiền sốt-sắng).",
+     "vi2.10-0043": "Rực-rỡ thuyền rồng trăng đầy,",
+     "vi2.10-0044": "xem khắp nơi dân-tục dị, đồng.",
+     "vi2.10-0045": "Huy-hoàng chiếu phượng sao đưa,",
+     "vi2.10-0046": "tìm những khách hiền tài di-dật.",
+     "vi2.10-0051": "Khoa ấy ông thì hỏng,",
+     "vi2.10-0052": "rồi thi chật-vật mãi đến già chưa đỗ."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:11:10+00:00",
+   "reviewer": "baophuc",
+   "op": "accept",
+   "k": 13,
+   "args": {},
+   "at": [
+    13,
+    60
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     },
+     {
+      "b": [
+       6,
+       27,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0007"
+      ],
+      "vi": [
+       "vi2.10-0028",
+       "vi2.10-0029",
+       "vi2.10-0030",
+       "vi2.10-0031",
+       "vi2.10-0032",
+       "vi2.10-0033"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:40+00:00"
+     },
+     {
+      "b": [
+       7,
+       33,
+       1,
+       13
+      ],
+      "zh": [
+       "zh2.10-0008"
+      ],
+      "vi": [
+       "vi2.10-0034",
+       "vi2.10-0035",
+       "vi2.10-0036",
+       "vi2.10-0037",
+       "vi2.10-0038",
+       "vi2.10-0039",
+       "vi2.10-0040",
+       "vi2.10-0041",
+       "vi2.10-0042",
+       "vi2.10-0043",
+       "vi2.10-0044",
+       "vi2.10-0045",
+       "vi2.10-0046"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:54+00:00"
+     },
+     {
+      "b": [
+       8,
+       46,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0009"
+      ],
+      "vi": [
+       "vi2.10-0047",
+       "vi2.10-0048"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:56+00:00"
+     },
+     {
+      "b": [
+       9,
+       48,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0010"
+      ],
+      "vi": [
+       "vi2.10-0049",
+       "vi2.10-0050"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:59+00:00"
+     },
+     {
+      "b": [
+       10,
+       50,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0011"
+      ],
+      "vi": [
+       "vi2.10-0051",
+       "vi2.10-0052"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:10:45+00:00"
+     },
+     {
+      "b": [
+       11,
+       52,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0012"
+      ],
+      "vi": [
+       "vi2.10-0053",
+       "vi2.10-0054",
+       "vi2.10-0055",
+       "vi2.10-0056",
+       "vi2.10-0057",
+       "vi2.10-0058"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:10:47+00:00"
+     },
+     {
+      "b": [
+       12,
+       58,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0013"
+      ],
+      "vi": [
+       "vi2.10-0059",
+       "vi2.10-0060"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:11:00+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": "",
+     "vi2.10-0028": "Ông lại gần",
+     "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+     "vi2.10-0030": "biết, nh",
+     "vi2.10-0031": "ư",
+     "vi2.10-0032": "ng không dám tiế",
+     "vi2.10-0033": "t lộ.",
+     "vi2.10-0034": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ,",
+     "vi2.10-0035": "bị trăng khuya thúc giục,",
+     "vi2.10-0036": "đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau,",
+     "vi2.10-0037": "khác nhau như thế nào.",
+     "vi2.10-0038": "Tờ chiếu phượng,",
+     "vi2.10-0039": "lộng-lẫy truyền đi từ lúc rõ sớm,",
+     "vi2.10-0040": "sao còn chưa lặn,",
+     "vi2.10-0041": "để cất dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân.",
+     "vi2.10-0042": "(Đại ý tả cảnh Vua tuần hành siêng năng và cầu hiền sốt-sắng).",
+     "vi2.10-0043": "Rực-rỡ thuyền rồng trăng đầy,",
+     "vi2.10-0044": "xem khắp nơi dân-tục dị, đồng.",
+     "vi2.10-0045": "Huy-hoàng chiếu phượng sao đưa,",
+     "vi2.10-0046": "tìm những khách hiền tài di-dật.",
+     "vi2.10-0051": "Khoa ấy ông thì hỏng,",
+     "vi2.10-0052": "rồi thi chật-vật mãi đến già chưa đỗ."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T16:11:12+00:00",
+   "reviewer": "baophuc",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       9
+      ],
+      "zh": [
+       "zh2.10-0001"
+      ],
+      "vi": [
+       "vi2.10-0001",
+       "vi2.10-0002",
+       "vi2.10-0003",
+       "vi2.10-0004",
+       "vi2.10-0005",
+       "vi2.10-0006",
+       "vi2.10-0007",
+       "vi2.10-0008",
+       "vi2.10-0009"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:13+00:00"
+     },
+     {
+      "b": [
+       1,
+       9,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0002"
+      ],
+      "vi": [
+       "vi2.10-0010",
+       "vi2.10-0011"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:22+00:00"
+     },
+     {
+      "b": [
+       2,
+       11,
+       1,
+       3
+      ],
+      "zh": [
+       "zh2.10-0003"
+      ],
+      "vi": [
+       "vi2.10-0012",
+       "vi2.10-0013",
+       "vi2.10-0014"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:32+00:00"
+     },
+     {
+      "b": [
+       3,
+       14,
+       1,
+       4
+      ],
+      "zh": [
+       "zh2.10-0004"
+      ],
+      "vi": [
+       "vi2.10-0015",
+       "vi2.10-0016",
+       "vi2.10-0017",
+       "vi2.10-0018"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:36+00:00"
+     },
+     {
+      "b": [
+       4,
+       18,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0005"
+      ],
+      "vi": [
+       "vi2.10-0019"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:06:45+00:00"
+     },
+     {
+      "b": [
+       5,
+       19,
+       1,
+       8
+      ],
+      "zh": [
+       "zh2.10-0006"
+      ],
+      "vi": [
+       "vi2.10-0020",
+       "vi2.10-0021",
+       "vi2.10-0022",
+       "vi2.10-0023",
+       "vi2.10-0024",
+       "vi2.10-0025",
+       "vi2.10-0026",
+       "vi2.10-0027"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:23+00:00"
+     },
+     {
+      "b": [
+       6,
+       27,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0007"
+      ],
+      "vi": [
+       "vi2.10-0028",
+       "vi2.10-0029",
+       "vi2.10-0030",
+       "vi2.10-0031",
+       "vi2.10-0032",
+       "vi2.10-0033"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:07:40+00:00"
+     },
+     {
+      "b": [
+       7,
+       33,
+       1,
+       13
+      ],
+      "zh": [
+       "zh2.10-0008"
+      ],
+      "vi": [
+       "vi2.10-0034",
+       "vi2.10-0035",
+       "vi2.10-0036",
+       "vi2.10-0037",
+       "vi2.10-0038",
+       "vi2.10-0039",
+       "vi2.10-0040",
+       "vi2.10-0041",
+       "vi2.10-0042",
+       "vi2.10-0043",
+       "vi2.10-0044",
+       "vi2.10-0045",
+       "vi2.10-0046"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:54+00:00"
+     },
+     {
+      "b": [
+       8,
+       46,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0009"
+      ],
+      "vi": [
+       "vi2.10-0047",
+       "vi2.10-0048"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:56+00:00"
+     },
+     {
+      "b": [
+       9,
+       48,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0010"
+      ],
+      "vi": [
+       "vi2.10-0049",
+       "vi2.10-0050"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:09:59+00:00"
+     },
+     {
+      "b": [
+       10,
+       50,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0011"
+      ],
+      "vi": [
+       "vi2.10-0051",
+       "vi2.10-0052"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:10:45+00:00"
+     },
+     {
+      "b": [
+       11,
+       52,
+       1,
+       6
+      ],
+      "zh": [
+       "zh2.10-0012"
+      ],
+      "vi": [
+       "vi2.10-0053",
+       "vi2.10-0054",
+       "vi2.10-0055",
+       "vi2.10-0056",
+       "vi2.10-0057",
+       "vi2.10-0058"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:10:47+00:00"
+     },
+     {
+      "b": [
+       12,
+       58,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.10-0013"
+      ],
+      "vi": [
+       "vi2.10-0059",
+       "vi2.10-0060"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:11:00+00:00"
+     },
+     {
+      "b": [
+       13,
+       60,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.10-0014"
+      ],
+      "vi": [
+       "vi2.10-0061"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "baophuc",
+      "ts": "2026-11-22T16:11:10+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.10-0001": "Vương-dụng-Tân là một vị danh sĩ ở huyện Gia-Lâm,",
+     "vi2.10-0002": "năm hai mươi mốt tuồi đỗ Hương-cống.",
+     "vi2.10-0003": "Trước hôm đi thi Hội,",
+     "vi2.10-0004": "một đêm ông nằm mơ thấy đến một nơi có cung điện to đẹp lộng-lẫy,",
+     "vi2.10-0005": "đứng xa trông lên gian giữa,",
+     "vi2.10-0006": "trên có một ông mặc áo bào đỏ,",
+     "vi2.10-0007": "đeo đai ngọc,",
+     "vi2.10-0008": "cầm bút đang viết,",
+     "vi2.10-0009": "các người giúp việc đứng thành hàng ở hai bên.",
+     "vi2.10-0019": "Người canh cửa đẩy ông ra.",
+     "vi2.10-0020": "Ông ngó lại thấy một người mặc áo bào cầm hốt đi ra,",
+     "vi2.10-0021": "nhìn rõ thì ra bạn cũ đã mất rồi là Cao-Sinh.",
+     "vi2.10-0022": "",
+     "vi2.10-0023": "",
+     "vi2.10-0024": "",
+     "vi2.10-0025": "",
+     "vi2.10-0026": "",
+     "vi2.10-0027": "",
+     "vi2.10-0028": "Ông lại gần",
+     "vi2.10-0029": "hỏi bước may rủi trên đường công danh sau này của mình ra sao,",
+     "vi2.10-0030": "biết, nh",
+     "vi2.10-0031": "ư",
+     "vi2.10-0032": "ng không dám tiế",
+     "vi2.10-0033": "t lộ.",
+     "vi2.10-0034": "Ông hỏi mãi, Cao-Sinh mới đưa cho một câu đối rằng: Chiếc thuyền rồng rực-rỡ,",
+     "vi2.10-0035": "bị trăng khuya thúc giục,",
+     "vi2.10-0036": "đi khắp thiên hạ đè xét xem pheng tục nhân-dân mọi nơi giống nhau,",
+     "vi2.10-0037": "khác nhau như thế nào.",
+     "vi2.10-0038": "Tờ chiếu phượng,",
+     "vi2.10-0039": "lộng-lẫy truyền đi từ lúc rõ sớm,",
+     "vi2.10-0040": "sao còn chưa lặn,",
+     "vi2.10-0041": "để cất dùng những người tuấn ngạn còn quên sót ở trong đám nhân dân.",
+     "vi2.10-0042": "(Đại ý tả cảnh Vua tuần hành siêng năng và cầu hiền sốt-sắng).",
+     "vi2.10-0043": "Rực-rỡ thuyền rồng trăng đầy,",
+     "vi2.10-0044": "xem khắp nơi dân-tục dị, đồng.",
+     "vi2.10-0045": "Huy-hoàng chiếu phượng sao đưa,",
+     "vi2.10-0046": "tìm những khách hiền tài di-dật.",
+     "vi2.10-0051": "Khoa ấy ông thì hỏng,",
+     "vi2.10-0052": "rồi thi chật-vật mãi đến già chưa đỗ."
+    },
+    "splits": []
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh2.10-0001"
+   ],
+   "vi": [
+    "vi2.10-0001",
+    "vi2.10-0002",
+    "vi2.10-0003",
+    "vi2.10-0004",
+    "vi2.10-0005",
+    "vi2.10-0006",
+    "vi2.10-0007",
+    "vi2.10-0008",
+    "vi2.10-0009"
+   ],
+   "type": "1-9",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0002"
+   ],
+   "vi": [
+    "vi2.10-0010",
+    "vi2.10-0011"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0003"
+   ],
+   "vi": [
+    "vi2.10-0012",
+    "vi2.10-0013",
+    "vi2.10-0014"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0004"
+   ],
+   "vi": [
+    "vi2.10-0015",
+    "vi2.10-0016",
+    "vi2.10-0017",
+    "vi2.10-0018"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0005"
+   ],
+   "vi": [
+    "vi2.10-0019"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0006"
+   ],
+   "vi": [
+    "vi2.10-0020",
+    "vi2.10-0021",
+    "vi2.10-0022",
+    "vi2.10-0023",
+    "vi2.10-0024",
+    "vi2.10-0025",
+    "vi2.10-0026",
+    "vi2.10-0027"
+   ],
+   "type": "1-8",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0007"
+   ],
+   "vi": [
+    "vi2.10-0028",
+    "vi2.10-0029",
+    "vi2.10-0030",
+    "vi2.10-0031",
+    "vi2.10-0032",
+    "vi2.10-0033"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0008"
+   ],
+   "vi": [
+    "vi2.10-0034",
+    "vi2.10-0035",
+    "vi2.10-0036",
+    "vi2.10-0037",
+    "vi2.10-0038",
+    "vi2.10-0039",
+    "vi2.10-0040",
+    "vi2.10-0041",
+    "vi2.10-0042",
+    "vi2.10-0043",
+    "vi2.10-0044",
+    "vi2.10-0045",
+    "vi2.10-0046"
+   ],
+   "type": "1-13",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0009"
+   ],
+   "vi": [
+    "vi2.10-0047",
+    "vi2.10-0048"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0010"
+   ],
+   "vi": [
+    "vi2.10-0049",
+    "vi2.10-0050"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0011"
+   ],
+   "vi": [
+    "vi2.10-0051",
+    "vi2.10-0052"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0012"
+   ],
+   "vi": [
+    "vi2.10-0053",
+    "vi2.10-0054",
+    "vi2.10-0055",
+    "vi2.10-0056",
+    "vi2.10-0057",
+    "vi2.10-0058"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0013"
+   ],
+   "vi": [
+    "vi2.10-0059",
+    "vi2.10-0060"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.10-0014"
+   ],
+   "vi": [
+    "vi2.10-0061"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}
