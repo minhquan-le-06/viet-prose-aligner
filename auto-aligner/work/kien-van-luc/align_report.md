@@ -6,10 +6,10 @@ Scorer tự giám sát, 2 vòng; potential bead null (0-1, 1-0) = -5.0. Chưa c�
 
 | vòng | dương | âm |
 |---|---|---|
-| 1 | 363 | 2930 |
-| 2 | 241 | 1902 |
+| 1 | 364 | 2930 |
+| 2 | 254 | 1996 |
 
-Trọng số (đặc trưng đã chuẩn hoá): `len_d2` +2.36, `len_abs` -3.70, `emb` +0.48, `emb_m` +1.05, `mt` +0.09, `mt_m` +0.62, `chrf` +0.35, `chrf_m` -0.22, `hv` +0.05, `hv_m` +0.20, `hv_mass` +0.11, `ent_hit` +0.46, `ent_miss` -0.49, `num_hit` +0.11, `num_miss` -0.36, `cut_mid` -2.40, `a_gt1` +0.00, `b_lin` -1.30, `b_sq` +0.64, bias -3.43
+Trọng số (đặc trưng đã chuẩn hoá): `len_d2` +2.26, `len_abs` -3.57, `emb` +0.49, `emb_m` +0.99, `mt` +0.06, `mt_m` +0.71, `chrf` +0.19, `chrf_m` -0.03, `hv` +0.10, `hv_m` +0.14, `hv_mass` +0.14, `ent_hit` +0.43, `ent_miss` -0.53, `num_hit` +0.10, `num_miss` -0.36, `cut_mid` -2.40, `a_gt1` +0.00, `b_lin` -1.16, `b_sq` +0.53, bias -3.42
 
 Prior Hán-first cố định (cộng vào logit, đơn vị thô): `a_gt1` -3.00, `cut_mid` +0.75 — self-supervision không học được hai chi phí này (dương lấy từ chính đường MAP vốn ít cắt giữa câu).
 
@@ -19,26 +19,26 @@ Hàng = câu Hán (a) × vế Việt (b).
 
 | kiểu | số | tỉ lệ | posterior TB |
 |---|---|---|---|
-| 1-3 | 183 | 22.0% | 0.902 |
-| 1-2 | 181 | 21.7% | 0.906 |
-| 1-4 | 112 | 13.4% | 0.889 |
-| 1-1 | 110 | 13.2% | 0.899 |
-| 1-5 | 81 | 9.7% | 0.902 |
-| 1-6 | 44 | 5.3% | 0.896 |
-| 1-0 | 43 | 5.2% | 0.651 |
-| 1-7 | 32 | 3.8% | 0.780 |
-| 1-8 | 16 | 1.9% | 0.813 |
-| 1-9 | 10 | 1.2% | 0.917 |
-| 0-1 | 10 | 1.2% | 0.544 |
-| 1-11 | 6 | 0.7% | 0.752 |
-| 1-13 | 2 | 0.2% | 0.716 |
-| 1-14 | 1 | 0.1% | 0.855 |
-| 1-12 | 1 | 0.1% | 0.786 |
-| 1-10 | 1 | 0.1% | 0.552 |
+| 1-3 | 180 | 21.5% | 0.915 |
+| 1-2 | 179 | 21.4% | 0.917 |
+| 1-4 | 115 | 13.7% | 0.882 |
+| 1-1 | 106 | 12.6% | 0.917 |
+| 1-5 | 81 | 9.7% | 0.903 |
+| 1-0 | 48 | 5.7% | 0.888 |
+| 1-6 | 45 | 5.4% | 0.884 |
+| 1-7 | 31 | 3.7% | 0.798 |
+| 1-8 | 16 | 1.9% | 0.816 |
+| 0-1 | 16 | 1.9% | 0.685 |
+| 1-9 | 10 | 1.2% | 0.916 |
+| 1-11 | 6 | 0.7% | 0.747 |
+| 1-13 | 2 | 0.2% | 0.713 |
+| 1-14 | 1 | 0.1% | 0.837 |
+| 1-12 | 1 | 0.1% | 0.760 |
+| 1-10 | 1 | 0.1% | 0.551 |
 
 ## Tách thêm ở ；
 
-Hàng có câu Hán chứa ； bên trong: 12; thử tách (1 câu Hán, ≥ 2 vế Việt): 9; nhận đề xuất `semi_split` (mọi bead con posterior ≥ 0.9 trên HMM cục bộ): **6**.
+Hàng có câu Hán chứa ； bên trong: 12; thử tách (1 câu Hán, ≥ 2 vế Việt): 9; nhận đề xuất `semi_split` (mọi bead con posterior ≥ 0.9 trên HMM cục bộ): **5**.
 
 ## Đảo thứ tự (swap) và Việt thừa (đề xuất 5)
 
@@ -47,32 +47,30 @@ Liên kết phi đơn điệu tách khỏi DP: **0** (hàng 1-0 của câu Hán 
 
 ## Cắt giữa câu Việt
 
-249/790 hàng có Việt (31.5%) bắt đầu hoặc kết thúc giữa một câu Việt (ở dấu phẩy / chấm phẩy / hai chấm).
+255/790 hàng có Việt (32.3%) bắt đầu hoặc kết thúc giữa một câu Việt (ở dấu phẩy / chấm phẩy / hai chấm).
 
 ### 20 ví dụ (ngẫu nhiên, seed 0) — `|` = ranh giới vế, **đậm** = phần thuộc hàng
 
-**1.13 0-1** p=0.413
+**1.12 0-1** p=1.000
+- Vi: Vài năm sau, | có một thầy đội-nhất vào nghỉ ở quán lão chủ trước, | **ngắm ra là tên trộm,** | hỏi thì hắn nói đã theo phủ Đô-đốc, | và có quân công đã được làm Suất-đội.
+
+**1.13 0-1** p=0.409
 - Vi: **Câu trên:** | tuy chưa đón được ông ra giúp nước như Lưu-Huyền-Đức ba lần đến đón, | làm Khổng-Minh phải trở dậy.
 
-**1.13 0-1** p=0.572
-- Vi: Câu dưới: | Mà người ta đã biết trước rằng hễ ông ra thì thế nào cũng làm cho thiên hạ bình yên theo chính thống, | **như Quản-Di-Ngô giúp vua Tề-hoàn thu phục thiên hạ theo về một chính thống.**
+**1.13 0-1** p=0.571
+- Vi: Câu dưới: | **Mà người ta đã biết trước rằng hễ ông ra thì thế nào cũng làm cho thiên hạ bình yên theo chính thống,** | như Quản-Di-Ngô giúp vua Tề-hoàn thu phục thiên hạ theo về một chính thống.
 
-**1.10 1-7** p=0.828
+**1.10 1-7** p=0.817
 - 漢 `zh1.10-0027` 一日冬季，女於近市買物，農適往，怪其似女，問之，知爲生妻，乃潛發女墓，則虛棺也。
   - MT: Một ngày mùa đông, người phụ nữ đi mua sắm gần thị trấn. Người nông dân tình cờ đi ngang qua, thấy cô ấy trông giống một người phụ nữ nên hỏi thăm. Khi biết cô ấy là vợ của người nông dân, ông ta liền lén đào mộ của cô ấy, nhưng chỉ thấy chiếc quan tài trống rỗng mà thôi.
 - Vi: **Một hôm về cuối năm,** | **nàng về chợ gần làng sắm tết.** | **Gã nông-phu tình cờ cũng đi chợ,** | **thấy ugười giống vợ mình trước như đồ khuôn,** | **lấy làm quái lạ,** | **hỏi ra biết là vợ Sinh.** | **Gã về ngầm đào mả vợ xem,** | thì thấy chỉ có áo quan không; | gã tức lắm, | phát đơn kiện Sinh là dỗ vợ mình.
 
-**1.13 1-1** p=0.906
-- 漢 `zh1.13-0004` 母以過被出。
-  - MT: Mẹ bị đuổi khỏi nhà vì lỗi lầm.
-- Vi: **Mẹ đẻ vì có lỗi bị cha bỏ,** | mẹ kế ác nghiệt, | bắt ông bỏ học đi chăn trâu.
+**1.13 1-3** p=0.884
+- 漢 `zh1.13-0006` 好衣美味，私其所生，公則藍縷鮮温飽，父亦不能庇。
+  - MT: Quần áo đẹp, thức ăn ngon đều dành cho kẻ sinh ra mình; còn người con trai thì chỉ có quần áo vải xanh, ăn uống qua loa, thậm chí cha cũng không thể bảo vệ được.
+- Vi: Năm mười sáu tuổi đã bắt đi cày, | mà còn ép làm một cách rất cay-nghiệt khắc khổ, | **miếng ngon áo đẹp dành riêng cho con đẻ;** | **còn ông thì ăn mặc rách rưới ít khi no ấm,** | **cha không bênh vực được.**
 
-**1.13 1-1** p=0.994
-- 漢 `zh1.13-0021` 以錢及衣服贈之，珍重而别。
-  - MT: Tặng tiền và quần áo cho cô ấy, trân trọng chào tạm biệt.
-- Vi: “Bực anh-hùng mà long-đong cùng-cực đến thế này a!” | **rồi đưa tiền và quần áo tặng ông và từ biệt Ông một cách rất trân trọng.**
-
-**1.3 1-2** p=0.912
+**1.3 1-2** p=0.906
 - 漢 `zh1.3-0006` 夫問之，秘而不言。
   - MT: Chồng hỏi, nhưng vợ giấu kín không nói.
 - Vi: **Chồng hỏi,** | **vợ giấu kín không nói,** | chồng mới kể hết sự đã thấy cho nghe.
@@ -82,91 +80,91 @@ Liên kết phi đơn điệu tách khỏi DP: **0** (hàng 1-0 của câu Hán 
   - MT: Vào buổi trưa, quả nhiên thấy người phụ nữ kia đến. Khi hỏi, cô ấy không trả lời mà bỏ chạy, trong chốc lát đã biến mất.
 - Vi: Hôm sau chồng mụ đến quân nước rình, | **gần trưa quả nhiên thấy mụ đến,** | **chồng hỏi,** | **mụ chạy không trả lời,** | **và thoáng cái biến mất.**
 
-**2.15 1-2** p=0.802
+**2.1 1-4** p=0.659
+- 漢 `zh2.1-0029` 禮畢，翁延坐，生請觀藏石，翁出櫝示之。
+  - MT: Sau khi tiến hành nghi lễ, ông già mời người kia ngồi xuống. Người kia xin được xem những tảng đá quý mà ông giấu giữ, ông liền lấy chúng ra cho xem.
+- Vi: **Làm lễ xong,** | **Ông mời ngồi,** | **Sinh xin cho xem cục đá,** | **Ông đem hộp giở ra cho coi,** | Sinh cầm xem mà khóc, | nước mắt rơi vào cục đá, | cục đá bỗng tan loãng ra; | rỏ xuống đầm đìa cả vạt áo Sinh, | loáng lồ hóa vết máu tươi.
+
+**2.1 1-3** p=0.839
+- 漢 `zh2.1-0032` 時翁次女已長，翁致意於生母，請爲生婚。
+  - MT: Con gái thứ hai của ông đã trưởng thành, ông xin gửi lời chúc đến mẹ của chàng trai và nhờ bà sắp xếp hôn sự cho chàng.
+- Vi: **Bấy giờ người thứ nữ của Ông đã lớn,** | **Ông đánh tiếng cho mẹ Sinh biết,** | **xin gả cho Sinh,** | Sinh nghe lời mẹ cưới cô ấy làm vợ.
+
+**2.14 1-3** p=0.991
+- 漢 `zh2.14-0020` 秩曰：「兄何不早告，弟有鹽一斗在此。」
+  - MT: Chí nói: “Anh sao không nói sớm hơn, em có một đấu muối ở đây mà.”
+- Vi: **Ông nói:** | **“Sao anh không nói ngay,** | **tôi có sẵn một đấu muối ở đây”,** | rồi ông đưa ngay muối ra chữa bệnh thì khỏi ngay và dìu nhau về nhà trọ.
+
+**2.15 1-2** p=0.798
 - 漢 `zh2.15-0016` 某愕然，問村人，曰：「此鄉中瘋女新墓也。」
   - MT: Người kia sửng sốt, hỏi dân làng rằng: “Đây là mộ mới của cô gái điên trong làng này.”
 - Vi: Mười ngày sau, | người hầu tớ chạy về báo tin đỗ, | ông mừng rỡ lạ lùng, | sắm sửa xe ngựa về Kinh, | lại đi lối qua nhà cô gái, | thì thấy nhà bỏ không, | bên cạnh có cái mả mới, | **ông kinh ngạc lắm hỏi người làng đó,** | **thì họ nói đó là mồ cô gái hủi ở làng này mới chết,** | và kể rõ can-có làm sao mà chết.
 
-**2.15 1-2** p=1.000
-- 漢 `zh2.15-0032` 某具道始末，請以妻禮改葬女。
-  - MT: Người kia kể rõ toàn bộ sự việc, xin hãy tổ chức lễ an táng cô ấy theo nghi thức dành cho vợ.
-- Vi: **Ông mới kể rõ đầu đuôi,** | **rồi xin lấy lễ chồng chôn vợ mà cải táng cho nàng,** | khăn áo trắng vào đứng tế, | thần chủ đề quan-hàm mình đúng như lễ.
+**2.16 1-2** p=0.999
+- 漢 `zh2.16-0019` 汝宜尋路而出，饒汝性命。」
+  - MT: Ngươi nên tìm đường mà đi, để giữ mạng cho mình.
+- Vi: Tội mày thật đáng chết chỉ e nỗi tiếng tao khó rửa sạch, | **thôi mày nên kiếm đường lên ra ngay,** | **tao tha chết cho!"**
 
-**2.16 1-1** p=1.000
-- 漢 `zh2.16-0036` 次年，生比於鄉第一名。
-  - MT: Năm sau, chàng trai này đứng đầu trong số những người ở quê nhà.
-- Vi: **Năm sau Sinh đỗ đầu thi Hương (Giải-nguyên),** | Hầu-tước mới làm lễ cưới và để ở rể, | năm sau nữa đỗ Hội, | vào thi Đình đỗ Trạng-nguyên.
+**2.16 1-3** p=0.773
+- 漢 `zh2.16-0029` 此子或有所抱負，當面試之。
+  - MT: Đứa trẻ này có lẽ có chí hướng, nên thử xem nó ra sao.
+- Vi: Ông Phạm nói: | “Đã dám làm việc phi thường, | tất phải có tài phi thường, | **anh này có lẽ có tài,** | **chí khác đời đây!** | **Xin hãy diện thí xem,** | nếu quả có tài thì gây dựng cho, | nếu không tài thì sẽ chiếu luật trị tội, | việc gì phải giận dữ!”.
 
-**2.17 1-2** p=1.000
-- 漢 `zh2.17-0006` 時常披誦，一字不遺。
-  - MT: Thường xuyên đọc thuộc, không bỏ sót một chữ nào.
-- Vi: Hai ông nằm nghe, | ngầm nhớ rất tường tận, | lúc tỉnh dậy chép thành quyển mà giấu kín, | **thỉnh thoảng lại giở ra đọc lại,** | **không bỏ sót một chữ nào.**
+**2.18 1-2** p=0.999
+- 漢 `zh2.18-0001` 陸岸縣山分民阮某，以採木爲業。
+  - MT: Người dân sống ở vùng núi thuộc huyện Lục Ngạn, tên là Nguyễn, có nghề khai thác gỗ.
+- Vi: **Người dân miền núi huyện Lục-ngạn là Nguyễn X...** | **làm nghề đón gỗ,** | chuyến nào đi cũng mang gạo muối vào ở luôn trong rừng, | quen đi coi là sự thường, | khi gặp rắn độc hay thú dữ, | thì hoặc đuổi, | hoặc tránh cũng quen đi không sợ hãi.
 
-**2.19 1-3** p=0.956
-- 漢 `zh2.19-0001` 景興甲申年，余外祖陳公，爲清化協鎮。
-  - MT: Vào năm Kính Hưng Giáp Thân, ông ngoại tôi là Trần Công, giữ chức vụ quan cai trị tại Qinghua.
-- Vi: **Năm Giáp Thân đời vua Cảnh-Hưng,** | **ông ngoại tôi là cụ Trần-Công,** | **làm Hiệp-Trấn tỉnh Thanh-Hóa,** | một viên thuộc lại ma: | g giấy Tòa đi bắt người bị kiện.
+**2.18 1-5** p=0.999
+- 漢 `zh2.18-0002` 每行，常携鹽米，栖止山中，習以爲常，遇毒蛇惡獸，或驅或避，習慣不以爲懼。
+  - MT: Mỗi ngày, ông thường mang theo muối và gạo, sống ở trong núi; coi đó là chuyện bình thường. Khi gặp rắn độc hay thú dữ, ông hoặc xua đuổi chúng hoặc tránh xa, đã quen và không còn sợ hãi nữa.
+- Vi: Người dân miền núi huyện Lục-ngạn là Nguyễn X... | làm nghề đón gỗ, | **chuyến nào đi cũng mang gạo muối vào ở luôn trong rừng,** | **quen đi coi là sự thường,** | **khi gặp rắn độc hay thú dữ,** | **thì hoặc đuổi,** | **hoặc tránh cũng quen đi không sợ hãi.**
 
-**2.19 1-5** p=0.948
-- 漢 `zh2.19-0002` 一屬吏負牒勾訟人，行山中，遇一蛇當徑而卧，大如桶。
-  - MT: Một viên chức mang theo giấy tờ để xử lý các vụ kiện, đang đi trên núi thì gặp một con rắn nằm ngang đường, to bằng cái thùng.
-- Vi: Năm Giáp Thân đời vua Cảnh-Hưng, | ông ngoại tôi là cụ Trần-Công, | làm Hiệp-Trấn tỉnh Thanh-Hóa, | **một viên thuộc lại ma:** | **g giấy Tòa đi bắt người bị kiện.** | **Khi đi trong hẻm núi,** | **gặp mộc con rắn to bằng cái xà nhà,** | **nằm chắn ngang lối đi.**
+**2.18 1-2** p=0.742
+- 漢 `zh2.18-0008` 某堅抱舟，少頃聲寂。
+  - MT: Người kia bám chặt thuyền, một lúc sau tiếng động im bặt.
+- Vi: Hồ đương ngủ say vùng dậy, | mở mắt thấy gấu, | hét lên, | xông lại cắn gấu; | gấu dơ vuốt ra cào hồ, | rồi hai con hết sức đánh nhau, | vùng nhảy tứ tung, | **thuyền muốn lật ra,** | **nhưng X cố co thuyền xuống.**
 
-**2.19 1-7** p=0.403
-- 漢 `zh2.19-0009` 神曰：「日間弟遊山中，被小吏凌辱，計程當在此間，弟願得而甘心。」
-  - MT: Thần nói: “Ban ngày, đệ đi dạo trong núi, bị một viên quan nhỏ sỉ nhục; kế hoạch của đệ là ở lại nơi này, đệ sẵn lòng chấp nhận điều đó.”
-- Vi: **Vị thần kia nói:** | **“Ban ngày em đi chơi ở trong núi,** | **bị một tên tiểu-lại nó dọa-nạt nhục-nhã,** | **tính số đường đi,** | **thì bây giờ chắc nó ở trong này,** | **em muốn bắt để báo thù cho hả dạ” Thần miếu nói:** | **Sách có câu:** | Bạch long ngư phục, | khốn ư Dự-Thư (rồng trắng mặc lốt cá, bị người phường chài là Dự-Thư làm khổ).
+**2.19 1-2** p=0.989
+- 漢 `zh2.19-0004` 蛇不動，若不相知。
+  - MT: Con rắn không nhúc nhích, tỏ vẻ như chẳng biết gì.
+- Vi: **Con rắn không nhúc nhích,** | **hình như không biết có người,** | Viên lại vì mới uống rượu xong, | nên to gan lắm, | rút gươm ra thét rằng:
 
-**2.2 1-6** p=0.665
-- 漢 `zh2.2-0009` 泊舟登岸，見商驚走，商呼屯兵捕得之，一訊具服。
-  - MT: Cập bến lên đất, thấy người thương nhân hoảng sợ chạy trốn, người thương nhân kêu gọi binh lính bắt giữ hắn, sau khi thẩm vấn hắn liền khai hết tội.
-- Vi: Hơn mười ngày nữa, | tên này cũng đến Đồng-Hới, | **neo thuyền lên bờ,** | **bỗng trông thấy X,** | **giật mình hoảng chạy.** | **X kêu lính đồn đuổi bắt được,** | **tra hỏi,** | **tên này nhận tội ngay.**
+**2.21 1-2** p=0.997
+- 漢 `zh2.21-0007` 去家半更許，尋路歸。
+  - MT: Đi khỏi nhà nửa canh, rồi tìm đường trở về.
+- Vi: Trời sáng rõ, | bỗng không thấy bọn ngựa xa đâu nữa, | ngạc nhiên nhìn tứ phía, | thì ra đã ở dưới đèn đức Chiều-Trưng Đại-Vương, | **chỉ cách nhà anh độ nửa canh nữa thôi,** | **bèn tìm đường về,** | tính ra hơn nghìn dặm đường mà chỉ đi chốc lát đã đến.
 
-**2.20 1-3** p=0.999
-- 漢 `zh2.20-0008` 麾下或笑或怒，皆咎相士。
-  - MT: Dưới trướng, kẻ thì cười kẻ thì giận, tất cả đều trách móc nhà bói toán.
-- Vi: Lúc bấy giờ ông Phan quần áo lam-lũ, | mày mặt nhem nhuốc, | **bọn binh sĩ người thì cười,** | **người thì tức,** | **đều la 6 người thày tướng.**
+**2.3 1-2** p=0.837
+- 漢 `zh2.3-0005` 少刻羣猴散去，留女與老猴。
+  - MT: Chẳng bao lâu, đàn khỉ liền tản đi, chỉ còn lại cô gái và con khỉ già.
+- Vi: Đàn Khỉ kia ríu-rít như nói với nhau, | **được một lát tan đi cả,** | **để cô gái ở lại với con khỉ già.**
 
-**2.22 1-4** p=0.867
-- 漢 `zh2.22-0009` 漁人或攫金器以出，及外門，石犬大吼，懷金者兩目如瞽，牽不能行。
-  - MT: Ngư phu hoặc cố lấy những vật bằng vàng rồi ra ngoài, đến cửa ngoài thì những con chó bằng đá gầm lên dữ dội; kẻ mang vàng thì mắt như mù, không thể kéo đi được.
-- Vi: **Trong bọn có người lấy cắp một thứ đồ vàng đem ra.** | **Khi đến cửa,** | **đôi chó đá sủa ầm lên,** | **người mang vàng hai mắt quáng lên như lòa mà hình như có người kéo lại không đi ra được,** | sợ lắm, | phải quảng trả đồ vàng lại, | mới ra được.
-
-**2.3 1-2** p=0.322
-- 漢 `zh2.3-0004` 見女至，喜躍，羣猴啁哳，若相語者。
-  - MT: Thấy cô gái đến, con khỉ vui mừng nhảy lên; đám khỉ khác kêu líu lo, tựa như đang trò chuyện với nhau.
-- Vi: Một con Khỉ già ngồi ở trên, | to bằng thằng bé mươi lăm tuổi, | thấy cô đến, | **nó mừng nhảy múa lên.** | **Đàn Khỉ kia ríu-rít như nói với nhau,** | được một lát tan đi cả, | để cô gái ở lại với con khỉ già.
-
-**2.4 1-3** p=1.000
-- 漢 `zh2.4-0003` 黄時來岳家探兒，或抱歸家，旬日乃返。
-  - MT: Huang Shi Lai đến nhà vợ để thăm con trai, đôi khi ông cũng ôm con về nhà, rồi mới quay trở lại sau vài ngày.
-- Vi: Tên Hoàng X ở thôn Bảo-Lộc, | gia tư vào bực khá giả, | lấy vợ họ Nguyễn người cùng làng, | được vài năm thì vợ chết, | để lại một đứa con nhỏ, | gửi bà ngoại họ Nguyễn nuôi, | **thỉnh thoảng Hoàng lại nhà mẹ vợ thăm con,** | **đôi khi mang về nhà mươi hôm,** | **rồi lại gửi sang bà ngoại.**
-
-**2.6 1-3** p=1.000
-- 漢 `zh2.6-0038` 孫室、審、杜並登科甲，簪笏至今不絕，爲北江望族云。
-  - MT: Tôn Thất, Thẩm và Đỗ đều đỗ cử nhân, dòng họ của họ từ đó vẫn tiếp tục có người đỗ đạt, được coi là một gia tộc danh giá ở Bắc Giang.
-- Vi: Sau con trưởng ông Thật là Nghi 宜 cũng đỗ Tiến-Sĩ, | cha con cùng làm Thượng-Thư với nhau trong Triều, | **cháu là Quai 星 Thầm 審 Đỗ 杜 đều đỗ đại-khoa cả,** | **giòng dõi trâm anh đến giờ vẫn thịnh,** | **thành một họ to nổi tiếng ở vùng Bắc-Giang.**
+**2.6 1-3** p=0.998
+- 漢 `zh2.6-0026` 二姊皆配名家，歸寧車馬塞巷。
+  - MT: Hai chị gái đều lấy được những người gia thế cao quý, xe ngựa đến thăm nhà khiến con hẻm chật kín.
+- Vi: **Hai bà chị phu-nhân đều lấy chồng chỗ danh giá,** | **khi về thăm nhà,** | **ngựa xe đầy ngõ,** | còn vợ chồng ông thì thui thủi đi bộ, | chẳng ai đưa đón, | các anh chị đều khinh rẻ, | gọi giấu là Quan Nghè Kẻ Đóm.
 
 ## Posterior của bead trên đường MAP
 
-833 bead; ≥ 0.9: **67.9%**, ≥ 0.95: **61.2%**.
+838 bead; ≥ 0.9: **72.2%**, ≥ 0.95: **65.3%**.
 
 | khoảng | số | |
 |---|---|---|
 | [0.00, 0.10) | 0 |  |
 | [0.10, 0.20) | 1 |  |
-| [0.20, 0.30) | 12 | █ |
-| [0.30, 0.40) | 25 | ██ |
-| [0.40, 0.50) | 22 | ██ |
-| [0.50, 0.60) | 46 | ███ |
-| [0.60, 0.70) | 45 | ███ |
-| [0.70, 0.80) | 50 | ████ |
-| [0.80, 0.90) | 66 | █████ |
-| [0.90, 0.95) | 56 | ████ |
-| [0.95, 0.99) | 112 | ████████ |
-| [0.99, 1.00] | 398 | █████████████████████████████ |
+| [0.20, 0.30) | 6 |  |
+| [0.30, 0.40) | 22 | ██ |
+| [0.40, 0.50) | 15 | █ |
+| [0.50, 0.60) | 53 | ████ |
+| [0.60, 0.70) | 26 | ██ |
+| [0.70, 0.80) | 48 | ███ |
+| [0.80, 0.90) | 62 | ████ |
+| [0.90, 0.95) | 58 | ████ |
+| [0.95, 0.99) | 106 | ████████ |
+| [0.99, 1.00] | 441 | ████████████████████████████████ |
 
-Đơn vị nằm trong bead ≥ 0.9: Hán 566/823 (68.8%), Việt 1827/2718 (67.2%).
+Đơn vị nằm trong bead ≥ 0.9: Hán 600/822 (73.0%), Việt 1857/2718 (68.3%).
 
 ## Theo tiết
 
@@ -175,32 +173,32 @@ Liên kết phi đơn điệu tách khỏi DP: **0** (hàng 1-0 của câu Hán 
 | 1.1 | 21 | 85.7% | 0 |
 | 1.2 | 21 | 100.0% | 0 |
 | 1.3 | 13 | 69.2% | 0 |
-| 1.4 | 16 | 93.8% | 0 |
-| 1.5 | 27 | 66.7% | 0 |
+| 1.4 | 16 | 87.5% | 0 |
+| 1.5 | 27 | 70.4% | 0 |
 | 1.6 | 44 | 75.0% | 0 |
 | 1.7 | 49 | 83.7% | 0 |
-| 1.8 | 28 | 71.4% | 1 |
+| 1.8 | 27 | 77.8% | 0 |
 | 1.9 | 12 | 100.0% | 0 |
 | 1.10 | 30 | 60.0% | 1 |
-| 1.11 | 13 | 30.8% | 4 |
-| 1.12 | 53 | 35.8% | 11 |
-| 1.13 | 62 | 61.3% | 6 |
+| 1.11 | 14 | 71.4% | 6 |
+| 1.12 | 58 | 69.0% | 20 |
+| 1.13 | 62 | 58.1% | 6 |
 | 2.1 | 33 | 75.8% | 1 |
 | 2.2 | 10 | 30.0% | 0 |
-| 2.3 | 20 | 65.0% | 2 |
-| 2.4 | 31 | 61.3% | 0 |
+| 2.3 | 20 | 85.0% | 3 |
+| 2.4 | 31 | 64.5% | 0 |
 | 2.5 | 15 | 100.0% | 0 |
-| 2.6 | 38 | 60.5% | 1 |
+| 2.6 | 38 | 63.2% | 1 |
 | 2.7 | 24 | 66.7% | 0 |
 | 2.8 | 8 | 100.0% | 0 |
 | 2.9 | 19 | 0.0% | 10 |
 | 2.10 | 14 | 71.4% | 0 |
 | 2.11 | 12 | 100.0% | 0 |
-| 2.12 | 28 | 42.9% | 9 |
+| 2.12 | 28 | 60.7% | 9 |
 | 2.13 | 20 | 75.0% | 3 |
 | 2.14 | 26 | 76.9% | 0 |
 | 2.15 | 34 | 61.8% | 0 |
-| 2.16 | 42 | 76.2% | 4 |
+| 2.16 | 42 | 81.0% | 4 |
 | 2.17 | 12 | 58.3% | 0 |
 | 2.18 | 9 | 66.7% | 0 |
 | 2.19 | 17 | 88.2% | 0 |
@@ -212,99 +210,122 @@ Liên kết phi đơn điệu tách khỏi DP: **0** (hàng 1-0 của câu Hán 
 
 | tín hiệu | bead ≥0.9 | F1 bead (khớp hẳn) | F1 liên kết đơn vị |
 |---|---|---|---|
-| len + shape | 55.3% | 0.593 | 0.755 |
-| len + hv + shape | 56.5% | 0.695 | 0.845 |
-| len + chrf + hv + shape | 61.8% | 0.768 | 0.902 |
-| len + emb + mtemb + shape | 69.0% | 0.941 | 0.979 |
-| len + emb + mtemb + chrf + hv + shape | 67.9% | 1.000 | 1.000 |
+| len + shape | 54.5% | 0.673 | 0.805 |
+| len + hv + shape | 59.7% | 0.777 | 0.925 |
+| len + chrf + hv + shape | 65.7% | 0.824 | 0.939 |
+| len + emb + mtemb + shape | 72.0% | 0.956 | 0.988 |
+| len + emb + mtemb + chrf + hv + shape | 72.2% | 1.000 | 1.000 |
 
-## 30 bead posterior < 0.9 (ngẫu nhiên, seed 0; tổng 267)
+## 30 bead posterior < 0.9 (ngẫu nhiên, seed 0; tổng 233)
 
-**1.6 1-1** p=0.732 (emb 0.53, mt 0.56, chrf 0.24, hv 0.20, len_abs 1.36)
-- 漢 `zh1.6-0002` 父質，登進士，員其長子也。
-  - MT: Phụ thân là người đỗ cử nhân, còn Viên chính là con trai cả của ông.
-- Vi `vi1.6-0003` là con trưởng Ông Nghè Phạm-Chất.
+**1.5 1-6** p=0.797 (emb 0.74, mt 0.84, chrf 0.20, hv 0.47, len_abs 1.21)
+- 漢 `zh1.5-0002` 性儻倜不羈，尤喜詼諧，常肄於國學，連居優項，頗自得。
+  - MT: Tính cách phóng khoáng, tự tại, đặc biệt thích sự hài hước. Thường theo học các môn văn học truyền thống, liên tục đạt thành tích xuất sắc và rất tự hào về bản thân.
+- Vi `vi1.5-0004` tính phóng túng khác người,
+- Vi `vi1.5-0005` không câu nệ lễ phép,
+- Vi `vi1.5-0006` nhất là thích bỡn cợt khôi hài,
+- Vi `vi1.5-0007` thường tập văn ở trường Quốc-Học,
+- Vi `vi1.5-0008` luôn luôn được liệt vào ưu hạng,
+- Vi `vi1.5-0009` vẫn lấy thế làm tự đắc lắm.
 
-**1.6 1-4** p=0.794 (emb 0.71, mt 0.87, chrf 0.35, hv 0.03, len_abs 0.03)
-- 漢 `zh1.6-0013` 又年餘，先生辭去，翁怪問曰：「曩言無家，今忽何往？」
-  - MT: Thêm một năm nữa, thầy xin từ biệt. Ông lão ngạc nhiên hỏi: “Trước đây nói rằng không có nhà, bây giờ đột nhiên sẽ đi đâu?”
-- Vi `vi1.6-0042` Được hơn năm nữa thầy từ giã xin về.
-- Vi `vi1.6-0043` Chủ nhà lấy làm lạ, hỏi:
-- Vi `vi1.6-0044` “Trước kia thầy nói không có nhà.
-- Vi `vi1.6-0045` Nay thầy về thì về đâu?”
-
-**1.6 1-2** p=0.714 (emb 0.58, mt 0.68, chrf 0.21, hv 0.10, len_abs 0.25)
+**1.6 1-2** p=0.737 (emb 0.58, mt 0.68, chrf 0.21, hv 0.10, len_abs 0.25)
 - 漢 `zh1.6-0033` 僕凡骨，效之必飽渠口矣。」
   - MT: Ta chỉ là kẻ phàm tục, làm theo thì chắc chắn sẽ bị no đến nghẹt thở mà thôi.
 - Vi `vi1.6-0107` con là kẻ phàm trần,
 - Vi `vi1.6-0108` bắt chước thầy thì vào bụng nó mất!”.
 
-**1.6 1-3** p=0.643 (emb 0.81, mt 0.86, chrf 0.33, hv 0.00, len_abs 1.22)
-- 漢 `zh1.6-0041` 又數年，有山賊漫出，其村爲賊所焚。
-  - MT: Vài năm sau, có bọn cướp núi xuất hiện, làng của họ bị chúng đốt cháy.
-- Vi `vi1.6-0127` Được vài năm sau,
-- Vi `vi1.6-0128` có lũ giặc núi tràn ra,
-- Vi `vi1.6-0129` làng bị giặc đốt,
-
-**1.7 1-1** p=0.885 (emb 0.66, mt 0.66, chrf 0.22, hv 0.19, len_abs 1.36)
+**1.7 1-1** p=0.891 (emb 0.66, mt 0.66, chrf 0.22, hv 0.19, len_abs 1.36)
 - 漢 `zh1.7-0031` 歲三四往，盡金之半，得錢巨萬矣。
   - MT: Ba bốn năm trôi qua, tiền trong túi cạn mất một nửa, nhưng anh ta đã kiếm được một số tiền vô cùng lớn.
 - Vi `vi1.7-0103` Mới bán hết nửa số vàng đã được số tiền hàng ức vạn.
 
-**1.8 1-3** p=0.893 (emb 0.59, mt 0.75, chrf 0.22, hv 0.00, len_abs 1.78)
-- 漢 `zh1.8-0007` 頃而虎産，雄虎喜弄其子，雌虎委頓伏卧，若不勝倦。
-  - MT: Một lúc sau, con hổ sinh con. Con hổ đực vui vẻ chơi đùa với con mình, còn con hổ cái thì nằm yên, trông như kiệt sức không còn sức lực nữa.
-- Vi `vi1.8-0024` Hồ đực vui mừng vờn mãi con.
-- Vi `vi1.8-0025` Hồ cái nằm lả xuống,
-- Vi `vi1.8-0026` hình như mệt quá lắm.
+**1.8 1-2** p=0.726 (emb 0.67, mt 0.75, chrf 0.11, hv 0.00, len_abs 1.02)
+- 漢 `zh1.8-0013` 是歲饑，嫗賴以活。
+  - MT: Năm đó xảy ra nạn đói, bà phải dựa vào việc này để sống.
+- Vi `vi1.8-0040` Năm ấy mất mùa đói kém.
+- Vi `vi1.8-0041` Mụ nhờ có số bạc ấy mới sống được.
 
-**1.11 1-3** p=0.196 (emb 0.47, mt 0.40, chrf 0.01, hv 0.00, len_abs 2.61)
-- 漢 `zh1.11-0013` 蘭池搔首曰：「余婦人也。」
-  - MT: Lan Trì gãi đầu nói: “Ta là phụ nữ mà.”
-- Vi `vi1.11-0026` Quan hỏi lão mới rõ duyên cớ,
-- Vi `vi1.11-0027` bèn chia gia-sản làm đòi,
-- Vi `vi1.11-0028` mỗi con một nửa.
+**1.11 1-2** p=0.512 (emb 0.70, mt 0.70, chrf 0.31, hv 0.25, len_abs 2.45)
+- 漢 `zh1.11-0006` 相争不決，以質於官。
+  - MT: tranh chấp không thể giải quyết, liền mang việc ra cho quan xét xử.
+- Vi `vi1.11-0022` Hai người tranh nhau không giải quyết:
+- Vi `vi1.11-0023` được ai phải ai trái,
 
 **1.12 1-1** p=0.816 (emb 0.76, mt 0.81, chrf 0.17, hv 0.06, len_abs 0.97)
 - 漢 `zh1.12-0019` 偷方與妻燈下點銀歡笑，自謂高手。
   - MT: Kẻ trộm cùng vợ mình ngồi dưới ánh đèn, cười vui vẻ trong lúc chế tạo vàng giả, tự xem mình là bậc thầy.
 - Vi `vi1.12-0066` thấy tên trộm đang đếm bạc với vợ ở dưới đèn và vui cười tự đắc là tay tài bợm lắm.
 
-**1.12 1-7** p=0.725 (emb 0.77, mt 0.85, chrf 0.35, hv 0.10, len_abs 1.20)
-- 漢 `zh1.12-0020` 客披窗而笑，偷驚問是誰，客曰：「弟偷也，聞兄獲大利，來求分矣。」
-  - MT: Vị khách đứng bên cửa sổ cười, kẻ trộm hoảng sợ hỏi là ai. Vị khách nói: “Tôi chính là kẻ trộm đây. Nghe nói anh đã kiếm được nhiều lợi, nên tôi đến xin chia sẻ một phần.”
-- Vi `vi1.12-0067` Khách đầy tung cửa sổ ra mà cười.
-- Vi `vi1.12-0068` Tên trộm giật mình hỏi:
-- Vi `vi1.12-0069` Ai đó?
-- Vi `vi1.12-0070` Khách thưa:
-- Vi `vi1.12-0071` Em là kẻ trộm!
-- Vi `vi1.12-0072` Nghe anh mới quớ được món to,
-- Vi `vi1.12-0073` đến xin chia phần đây!.
+**1.12 1-6** p=0.701 (emb 0.66, mt 0.79, chrf 0.30, hv 0.11, len_abs 3.99)
+- 漢 `zh1.12-0025` 客潛入，以笱罩婦首，破箱取銀而回，客店燈猶在也。
+  - MT: Kẻ trộm lẻn vào, dùng cái xô đậy lên đầu người phụ nữ, phá chiếc rương lấy vàng rồi quay về; ánh đèn trong quán trọ vẫn còn sáng.
+- Vi `vi1.12-0086` Khách lên ngay vào trong nhà,
+- Vi `vi1.12-0087` lấy đó úp vào đầu mụ vợ trộm,
+- Vi `vi1.12-0088` cạy rương ra lấy gói bạc đem về,
+- Vi `vi1.12-0089` quán trọ đèn vẫn còn sáng.
+- Vi `vi1.12-0090` Tên trộm lùng đuổi mãi ở ngoài đường cái,
+- Vi `vi1.12-0091` chẳng thấy ai cả.
 
-**1.12 1-0** p=0.467
-- 漢 `zh1.12-0032` 我誓不爲此五年矣，爲君之故，不覺復弄技耳，君何必學也！
-  - MT: Ta thề rằng sẽ không làm việc này nữa trong năm năm tới; vì ngài mà ta không hay rằng mình lại bắt đầu luyện tập kỹ năng ấy. Ngài sao cần phải học chứ!
+**1.12 1-4** p=0.573 (emb 0.42, mt 0.45, chrf 0.09, hv 0.07, len_abs 0.27)
+- 漢 `zh1.12-0034` 我已隸都督府帳下，君能相從，當爲提拔。」
+  - MT: Ta đã thuộc quyền chỉ huy của tổng đốc, nếu ngài sẵn lòng theo ta, chắc chắn sẽ được thăng chức.
+- Vi `vi1.12-0111` Anh nghĩ coi:
+- Vi `vi1.12-0112` Cái cuộc được đó,
+- Vi `vi1.12-0113` mất đó đêm qua,
+- Vi `vi1.12-0114` phỏng còn nghĩa lý gì và thú vị gì!
 
-**1.13 0-1** p=0.568
-- Vi `vi1.13-0039` Mà người ta đã biết trước rằng hễ ông ra thì thế nào cũng làm cho thiên hạ bình yên theo chính thống,
+**1.13 1-1** p=0.740 (emb 0.52, mt 0.48, chrf 0.08, hv 0.22, len_abs 0.10)
+- 漢 `zh1.13-0002` 父舉於鄉。
+  - MT: Cha tôi được mọi người trong làng kính trọng.
+- Vi `vi1.13-0003` là con trai viên Hương-cống.
 
-**2.2 1-3** p=0.850 (emb 0.74, mt 0.90, chrf 0.45, hv 0.08, len_abs 0.73)
-- 漢 `zh2.2-0004` 即見魚鼓浪而行，疾如箭，視魚長約百餘丈。
-  - MT: Ngay lập tức thấy con cá ấy vùng vẫy trong sóng, di chuyển nhanh như mũi tên; chiều dài của con cá khoảng hơn một trăm trượng.
-- Vi `vi2.2-0018` Bỗng thấy con cá vùng sóng bơi đi,
-- Vi `vi2.2-0019` nhanh như tên,
-- Vi `vi2.2-0020` nhìn thân cá dài có đến hơn trăm trượng.
+**1.13 1-3** p=0.811 (emb 0.75, mt 0.63, chrf 0.30, hv 0.00, len_abs 0.48)
+- 漢 `zh1.13-0014` 二年餘，課業大進，塾中無對手。
+  - MT: Hơn hai năm sau, kiến thức học tập tiến bộ vượt bậc, không ai trong trường dạy kèm có thể sánh kịp.
+- Vi `vi1.13-0045` Năm hai mươi tuổi,
+- Vi `vi1.13-0046` văn bài tấn tới lắm,
+- Vi `vi1.13-0047` trong trường không ai địch nổi.
 
-**2.2 1-5** p=0.610 (emb 0.67, mt 0.67, chrf 0.37, hv 0.28, len_abs 0.81)
-- 漢 `zh2.2-0008` 船主害商分貨，順流而行，十餘日亦抵洞海。
-  - MT: Chủ thuyền chiếm lấy phần hàng của thương nhân, rồi tiếp tục đi xuôi dòng; sau hơn mười ngày cũng đến được Động Hải.
-- Vi `vi2.2-0034` Tên chủ thuyền đã giết được X rồi,
-- Vi `vi2.2-0035` mới chia nhau các hàng hóa,
-- Vi `vi2.2-0036` rồi thuận buồm vượt bể.
-- Vi `vi2.2-0037` Hơn mười ngày nữa,
-- Vi `vi2.2-0038` tên này cũng đến Đồng-Hới,
+**1.13 1-5** p=0.725 (emb 0.67, mt 0.76, chrf 0.35, hv 0.06, len_abs 1.77)
+- 漢 `zh1.13-0046` 對人談往事，輒嗟悼自責，使人求妓不可得。
+  - MT: Khi nói về chuyện xưa với người khác, ông luôn than thở và tự trách mình, đến nỗi không ai có thể tìm được gái mại dâm cho ông.
+- Vi `vi1.13-0154` Khi nói truyện với mọi người,
+- Vi `vi1.13-0155` nhắc đến chuyện xưa,
+- Vi `vi1.13-0156` Ông vẫn thở than thương tiếc và ân hận trách mình bội bạc.
+- Vi `vi1.13-0157` Ông đã sai người đi tìm nàng,
+- Vi `vi1.13-0158` nhưng không sao thấy được.
 
-**2.4 1-8** p=0.574 (emb 0.68, mt 0.82, chrf 0.26, hv 0.22, len_abs 1.31)
+**2.1 1-4** p=0.600 (emb 0.56, mt 0.69, chrf 0.25, hv 0.06, len_abs 0.14)
+- 漢 `zh2.1-0006` 生商諸母，母曰：「貧富懸隔，安可妄想？」
+  - MT: Chàng trai kể chuyện cho mẹ nghe, mẹ nói: “Khoảng cách giữa người giàu và người nghèo quá lớn, làm sao có thể mơ mộng vô ích được?”
+- Vi `vi2.1-0029` Nhà mình thì nghèo thế,
+- Vi `vi2.1-0030` nhà người ta thì giàu thế,
+- Vi `vi2.1-0031` cách nhau xa quá,
+- Vi `vi2.1-0032` ước mong càn thế nào được.
+
+**2.1 1-5** p=0.661 (emb 0.76, mt 0.82, chrf 0.35, hv 0.05, len_abs 0.46)
+- 漢 `zh2.1-0030` 生持而泣，淚滴石上，忽然冰裂淋漓，生衣袖間斑斑鮮血。
+  - MT: Chàng cầm lấy nó mà khóc, nước mắt rơi xuống tảng đá, bỗng nhiên tảng đá vỡ ra thành từng mảnh; trên ống tay áo chàng xuất hiện những vệt máu tươi.
+- Vi `vi2.1-0113` Sinh cầm xem mà khóc,
+- Vi `vi2.1-0114` nước mắt rơi vào cục đá,
+- Vi `vi2.1-0115` cục đá bỗng tan loãng ra;
+- Vi `vi2.1-0116` rỏ xuống đầm đìa cả vạt áo Sinh,
+- Vi `vi2.1-0117` loáng lồ hóa vết máu tươi.
+
+**2.4 1-3** p=0.676 (emb 0.66, mt 0.73, chrf 0.29, hv 0.07, len_abs 0.71)
+- 漢 `zh2.4-0017` 老婦無以相贈，圈中猪請一餐。」
+  - MT: Bà lão không có gì để tặng, xin dùng một bữa thịt lợn trong chuồng làm quà.
+- Vi `vi2.4-0061` Tôi không lấy gì kính tặng Sơn-Quân được,
+- Vi `vi2.4-0062` xin dâng con lợn ở trong chuồng,
+- Vi `vi2.4-0063` ngài sơi cho!
+
+**2.4 1-2** p=0.753 (emb 0.59, mt 0.71, chrf 0.36, hv 0.07, len_abs 1.27)
+- 漢 `zh2.4-0022` 引媼至野外，指土堆曰：「此兒墓也。」
+  - MT: Dẫn bà ra ngoài đồng, chỉ vào đống đất mà nói: “Đây là mộ của đứa trẻ.”
+- Vi `vi2.4-0076` Liền dẫn bà cụ ra ngoài đồng trở mồ đất, nói:
+- Vi `vi2.4-0077` “Thưa bà,
+
+**2.4 1-8** p=0.593 (emb 0.68, mt 0.82, chrf 0.26, hv 0.22, len_abs 1.31)
 - 漢 `zh2.4-0028` 媪以事叫官，黄逃别村，人惡其行，解納官，一訊具服，官監責杖。
   - MT: Bà ta báo cáo chuyện này với quan lại, Hoàng bỏ trốn sang làng khác. Mọi người ghét bỏ hành vi của hắn, nộp hắn cho quan lại. Sau khi thẩm vấn, hắn đã thú nhận tất cả, và bị quan lại trừng phạt bằng roi.
 - Vi `vi2.4-0093` Bà cụ đưa việc ấy lên quan xét.
@@ -316,7 +337,7 @@ Liên kết phi đơn điệu tách khỏi DP: **0** (hàng 1-0 của câu Hán 
 - Vi `vi2.4-0099` Hoàng thú hết tội lỗi.
 - Vi `vi2.4-0100` Quan phạt giam và đánh đòn rất đau.
 
-**2.4 1-4** p=0.763 (emb 0.56, mt 0.80, chrf 0.25, hv 0.16, len_abs 0.39)
+**2.4 1-4** p=0.777 (emb 0.56, mt 0.80, chrf 0.25, hv 0.16, len_abs 0.39)
 - 漢 `zh2.4-0029` 黄回，夜抵里門，虎卒至，含去。
   - MT: Hoàng quay trở lại, đến cổng làng vào ban đêm, bọn lính hổ đến và bắt giữ ông ta mang đi.
 - Vi `vi2.4-0101` Khi được tha,
@@ -324,37 +345,30 @@ Liên kết phi đơn điệu tách khỏi DP: **0** (hàng 1-0 của câu Hán 
 - Vi `vi2.4-0103` Lúc tới cổng làng,
 - Vi `vi2.4-0104` bỗng hổ đâu nhẩy đến tha đi.
 
-**2.6 1-1** p=0.308 (emb 0.70, mt 0.76, chrf 0.34, hv 0.00, len_abs 0.73)
-- 漢 `zh2.6-0005` 問來何遲？
-  - MT: Hỏi tại sao đến muộn?
-- Vi `vi2.6-0021` Sao đến chậm thế?
+**2.6 1-1** p=0.373 (emb 0.62, mt 0.66, chrf 0.01, hv 0.00, len_abs 1.13)
+- 漢 `zh2.6-0011` 公大奇之。
+  - MT: Quan vô cùng kinh ngạc.
+- Vi `vi2.6-0052` Cụ Thượng nghe câu ông đối lấy làm lạ lắm.
 
-**2.9 0-1** p=0.664
-- Vi `vi2.9-0001` Bà tiết-phụ đây là vợ Ông Cử-nhân họ Nguyễn ở làng Thạch-Thán.
+**2.7 1-5** p=0.611 (emb 0.67, mt 0.79, chrf 0.23, hv 0.05, len_abs 1.29)
+- 漢 `zh2.7-0010` 女曰：「知君膽士，未嘗失禮，何唐突至此，謂我不能對君耶？」
+  - MT: Nữ nói: “Tôi biết ngài là người dũng cảm, chưa bao giờ thiếu lễ nghĩa. Tại sao lại đột ngột đến thế, coi như tôi không thể đối đáp với ngài ư?”
+- Vi `vi2.7-0032` Nàng nói:
+- Vi `vi2.7-0033` “Tôi vẫn biết anh là người có can đảm rồi,
+- Vi `vi2.7-0034` nào có dám hỗn-hào trêu-ghẹo anh bao giờ,
+- Vi `vi2.7-0035` mà anh lại sỗ sàng quá như vậy?
+- Vi `vi2.7-0036` Có lẽ anh tưởng tôi không làm gì được anh chăng?
 
-**2.9 0-1** p=0.425
-- Vi `vi2.9-0008` chỉ nỗi hai bên cha mẹ sớm tối biết trông cậy vào ai thôi!”
+**2.9 1-1** p=0.389 (emb 0.33, mt 0.41, chrf 0.23, hv 0.14, len_abs 0.20)
+- 漢 `zh2.9-0001` 節婦石炭，舉人阮生之妻也。
+  - MT: Nữ tử tiết phụ Thạch Thán, chính là vợ của người đỗ cử nhân Nguyễn Sinh.
+- Vi `vi2.9-0002` Lúc Ông Cử Nguyễn mất,
 
-**2.9 1-2** p=0.291 (emb 0.35, mt 0.41, chrf 0.05, hv 0.00, len_abs 0.11)
-- 漢 `zh2.9-0005` 時余守國威，親往其門，見御賜金匾「欽賜節婦」四字焜煌。
-  - MT: Vào thời điểm ấy, tôi đang giữ chức vụ quan trọng, đã tự mình đến nhà bà, và thấy tấm biển vàng do hoàng đế ban tặng, trên đó có ghi bốn chữ “Nữ tiết được hoàng đế ban tặng”, rất lộng lẫy.
-- Vi `vi2.9-0012` mọi việc phụng dưỡng khi sống,
-- Vi `vi2.9-0013` ma chay khi chết,
+**2.9 1-0** p=0.270
+- 漢 `zh2.9-0004` 景興丙戌年，詔旌孝子節婦，州縣上其事，特蒙旌表。
+  - MT: Vào năm Bính Tuất thời Kính Hưng, nhà vua ban sắc tôn vinh những người con hiếu thảo và phụ nữ giữ gìn đức hạnh. Các châu huyện báo cáo những câu chuyện về họ lên triều đình, và họ được ban tặng danh dự đặc biệt.
 
-**2.9 1-2** p=0.529 (emb 0.37, mt 0.37, chrf 0.10, hv 0.00, len_abs 0.32)
-- 漢 `zh2.9-0012` 忽焉玉軫拋，鏡影孤，悲火燒心，五内崩裂，顧瞻几席，徘徊庭院，拂拭床席，觸處皆殞涕傷心事也。
-  - MT: Bỗng nhiên, chiếc vòng ngọc rơi xuống; bóng trong gương cũng biến mất. Nỗi buồn thiêu đốt trái tim, tâm hồn như vỡ vụn. Nhìn quanh căn phòng, lang thang trong sân, lau chùi giường chiếu; mọi nơi đều khiến người ta rơi lệ, đau khổ vô hạn.
-- Vi `vi2.9-0016` Quan Phủ Huyện sở tại tâu rõ việc bà lên vua biết,
-- Vi `vi2.9-0017` bà đặc cách được đội ơn tinh biều.
-
-**2.9 1-0** p=0.536
-- 漢 `zh2.9-0016` 嗚呼！
-  - MT: Ôi thôi!
-
-**2.12 0-1** p=0.422
-- Vi `vi2.12-0014` thật là tài sắc vẹn toàn.
-
-**2.12 1-4** p=0.496 (emb 0.53, mt 0.68, chrf 0.26, hv 0.25, len_abs 3.64)
+**2.12 1-4** p=0.480 (emb 0.53, mt 0.68, chrf 0.26, hv 0.25, len_abs 3.64)
 - 漢 `zh2.12-0009` 公叩其姓名，則蓮湖郡君之女也。
   - MT: Ngài hỏi tên cô ấy, thì biết đó chính là con gái của quận chúa Liên Hồ.
 - Vi `vi2.12-0037` Mụ vừa khóc vừa lễ,
@@ -362,25 +376,39 @@ Liên kết phi đơn điệu tách khỏi DP: **0** (hàng 1-0 của câu Hán 
 - Vi `vi2.12-0039` thì ra là cô gái con Quận-Công Liên-Hồ;
 - Vi `vi2.12-0040` cụ tôi hỏi vì sao lại đến nỗi thế,
 
-**2.12 1-0** p=0.705
-- 漢 `zh2.12-0021` 王牆作胡婦，西子隨鴟夷，究竟都無好處。
-  - MT: Vương Tường trở thành phụ nữ dân tộc Hồ, Tây Tử theo Ngô Di, cuối cùng đều chẳng có gì tốt đẹp.
+**2.14 1-7** p=0.895 (emb 0.66, mt 0.77, chrf 0.33, hv 0.12, len_abs 0.38)
+- 漢 `zh2.14-0002` 少讀書甚鈍，三十外未具舉業，身體壯健，同門以其訥而多力，凡學堂灑掃薪水，皆委之。
+  - MT: Ít đọc sách nên khá chậm hiểu, qua tuổi ba mươi vẫn chưa đạt được thành tích gì trong học vấn. Dù thân hình khỏe mạnh, nhưng vì tính cách ít nói mà lại rất khỏe mạnh nên các bạn cùng lớp thường giao cho anh ta những công việc như quét dọn, lau chùi và nhận tiền lương thay họ.
+- Vi `vi2.14-0004` lúc trẻ học rất đần-độn,
+- Vi `vi2.14-0005` năm hơn ba mươi tuổi mà vẫn chưa đủ lề lối thi cử,
+- Vi `vi2.14-0006` nhưng được cái sức vóc vạm-vỡ khỏe mạnh.
+- Vi `vi2.14-0007` Các bạn đồng môn thấy ông học dốt mà khỏe,
+- Vi `vi2.14-0008` những việc quét tước,
+- Vi `vi2.14-0009` chẻ củi,
+- Vi `vi2.14-0010` gánh nước ở trường học đều giao cho cả.
 
-**2.15 1-4** p=0.581 (emb 0.74, mt 0.80, chrf 0.35, hv 0.00, len_abs 0.19)
-- 漢 `zh2.15-0004` 父母兄弟不敢近，乃構小茅屋於村外路旁以居女，給以衣食。
-  - MT: Cha mẹ và anh em không dám lại gần, bèn dựng một túp lều nhỏ bên lề đường ngoài làng để cô gái ở, đồng thời cung cấp quần áo và thức ăn cho cô.
-- Vi `vi2.15-0010` Cha mẹ anh em không dám ở gần,
-- Vi `vi2.15-0011` mới làm một cái nhà tranh ở dia đường ngoài làng cho cô ở,
-- Vi `vi2.15-0012` và cho cơm ăn áo mặc tử-tế.
-- Vi `vi2.15-0013` Cô ra ở đấy được hơn một năm.
+**2.14 1-2** p=0.509 (emb 0.72, mt 0.84, chrf 0.50, hv 0.12, len_abs 1.06)
+- 漢 `zh2.14-0013` 是夕，夢一人告曰：「來日入場，宜携一斗鹽，有用處。」
+  - MT: Đêm hôm đó, tôi mơ thấy một người nói rằng: “Ngày sau khi vào kỳ thi, nên mang theo một gói muối, sẽ rất hữu ích.”
+- Vi `vi2.14-0038` Đêm hôm ấy ông mơ thấy một người bảo ông rằng:
+- Vi `vi2.14-0039` Ngày mai nên mang một đấu muối vào trường,
 
-**2.15 1-2** p=0.846 (emb 0.73, mt 0.73, chrf 0.49, hv 0.11, len_abs 0.46)
+**2.15 1-2** p=0.847 (emb 0.73, mt 0.73, chrf 0.49, hv 0.11, len_abs 0.46)
 - 漢 `zh2.15-0014` 十日後，家人馳報中選。
   - MT: Mười ngày sau, người nhà vội vàng báo tin ông đã trúng tuyển.
 - Vi `vi2.15-0048` Mười ngày sau,
 - Vi `vi2.15-0049` người hầu tớ chạy về báo tin đỗ,
 
-**2.16 1-7** p=0.718 (emb 0.69, mt 0.78, chrf 0.35, hv 0.08, len_abs 2.71)
+**2.15 1-5** p=0.625 (emb 0.69, mt 0.77, chrf 0.22, hv 0.38, len_abs 0.04)
+- 漢 `zh2.15-0019` 至京，謁房師，禮畢，房師留之，問：「貴妻何名氏？」
+  - MT: Đến kinh đô, ông đến gặp thầy Phòng. Sau khi hoàn tất nghi lễ, thầy Phòng giữ ông lại và hỏi: “Vợ ngài tên là gì?”
+- Vi `vi2.15-0060` Lúc tới Kinh,
+- Vi `vi2.15-0061` ông vào bái yết phòng-sư.
+- Vi `vi2.15-0062` Lễ chào xong,
+- Vi `vi2.15-0063` Quan Chủ-Khảo mời ở lại rồi hỏi:
+- Vi `vi2.15-0064` Bà vợ ông họ tên là gì?
+
+**2.16 1-7** p=0.728 (emb 0.69, mt 0.78, chrf 0.35, hv 0.08, len_abs 2.71)
 - 漢 `zh2.16-0003` 生隨旁呆視，美女出寺上輿，生又徘徊其側，輿夫叱不去，鞭之始退。
   - MT: Chàng trai đứng nhìn một cách ngây người bên cạnh; khi cô gái xinh đẹp rời khỏi chùa và lên kiệu, chàng lại tiếp tục đứng lảng vảng bên cạnh. Người kéo kiệu quát mắng nhưng chàng không đi, phải đến khi bị đánh mới rời đi.
 - Vi `vi2.16-0014` Sinh đi theo ở bên,
@@ -391,22 +419,22 @@ Liên kết phi đơn điệu tách khỏi DP: **0** (hàng 1-0 của câu Hán 
 - Vi `vi2.16-0019` phải cầm roi đánh mới chịu lui,
 - Vi `vi2.16-0020` và nghe thấy cô gái trong kiệu thét hầu tớ rằng:
 
-**2.16 1-2** p=0.735 (emb 0.71, mt 0.71, chrf 0.28, hv 0.10, len_abs 1.50)
+**2.16 1-5** p=0.765 (emb 0.61, mt 0.80, chrf 0.49, hv 0.12, len_abs 0.45)
+- 漢 `zh2.16-0006` 生於門外茶店少歇，問茶媪此何官府，媪曰：「此吴侯之第。
+  - MT: Học trò nghỉ ngơi một lát tại quán trà bên ngoài cổng, rồi hỏi bà chủ quán về dinh thự này là của cơ quan nào. Bà ta đáp: “Đây là dinh thự của Hầu tước Ngô.”
+- Vi `vi2.16-0028` Sinh ngồi ở quán nước ngoài cổng,
+- Vi `vi2.16-0029` hỏi bà hàng:
+- Vi `vi2.16-0030` đây là dinh quan nào?
+- Vi `vi2.16-0031` Bà nói:
+- Vi `vi2.16-0032` “Đây là dinh quan Hầu-tước họ Ngô,
+
+**2.16 1-2** p=0.745 (emb 0.71, mt 0.71, chrf 0.28, hv 0.10, len_abs 1.50)
 - 漢 `zh2.16-0017` 生搥牀而笑。
   - MT: Chàng vỗ giường cười.
 - Vi `vi2.16-0077` Sinh không trả lời,
 - Vi `vi2.16-0078` cứ vỗ giường mà cười ròn.
 
-**2.18 1-5** p=0.845 (emb 0.64, mt 0.77, chrf 0.25, hv 0.06, len_abs 0.81)
-- 漢 `zh2.18-0009` 某起視，則熊頸斷，虎腸出，死於巖下。
-  - MT: Khi người kia ngẩng đầu lên, thì thấy cổ con gấu đã gãy, ruột con hổ lòi ra ngoài; cả hai đều chết dưới tảng đá.
-- Vi `vi2.18-0028` Được một lúc thấy im cả,
-- Vi `vi2.18-0029` X dạy xem thì gấu đứt cổ,
-- Vi `vi2.18-0030` mà hổ lòi ruột,
-- Vi `vi2.18-0031` cả 2 cùng chết ở dưới chân núi.
-- Vi `vi2.18-0032` S-1
-
-**2.19 1-7** p=0.403 (emb 0.67, mt 0.74, chrf 0.24, hv 0.16, len_abs 0.81)
+**2.19 1-7** p=0.396 (emb 0.67, mt 0.74, chrf 0.24, hv 0.16, len_abs 0.81)
 - 漢 `zh2.19-0009` 神曰：「日間弟遊山中，被小吏凌辱，計程當在此間，弟願得而甘心。」
   - MT: Thần nói: “Ban ngày, đệ đi dạo trong núi, bị một viên quan nhỏ sỉ nhục; kế hoạch của đệ là ở lại nơi này, đệ sẵn lòng chấp nhận điều đó.”
 - Vi `vi2.19-0035` Vị thần kia nói:

@@ -9,11 +9,11 @@
 - [x] mọi vế Việt khớp lại `src` (lệch 0)
 - [x] ghép các vế của mỗi câu Việt = câu cũ (932 câu, 2718 vế, 2.92 vế/câu)
 - [x] rác OCR Hán: 2 số trang bỏ, 0 dòng watermark; 0 dòng `alone` (tách riêng, xem Chi tiết)
-- [x] 823 câu Hán; 18 chỗ ； bên trong (gợi ý tách, `semi`)
-- remap-mt: 823 đơn vị Hán cũ -> 823 câu mới; cũ không ghép được: 0; câu mới không có MT: 0 []
+- [x] 822 câu Hán; 18 chỗ ； bên trong (gợi ý tách, `semi`)
+- remap-mt: 823 đơn vị Hán cũ -> 822 câu mới; cũ không ghép được: 1; câu mới không có MT: 0 []
 
 ## Dòng
-- Hán: body 419, drop:empty 15, drop:header 82, drop:jiaokanji 92, drop:noise 47, drop:ocr_page_no 2, drop:outside_pages 86, drop:page_no 24, drop:running_head 20, tiet 34
+- Hán: body 418, drop:empty 15, drop:header 82, drop:jiaokanji 92, drop:no_cjk 1, drop:noise 47, drop:ocr_page_no 2, drop:outside_pages 86, drop:page_no 24, drop:running_head 20, tiet 34
 - Việt: body 1633, drop:empty 71, drop:footnote 256, drop:footnote_zone 110, drop:han_only 7, drop:ocr_page_no 11, drop:outside_pages 379, drop:page_no 70, drop:roman_sub 2, drop:running_head 16, tiet 35, title 9, verse 10
 
 ## Đơn vị theo tiết
@@ -27,7 +27,7 @@
 | 1.5 | 27 | 114 | 4 | 10 | 645 | 3367 | 5.22 |
 | 1.6 | 44 | 139 | 4 | 15 | 813 | 3793 | 4.67 |
 | 1.7 | 49 | 177 | 5 | 16 | 961 | 4904 | 5.10 |
-| 1.8 | 28 | 82 | 2 | 5 | 556 | 2573 | 4.63 |
+| 1.8 | 27 | 82 | 2 | 5 | 552 | 2573 | 4.66 |
 | 1.9 | 12 | 36 | 1 | 2 | 228 | 1044 | 4.58 |
 | 1.10 | 30 | 120 | 5 | 8 | 707 | 3254 | 4.60 |
 | 1.11 | 13 | 28 | 2 | 2 | 257 | 847 | 3.30 |
@@ -55,7 +55,7 @@
 | 2.20 | 12 | 33 | 3 | 3 | 216 | 1161 | 5.38 |
 | 2.21 | 8 | 26 | 1 | 4 | 162 | 785 | 4.85 |
 | 2.22 | 12 | 38 | 1 | 1 | 204 | 1028 | 5.04 |
-| **tổng** | 823 | 2718 | 103 | 263 | 16945 | 78548 | 4.64 |
+| **tổng** | 822 | 2718 | 103 | 263 | 16941 | 78548 | 4.64 |
 
 ## Cảnh báo
 - (không có)

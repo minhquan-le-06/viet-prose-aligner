@@ -56,6 +56,7 @@ def run_align(work: Path, secs, null_pot: float, rounds: int, ablation: bool = T
               grid: dict | None = None, swap_p: dict | None = None):
     """swap_p: the proposal-5 keys of scorer.json (swap_thr, swap_k, ..., extra_pot); None / swap_thr None = off."""
     from . import swap
+    lock_tails(work, secs)
     swap_p = dict(swap_p or {})
     swap_kw = swap.params_of(swap_p)
     ranges = extra_ranges(work, secs) if swap_p.get("extra_pot") is not None else []
@@ -97,6 +98,23 @@ def run_align(work: Path, secs, null_pot: float, rounds: int, ablation: bool = T
     write_jsonl(work / "05_align.jsonl", rows)
     (work / "align_report.md").write_text(render(work, rows, model, stats, abl, null_pot), encoding="utf-8")
     return rows
+
+
+def lock_tails(work: Path, secs) -> int:
+    """Hán units flagged `untranslated` (clean.mark_untranslated_comments, Kiến Văn Lục) sit at the end of their
+    section with no Việt counterpart: set s["tail0"] = index of the first one (scorer.lock_tail makes them 1-0).
+    Books without the flag are untouched."""
+    up = work / "02_units.jsonl"
+    if not up.exists():
+        return 0
+    flagged = {u["id"] for u in read_jsonl(up) if u.get("untranslated")}
+    n = 0
+    for s in secs:
+        idx = [i for i, z in enumerate(s["zids"]) if z in flagged]
+        if idx:
+            s["tail0"] = min(idx)
+            n += 1
+    return n
 
 
 def extra_ranges(work: Path, secs) -> list[tuple]:

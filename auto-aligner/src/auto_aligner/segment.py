@@ -242,6 +242,7 @@ def units(lines: list[dict], side: str, clauses: bool = True, conj: bool | None 
         sec = p["sec"]
         para_no[sec] = para_no.get(sec, -1) + 1
         text, cmap = join(p["lines"], sep)
+        flagged = {(l["page"], l["idx"]) for l in p["lines"] if l.get("untranslated")}
         for a, b in split(text):
             while a < b and text[a].isspace():
                 a += 1
@@ -261,6 +262,8 @@ def units(lines: list[dict], side: str, clauses: bool = True, conj: bool | None 
                      "text": text[x:y], "src": _src(cmap, x, y)}
                 if side == "zh":
                     u["semi"] = zh_semi(u["text"])
+                    if flagged and u["src"] and tuple(u["src"][0][:2]) in flagged:
+                        u["untranslated"] = True  # clean.mark_untranslated_comments: no Việt counterpart
                 else:
                     u["sent"] = sents[sec]
                     if (x, y) not in orig:

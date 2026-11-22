@@ -33,3 +33,18 @@ Kiểm lại: 1.1 bead #0 (1-9), #1 (1-6) đã đúng về ranh giới; #19/#20 
 - **Bead đổi so với f0e9aed (1.1–1.5):** chỉ 4 bead, đều ở 1.5 (zh0003, 0004, 0010, 0011); 1.1–1.4 không đổi. Toàn sách 28/833 bead đổi. Đã đọc cả 1.1 (21 bead) và 1.5 (27 bead): ngoài zh0010/0011 các ranh giới đúng.
 - **Dấu thanh:** thêm luật quyền→quyển (sau xong/mượn/nộp/bỏ/lấy/thấy/thành/là/cầm… hoặc “Quyền tôi…”, cả "xong quyền đem nộp"), chạm trò/trồ→chạm trổ, tỉ-mi→tỉ-mỉ, Bá.Nhạc→Bá-Nhạc, giặc/địch/khi/bị nồi→nổi, cửa/trông/làm sồ→sổ, kè cho nghe→kể. Còn "nồi" (cái nồi) giữ nguyên. Diff từng dòng trong `fix_log.tsv` (cột tone/word).
 - **Lưu ý:** cache embedding Kaggle sinh từ văn bản trước các sửa dấu vòng 3 (id và hình dạng không đổi); lệch rất nhỏ.
+
+## Vòng 4 (QA b0d7869: đề xuất 1–3 của qa_summary)
+
+- **Đề xuất 1 (lời bàn Hán không dịch → 1-0 cuối tiết).** `clean.mark_untranslated_comments` (chỉ chạy ở `mode: stories`): dòng Hán mở bằng `蘭池…`/`客有問蘭池…` đánh dấu `untranslated` từ đó đến hết tiết, **nếu** phía Việt của tiết không có dấu vết lời bàn (không có "LỜI BÀN", "Lan-Trì", "tác-giả", tính cả dòng title bị bỏ). `segment.units` chép cờ vào đơn vị Hán; `report.lock_tails` đặt `s["tail0"]`, `scorer.lock_tail` (trong `section_P`) buộc đường đi qua (i0, m) nên các đơn vị đó thành 1-0 liền nhau ở cuối tiết (UI human-labelling gọi cùng `lock_tails`). Khoá 40 đơn vị ở 1.10 (zh30), 1.11 (zh9–13), 1.12 (zh40–53), 2.3 (zh18–20), 2.12, 2.13, 2.16; không khoá 1.2, 1.13, 2.17 (có nhãn), 2.9 (có "tác-giả" ở Việt, tức có dịch một phần).
+  - **1.11 đã đúng:** zh0009–0013 1-0; zh0007↔vi25, zh0008↔vi26–28. Còn lệch nhẹ: zh0006 = 1-2 (vi22–23) + vi24 ("mới đem nhau lên quan…") thành 0-1 riêng (đúng ra 1-3).
+  - **1.10 zh0030** vẫn 1-0. **1.12** (ngoài khối QA): zh0040–0053 nay 1-0 đúng (trước ghép nhầm vi cuối truyện vào lời bàn), nhưng zh0029–0039 còn lệch ~3 đơn vị trong đoạn đối thoại (vi106–131; vd zh0029 "子所爲乃我少時事也" đang nhận vi100–101, đúng ra là zh0028). Cần người soát.
+  - 2.3 zh0003–0004, 2.4 zh0023–0024, 2.14 zh0013–0014 đổi ranh giới do fit lại (đọc: 2.3, 2.4 đúng hơn, 2.14 tương đương). 2.3 vi0063 "KIẾN-VĂN-LỤC 48" (tiêu đề chạy lọt vào Việt) giờ dính zh0017; chưa lọc.
+- **Đề xuất 3 (dòng Hán không CJK).** `clean_zh` bỏ dòng không có ký tự CJK (reason `no_cjk`): chỉ zh1.8-0028 "(I。)" (HCK 0 dòng). 823 → 822 câu Hán; `emb.npz` bỏ hàng zh1.8-0028; mt_vi remap tự động.
+- **Đề xuất 2 (cut_relief).** Lưu ý: `scorer.json` KVL đang có `cut_relief` **0,75** (không phải 1,5 như qa_summary nói). Thử 1,5 / 2,5 / 3,0 (smooth, cùng signals mới), diff với 0,75 rồi đọc tay:
+  - Sửa được: 1.6 zh31/32 (→ 99–104 | 105–106) và 1.7 zh30/31 (→ 96–101 | 102–103), cả ba giá trị.
+  - Làm sai bead đang đúng (1,5 trở lên): 1.2 zh5/6 (vi18 "thợ đục vụng lắm" sang zh6), 1.5 zh2/3 (vi9 "vẫn lấy thế làm tự đắc" sang zh3), 1.6 zh27 (vi93 thành 0-1), 1.7 zh18/19 (vi63 thành 0-1). 2,5 còn làm sai 1.8 zh7/8 (vi27 sang zh7); 3,0 làm posterior sụp (≥0,9 chỉ 34%) và sai thêm 1.5 zh9/10, 1.4…
+  - Không sửa được: 1.5 zh10/11, 1.8 zh6/7 (ở 1,5; 2,5 sửa zh6 nhưng đổi sang lỗi mới).
+  - **Giữ 0,75.** Lỗi A1 là do chọn ranh giới theo nội dung, không giải được bằng một trọng số cắt toàn cục.
+- **Kết quả:** 838 bead, ≥ 0,9: 72,2% (833; 67,7% trước đó, tăng chủ yếu vì 1-0 khoá). Bead đổi trong 1.1–1.11 so với c7a4dec: chỉ 1.8 (xoá 1-0 zh0028) và 1.11 (như trên); 1.1–1.7, 1.9, 1.10 không đổi. Toàn sách khác: 1.12, 2.3, 2.4, 2.14.
+- **HCK:** chạy `align` trên bản sao work/hoan-chau-ky với mã HEAD và mã mới cho `05_align.jsonl` y hệt từng byte (file commit sẵn của HCK khác cả hai, có từ trước, không do vòng này). pytest 89 + 2 mới passed.

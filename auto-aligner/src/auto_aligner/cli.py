@@ -17,6 +17,9 @@ def cmd_prep(a: argparse.Namespace) -> None:
     vi_lines, vi_rep = clean.clean_vi(read_jsonl(a.vi), cfg["vi_pages"], cfg.get("vi_starts"))
     zh_lines, zh_rep = clean.clean_zh(read_jsonl(a.zh), cfg["zh_pages"], cfg.get("zh_starts"))
 
+    if cfg.get("mode") == "stories":
+        clean.mark_untranslated_comments(zh_lines, vi_lines, cfg.get("zh_starts"), cfg.get("vi_starts"))
+
     keep = ("side", "page", "idx", "role", "reason", "sec", "para", "alone", "text")
     write_jsonl(work / "01_lines.jsonl", ({k: ln[k] for k in keep} for ln in zh_lines + vi_lines))
 

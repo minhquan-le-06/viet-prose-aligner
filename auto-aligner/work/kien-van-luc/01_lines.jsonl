@@ -287,7 +287,7 @@
 {"side": "zh", "page": 38, "idx": 8, "role": "drop", "reason": "jiaokanji", "sec": null, "para": false, "alone": null, "text": "三"}
 {"side": "zh", "page": 38, "idx": 9, "role": "drop", "reason": "jiaokanji", "sec": null, "para": false, "alone": null, "text": "卷之一 義虎"}
 {"side": "zh", "page": 39, "idx": 0, "role": "drop", "reason": "running_head", "sec": null, "para": true, "alone": null, "text": "(見聞録)"}
-{"side": "zh", "page": 39, "idx": 1, "role": "body", "reason": null, "sec": "1.8", "para": false, "alone": null, "text": "(I。)"}
+{"side": "zh", "page": 39, "idx": 1, "role": "drop", "reason": "no_cjk", "sec": null, "para": false, "alone": null, "text": "(I。)"}
 {"side": "zh", "page": 39, "idx": 2, "role": "tiet", "reason": null, "sec": null, "para": true, "alone": null, "text": "產異"}
 {"side": "zh", "page": 39, "idx": 3, "role": "body", "reason": null, "sec": "1.9", "para": true, "alone": null, "text": "廣安萬寧洲一婦人，懷孕七八月，遘病而没，其家貧不能具棺，藁葬郊外。村中一嫗，素與婦人熟，"}
 {"side": "zh", "page": 39, "idx": 4, "role": "body", "reason": null, "sec": "1.9", "para": false, "alone": null, "text": "於村外設棚賣茶，與婦冢隔一望地。數日後，見婦携錢買糖糕而去。嫗望之，及墓而沒。僅十日，嫗問"}

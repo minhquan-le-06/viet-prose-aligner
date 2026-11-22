@@ -198,6 +198,21 @@ def section_P(s, pot, null_pot: float, null_ctx: tuple | None = None, extra: dic
             add_extra(P, rng, ep)
     if null_cut:
         add_null_cut(P, s.get("vsent"), null_cut)
+    if s.get("tail0") is not None:
+        lock_tail(P, s["tail0"], s["n"], s["m"], null_pot)
+    return P
+
+
+def lock_tail(P: dict, i0: int, n: int, m: int, null_pot: float, reach: int = 16) -> dict:
+    """Hán sentences i0..n-1 have no Việt counterpart (report.lock_tails): the path must pass through (i0, m),
+    so they become consecutive 1-0 beads at the end of the section. Edits P in place."""
+    keep = {bd: v for bd, v in P.items() if align.respects(bd, [(i0, m)])}
+    P.clear()
+    P.update(keep)
+    for i in range(i0, n):
+        P[(i, m, 1, 0)] = null_pot
+    for j in range(max(0, m - reach), m):
+        P.setdefault((i0, j, 0, 1), null_pot)
     return P
 
 

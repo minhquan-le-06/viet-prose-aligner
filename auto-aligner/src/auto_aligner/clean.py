@@ -30,6 +30,10 @@ VI_SENT_END = re.compile(r"[.!?…][”\"’)]*$")
 HOI_ZH = re.compile(r"^第([一二三四])回$")
 TIET_ZH = re.compile(r"^第([一二三四])節")
 # page numbers of the printed collection that the OCR read into the text: (二八七), (三三七。)
+ZH_CJK = re.compile(r"[㐀-鿿豈-﫿]")
+# 蘭池 (the commentator) opens a 外史氏曰-style comment: 蘭池漁者曰 / 客有問蘭池釣叟曰 ...
+ZH_COMMENT_START = re.compile(r"^(?:客[有問]\S{0,3})?蘭池")
+VI_COMMENT_MARK = re.compile(r"(?i)l[ờo]i\s*b[àa]n|lan[\s.\-]*tr[ìi]|tác[\s\-]*giả")
 ZH_PAGE_NO = re.compile(r"[(（][〇一二三四五六七八九十百]+。?[)）]")
 
 # OCR junk on the Hán side: bare page numbers (二八五) and the scan watermark 好學 / 近平知 / PDG
@@ -306,6 +310,8 @@ def clean_zh(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list
                 report["running_heads"] += 1
             elif not ln["text"]:
                 _drop(ln, "empty")
+            elif not ZH_CJK.search(ln["text"]):  # "(I。)" footnote marks, stray digits / Latin letters / punctuation
+                _drop(ln, "no_cjk")
             elif ln["kind"] == "body" and ZH_NUM_LINE.match(ln["text"]):
                 _drop(ln, "ocr_page_no")
                 report["junk"]["page_no"].append((ln["page"], ln["idx"], ln["text"]))
@@ -468,3 +474,38 @@ def _assign_sections(stream: list[dict], report: dict, starts=None) -> None:
             else:
                 ln["sec"] = f"{hoi}.{tiet}"
     report["sections"] = sections
+
+
+def mark_untranslated_comments(zh_lines: list[dict], vi_lines: list[dict], zh_starts, vi_starts) -> dict:
+    """Stories mode: the Hán edition ends many stories with a comment by 蘭池 that the Việt edition sometimes
+    leaves out. For a story whose Việt side has no trace of it (no "LỜI BÀN" label, no Lan-Trì / tác-giả)
+    set `untranslated` on its Hán lines from the comment's first line to the end of the story; align then
+    locks those sentences as 1-0 at the end of the section. Returns {sec: (page, idx) of the first line}."""
+    import bisect
+    from .books import story_ids
+    if not (zh_starts and vi_starts):
+        return {}
+    ids = story_ids(len(zh_starts))
+
+    def sec_of(page, idx, starts):
+        k = bisect.bisect_right([tuple(x) for x in starts], (page, idx)) - 1
+        return ids[k] if k >= 0 else None
+
+    has_vi = set()
+    for ln in vi_lines:  # every Việt line, whatever its role: the label is a dropped title line
+        if VI_COMMENT_MARK.search(ln["text"]):
+            sec = sec_of(ln["page"], ln["idx"], vi_starts)
+            if sec:
+                has_vi.add(sec)
+    first, flagged = {}, {}
+    stream = [ln for ln in zh_lines if ln["role"] == "body" and ln.get("sec")]
+    for ln in stream:
+        sec = ln["sec"]
+        if sec in has_vi:
+            continue
+        if sec not in first and ZH_COMMENT_START.match(ln["text"].strip()):
+            first[sec] = (ln["page"], ln["idx"])
+        if sec in first:
+            ln["untranslated"] = True
+            flagged.setdefault(sec, []).append((ln["page"], ln["idx"]))
+    return first

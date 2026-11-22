@@ -67,6 +67,8 @@ class Fitter:
             from auto_aligner import report, scorer, signals
             print("fitting scorer in the background ...", file=sys.stderr)
             secs = signals.load_saved(self.sig)
+            if hasattr(report, "lock_tails"):  # untranslated trailing comments are 1-0 (see report.lock_tails)
+                report.lock_tails(self.sig.parent, secs)
             kw = accepted(scorer.fit_align, self.params)
             null_ctx = scorer.null_ctx_of(self.params) if hasattr(scorer, "null_ctx_of") else None
             extra = {}
