@@ -24,3 +24,12 @@ Kiểm lại: 1.1 bead #0 (1-9), #1 (1-6) đã đúng về ranh giới; #19/#20 
 - **Phân bố mới (833 bead, ≥ 0,9: 67,7%):** 1-2 182, 1-3 179, 1-4 114, 1-1 112, 1-5 81, 1-6 44, 1-0 42, 1-7 31, 1-8 16, 1-9 10, 0-1 10, 1-12 5, 1-11 5, 1-10 2 (c1dee4d: 842 bead, 63,7%).
 - **Dấu thanh theo ngữ cảnh:** đề→để (trừ sau đầu/chủ/kỳ/khoa hoặc trước thi/bài/mục/tên/…), bề→bể (sau xuống/vượt/trên/giữa/bờ/to/ra/thần/dưới), kề→kể (trước sai/hết/rõ/lại/cho/rằng/chuyện/truyện/tội hoặc "kề:"). Tổng 72 dòng đổi (xem `fix_log.tsv`, kind `tone/word`). Còn "bề"/"đề"/"kề": 3 (“đầu đề”, “chủ đề quan-hàm”, “ra đề lấy lãi” đã sửa → còn 2–3 đúng nghĩa).  Embedding Kaggle chưa tính lại cho ~50 vế Việt bị đổi dấu (id giữ nguyên, chênh lệch nhỏ); chạy lại `kaggle/build_kvl.py` + push nếu cần chính xác.
 - **Gộp đơn vị ngắt trang giữa câu:** đã làm (`_vi_story_after`): 52 chỗ sang trang trong cùng truyện, 38 chỗ dòng cuối chưa kết câu, 0 chỗ còn `para=True`.
+
+## Vòng 3 (QA f0e9aed)
+
+- **Trần bead:** `MAX_VI` 12 → 16 (`align.py`); `--max-vi` hoặc `--max-zh` vượt trần giờ báo lỗi (`SystemExit`) thay vì cắt im lặng. Tương thích HC: `signals.load_saved` ánh xạ cột theo tên; align HC ở layout 12 và 16 cho kết quả y hệt, pytest 89 passed.
+- **Chạy lại:** `signals-local --max-vi 14` (cache embedding Kaggle SPAN_VI=16 đủ, không cần chạy lại Kaggle) + `align --type-prior smooth`.
+- **Đọc lại 1.5:** zh0003 = 1-5 (vi0010–0014) và zh0004 = 1-13 (vi0015–0027) **đã đúng**. **Còn sai:** zh0010 ra 1-14 và zh0011 ra 1-3; đúng là 1-13 + 1-4 (vi0059 "Quỳnh lấy làm lạ, hỏi," và vi0060 "thì chàng nói:" thuộc 怪問之). Logit scorer: (1-14) +0,56 so với (1-13) −0,57; (1-3) +0,97 so với (1-4) −0,44 — lỗi của mô hình, không phải của trần; posterior 0,85/0,85 nên không vào nhóm ≥ 0,9, để người soát. Chưa có cơ chế neo bead trong CLI.
+- **Bead đổi so với f0e9aed (1.1–1.5):** chỉ 4 bead, đều ở 1.5 (zh0003, 0004, 0010, 0011); 1.1–1.4 không đổi. Toàn sách 28/833 bead đổi. Đã đọc cả 1.1 (21 bead) và 1.5 (27 bead): ngoài zh0010/0011 các ranh giới đúng.
+- **Dấu thanh:** thêm luật quyền→quyển (sau xong/mượn/nộp/bỏ/lấy/thấy/thành/là/cầm… hoặc “Quyền tôi…”, cả "xong quyền đem nộp"), chạm trò/trồ→chạm trổ, tỉ-mi→tỉ-mỉ, Bá.Nhạc→Bá-Nhạc, giặc/địch/khi/bị nồi→nổi, cửa/trông/làm sồ→sổ, kè cho nghe→kể. Còn "nồi" (cái nồi) giữ nguyên. Diff từng dòng trong `fix_log.tsv` (cột tone/word).
+- **Lưu ý:** cache embedding Kaggle sinh từ văn bản trước các sửa dấu vòng 3 (id và hình dạng không đổi); lệch rất nhỏ.

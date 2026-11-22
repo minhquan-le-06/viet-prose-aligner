@@ -20,9 +20,15 @@ VI_CTX = [
     (re.compile(r"\b(kề)(?= (?:cho|lại|rằng|chuyện|truyện|tội)\b)", re.I), "kể"),
     (re.compile(r"\b(nồi)(?= (?:lên|dậy|tiếng|danh|giận|loạn|cơn|sóng|gió)\b)", re.I), "nổi"),
     (re.compile(r"\b(trồ)(?= (?:tài|hoa|cành|thành)\b)", re.I), "trổ"),
-    (re.compile(r"((?:xuống|ra|ngoài|dưới) )(bề)", re.I), "bể"),
+    (re.compile(r"\b((?:xuống|ra|ngoài|dưới) )(bề)\b", re.I), "bể"),
     (re.compile(r"\b(sồ)(?= (?:sách|sàng)\b)", re.I), "sổ"),
-    (re.compile(r"((?:một|bài|nộp|làm xong|chép thành|vào|chép) )(quyền)(?= (?:thi|văn|sách|bài|mà|ra))", re.I), "quyển"),
+    (re.compile(r"\b((?:xong|mượn|nộp|bỏ|lấy|thấy|thành|là|cầm) )(quyền)\b(?= (?:rồi|xem|trắng|đến|đem|mà|của|thi|văn|bài)\b|[.,;:?!”]|$)", re.I), "quyển"),
+    (re.compile(r"\b((?:giặc|địch|khi|bị) )(nồi)\b", re.I), "nổi"),
+    (re.compile(r"\b((?:cửa|trông|làm|sổ) )(sồ)\b", re.I), "sổ"),
+    (re.compile(r"\b(chạm )(trồ)\b", re.I), "trổ"),
+    (re.compile(r"(“)(Quyền)(?= (?:tôi|của|này|ấy)\b|$)"), "quyển"),
+    (re.compile(r"\b(chạm )(trò)(?= tỉ-m)", re.I), "trổ"),
+    (re.compile(r"\b(kè)\b(?= cho nghe)", re.I), "kể"),
 ]
 
 
@@ -58,8 +64,13 @@ def _keep_case(old: str, new: str) -> str:
     return new[0].upper() + new[1:] if old[:1].isupper() else new
 
 
+VI_LITERAL = [("tỉ-mi ", "tỉ-mỉ "), ("Bá.Nhạc", "Bá-Nhạc")]
+
+
 def fix_vi_text(text: str, log: list, where) -> str:
     out = text
+    for a, b in VI_LITERAL:
+        out = out.replace(a, b)
     n = VI_MARKER.subn("", out)
     if n[1]:
         out = n[0]
@@ -68,7 +79,9 @@ def fix_vi_text(text: str, log: list, where) -> str:
         out = re.sub(rf"\b{bad}\b", good, out, flags=re.I)
     out = _ctx_tones(out)
     for rx, good in VI_CTX:
-        if rx.groups == 2:  # keep the context word, change only the last group
+        if rx.groups == 1:
+            out = rx.sub(lambda m, g=good: _keep_case(m.group(1), g), out)
+        elif rx.groups == 2:  # keep the context word, change only the last group
             out = rx.sub(lambda m, g=good: m.group(1) + _keep_case(m.group(2), g), out)
         else:
             out = rx.sub(lambda m, g=good: _keep_case(m.group(0), g), out)

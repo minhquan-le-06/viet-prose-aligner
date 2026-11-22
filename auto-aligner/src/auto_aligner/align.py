@@ -10,7 +10,7 @@ from __future__ import annotations
 import math
 from collections import defaultdict
 
-MAX_ZH, MAX_VI = 3, 12  # Hán sentences / Việt clauses per bead: the feature layout (the lattice may use fewer)
+MAX_ZH, MAX_VI = 3, 16  # Hán sentences / Việt clauses per bead: the feature layout (the lattice may use fewer). Old caches (12) load via signals.load name remap
 DEFAULT_MAX_VI = 8      # Việt clauses per bead offered to the lattice unless a caller / scorer.json says otherwise (v1 grid)
 BEADS = [(a, b) for a in range(1, MAX_ZH + 1) for b in range(1, MAX_VI + 1)] + [(0, 1), (1, 0)]
 ACTIVE_MAX_ZH = 1  # Hán sentences per bead actually offered to the lattice (--max-zh); BEADS keeps the feature layout
@@ -19,6 +19,8 @@ ACTIVE_MAX_ZH = 1  # Hán sentences per bead actually offered to the lattice (--
 def bead_types(max_zh: int | None = None, max_vi: int | None = None) -> list[tuple[int, int]]:
     mz = ACTIVE_MAX_ZH if max_zh is None else max_zh
     mv = DEFAULT_MAX_VI if max_vi is None else max_vi
+    if mv > MAX_VI or mz > MAX_ZH:
+        raise SystemExit(f"max_vi={mv} / max_zh={mz} exceed the feature layout ({MAX_VI} / {MAX_ZH}); raise align.MAX_VI")
     return [t for t in BEADS if t[0] <= mz and t[1] <= mv]
 
 
