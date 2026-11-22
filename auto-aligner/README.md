@@ -182,7 +182,7 @@ Khác Hoan Châu Ký: không có hồi/tiết; **mỗi truyện là một tiết
 (cd ../ocr-vi && .venv/Scripts/ocr-vi export --workdir work/kien-van-luc --out out/kien-van-luc)
 (cd ../ocr-zh && .venv/Scripts/python -X utf8 -m ocr_zh.cli export --workdir work/kien-van-luc --out out/kien-van-luc --reviews review/kien-van-luc)
 auto-aligner prep --book kien-van-luc --vi ../ocr-vi/out/kien-van-luc/lines.jsonl --zh ../ocr-zh/out/kien-van-luc/lines.jsonl     --work work/kien-van-luc --out out/kien-van-luc        # 823 câu Hán, 2.876 vế Việt, 35/35 tiết
-# GPU (chưa chạy): chưa có mt_vi.jsonl nên notebook chạy cả MT + embedding (~22+ phút, T4x2)
+# GPU (đã chạy trên Kaggle): chưa có mt_vi.jsonl nên notebook chạy cả MT + embedding (~22+ phút, T4x2)
 kaggle datasets create -p kaggle_upload_kvl && kaggle kernels push -p kaggle/signals_kvl --accelerator NvidiaTeslaT4
 kaggle kernels output lmcu000/aa-signals-kvl -p work/kien-van-luc     # -> mt_vi.jsonl, emb.npz
 auto-aligner signals-local --work work/kien-van-luc && auto-aligner align --work work/kien-van-luc

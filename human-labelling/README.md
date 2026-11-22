@@ -119,4 +119,4 @@ Mỗi truyện là một tiết (`1.1`–`2.22`). Khi `auto-aligner/work/kien-va
 human-labelling/.venv/Scripts/human-labelling.exe serve --book kien-van-luc --work auto-aligner/work/kien-van-luc --review human-labelling/review/kien-van-luc --port 8768
 ```
 
-`review/kien-van-luc/` ghi review của người soát (tạo khi lưu lần đầu). Hiện **chưa mở được**: chưa có `05_align.jsonl` vì bước signals cần GPU Kaggle.
+`review/kien-van-luc/` ghi review của người soát (tạo khi lưu lần đầu). Đã kiểm: UI mở được với `--no-fit` (843 bead, 54% posterior ≥ 0.9; chưa chạy triage LLM nên không có `06_triage.jsonl`). Bỏ `--no-fit` để gióng lại sau khi sửa (cần `04_signals.npz`, tạo bằng `auto-aligner signals-local`).
