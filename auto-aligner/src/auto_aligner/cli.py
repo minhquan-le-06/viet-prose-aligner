@@ -22,6 +22,10 @@ def cmd_prep(a: argparse.Namespace) -> None:
 
     zh_units = segment.units(zh_lines, "zh")
     vi_units = segment.units(vi_lines, "vi", conj=a.conj_split)
+    fix_rows = [("vi", *r) for r in vi_rep.get("fixes", [])] + [("zh", *r) for r in zh_rep.get("fixes", [])]
+    if fix_rows:  # Kiến Văn Lục: every text change made in prep, for the reviewer
+        write_lines(work / "fix_log.tsv", ("	".join(["side", "page", "idx", "kind", "before", "after"]),
+                    *("	".join(str(c).replace("	", " ") for c in r) for r in fix_rows)))
     remap_note = remap_step(work, zh_units)
     write_jsonl(work / "02_units.jsonl", zh_units + vi_units)
     write_lines(out / "03_text_sach" / "han.txt", (u["text"] for u in zh_units))

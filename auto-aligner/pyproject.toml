@@ -7,7 +7,7 @@ name = "auto-aligner"
 version = "0.1.0"
 description = "Hán–Việt sentence alignment for the OCR'd books (clean, segment, align, triage, export)"
 requires-python = ">=3.10"
-dependencies = ["numpy>=1.26"]
+dependencies = ["numpy>=1.26", "opencc-python-reimplemented"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]

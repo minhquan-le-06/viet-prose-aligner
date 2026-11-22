@@ -20,7 +20,10 @@ NUM = {"MỘT": 1, "NHẤT": 1, "HAI": 2, "BA": 3, "BỐN": 4, "TƯ": 4, "一": 
 
 HOI_VI = re.compile(r"^HỒI (MỘT|HAI|BA|BỐN)$")
 TIET_VI = re.compile(r"^TIẾT THỨ (NHẤT|HAI|BA|TƯ)$")
-FOOTNOTE_START = re.compile(r"^\d{1,2}\.\s")
+FOOTNOTE_START = re.compile(r"^(?:\d{1,2}\.\s|\((?:\d{1,2}|I{1,3}|l)\)\.?\s?\S)")  # "1. " (Hoan Châu Ký) or "(1) " (Kiến Văn Lục)
+FOOTNOTE_PAREN = re.compile(r"^\((?:\d{1,2}|I{1,3}|l)\)")
+INLINE_MARK = re.compile(r"\((?:\d{1,2}|I{1,3}|l)\)")
+FOOTNOTE_GAP_FACTOR = 1.8  # a gap this many line pitches wide, below a "(n)" marker, starts an unmarked footnote
 NGHIA_LA = re.compile(r"^Nghĩa là\s*:$")
 VI_SENT_END = re.compile(r"[.!?…][”\"’)]*$")
 
@@ -35,6 +38,7 @@ ZH_RUNNING = re.compile(r"^[(（]?見聞[録錄][。.]?[)）]?$")
 ZH_VOLUME = re.compile(r"^卷之[一二三四五六七八九十]$")
 # Việt story mode: running title "ÔNG PHẠM-VIÊN 19", "KIẾN-VĂN-LỤC", and lines that are only Chinese characters
 VI_RUNNING = re.compile(r"^(?:KIẾN\s?-?\s?VĂN\s?-?\s?LỤC|[A-ZĐÀ-Ỵ][A-ZĐÀ-Ỵ\s,.’'()\-]+\s+\d{1,3})$")
+VI_LABEL = re.compile(r"^[A-ZĐÀ-Ỵ][A-ZĐÀ-Ỵ\s\-’',.]+:?$|^[A-ZĐÀ-Ỵ][A-ZĐÀ-Ỵ\s\-’',.]*\s(?:I{1,3}|Ⅱ):?$")
 VI_HAN_ONLY = re.compile(r"^[一-鿿㐀-䶿\s，。、]+$")
 ZH_NUM_LINE = re.compile(r"^[〇一二三四五六七八九十百]{1,4}$")
 ZH_WATERMARK = re.compile(r"好[學覺]|近[乎平]知|PDG|PD|[ 　]")
@@ -75,7 +79,7 @@ def _by_page(lines: list[dict]) -> dict[int, list[dict]]:
 
 # ---------------------------------------------------------------- Việt
 
-def _vi_footnote_zones(lines: list[dict]) -> list[dict]:
+def _vi_footnote_zones(lines: list[dict], story: bool = False) -> list[dict]:
     """Footnotes the OCR labelled `body`: from a numbered line ("1. ...") that follows a gap,
     or after which only footnotes remain, to the end of the page. Returns the zone starts."""
     starts = []
@@ -85,7 +89,7 @@ def _vi_footnote_zones(lines: list[dict]) -> list[dict]:
             if ln["kind"] == "body" and FOOTNOTE_START.match(ln["text"]):
                 gap = ln["box"][1] - prev["box"][3] if prev and ln["box"] and prev["box"] else 0
                 rest = {r["kind"] for r in rows[k + 1:]}
-                if gap >= FOOTNOTE_GAP or rest <= {"footnote", "page_no", "header"}:
+                if gap >= FOOTNOTE_GAP or rest <= {"footnote", "page_no", "header"} or FOOTNOTE_PAREN.match(ln["text"]):
                     starts.append(ln)
                     # OCR sometimes glues the start of the footnote onto the text line above ("... tây. 1. Ý")
                     tail = re.search(r"\s(\d{1,2}\.\s?\S{0,4})$", prev["text"]) if prev else None
@@ -98,6 +102,8 @@ def _vi_footnote_zones(lines: list[dict]) -> list[dict]:
             if ln["kind"] in ("body", "heading"):
                 prev = ln
         else:
+            if story and _marker_gap_zone(rows, starts):
+                continue
             # footnote 1 whose number the OCR lost: body lines right above the first `footnote`
             # line, set off from the text by a gap
             first = next((k for k, r in enumerate(rows) if r["kind"] == "footnote"), None)
@@ -113,6 +119,27 @@ def _vi_footnote_zones(lines: list[dict]) -> list[dict]:
                         _drop(r, "footnote_zone")
                     break
     return starts
+
+
+def _marker_gap_zone(rows: list[dict], starts: list) -> bool:
+    """Kiến Văn Lục: a page that cites a footnote "(1)" in its text but whose footnote starts unnumbered
+    (the number glued onto the text line above, or lost): the first line after a gap wider than
+    FOOTNOTE_GAP_FACTOR line pitches, below the cited line, begins the footnote zone."""
+    body = [r for r in rows if r["kind"] == "body" and r["role"] is None and r["box"]]
+    if len(body) < 3:
+        return False
+    pitches = sorted(b["box"][1] - a["box"][1] for a, b in zip(body, body[1:]))
+    pitch = pitches[len(pitches) // 2]
+    cited = next((i for i, r in enumerate(body) if INLINE_MARK.search(r["text"])), None)
+    if cited is None or pitch <= 0:
+        return False
+    for i in range(cited + 1, len(body)):
+        if body[i]["box"][1] - body[i - 1]["box"][1] > FOOTNOTE_GAP_FACTOR * pitch:
+            starts.append(body[i])
+            for r in body[i:]:
+                _drop(r, "footnote_zone")
+            return True
+    return False
 
 
 def _gap(a: dict, b: dict) -> float:
@@ -179,12 +206,13 @@ def clean_vi(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list
         elif ln["text"] == "HẾT":
             _drop(ln, "end_mark")
     live = [ln for ln in lines if ln["role"] is None]
-    fn_starts = _vi_footnote_zones(live)
+    fn_starts = _vi_footnote_zones(live, story=bool(starts))
     stream = [ln for ln in live if ln["role"] is None]
 
     # structure markers; other `heading` lines are body text the OCR mislabelled
+    fixes: list = []
     if starts:  # story mode (Kiến Văn Lục)
-        _vi_story_cleanup(stream)
+        _vi_story_cleanup(stream, fixes, starts)
         stream = [ln for ln in stream if ln["role"] is None]
         _mark_starts(stream, starts, "vi")
     for ln in stream:
@@ -196,7 +224,7 @@ def clean_vi(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list
             ln["role"] = "tiet"
 
     report = {"footnote_zones": [(l["page"], l["idx"], l["text"][:50]) for l in fn_starts],
-              "titles": [], "phien_am": [], "warnings": []}
+              "titles": [], "phien_am": [], "warnings": [], "fixes": fixes}
 
     # tiết titles: phiên âm couplet, "Nghĩa là:", translated couplet
     for m, ln in enumerate(stream):
@@ -243,6 +271,8 @@ def clean_vi(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list
         if ln["role"] is None:
             ln["role"] = "verse" if "verse" in ln["flags"] else "body"
     _vi_paragraph_starts(stream)
+    if starts:
+        _vi_story_after(stream, fixes)
     _assign_sections(stream, report, starts)
     return lines, report
 
@@ -296,7 +326,11 @@ def clean_zh(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list
             else:
                 ln["role"] = "body"
     stream = [ln for ln in lines if ln["role"] is not None and ln["role"] != "drop"]
+    report["fixes"] = []
     if starts:
+        from .kvl_fix import fix_zh_text
+        for ln in stream:
+            ln["text"] = fix_zh_text(ln["text"], report["fixes"], (ln["page"], ln["idx"]))
         _mark_starts(stream, starts, "zh")
     _mark_alone(stream, report)
     _assign_sections(stream, report, starts)
@@ -345,12 +379,45 @@ def _marker_num(ln: dict) -> int:
     return NUM[m.group(1)]
 
 
-def _vi_story_cleanup(stream: list[dict]) -> None:
+def _vi_story_cleanup(stream: list[dict], fixes: list, starts) -> None:
+    from .kvl_fix import fix_vi_text
     for ln in stream:
-        if ln["kind"] != "heading" and VI_RUNNING.match(ln["text"]) and not re.match(r"^\d+\.", ln["text"]):
+        t = ln["text"]
+        if ln["kind"] != "heading" and VI_RUNNING.match(t) and not re.match(r"^\d+\.", t):
             _drop(ln, "running_head")
-        elif VI_HAN_ONLY.match(ln["text"]):
+        elif VI_HAN_ONLY.match(t):
             _drop(ln, "han_only")  # the Chinese original of a quoted poem line, printed on its own line
+        elif re.fullmatch(r"\d{1,3}", t):
+            _drop(ln, "ocr_page_no")  # page number the OCR read as text
+        elif re.fullmatch(r"I{1,3}|Ⅱ", t):
+            _drop(ln, "roman_sub")  # "II" under "HỒ CÓ NGHĨA II"
+        else:
+            ln["text"] = fix_vi_text(t, fixes, (ln["page"], ln["idx"]))
+    keep = {tuple(x) for x in starts}
+    for ln in stream:
+        if ln["role"] is None and ln["kind"] == "heading" and VI_LABEL.match(ln["text"])                 and (ln["page"], ln["idx"]) not in keep and not re.match(r"^(\d+|I+|Ⅱ)\.", ln["text"]):
+            ln["role"], ln["reason"] = "title", "label"  # GIẢI NGHĨA:, DIỄN DỊCH, LỜI BÀN CỦA ..., HỒ CÓ NGHĨA II
+
+
+def _vi_story_after(stream: list[dict], fixes: list) -> None:
+    """After roles are known: a bracketed subtitle under a story title is a title; a paragraph mark on the first
+    line of a page is dropped when the previous page's last line did not end a sentence; a phrase repeated
+    across a line break is cut."""
+    from .kvl_fix import dedup_break
+    prev = None
+    for k, ln in enumerate(stream):
+        if ln["role"] == "tiet" and k + 1 < len(stream):
+            nxt = stream[k + 1]
+            if nxt["role"] in ("body", "verse") and re.fullmatch(r"\([^()]{1,40}\)", nxt["text"]):
+                nxt["role"], nxt["reason"] = "title", "subtitle"
+        if ln["role"] in ("body", "verse"):
+            if prev is not None and ln["sec"] is None and ln["page"] != prev["page"] and ln["para"]                     and not VI_SENT_END.search(prev["text"]):
+                ln["para"] = False
+            if prev is not None and ln["page"] == prev["page"] and not ln["para"]:
+                ln["text"] = dedup_break(prev["text"], ln["text"], fixes, (ln["page"], ln["idx"]))
+            prev = ln
+        else:
+            prev = None
 
 
 def _mark_starts(stream: list[dict], starts: list, side: str) -> None:
