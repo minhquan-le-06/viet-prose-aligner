@@ -7,7 +7,7 @@ Ghi chép về **dữ liệu đầu vào hiện có** (19/11/2026). Không bàn 
 | Sách | Bản Việt (`ocr-vi`) | Bản Hán (`ocr-zh`) |
 |---|---|---|
 | Hoan Châu Ký (`hoan-chau-ky`) | Xong: trang PDF 7–129, đã review | Xong: trang PDF 8–102, đã review, 0 dòng còn cờ |
-| Kiến Văn Lục (`kien-van-luc`) | Trang 61–108 xong; 6–60 chưa OCR | Chưa OCR (sẽ là trang 17–81) |
+| Kiến Văn Lục (`kien-van-luc`) | Xong: trang 6–108 (2.609 dòng; gióng 22–108) | Xong: trang 17–81 (821 dòng; gióng 24–81). Đã `prep`; chưa chạy Kaggle, xem README mục Kiến Văn Lục |
 
 Hiện chỉ Hoan Châu Ký có đủ hai bản.
 

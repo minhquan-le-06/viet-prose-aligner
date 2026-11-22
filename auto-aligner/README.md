@@ -174,6 +174,23 @@ Hai loại yêu cầu:
 
 `06_triage.jsonl` = mọi trường của `05_align.jsonl` cộng `status` (`auto`/`llm`/`human`), `region` (số vùng hoặc `null`) và `judge` `{label, reason}`.
 
+## Kiến Văn Lục (`kien-van-luc`)
+
+Khác Hoan Châu Ký: không có hồi/tiết; **mỗi truyện là một tiết** `quyển.số` (1.1–1.13, 2.1–2.22 = 35 tiết). Cấu hình trong `books.py`: `vi_pages` 22–108, `zh_pages` 24–81, `vi_starts` / `zh_starts` = `(trang, idx)` dòng mở đầu từng truyện (viết tay từ OCR; Hán 2.3 mất dòng tiêu đề nên lấy dòng thân bài đầu). Lời tựa (Việt 6–21, Hán 17–23) chưa gióng. Prep ở chế độ này còn bỏ tiêu đề chạy (`(見聞録)`, `卷之X`, `KIẾN-VĂN-LỤC`, `TÊN TRUYỆN <số trang>`) và dòng Việt chỉ toàn chữ Hán; không có bước tách câu đối/phiên âm.
+
+```bash
+(cd ../ocr-vi && .venv/Scripts/ocr-vi export --workdir work/kien-van-luc --out out/kien-van-luc)
+(cd ../ocr-zh && .venv/Scripts/python -X utf8 -m ocr_zh.cli export --workdir work/kien-van-luc --out out/kien-van-luc --reviews review/kien-van-luc)
+auto-aligner prep --book kien-van-luc --vi ../ocr-vi/out/kien-van-luc/lines.jsonl --zh ../ocr-zh/out/kien-van-luc/lines.jsonl     --work work/kien-van-luc --out out/kien-van-luc        # 823 câu Hán, 2.876 vế Việt, 35/35 tiết
+# GPU (chưa chạy): chưa có mt_vi.jsonl nên notebook chạy cả MT + embedding (~22+ phút, T4x2)
+kaggle datasets create -p kaggle_upload_kvl && kaggle kernels push -p kaggle/signals_kvl --accelerator NvidiaTeslaT4
+kaggle kernels output lmcu000/aa-signals-kvl -p work/kien-van-luc     # -> mt_vi.jsonl, emb.npz
+auto-aligner signals-local --work work/kien-van-luc && auto-aligner align --work work/kien-van-luc
+# rồi triage như Hoan Châu Ký (tuỳ chọn); mở UI: human-labelling serve --book kien-van-luc --work ../auto-aligner/work/kien-van-luc --review review/kien-van-luc
+```
+
+Lưu ý: Việt/Hán ký tự lệch nhiều ở vài truyện (2.9 = 2,2; 2.14 = 8,7; 2.7, 2.10 > 6.9) vì bản Việt có phần giải nghĩa/diễn dịch/lời bàn không có ở Hán; aligner sẽ ra nhiều hàng `0-1`.
+
 ## Test
 
 ```bash

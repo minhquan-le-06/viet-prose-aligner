@@ -110,3 +110,13 @@ File cần có ngoài git (đều bị `.gitignore`):
 | `ocr-vi/docs/pdf/Hoan Ch*_vi.pdf`, `ocr-zh/docs/pdf/Hoan Ch*_han.pdf` | ảnh dòng (cắt từ PDF, cache ở `human-labelling/.cache/`) | không có ảnh: thanh trạng thái ghi "ảnh không có", `i` báo nhẹ, giao diện vẫn chạy |
 
 Đường dẫn khác thì dùng `--vi-pdf --zh-pdf --vi-lines --zh-lines`. Đã kiểm UI khởi động và đọc/duyệt được khi thiếu `emb.npz` và thiếu hẳn PDF/lines.
+
+## Kiến Văn Lục
+
+Mỗi truyện là một tiết (`1.1`–`2.22`). Khi `auto-aligner/work/kien-van-luc` đã có `05_align.jsonl` (xem `auto-aligner/README.md`, mục Kiến Văn Lục):
+
+```powershell
+human-labelling/.venv/Scripts/human-labelling.exe serve --book kien-van-luc --work auto-aligner/work/kien-van-luc --review human-labelling/review/kien-van-luc --port 8768
+```
+
+`review/kien-van-luc/` ghi review của người soát (tạo khi lưu lần đầu). Hiện **chưa mở được**: chưa có `05_align.jsonl` vì bước signals cần GPU Kaggle.

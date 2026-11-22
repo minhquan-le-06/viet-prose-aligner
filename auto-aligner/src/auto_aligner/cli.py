@@ -14,8 +14,8 @@ from .io import read_jsonl, write_jsonl, write_lines
 def cmd_prep(a: argparse.Namespace) -> None:
     cfg = book_config(a.book)
     work, out = Path(a.work), Path(a.out)
-    vi_lines, vi_rep = clean.clean_vi(read_jsonl(a.vi), cfg["vi_pages"])
-    zh_lines, zh_rep = clean.clean_zh(read_jsonl(a.zh), cfg["zh_pages"])
+    vi_lines, vi_rep = clean.clean_vi(read_jsonl(a.vi), cfg["vi_pages"], cfg.get("vi_starts"))
+    zh_lines, zh_rep = clean.clean_zh(read_jsonl(a.zh), cfg["zh_pages"], cfg.get("zh_starts"))
 
     keep = ("side", "page", "idx", "role", "reason", "sec", "para", "alone", "text")
     write_jsonl(work / "01_lines.jsonl", ({k: ln[k] for k in keep} for ln in zh_lines + vi_lines))

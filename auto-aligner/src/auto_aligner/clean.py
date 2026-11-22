@@ -30,6 +30,12 @@ TIET_ZH = re.compile(r"^第([一二三四])節")
 ZH_PAGE_NO = re.compile(r"[(（][〇一二三四五六七八九十百]+。?[)）]")
 
 # OCR junk on the Hán side: bare page numbers (二八五) and the scan watermark 好學 / 近平知 / PDG
+# story mode: scan running heads "(見聞録)" and volume lines "卷之一"
+ZH_RUNNING = re.compile(r"^[(（]?見聞[録錄][。.]?[)）]?$")
+ZH_VOLUME = re.compile(r"^卷之[一二三四五六七八九十]$")
+# Việt story mode: running title "ÔNG PHẠM-VIÊN 19", "KIẾN-VĂN-LỤC", and lines that are only Chinese characters
+VI_RUNNING = re.compile(r"^(?:KIẾN\s?-?\s?VĂN\s?-?\s?LỤC|[A-ZĐÀ-Ỵ][A-ZĐÀ-Ỵ\s,.’'()\-]+\s+\d{1,3})$")
+VI_HAN_ONLY = re.compile(r"^[一-鿿㐀-䶿\s，。、]+$")
 ZH_NUM_LINE = re.compile(r"^[〇一二三四五六七八九十百]{1,4}$")
 ZH_WATERMARK = re.compile(r"好[學覺]|近[乎平]知|PDG|PD|[ 　]")
 ZH_WATERMARK_WORDS = ("好學", "好覺", "近乎知", "近平知", "PDG")
@@ -160,7 +166,7 @@ def _phien_am_block(stream: list[dict], j: int) -> list[dict]:
     return []
 
 
-def clean_vi(raw: list[dict], pages: tuple[int, int]) -> tuple[list[dict], dict]:
+def clean_vi(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list[dict], dict]:
     lines = [_base(r, "vi") for r in raw]
     lo, hi = pages
     for ln in lines:
@@ -177,7 +183,13 @@ def clean_vi(raw: list[dict], pages: tuple[int, int]) -> tuple[list[dict], dict]
     stream = [ln for ln in live if ln["role"] is None]
 
     # structure markers; other `heading` lines are body text the OCR mislabelled
+    if starts:  # story mode (Kiến Văn Lục)
+        _vi_story_cleanup(stream)
+        stream = [ln for ln in stream if ln["role"] is None]
+        _mark_starts(stream, starts, "vi")
     for ln in stream:
+        if starts:
+            break
         if HOI_VI.match(ln["text"]):
             ln["role"] = "hoi"
         elif TIET_VI.match(ln["text"]):
@@ -188,7 +200,7 @@ def clean_vi(raw: list[dict], pages: tuple[int, int]) -> tuple[list[dict], dict]
 
     # tiết titles: phiên âm couplet, "Nghĩa là:", translated couplet
     for m, ln in enumerate(stream):
-        if ln["role"] != "tiet":
+        if ln["role"] != "tiet" or starts:
             continue
         j = next((k for k in range(m + 1, min(m + 1 + TITLE_SEARCH, len(stream)))
                   if NGHIA_LA.match(stream[k]["text"])), None)
@@ -231,13 +243,13 @@ def clean_vi(raw: list[dict], pages: tuple[int, int]) -> tuple[list[dict], dict]
         if ln["role"] is None:
             ln["role"] = "verse" if "verse" in ln["flags"] else "body"
     _vi_paragraph_starts(stream)
-    _assign_sections(stream, report)
+    _assign_sections(stream, report, starts)
     return lines, report
 
 
 # ---------------------------------------------------------------- Hán
 
-def clean_zh(raw: list[dict], pages: tuple[int, int]) -> tuple[list[dict], dict]:
+def clean_zh(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list[dict], dict]:
     lines = [_base(r, "zh") for r in raw]
     for ln, r in zip(lines, raw):
         ln["para"] = bool(r.get("para"))
@@ -259,6 +271,9 @@ def clean_zh(raw: list[dict], pages: tuple[int, int]) -> tuple[list[dict], dict]
                 _drop(ln, "jiaokanji")
             elif ln["kind"] in ("noise", "header", "page_no"):
                 _drop(ln, ln["kind"])
+            elif starts and (ZH_RUNNING.match(ln["text"]) or ZH_VOLUME.match(ln["text"])):
+                _drop(ln, "running_head")
+                report["running_heads"] += 1
             elif not ln["text"]:
                 _drop(ln, "empty")
             elif ln["kind"] == "body" and ZH_NUM_LINE.match(ln["text"]):
@@ -266,7 +281,7 @@ def clean_zh(raw: list[dict], pages: tuple[int, int]) -> tuple[list[dict], dict]
                 report["junk"]["page_no"].append((ln["page"], ln["idx"], ln["text"]))
             elif _is_watermark(ln, report):
                 pass
-            elif ln["kind"] == "heading":
+            elif ln["kind"] == "heading" and not starts:
                 t = ln["text"]
                 if "回" in t and "節" in t:
                     _drop(ln, "running_head")
@@ -280,9 +295,11 @@ def clean_zh(raw: list[dict], pages: tuple[int, int]) -> tuple[list[dict], dict]
                     report["warnings"].append(f"unrecognised heading kept as body: p{ln['page']} {t}")
             else:
                 ln["role"] = "body"
-    stream = [ln for ln in lines if ln["role"] != "drop"]
+    stream = [ln for ln in lines if ln["role"] is not None and ln["role"] != "drop"]
+    if starts:
+        _mark_starts(stream, starts, "zh")
     _mark_alone(stream, report)
-    _assign_sections(stream, report)
+    _assign_sections(stream, report, starts)
     return lines, report
 
 
@@ -328,7 +345,48 @@ def _marker_num(ln: dict) -> int:
     return NUM[m.group(1)]
 
 
-def _assign_sections(stream: list[dict], report: dict) -> None:
+def _vi_story_cleanup(stream: list[dict]) -> None:
+    for ln in stream:
+        if ln["kind"] != "heading" and VI_RUNNING.match(ln["text"]) and not re.match(r"^\d+\.", ln["text"]):
+            _drop(ln, "running_head")
+        elif VI_HAN_ONLY.match(ln["text"]):
+            _drop(ln, "han_only")  # the Chinese original of a quoted poem line, printed on its own line
+
+
+def _mark_starts(stream: list[dict], starts: list, side: str) -> None:
+    """Story mode: the line at each (page, idx) of `starts` opens the next story (role `tiet`, or kept as
+    body when it is already text, like zh 2.3). Every other heading is body text."""
+    from .books import story_ids
+    ids = story_ids(len(starts))
+    at = {tuple(s): sid for s, sid in zip(starts, ids)}
+    seen = 0
+    for ln in stream:
+        sid = at.get((ln["page"], ln["idx"]))
+        if sid:
+            seen += 1
+            ln["marker_sec"] = sid
+            if side == "vi" or not re.search(r"[。，！？；：「」]", ln["text"]):
+                ln["role"] = "tiet"
+    if seen != len(starts):
+        raise SystemExit(f"{side}: {seen}/{len(starts)} story starts found in the stream")
+
+
+def _assign_sections(stream: list[dict], report: dict, starts=None) -> None:
+    if starts:
+        cur, sections = None, []
+        for ln in stream:
+            if ln.get("marker_sec"):
+                cur = ln["marker_sec"]
+                sections.append(cur)
+            if ln["role"] == "tiet":
+                continue
+            if ln["role"] in ("body", "verse", "title", "phien_am", "connective"):
+                if cur is None:
+                    _drop(ln, "before_first_section")
+                else:
+                    ln["sec"] = cur
+        report["sections"] = sections
+        return
     hoi = tiet = None
     sections = []
     for ln in stream:

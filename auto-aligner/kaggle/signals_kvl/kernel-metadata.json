@@ -1,0 +1,15 @@
+{
+  "id": "lmcu000/aa-signals-kvl",
+  "title": "aa-signals-kvl",
+  "code_file": "signals.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["lmcu000/aa-units-kvl"],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}
