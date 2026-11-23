@@ -194,7 +194,7 @@ def cmd_export(args) -> int:
     use = tuple(r for r in readers.READERS if r != "cols")
     raw = readers.merge_pages(workdir, pages, use=(), post=False, save=False)
     merged = readers.merge_pages(workdir, pages, use=use, post=not region_file.exists(),
-                                 punctuation=not region_file.exists(), save=not args.dry,
+                                 save=not args.dry,
                                  glossary=_glossary(args))
     if region_map:
         _region_postfix(merged, region_map)
