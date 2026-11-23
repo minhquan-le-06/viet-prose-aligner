@@ -1,0 +1,2169 @@
+{
+ "book": "kien-van-luc",
+ "sec": "2.16",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-23T04:25:27+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    5
+   ],
+   "zh": [
+    "zh2.16-0001"
+   ],
+   "vi": [
+    "vi2.16-0001",
+    "vi2.16-0002",
+    "vi2.16-0003",
+    "vi2.16-0004",
+    "vi2.16-0005"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    1,
+    5,
+    1,
+    8
+   ],
+   "zh": [
+    "zh2.16-0002"
+   ],
+   "vi": [
+    "vi2.16-0006",
+    "vi2.16-0007",
+    "vi2.16-0008",
+    "vi2.16-0009",
+    "vi2.16-0010",
+    "vi2.16-0011",
+    "vi2.16-0012",
+    "vi2.16-0013"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    2,
+    13,
+    1,
+    6
+   ],
+   "zh": [
+    "zh2.16-0003"
+   ],
+   "vi": [
+    "vi2.16-0014",
+    "vi2.16-0015",
+    "vi2.16-0016",
+    "vi2.16-0017",
+    "vi2.16-0018",
+    "vi2.16-0019"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    3,
+    19,
+    1,
+    4
+   ],
+   "zh": [
+    "zh2.16-0004"
+   ],
+   "vi": [
+    "vi2.16-0020",
+    "vi2.16-0021",
+    "vi2.16-0022",
+    "vi2.16-0023"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    4,
+    23,
+    1,
+    4
+   ],
+   "zh": [
+    "zh2.16-0005"
+   ],
+   "vi": [
+    "vi2.16-0024",
+    "vi2.16-0025",
+    "vi2.16-0026",
+    "vi2.16-0027"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    5,
+    27,
+    1,
+    5
+   ],
+   "zh": [
+    "zh2.16-0006"
+   ],
+   "vi": [
+    "vi2.16-0028",
+    "vi2.16-0029",
+    "vi2.16-0030",
+    "vi2.16-0031",
+    "vi2.16-0032"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    6,
+    32,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.16-0007"
+   ],
+   "vi": [
+    "vi2.16-0033"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    7,
+    33,
+    1,
+    7
+   ],
+   "zh": [
+    "zh2.16-0008"
+   ],
+   "vi": [
+    "vi2.16-0034",
+    "vi2.16-0035",
+    "vi2.16-0036",
+    "vi2.16-0037",
+    "vi2.16-0038",
+    "vi2.16-0039",
+    "vi2.16-0040"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    8,
+    40,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.16-0009"
+   ],
+   "vi": [
+    "vi2.16-0041"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    9,
+    41,
+    1,
+    4
+   ],
+   "zh": [
+    "zh2.16-0010"
+   ],
+   "vi": [
+    "vi2.16-0042",
+    "vi2.16-0043",
+    "vi2.16-0044",
+    "vi2.16-0045"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    10,
+    45,
+    1,
+    3
+   ],
+   "zh": [
+    "zh2.16-0011"
+   ],
+   "vi": [
+    "vi2.16-0046",
+    "vi2.16-0047",
+    "vi2.16-0048"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    11,
+    48,
+    1,
+    5
+   ],
+   "zh": [
+    "zh2.16-0012"
+   ],
+   "vi": [
+    "vi2.16-0049",
+    "vi2.16-0050",
+    "vi2.16-0051",
+    "vi2.16-0052",
+    "vi2.16-0053"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    12,
+    53,
+    1,
+    5
+   ],
+   "zh": [
+    "zh2.16-0013"
+   ],
+   "vi": [
+    "vi2.16-0054",
+    "vi2.16-0055",
+    "vi2.16-0056",
+    "vi2.16-0057",
+    "vi2.16-0058"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    13,
+    58,
+    1,
+    6
+   ],
+   "zh": [
+    "zh2.16-0014"
+   ],
+   "vi": [
+    "vi2.16-0059",
+    "vi2.16-0060",
+    "vi2.16-0061",
+    "vi2.16-0062",
+    "vi2.16-0063",
+    "vi2.16-0064"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    14,
+    64,
+    1,
+    4
+   ],
+   "zh": [
+    "zh2.16-0015"
+   ],
+   "vi": [
+    "vi2.16-0065",
+    "vi2.16-0066",
+    "vi2.16-0067",
+    "vi2.16-0068"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    15,
+    68,
+    1,
+    8
+   ],
+   "zh": [
+    "zh2.16-0016"
+   ],
+   "vi": [
+    "vi2.16-0069",
+    "vi2.16-0070",
+    "vi2.16-0071",
+    "vi2.16-0072",
+    "vi2.16-0073",
+    "vi2.16-0074",
+    "vi2.16-0075",
+    "vi2.16-0076"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    16,
+    76,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.16-0017"
+   ],
+   "vi": [
+    "vi2.16-0077",
+    "vi2.16-0078"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    17,
+    78,
+    1,
+    3
+   ],
+   "zh": [
+    "zh2.16-0018"
+   ],
+   "vi": [
+    "vi2.16-0079",
+    "vi2.16-0080",
+    "vi2.16-0081"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    18,
+    81,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.16-0019"
+   ],
+   "vi": [
+    "vi2.16-0082",
+    "vi2.16-0083"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    19,
+    83,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.16-0020"
+   ],
+   "vi": [
+    "vi2.16-0084",
+    "vi2.16-0085"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    20,
+    85,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.16-0021"
+   ],
+   "vi": [
+    "vi2.16-0086"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    21,
+    86,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.16-0022"
+   ],
+   "vi": [
+    "vi2.16-0087",
+    "vi2.16-0088"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    22,
+    88,
+    1,
+    3
+   ],
+   "zh": [
+    "zh2.16-0023"
+   ],
+   "vi": [
+    "vi2.16-0089",
+    "vi2.16-0090",
+    "vi2.16-0091"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    23,
+    91,
+    1,
+    4
+   ],
+   "zh": [
+    "zh2.16-0024"
+   ],
+   "vi": [
+    "vi2.16-0092",
+    "vi2.16-0093",
+    "vi2.16-0094",
+    "vi2.16-0095"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    24,
+    95,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.16-0025"
+   ],
+   "vi": [
+    "vi2.16-0096",
+    "vi2.16-0097"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    25,
+    97,
+    1,
+    3
+   ],
+   "zh": [
+    "zh2.16-0026"
+   ],
+   "vi": [
+    "vi2.16-0098",
+    "vi2.16-0099",
+    "vi2.16-0100"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    26,
+    100,
+    1,
+    5
+   ],
+   "zh": [
+    "zh2.16-0027"
+   ],
+   "vi": [
+    "vi2.16-0101",
+    "vi2.16-0102",
+    "vi2.16-0103",
+    "vi2.16-0104",
+    "vi2.16-0105"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    27,
+    105,
+    1,
+    3
+   ],
+   "zh": [
+    "zh2.16-0028"
+   ],
+   "vi": [
+    "vi2.16-0106",
+    "vi2.16-0107",
+    "vi2.16-0108"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    28,
+    108,
+    1,
+    3
+   ],
+   "zh": [
+    "zh2.16-0029"
+   ],
+   "vi": [
+    "vi2.16-0109",
+    "vi2.16-0110",
+    "vi2.16-0111"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    29,
+    111,
+    1,
+    3
+   ],
+   "zh": [
+    "zh2.16-0030"
+   ],
+   "vi": [
+    "vi2.16-0112",
+    "vi2.16-0113",
+    "vi2.16-0114"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    30,
+    114,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.16-0031"
+   ],
+   "vi": [
+    "vi2.16-0115"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    31,
+    115,
+    1,
+    7
+   ],
+   "zh": [
+    "zh2.16-0032"
+   ],
+   "vi": [
+    "vi2.16-0116",
+    "vi2.16-0117",
+    "vi2.16-0118",
+    "vi2.16-0119",
+    "vi2.16-0120",
+    "vi2.16-0121",
+    "vi2.16-0122"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    32,
+    122,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.16-0033"
+   ],
+   "vi": [
+    "vi2.16-0123"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    33,
+    123,
+    1,
+    4
+   ],
+   "zh": [
+    "zh2.16-0034"
+   ],
+   "vi": [
+    "vi2.16-0124",
+    "vi2.16-0125",
+    "vi2.16-0126",
+    "vi2.16-0127"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    34,
+    127,
+    1,
+    4
+   ],
+   "zh": [
+    "zh2.16-0035"
+   ],
+   "vi": [
+    "vi2.16-0128",
+    "vi2.16-0129",
+    "vi2.16-0130",
+    "vi2.16-0131"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    35,
+    131,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.16-0036"
+   ],
+   "vi": [
+    "vi2.16-0132"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    36,
+    132,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.16-0037"
+   ],
+   "vi": [
+    "vi2.16-0133"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    37,
+    133,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.16-0038"
+   ],
+   "vi": [
+    "vi2.16-0134",
+    "vi2.16-0135"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    38,
+    135,
+    1,
+    0
+   ],
+   "zh": [
+    "zh2.16-0039"
+   ],
+   "vi": [],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    39,
+    135,
+    1,
+    0
+   ],
+   "zh": [
+    "zh2.16-0040"
+   ],
+   "vi": [],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    40,
+    135,
+    1,
+    0
+   ],
+   "zh": [
+    "zh2.16-0041"
+   ],
+   "vi": [],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    41,
+    135,
+    1,
+    0
+   ],
+   "zh": [
+    "zh2.16-0042"
+   ],
+   "vi": [],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  }
+ ],
+ "edits": {
+  "vi2.16-0072": ""
+ },
+ "splits": [],
+ "log": [
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 0,
+   "args": null,
+   "at": [
+    0,
+    0,
+    1,
+    5
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 1,
+   "args": null,
+   "at": [
+    1,
+    5,
+    1,
+    8
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 2,
+   "args": null,
+   "at": [
+    2,
+    13,
+    1,
+    6
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 3,
+   "args": null,
+   "at": [
+    3,
+    19,
+    1,
+    4
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 4,
+   "args": null,
+   "at": [
+    4,
+    23,
+    1,
+    4
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 5,
+   "args": null,
+   "at": [
+    5,
+    27,
+    1,
+    5
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 6,
+   "args": null,
+   "at": [
+    6,
+    32,
+    1,
+    1
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 7,
+   "args": null,
+   "at": [
+    7,
+    33,
+    1,
+    7
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 8,
+   "args": null,
+   "at": [
+    8,
+    40,
+    1,
+    1
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 9,
+   "args": null,
+   "at": [
+    9,
+    41,
+    1,
+    4
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 10,
+   "args": null,
+   "at": [
+    10,
+    45,
+    1,
+    3
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 11,
+   "args": null,
+   "at": [
+    11,
+    48,
+    1,
+    5
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 12,
+   "args": null,
+   "at": [
+    12,
+    53,
+    1,
+    5
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 13,
+   "args": null,
+   "at": [
+    13,
+    58,
+    1,
+    6
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 14,
+   "args": null,
+   "at": [
+    14,
+    64,
+    1,
+    4
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 15,
+   "args": null,
+   "at": [
+    15,
+    68,
+    1,
+    8
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 16,
+   "args": null,
+   "at": [
+    16,
+    76,
+    1,
+    2
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 17,
+   "args": null,
+   "at": [
+    17,
+    78,
+    1,
+    3
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 18,
+   "args": null,
+   "at": [
+    18,
+    81,
+    1,
+    2
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 19,
+   "args": null,
+   "at": [
+    19,
+    83,
+    1,
+    2
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 20,
+   "args": null,
+   "at": [
+    20,
+    85,
+    1,
+    1
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 21,
+   "args": null,
+   "at": [
+    21,
+    86,
+    1,
+    2
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 22,
+   "args": null,
+   "at": [
+    22,
+    88,
+    1,
+    3
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 23,
+   "args": null,
+   "at": [
+    23,
+    91,
+    1,
+    4
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 24,
+   "args": null,
+   "at": [
+    24,
+    95,
+    1,
+    2
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 25,
+   "args": null,
+   "at": [
+    25,
+    97,
+    1,
+    3
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 26,
+   "args": null,
+   "at": [
+    26,
+    100,
+    1,
+    5
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 27,
+   "args": null,
+   "at": [
+    27,
+    105,
+    1,
+    3
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 28,
+   "args": null,
+   "at": [
+    28,
+    108,
+    1,
+    3
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 29,
+   "args": null,
+   "at": [
+    29,
+    111,
+    1,
+    3
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 30,
+   "args": null,
+   "at": [
+    30,
+    114,
+    1,
+    1
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 31,
+   "args": null,
+   "at": [
+    31,
+    115,
+    1,
+    7
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 32,
+   "args": null,
+   "at": [
+    32,
+    122,
+    1,
+    1
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 33,
+   "args": null,
+   "at": [
+    33,
+    123,
+    1,
+    4
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 34,
+   "args": null,
+   "at": [
+    34,
+    127,
+    1,
+    4
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 35,
+   "args": null,
+   "at": [
+    35,
+    131,
+    1,
+    1
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 36,
+   "args": null,
+   "at": [
+    36,
+    132,
+    1,
+    1
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 37,
+   "args": null,
+   "at": [
+    37,
+    133,
+    1,
+    2
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 38,
+   "args": null,
+   "at": [
+    38,
+    135,
+    1,
+    0
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 39,
+   "args": null,
+   "at": [
+    39,
+    135,
+    1,
+    0
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 40,
+   "args": null,
+   "at": [
+    40,
+    135,
+    1,
+    0
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 41,
+   "args": null,
+   "at": [
+    41,
+    135,
+    1,
+    0
+   ],
+   "reviewed_before": false,
+   "before": null
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh2.16-0001"
+   ],
+   "vi": [
+    "vi2.16-0001",
+    "vi2.16-0002",
+    "vi2.16-0003",
+    "vi2.16-0004",
+    "vi2.16-0005"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0002"
+   ],
+   "vi": [
+    "vi2.16-0006",
+    "vi2.16-0007",
+    "vi2.16-0008",
+    "vi2.16-0009",
+    "vi2.16-0010",
+    "vi2.16-0011",
+    "vi2.16-0012",
+    "vi2.16-0013"
+   ],
+   "type": "1-8",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0003"
+   ],
+   "vi": [
+    "vi2.16-0014",
+    "vi2.16-0015",
+    "vi2.16-0016",
+    "vi2.16-0017",
+    "vi2.16-0018",
+    "vi2.16-0019"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0004"
+   ],
+   "vi": [
+    "vi2.16-0020",
+    "vi2.16-0021",
+    "vi2.16-0022",
+    "vi2.16-0023"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0005"
+   ],
+   "vi": [
+    "vi2.16-0024",
+    "vi2.16-0025",
+    "vi2.16-0026",
+    "vi2.16-0027"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0006"
+   ],
+   "vi": [
+    "vi2.16-0028",
+    "vi2.16-0029",
+    "vi2.16-0030",
+    "vi2.16-0031",
+    "vi2.16-0032"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0007"
+   ],
+   "vi": [
+    "vi2.16-0033"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0008"
+   ],
+   "vi": [
+    "vi2.16-0034",
+    "vi2.16-0035",
+    "vi2.16-0036",
+    "vi2.16-0037",
+    "vi2.16-0038",
+    "vi2.16-0039",
+    "vi2.16-0040"
+   ],
+   "type": "1-7",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0009"
+   ],
+   "vi": [
+    "vi2.16-0041"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0010"
+   ],
+   "vi": [
+    "vi2.16-0042",
+    "vi2.16-0043",
+    "vi2.16-0044",
+    "vi2.16-0045"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0011"
+   ],
+   "vi": [
+    "vi2.16-0046",
+    "vi2.16-0047",
+    "vi2.16-0048"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0012"
+   ],
+   "vi": [
+    "vi2.16-0049",
+    "vi2.16-0050",
+    "vi2.16-0051",
+    "vi2.16-0052",
+    "vi2.16-0053"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0013"
+   ],
+   "vi": [
+    "vi2.16-0054",
+    "vi2.16-0055",
+    "vi2.16-0056",
+    "vi2.16-0057",
+    "vi2.16-0058"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0014"
+   ],
+   "vi": [
+    "vi2.16-0059",
+    "vi2.16-0060",
+    "vi2.16-0061",
+    "vi2.16-0062",
+    "vi2.16-0063",
+    "vi2.16-0064"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0015"
+   ],
+   "vi": [
+    "vi2.16-0065",
+    "vi2.16-0066",
+    "vi2.16-0067",
+    "vi2.16-0068"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0016"
+   ],
+   "vi": [
+    "vi2.16-0069",
+    "vi2.16-0070",
+    "vi2.16-0071",
+    "vi2.16-0072",
+    "vi2.16-0073",
+    "vi2.16-0074",
+    "vi2.16-0075",
+    "vi2.16-0076"
+   ],
+   "type": "1-8",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0017"
+   ],
+   "vi": [
+    "vi2.16-0077",
+    "vi2.16-0078"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0018"
+   ],
+   "vi": [
+    "vi2.16-0079",
+    "vi2.16-0080",
+    "vi2.16-0081"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0019"
+   ],
+   "vi": [
+    "vi2.16-0082",
+    "vi2.16-0083"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0020"
+   ],
+   "vi": [
+    "vi2.16-0084",
+    "vi2.16-0085"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0021"
+   ],
+   "vi": [
+    "vi2.16-0086"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0022"
+   ],
+   "vi": [
+    "vi2.16-0087",
+    "vi2.16-0088"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0023"
+   ],
+   "vi": [
+    "vi2.16-0089",
+    "vi2.16-0090",
+    "vi2.16-0091"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0024"
+   ],
+   "vi": [
+    "vi2.16-0092",
+    "vi2.16-0093",
+    "vi2.16-0094",
+    "vi2.16-0095"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0025"
+   ],
+   "vi": [
+    "vi2.16-0096",
+    "vi2.16-0097"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0026"
+   ],
+   "vi": [
+    "vi2.16-0098",
+    "vi2.16-0099",
+    "vi2.16-0100"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0027"
+   ],
+   "vi": [
+    "vi2.16-0101",
+    "vi2.16-0102",
+    "vi2.16-0103",
+    "vi2.16-0104",
+    "vi2.16-0105"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0028"
+   ],
+   "vi": [
+    "vi2.16-0106",
+    "vi2.16-0107",
+    "vi2.16-0108"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0029"
+   ],
+   "vi": [
+    "vi2.16-0109",
+    "vi2.16-0110",
+    "vi2.16-0111"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0030"
+   ],
+   "vi": [
+    "vi2.16-0112",
+    "vi2.16-0113",
+    "vi2.16-0114"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0031"
+   ],
+   "vi": [
+    "vi2.16-0115"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0032"
+   ],
+   "vi": [
+    "vi2.16-0116",
+    "vi2.16-0117",
+    "vi2.16-0118",
+    "vi2.16-0119",
+    "vi2.16-0120",
+    "vi2.16-0121",
+    "vi2.16-0122"
+   ],
+   "type": "1-7",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0033"
+   ],
+   "vi": [
+    "vi2.16-0123"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0034"
+   ],
+   "vi": [
+    "vi2.16-0124",
+    "vi2.16-0125",
+    "vi2.16-0126",
+    "vi2.16-0127"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0035"
+   ],
+   "vi": [
+    "vi2.16-0128",
+    "vi2.16-0129",
+    "vi2.16-0130",
+    "vi2.16-0131"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0036"
+   ],
+   "vi": [
+    "vi2.16-0132"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0037"
+   ],
+   "vi": [
+    "vi2.16-0133"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0038"
+   ],
+   "vi": [
+    "vi2.16-0134",
+    "vi2.16-0135"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0039"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0040"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0041"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.16-0042"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}

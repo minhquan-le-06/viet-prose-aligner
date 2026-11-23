@@ -1,0 +1,427 @@
+{
+ "book": "kien-van-luc",
+ "sec": "2.21",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-23T04:25:27+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    3
+   ],
+   "zh": [
+    "zh2.21-0001"
+   ],
+   "vi": [
+    "vi2.21-0001",
+    "vi2.21-0002",
+    "vi2.21-0003"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    1,
+    3,
+    1,
+    5
+   ],
+   "zh": [
+    "zh2.21-0002"
+   ],
+   "vi": [
+    "vi2.21-0004",
+    "vi2.21-0005",
+    "vi2.21-0006",
+    "vi2.21-0007",
+    "vi2.21-0008"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    2,
+    8,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.21-0003"
+   ],
+   "vi": [
+    "vi2.21-0009",
+    "vi2.21-0010"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    3,
+    10,
+    1,
+    3
+   ],
+   "zh": [
+    "zh2.21-0004"
+   ],
+   "vi": [
+    "vi2.21-0011",
+    "vi2.21-0012",
+    "vi2.21-0013"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    4,
+    13,
+    1,
+    6
+   ],
+   "zh": [
+    "zh2.21-0005"
+   ],
+   "vi": [
+    "vi2.21-0014",
+    "vi2.21-0015",
+    "vi2.21-0016",
+    "vi2.21-0017",
+    "vi2.21-0018",
+    "vi2.21-0019"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    5,
+    19,
+    1,
+    4
+   ],
+   "zh": [
+    "zh2.21-0006"
+   ],
+   "vi": [
+    "vi2.21-0020",
+    "vi2.21-0021",
+    "vi2.21-0022",
+    "vi2.21-0023"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    6,
+    23,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.21-0007"
+   ],
+   "vi": [
+    "vi2.21-0024",
+    "vi2.21-0025"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  },
+  {
+   "b": [
+    7,
+    25,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.21-0008"
+   ],
+   "vi": [
+    "vi2.21-0026"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "BackiWa",
+   "ts": "2026-11-23T04:25:27+00:00"
+  }
+ ],
+ "edits": {},
+ "splits": [],
+ "log": [
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 0,
+   "args": null,
+   "at": [
+    0,
+    0,
+    1,
+    3
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 1,
+   "args": null,
+   "at": [
+    1,
+    3,
+    1,
+    5
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 2,
+   "args": null,
+   "at": [
+    2,
+    8,
+    1,
+    2
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 3,
+   "args": null,
+   "at": [
+    3,
+    10,
+    1,
+    3
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 4,
+   "args": null,
+   "at": [
+    4,
+    13,
+    1,
+    6
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 5,
+   "args": null,
+   "at": [
+    5,
+    19,
+    1,
+    4
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 6,
+   "args": null,
+   "at": [
+    6,
+    23,
+    1,
+    2
+   ],
+   "reviewed_before": false,
+   "before": null
+  },
+  {
+   "ts": "2026-11-23T04:25:27+00:00",
+   "reviewer": "BackiWa",
+   "op": "accept",
+   "k": 7,
+   "args": null,
+   "at": [
+    7,
+    25,
+    1,
+    1
+   ],
+   "reviewed_before": false,
+   "before": null
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh2.21-0001"
+   ],
+   "vi": [
+    "vi2.21-0001",
+    "vi2.21-0002",
+    "vi2.21-0003"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.21-0002"
+   ],
+   "vi": [
+    "vi2.21-0004",
+    "vi2.21-0005",
+    "vi2.21-0006",
+    "vi2.21-0007",
+    "vi2.21-0008"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.21-0003"
+   ],
+   "vi": [
+    "vi2.21-0009",
+    "vi2.21-0010"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.21-0004"
+   ],
+   "vi": [
+    "vi2.21-0011",
+    "vi2.21-0012",
+    "vi2.21-0013"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.21-0005"
+   ],
+   "vi": [
+    "vi2.21-0014",
+    "vi2.21-0015",
+    "vi2.21-0016",
+    "vi2.21-0017",
+    "vi2.21-0018",
+    "vi2.21-0019"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.21-0006"
+   ],
+   "vi": [
+    "vi2.21-0020",
+    "vi2.21-0021",
+    "vi2.21-0022",
+    "vi2.21-0023"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.21-0007"
+   ],
+   "vi": [
+    "vi2.21-0024",
+    "vi2.21-0025"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.21-0008"
+   ],
+   "vi": [
+    "vi2.21-0026"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}
