@@ -2,7 +2,7 @@
  "book": "kien-van-luc",
  "sec": "2.15",
  "reviewer": "BackiWa",
- "updated": "2026-11-23T04:25:27+00:00",
+ "updated": "2026-11-23T05:56:07+00:00",
  "reviewed": true,
  "locks": [
   {
@@ -690,7 +690,11 @@
   }
  ],
  "edits": {
-  "vi2.15-0036": ""
+  "vi2.15-0036": "",
+  "vi2.15-0067": "",
+  "vi2.15-0068": "— Ông đã góa vợ phải không?",
+  "vi2.15-0069": "",
+  "vi2.15-0070": "— Thưa chúng tôi chưa góa vợ nào."
  },
  "splits": [],
  "log": [
