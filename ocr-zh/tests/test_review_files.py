@@ -73,3 +73,15 @@ def test_bundle_by_pages_carries_a_review_file(tmp_path):
     other = tmp_path / "other"
     assert cli.cmd_import(cli.argparse.Namespace(src=str(z), workdir=str(other / "work"), review_dir=str(other / "review"))) == 0
     assert (other / "review" / "quan.json").exists() and (other / "work/ocr_alt/cols/han_0009.json").exists()
+
+
+def test_bundle_round_trips_region_map(tmp_path):
+    work = tmp_path / "work"
+    work.mkdir()
+    regions = {"regions": {"1": {"page": 103, "item_id": "T001", "kind": "zh"}}}
+    (work / "tbung_regions.json").write_text(json.dumps(regions), encoding="utf-8")
+    z = tmp_path / "regions.zip"
+    assert cli.cmd_bundle(cli.argparse.Namespace(out=str(z), workdir=str(work), pages="", review=[])) == 0
+    other = tmp_path / "other"
+    assert cli.cmd_import(cli.argparse.Namespace(src=str(z), workdir=str(other / "work"), review_dir=str(other / "review"))) == 0
+    assert json.loads((other / "work" / "tbung_regions.json").read_text(encoding="utf-8")) == regions

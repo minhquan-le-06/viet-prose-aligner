@@ -1,5 +1,10 @@
 # ocr-vi — OCR tiếng Việt cho sách scan
 
+For the shared-language **Thơ văn Trạng Bùng** PDF, OCR only the manually marked
+`Phiên âm` crops. See [docs/HUONG_DAN.md](docs/HUONG_DAN.md) and
+[`ocr-zh/docs/TBUNG.md`](../ocr-zh/docs/TBUNG.md) for the separate `work/tbung-vi`
+flow, crop manifests, review state files, and exports.
+
 Module 1 trong 4 module của dự án gióng hàng Hán–Việt (`ocr-vi`, `ocr-zh`, `auto-aligner`, `human-labelling`).
 Đầu vào là PDF scan bản dịch tiếng Việt; đầu ra là văn bản theo từng dòng, kèm hộp toạ độ, loại dòng và cờ
 cho người soát.

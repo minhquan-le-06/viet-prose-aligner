@@ -71,13 +71,15 @@ def page_rows(lines: list[dict]) -> list[str]:
     """Same text page format as ocr_zh.cli.page_rows: `# ` headings, blank row before a paragraph start."""
     rows: list[str] = []
     for ln in lines:
-        if ln["kind"] == "heading":
+        if ln["kind"] in ("heading", "title_zh"):
             rows.append("# " + ln["text"])
-        elif ln["kind"] == "body":
+        elif ln["kind"] in ("body", "poem_zh"):
             if ln.get("para") and rows:
                 rows.append("")
             rows.append(ln["text"])
-    first = next((ln for ln in lines if ln["kind"] in ("body", "heading")), {})
+        elif ln["kind"] == "ann_zh":
+            rows.append(ln["text"])
+    first = next((ln for ln in lines if ln["kind"] in ("body", "heading", "title_zh", "poem_zh")), {})
     if rows and first.get("para"):
         rows.insert(0, "")
     return rows
@@ -138,7 +140,7 @@ class Review:
     def _anchor(self, ln: dict) -> bool:
         """A line of the review list: a flagged (or already reviewed) body/heading line. A context line that was
         corrected keeps no flags (its state has flags []), so it stays a context line."""
-        if ln["kind"] not in ("body", "heading"):     # noise lines: not in review_flags.tsv
+        if ln["kind"] not in ("body", "heading", "title_zh", "ann_zh", "poem_zh"):
             return False
         s = self.state["items"].get(key_of(ln["page"], ln["idx"]))
         return bool(s["flags"]) if s else bool(ln["flags"])
@@ -147,7 +149,8 @@ class Review:
         ln, s = self.by_key[k], self.state["items"].get(k)
         flags, _ = self._eff(ln, s)
         applied_elsewhere = not s and REVIEWED in ln["flags"]
-        return {"key": k, "page": ln["page"], "idx": ln["idx"], "kind": ln["kind"], "ctx": ctx, "anchors": anchors,
+        return {"key": k, "page": ln["page"], "source_page": ln.get("source_page", ln["page"]),
+                "item_id": ln.get("item_id"), "idx": ln["idx"], "kind": ln["kind"], "ctx": ctx, "anchors": anchors,
                 "type": flag_type(flags) if flags else "reviewed",
                 "flags": flags, "must": any(f in MUST_CHAR for f in flags),
                 "text": ln["text"], "saved": s["text"] if s else None,
@@ -176,7 +179,8 @@ class Review:
             return None
         s = self.state["items"].get(key)
         flags, edits = self._eff(ln, s)
-        return {"key": key, "page": ln["page"], "idx": ln["idx"], "kind": ln["kind"], "box": ln["box"],
+        return {"key": key, "page": ln["page"], "source_page": ln.get("source_page", ln["page"]),
+                "item_id": ln.get("item_id"), "idx": ln["idx"], "kind": ln["kind"], "box": ln["box"],
                 "flags": flags, "edits": edits, "merged": ln.get("merged", ""),
                 "orig": s["orig"] if s else ln["text"], "text": s["text"] if s else ln["text"],
                 "done": bool(s and s["done"]), "applied": bool(s and s.get("applied")),
@@ -187,7 +191,8 @@ class Review:
 
     def _near(self, k: str) -> dict:
         ln, s = self.by_key[k], self.state["items"].get(k)
-        return {"key": k, "page": ln["page"], "idx": ln["idx"], "kind": ln["kind"], "box": ln["box"],
+        return {"key": k, "page": ln["page"], "source_page": ln.get("source_page", ln["page"]),
+                "item_id": ln.get("item_id"), "idx": ln["idx"], "kind": ln["kind"], "box": ln["box"],
                 "text": s["text"] if s else ln["text"], "flagged": self._anchor(ln),
                 "done": bool(s and s["done"]) or (not s and REVIEWED in ln["flags"])}
 

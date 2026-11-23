@@ -4,6 +4,9 @@ Sách hiện tại: **Kiến Văn Lục**, bản tiếng Việt, file `docs/pdf/
 Số trang là số trang PDF (bắt đầu từ 1), không phải số in trên trang sách.
 Mọi lệnh bên dưới chạy trong thư mục `ocr-vi/` của repo.
 
+Với PDF chung **Thơ văn Trạng Bùng**, chỉ chạy các crop Phiên âm trong `work/tbung-vi`; dùng review state
+`review/tbung/<tên>.json`. Xem [quy trình crop và export](../../ocr-zh/docs/TBUNG.md).
+
 Mỗi sách có thư mục làm việc riêng vì file trang chỉ đặt tên theo số trang (`vi_NNNN.json`):
 
 | Sách | Thư mục làm việc (`--workdir`) | Kết quả (`--out`) | Trạng thái |

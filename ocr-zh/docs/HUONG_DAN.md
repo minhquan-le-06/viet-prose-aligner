@@ -2,6 +2,9 @@
 
 Mọi lệnh bên dưới chạy trong thư mục `ocr-zh/` của repo.
 
+Với PDF chung **Thơ văn Trạng Bùng** (471 trang), dùng crop theo vùng và workdir riêng tại
+`work/tbung-zh`; hướng dẫn và giới hạn dữ liệu hiện có ở [docs/TBUNG.md](TBUNG.md).
+
 OCR Hán ưu tiên **dấu câu, số chú thích, ranh giới câu**; chữ được sửa tự động bằng bỏ phiếu ba bản đọc và bảng
 thay chữ, người review chỉ xem những chỗ bị đánh dấu.
 

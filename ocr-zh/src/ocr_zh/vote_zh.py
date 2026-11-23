@@ -125,12 +125,14 @@ def vote_chars(a_chars: str, a_gaps: list[str], owner: list[int], readers: list[
     return "".join(chars), gaps, own, edits
 
 
-def merge_page(lines: list[dict], others: dict[str, str | None], chars: bool = True) -> tuple[list[dict], dict]:
+def merge_page(lines: list[dict], others: dict[str, str | None], chars: bool = True,
+               punctuation: bool = True) -> tuple[list[dict], dict]:
     """Vote the frame lines of reader A against the page texts of the other readers.
 
     Returns the lines (text, flags and edits changed in place) and counts for the log. chars=False leaves A's
     characters as they are and votes the marks only."""
-    frame = [ln for ln in lines if ln.get("kind", "body") in ("body", "heading")]
+    frame = [ln for ln in lines if ln.get("kind", "body") in
+             ("body", "heading", "title_zh", "ann_zh", "poem_zh")]
     for ln in frame:
         ln["text"] = _BRACKETED.sub("", normalise(ln["text"], "body"))
         ln["flags"] = list(ln.get("flags") or [])
@@ -191,22 +193,23 @@ def merge_page(lines: list[dict], others: dict[str, str | None], chars: bool = T
         _, ng = skeleton(t, VOTED + NOTE)    # same characters, gaps with the note brackets as well
         readers.append((name, c, g, align(a_chars, c), ng))
 
-    # marks: majority per gap, A wins a tie
     gaps = list(a_gaps)
-    for g in range(n + 1):
-        votes = [a_gaps[g]] + [rg[h] for _, _, rg, pos, _ in readers if (h := gap_of(pos, g, n)) is not None]
-        if len(set(votes)) == 1:
-            continue
-        k = owner[min(g, n - 1)] if g == 0 else owner[g - 1]
-        best, count = Counter(votes).most_common(1)[0]
-        if count * 2 > len(votes) and len(votes) > 2:
-            if best != a_gaps[g]:
-                gaps[g] = best
-                flags[k].add("punct_voted")
-                stats["marks_changed"] += 1
-        else:
-            flags[k].add("punct_disagree")
-            stats["marks_disputed"] += 1
+    if punctuation:
+        # marks: majority per gap, A wins a tie
+        for g in range(n + 1):
+            votes = [a_gaps[g]] + [rg[h] for _, _, rg, pos, _ in readers if (h := gap_of(pos, g, n)) is not None]
+            if len(set(votes)) == 1:
+                continue
+            k = owner[min(g, n - 1)] if g == 0 else owner[g - 1]
+            best, count = Counter(votes).most_common(1)[0]
+            if count * 2 > len(votes) and len(votes) > 2:
+                if best != a_gaps[g]:
+                    gaps[g] = best
+                    flags[k].add("punct_voted")
+                    stats["marks_changed"] += 1
+            else:
+                flags[k].add("punct_disagree")
+                stats["marks_disputed"] += 1
 
     # inline small notes: a （…） pair of one reader that sits inside one column
     opens, closes = set(), set()

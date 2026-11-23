@@ -30,6 +30,8 @@ HUNYUAN_DOC_PROMPT = ("提取文档图片中正文的所有信息用markdown格�
 QWEN_PROMPT = ("這是一頁豎排的漢文古籍排印本，由右至左、由上至下閱讀。請逐字抄錄正文，保留原書的繁體字形與全部標點"
                "（。，、；：？！「」『』《》），不要改寫或簡化。正文中的雙行小字夾注用全形括號（）括起，放在原位置。"
                "校記號碼寫作〔一〕〔二〕。略去頁眉、頁碼和印章。只輸出抄錄的文字，每段一行。")
+TBUNG_HAN_PROMPT = ("這是繁體漢文詩作的橫排掃描圖，按每一行由左至右、由上至下抄錄。保留繁體字，不要補標點、"
+                    "不要合併或改寫行。大字標題、小字注釋和詩行各自另起一行。只輸出漢文，不要輸出越南文或解釋。")
 
 
 def log(msg: str) -> None:
@@ -179,7 +181,7 @@ def read_cols(workdir: Path, pages: list[int], cfg: dict, pad: int = 12) -> None
     _each_page("cols", workdir, pages, one)
 
 
-def frame_lines(a: dict) -> list[dict]:
+def frame_lines(a: dict, horizontal_rows: bool = False) -> list[dict]:
     """Reader `cols` page → lines in reading order with layout kinds and paragraph starts."""
     from .base import OcrLine  # noqa: PLC0415
     from .layout_zh import han_layout  # noqa: PLC0415
@@ -187,7 +189,73 @@ def frame_lines(a: dict) -> list[dict]:
     w, h = a["size"]
     ols = [OcrLine(ln["x0"], ln["y0"], ln["x1"], ln["y1"], ln["text"], float(ln.get("conf", 1.0)), engine="cols")
            for ln in a["lines"] if ln["text"].strip()]
-    return [o.to_dict() for o in han_layout(ols, w, h) if o.text]      # a box that held only the VLM preamble is gone
+    return [o.to_dict() for o in han_layout(ols, w, h, horizontal_rows=horizontal_rows) if o.text]
+
+
+def ink_rows(image_path, n_rows: int) -> list[tuple[int, int, int, int]] | None:
+    """Real text-row boxes of a horizontal Han crop, from the ink projection; None unless exactly n_rows are found."""
+    import numpy as np  # noqa: PLC0415
+    from PIL import Image  # noqa: PLC0415
+
+    try:
+        g = np.asarray(Image.open(image_path).convert("L"))
+    except (OSError, ValueError):
+        return None
+    h, w = g.shape
+    ink = g < 140
+    rows = np.flatnonzero(ink.sum(axis=1) >= max(2, 0.004 * w))
+    if not len(rows):
+        return None
+    bands, start, prev = [], rows[0], rows[0]
+    for y in rows[1:]:
+        if y - prev > 4:
+            bands.append([start, prev + 1])
+            start = y
+        prev = y
+    bands.append([start, prev + 1])
+    tall = np.median([b1 - b0 for b0, b1 in bands])
+    bands = [b for b in bands if b[1] - b[0] >= 0.25 * tall]   # drop specks
+    while len(bands) > n_rows:    # glue the closest pair (a character split in two by a thin gap)
+        gaps = [bands[i + 1][0] - bands[i][1] for i in range(len(bands) - 1)]
+        i = int(np.argmin(gaps))
+        bands[i:i + 2] = [[bands[i][0], bands[i + 1][1]]]
+    if len(bands) != n_rows:
+        return None
+    out = []
+    for y0, y1 in bands:
+        cols = np.flatnonzero(ink[y0:y1].any(axis=0))
+        out.append((int(max(0, cols[0] - 6)), int(max(0, y0 - 4)), int(min(w, cols[-1] + 7)), int(min(h, y1 + 4))))
+    return out
+
+
+def region_qwen_lines(text: str, size: list[int], image_path=None) -> list[dict]:
+    """Qwen is the reliable row reader for horizontal Han region crops.
+
+    The crop image is already just the text region, so every row's box is the whole region (the review UI shows the
+    region image). Row heights from the ink projection only decide the kinds, when it finds one band per Qwen row: the first row is the title (later pages of an item are demoted at export), short rows
+    are annotations, the rest poem rows.
+    """
+    from .base import OcrLine  # noqa: PLC0415
+
+    rows = [row.strip() for row in (text or "").splitlines() if row.strip()]
+    if not rows:
+        return []
+    w, h = size
+    boxes = ink_rows(image_path, len(rows)) if image_path else None
+    if boxes:
+        heights = sorted(b[3] - b[1] for b in boxes)
+        typical = heights[len(heights) // 2]
+        out = []
+        for i, (row, (x0, y0, x1, y1)) in enumerate(zip(rows, boxes)):
+            bh = y1 - y0
+            kind = "title_zh" if i == 0 else "ann_zh" if bh < 0.78 * typical else "poem_zh"
+            out.append(OcrLine(0, 0, w, h, row, 1.0, engine="qwen", kind=kind).to_dict())   # box = whole region
+        return out
+    out = []
+    for i, row in enumerate(rows):
+        kind = "title_zh" if i == 0 else "ann_zh" if i == 1 else "poem_zh"
+        out.append(OcrLine(0, 0, w, h, row, 1.0, engine="qwen", kind=kind).to_dict())
+    return out
 
 
 def body_box(lines: list[dict], size: list[int], pad: int = 30) -> list[int] | None:
@@ -211,7 +279,8 @@ def read_hpage(workdir: Path, pages: list[int], cfg: dict) -> None:
         if box is None:
             return None
         img = _fit(Image.open(page_image(workdir, p)).convert("RGB").crop(box), max_side=cfg["hunyuan_max_side"])
-        text = _chat(proc, model, img, HUNYUAN_DOC_PROMPT, 2048, repetition_penalty=1.08)
+        prompt = TBUNG_HAN_PROMPT if (workdir / "tbung_regions.json").exists() else HUNYUAN_DOC_PROMPT
+        text = _chat(proc, model, img, prompt, 2048, repetition_penalty=1.08)
         return {"text": text} if text else None
 
     _each_page("hpage", workdir, pages, one)
@@ -228,29 +297,43 @@ def read_qwen(workdir: Path, pages: list[int], cfg: dict) -> None:
 
     def one(p: int) -> dict | None:
         img = _fit(Image.open(page_image(workdir, p)).convert("RGB"), max_pixels=cfg["qwen_max_pixels"])
-        text = _chat(proc, model, img, QWEN_PROMPT, 2048)
+        prompt = TBUNG_HAN_PROMPT if (workdir / "tbung_regions.json").exists() else QWEN_PROMPT
+        text = _chat(proc, model, img, prompt, 2048)
         return {"text": text} if text else None
 
     _each_page("qwen", workdir, pages, one)
 
 
 def merge_pages(workdir: Path, pages: list[int], use: tuple[str, ...] = ("hpage", "qwen"), post: bool = True,
-                save: bool = True, chars: bool = True, glossary: dict[str, str] | None = None) -> dict[int, list[dict]]:
+                save: bool = True, chars: bool = True, glossary: dict[str, str] | None = None,
+                punctuation: bool = True) -> dict[int, list[dict]]:
     """Vote and post-process the pages in order (the marker count and paragraph ends run across pages)."""
     from .post_zh import post_page, strip_page_markers  # noqa: PLC0415
     from .vote_zh import merge_page  # noqa: PLC0415
 
+    region_file = workdir / "tbung_regions.json"
+    horizontal_rows = region_file.exists()
     done: dict[int, tuple[list[dict], dict]] = {}
     expected = 1
     for p in sorted(pages):
         a = _load(alt_file(workdir, "cols", p))
         if not a:
             continue
-        lines = frame_lines(a)
+        qwen = (_load(alt_file(workdir, "qwen", p)) or {}).get("text") if horizontal_rows else None
+        if horizontal_rows and qwen:
+            lines = region_qwen_lines(qwen, a["size"], page_image(workdir, p))
+            # Hunyuan is a secondary character vote; its row order never frames output.
+            others = ({"hpage": (_load(alt_file(workdir, "hpage", p)) or {}).get("text")}
+                      if "hpage" in use else {})
+        else:
+            lines = frame_lines(a, horizontal_rows=horizontal_rows)
+            others = {r: (_load(alt_file(workdir, r, p)) or {}).get("text") for r in use}
         if post:      # markers first, in page order: their count must not depend on the other readers
             expected = strip_page_markers(lines, expected)
-        others = {r: (_load(alt_file(workdir, r, p)) or {}).get("text") for r in use}
-        done[p] = merge_page(lines, others, chars=chars)
+        lines, stats = merge_page(lines, others, chars=chars, punctuation=punctuation)
+        if horizontal_rows and qwen:
+            stats["readers"][0] = "qwen"
+        done[p] = (lines, stats)
     order = sorted(done)
     for i, p in enumerate(order):
         lines, stats = done[p]
@@ -305,7 +388,9 @@ def run_ensemble(workdir: Path, pages: list[int], job: dict, force: bool = False
             log(f"han reader {reader}: stopped with exit code {rc}; pages done so far are kept")
         if reader == "cols":
             pages = [p for p in pages if alt_file(workdir, "cols", p).exists()]
-    merge_pages(workdir, pages, tuple(r for r in cfg["readers"] if r != "cols"))
+    region_mode = (workdir / "tbung_regions.json").exists()
+    merge_pages(workdir, pages, tuple(r for r in cfg["readers"] if r != "cols"), post=not region_mode,
+                punctuation=not region_mode)
 
 
 def main(argv: list[str] | None = None) -> None:

@@ -89,7 +89,9 @@ const visible = () => {
   const shown = new Set(anchors().filter(byStatus).map(it => it.key));
   return S.items.filter(it => it.ctx ? ctxOn && (filter === 'all' || it.anchors.some(k => shown.has(k))) : shown.has(it.key));
 };
-const KIND = {body: 'thân bài', heading: 'tiêu đề', footnote: 'chú thích', header: 'đầu trang', page_no: 'số trang', noise: 'nhiễu'};
+// Trạng Bùng: mỗi ảnh OCR đánh số dòng 1..n từ trên xuống, không phân loại tiêu đề/thơ.
+const lineNo = it => it.item_id ? it.idx + 1 : it.idx;
+const KIND = {body: 'thân bài', heading: 'tiêu đề', title_vi: 'tiêu đề phiên âm', ann_vi: 'chú nhỏ', item_label: 'nhãn mục', footnote: 'chú thích', header: 'đầu trang', page_no: 'số trang', noise: 'nhiễu'};
 const say = (t, bad) => { $('#msg').textContent = t; $('#msg').className = bad ? 'err' : ''; };
 
 function renderList() {
@@ -104,7 +106,8 @@ function renderList() {
       : it.status ? `<span class="badge ${it.status}">${it.status === 'ok' ? 'đúng' : 'đã sửa'}</span>`
       : it.ctx ? `<span class="badge">${KIND[it.kind] || it.kind}</span>`
       : `<span class="badge flag">${esc(it.flags[0] || '')}</span>`;
-    return `<div class="row ${it.ctx ? 'ctx' : ''} ${it.key === cur ? 'cur' : ''}" data-k="${it.key}"><span class="k">tr.${it.page} · dòng ${it.idx}</span><span></span>${st}`
+    const source = it.item_id ? `${it.item_id} · PDF tr.${it.source_page} · crop ${it.page}` : `tr.${it.page}`;
+    return `<div class="row ${it.ctx ? 'ctx' : ''} ${it.key === cur ? 'cur' : ''}" data-k="${it.key}"><span class="k">${source} · dòng ${lineNo(it)}</span><span></span>${st}`
       + `<span class="t">${esc(it.saved ?? it.text)}</span></div>`;
   }).join('') || '<p class="hint" style="padding:10px">Không có dòng nào.</p>';
 }
@@ -120,11 +123,12 @@ async function show(key) {
   const rows = [['merged', 'Gộp', detail.merged], ...Object.entries(detail.readings).map(([k, v]) => [k, names[k] || k, v])];
   const inList = new Set(S.items.map(i => i.key));
   const ctxHtml = list => !ctxOn ? '' : list.map(c => `<div class="ctxl ${inList.has(c.key) ? 'go' : ''}" data-ck="${c.key}"`
-    + ` title="${inList.has(c.key) ? 'Bấm để duyệt dòng này' : ''}"><span class="lab">dòng ${c.idx}<br>${KIND[c.kind] || c.kind}`
+    + ` title="${inList.has(c.key) ? 'Bấm để duyệt dòng này' : ''}"><span class="lab">dòng ${lineNo(c)}<br>${c.item_id ? '' : (KIND[c.kind] || c.kind)}`
     + `${c.status ? '<br>' + (c.status === 'ok' ? 'đúng' : 'đã sửa') : ''}</span>`
     + `<img src="/img/crop?key=${encodeURIComponent(c.key)}" loading="lazy"><span class="tx">${esc(c.saved ?? c.text)}</span></div>`).join('');
+  const source = it.item_id ? `${it.item_id} · PDF trang ${it.source_page} · crop ${it.page}` : `Trang ${it.page}`;
   $('#detail').innerHTML = `
-    <div class="hint">Trang ${it.page} · dòng ${it.idx} · ${it.ctx ? 'ngữ cảnh, ' + (KIND[it.kind] || it.kind) : ''}${esc(it.flags.join(', '))}${it.applied ? ' · <b>đã apply</b>' : ''}</div>
+    <div class="hint">${source} · dòng ${lineNo(it)} · ${it.ctx ? 'ngữ cảnh, ' + (KIND[it.kind] || it.kind) : ''}${esc(it.flags.join(', '))}${it.applied ? ' · <b>đã apply</b>' : ''}</div>
     ${ctxHtml(detail.before)}
     <img id="crop" src="/img/crop?key=${encodeURIComponent(key)}" title="Bấm để xem cả trang" style="${ctxOn ? 'outline:3px solid var(--acc)' : ''}">
     ${ctxHtml(detail.after)}

@@ -1,5 +1,8 @@
 # ocr-zh — OCR Hán cho sách scan in dọc
 
+For the mixed-language **Thơ văn Trạng Bùng** PDF, use the region-crop workflow in [docs/TBUNG.md](docs/TBUNG.md).
+It runs horizontal Hán rows left-to-right and exports each line with its item ID and source page.
+
 Module 2 trong 4 module của dự án gióng hàng Hán–Việt (`ocr-vi`, `ocr-zh`, `auto-aligner`, `human-labelling`).
 Đầu vào là PDF scan bản Hán (cột chữ dọc, đọc từ phải sang trái); đầu ra là văn bản theo từng cột, kèm hộp toạ độ,
 loại dòng và cờ cho người soát.

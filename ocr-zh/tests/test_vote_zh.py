@@ -40,6 +40,13 @@ def test_two_readers_outvote_a_on_marks():
     assert lines[1]["flags"] == ["punct_voted"]
 
 
+def test_punctuation_can_be_disabled_for_unpunctuated_poems():
+    lines = [body("天地")]
+    merge_page(lines, {"hpage": "天地，", "qwen": "天地。"}, punctuation=False)
+    assert lines[0]["text"] == "天地"
+    assert not any(flag.startswith("punct_") for flag in lines[0]["flags"])
+
+
 def test_one_reader_only_flags():
     lines = [body("耕種立業却說大同")]
     merge_page(lines, {"hpage": "耕種立業。却說大同"})

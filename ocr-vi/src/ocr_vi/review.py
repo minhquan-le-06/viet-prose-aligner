@@ -40,12 +40,16 @@ def load_lines(workdir: Path) -> tuple[list[dict], dict[str, dict]]:
     CONTEXT lines of any kind (header, footnote, …) above and below each anchor on the same page. Every line
     carries `around`: the keys of its CONTEXT neighbours. `idx` is the line index used by lines.jsonl."""
     items, by_key = [], {}
+    region_file = workdir / "tbung_regions.json"
+    region_map = json.loads(region_file.read_text(encoding="utf-8")).get("regions", {}) if region_file.exists() else {}
     for p in cli._done_pages(workdir):
         lines, raws, _ = cli.page_lines(workdir, p)
         recs = []
         for i, (ln, merged) in enumerate(zip(lines, raws)):
             flags = [f for f in ln.flags if f in FLAGS]
-            recs.append({"key": f"{p}:{i}", "page": p, "idx": i, "kind": ln.kind, "flags": flags,
+            region = region_map.get(str(p), {})
+            recs.append({"key": f"{p}:{i}", "page": p, "source_page": region.get("page", p),
+                         "item_id": region.get("item_id"), "idx": i, "kind": ln.kind, "flags": flags,
                          "text": ln.text, "merged": merged, "box": [ln.x0, ln.y0, ln.x1, ln.y1],
                          "reviewed": REVIEWED in ln.flags, "ctx": False, "anchors": []})
         recs.sort(key=lambda r: (r["box"][1] + r["box"][3]) / 2)     # reading position, whatever the kind
@@ -55,7 +59,8 @@ def load_lines(workdir: Path) -> tuple[list[dict], dict[str, dict]]:
             r["around"] = r["before"] + r["after"]
             by_key[r["key"]] = r
         anchor = {r["key"] for r in recs
-                  if r["kind"] in ("body", "heading") and (r["flags"] or r["reviewed"])}
+                  if r["kind"] in ("body", "heading", "title_vi", "ann_vi", "item_label") and
+                  (r["flags"] or r["reviewed"])}
         for r in recs:
             if r["key"] in anchor:
                 items.append(r)
@@ -129,8 +134,8 @@ def readings(workdir: Path, item: dict) -> dict:
 
 
 # ---------------- cache + apply ----------------
-def read_cache(workdir: Path) -> dict:
-    f = workdir / "review.json"
+def read_cache(workdir: Path, state: Path | None = None) -> dict:
+    f = state or (workdir / "review.json")
     if f.exists():
         d = json.loads(f.read_text(encoding="utf-8"))
         d.setdefault("items", {})
@@ -138,8 +143,9 @@ def read_cache(workdir: Path) -> dict:
     return {"pdf": None, "items": {}}
 
 
-def write_cache(workdir: Path, cache: dict) -> None:
-    f = workdir / "review.json"
+def write_cache(workdir: Path, cache: dict, state: Path | None = None) -> None:
+    f = state or (workdir / "review.json")
+    f.parent.mkdir(parents=True, exist_ok=True)
     tmp = f.with_suffix(".tmp")
     tmp.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
     os.replace(tmp, f)
@@ -215,10 +221,11 @@ def marked_page_png(png: Path, box: list[float], width: int = 1100) -> bytes:
 
 # ---------------- server ----------------
 class Review:
-    def __init__(self, workdir: Path, out: Path, pdf: Path):
+    def __init__(self, workdir: Path, out: Path, pdf: Path, state: Path | None = None):
         self.workdir, self.out, self.pdf = workdir, out, pdf
+        self.state_path = state
         self.lock = threading.Lock()
-        self.cache = read_cache(workdir)
+        self.cache = read_cache(workdir, state)
         self.cache["pdf"] = pdf.as_posix()
         self.items, self.by_key = load_lines(workdir)
         self.readings: dict[str, dict] = {}
@@ -227,7 +234,8 @@ class Review:
         c = self.cache["items"].get(it["key"], {})
         # a line reviewed on another machine (flag `reviewed` in <workdir>/ocr) counts as done without a cache entry
         done = it["reviewed"] and not c
-        return {"key": it["key"], "page": it["page"], "idx": it["idx"], "kind": it["kind"], "ctx": it["ctx"],
+        return {"key": it["key"], "page": it["page"], "source_page": it.get("source_page", it["page"]),
+                "item_id": it.get("item_id"), "idx": it["idx"], "kind": it["kind"], "ctx": it["ctx"],
                 "anchors": it["anchors"], "flags": it["flags"] or ([c["flag"]] if c.get("flag") else []),
                 "text": it["text"], "saved": it["text"] if done else c.get("text"),
                 "status": "ok" if done else c.get("status"), "applied": done or bool(c.get("applied"))}
@@ -259,15 +267,15 @@ class Review:
                     "page": it["page"], "idx": it["idx"], "box": it["box"], "merged": it["merged"], "text": text,
                     "status": "ok" if text == it["text"] else "fixed", "applied": False,
                     "flag": (it["flags"] or [""])[0]}
-            write_cache(self.workdir, self.cache)
+            write_cache(self.workdir, self.cache, self.state_path)
         return True
 
     def apply(self) -> dict:
         with self.lock:
             res = apply_reviews(self.workdir, self.cache)
-            write_cache(self.workdir, self.cache)
+            write_cache(self.workdir, self.cache, self.state_path)
             if res["applied"]:
-                cli.export(self.workdir, self.out)
+                cli.export(self.workdir, self.out, reviews=[self.state_path] if self.state_path else [])
         self.items, self.by_key = load_lines(self.workdir)
         self.readings.clear()
         res["left"] = sum(1 for it in self.items if it["flags"] and not it["ctx"])
@@ -335,9 +343,9 @@ def make_handler(rv: Review):
     return H
 
 
-def resolve_pdf(arg: str | None, workdir: Path) -> Path:
+def resolve_pdf(arg: str | None, workdir: Path, state: Path | None = None) -> Path:
     """--pdf, else the path remembered in review.json (stored relative to the working directory)."""
-    pdf = arg or read_cache(workdir).get("pdf")
+    pdf = arg or read_cache(workdir, state).get("pdf")
     if not pdf:
         raise SystemExit("review: give --pdf <path to the PDF>, e.g. --pdf docs/pdf/sach_vi.pdf")
     p = Path(pdf)
@@ -355,8 +363,8 @@ def resolve_pdf(arg: str | None, workdir: Path) -> Path:
         return p.resolve()
 
 
-def serve(workdir: Path, out: Path, pdf: Path, port: int, open_browser: bool) -> int:
-    rv = Review(workdir, out, pdf)
+def serve(workdir: Path, out: Path, pdf: Path, port: int, open_browser: bool, state: Path | None = None) -> int:
+    rv = Review(workdir, out, pdf, state)
     flagged = sum(1 for it in rv.items if it["flags"])
     srv = ThreadingHTTPServer(("127.0.0.1", port), make_handler(rv))
     url = f"http://127.0.0.1:{port}/"

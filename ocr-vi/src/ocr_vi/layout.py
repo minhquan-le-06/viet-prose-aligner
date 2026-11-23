@@ -3,7 +3,9 @@ and removal of inline footnote markers. Rules are relative to page size, so they
 
 from __future__ import annotations
 
+import difflib
 import re
+import unicodedata
 from statistics import median
 
 from .base import OcrLine
@@ -11,10 +13,16 @@ from .base import OcrLine
 _PAGE_NO_VI = re.compile(r"^\d{1,4}$")
 _VI_HEADING = re.compile(r"^(HỒI|CHƯƠNG|TIẾT|QUYỂN|PHẦN)\b", re.IGNORECASE)
 _FOOTNOTE_START = re.compile(r"^\(?\d{1,3}[.)]\s")
+def _is_tbung_label(text: str) -> bool:
+    """Fuzzy-match the short label, which OCR commonly reads as “Phiên ám”."""
+    plain = unicodedata.normalize("NFD", text.casefold())
+    plain = "".join(c for c in plain if unicodedata.category(c) != "Mn").replace("đ", "d")
+    folded = re.sub(r"[^a-z]", "", plain)
+    return folded.startswith("phien") and difflib.SequenceMatcher(None, folded, "phienam").ratio() >= 0.78
 
 
 # ---------------- Việt: horizontal lines, footnotes at the bottom ----------------
-def vi_layout(lines: list[OcrLine], page_w: int, page_h: int) -> list[OcrLine]:
+def vi_layout(lines: list[OcrLine], page_w: int, page_h: int, region_mode: bool = False) -> list[OcrLine]:
     if not lines:
         return []
     lines = sorted(lines, key=lambda ln: (ln.y0 + ln.y1) / 2)
@@ -27,6 +35,8 @@ def vi_layout(lines: list[OcrLine], page_w: int, page_h: int) -> list[OcrLine]:
     # that is smaller than body text or preceded by a large gap.
     foot_y = None
     prev = None
+    label_seen = False
+    title_seen = False
     for ln in lines:
         lower = ln.y0 > 0.55 * page_h
         small = ln.h < 0.88 * line_h
@@ -45,12 +55,23 @@ def vi_layout(lines: list[OcrLine], page_w: int, page_h: int) -> list[OcrLine]:
             ln.kind = "footnote"
         elif ln.y1 < 0.08 * page_h and ln.h < 0.9 * line_h:
             ln.kind = "header"
+        elif region_mode and _is_tbung_label(text):
+            ln.kind = "item_label"
+            label_seen = True
+        elif region_mode and text.startswith("(") and text.endswith(")"):
+            ln.kind = "ann_vi"
+        elif region_mode and label_seen and not title_seen:
+            ln.kind = "title_vi"
+            title_seen = True
         elif (_VI_HEADING.match(text) or (text.isupper() and len(text) > 3)) and \
                 abs(center - (left + right) / 2) < 0.12 * page_w:
-            ln.kind = "heading"
+            ln.kind = "title_vi" if region_mode else "heading"
+        elif region_mode and ln.h < 0.78 * line_h and (ln.y0 > 0.15 * page_h or len(text) < 80):
+            ln.kind = "ann_vi"
         else:
             ln.kind = "body"
-    order = {"body": 0, "heading": 0, "footnote": 1, "header": 2, "page_no": 2, "noise": 3}
+    order = {"body": 0, "heading": 0, "title_vi": 0, "item_label": 0, "ann_vi": 0,
+             "footnote": 1, "header": 2, "page_no": 2, "noise": 3}
     return sorted(lines, key=lambda ln: (order[ln.kind], (ln.y0 + ln.y1) / 2))
 
 

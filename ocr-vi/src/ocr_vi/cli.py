@@ -56,11 +56,19 @@ def _done_pages(workdir: Path) -> list[int]:
 
 def cmd_run(args) -> int:
     job, workdir, pdf = _job(args), Path(args.workdir), Path(args.pdf)
-    pages = render.parse_pages(job["pages"], render.page_count(pdf))
+    region_file = workdir / "tbung_regions.json"
+    if not region_file.exists() and job.get("regions") is not None:
+        workdir.mkdir(parents=True, exist_ok=True)
+        region_file.write_text(json.dumps({"regions": job["regions"]}, ensure_ascii=False, indent=1), encoding="utf-8")
+    region_map = json.loads(region_file.read_text(encoding="utf-8")).get("regions", {}) if region_file.exists() else {}
+    pages = render.parse_pages(job["pages"], max(map(int, region_map), default=0)) if region_file.exists() else \
+        render.parse_pages(job["pages"], render.page_count(pdf))
     device = _device(args.device)
     print(f"ocr-vi {__version__}: {len(pages)} pages of {pdf.name}, readers {job['readers']}, {device}", flush=True)
-    for p in pages:
-        render.render_page(pdf, p, int(job["dpi"]), readers.page_image(workdir, p))
+    have_crops = region_file.exists() and all(readers.page_image(workdir, p).exists() for p in pages)
+    if not have_crops and (not region_file.exists() or job.get("crop_pdf")):
+        for p in pages:
+            render.render_page(pdf, p, int(job["dpi"]), readers.page_image(workdir, p))
     (workdir / "job.json").parent.mkdir(parents=True, exist_ok=True)
     (workdir / "job.json").write_text(json.dumps({**job, "pdf": pdf.name}, ensure_ascii=False), encoding="utf-8")
     t = readers.run_ensemble(workdir, pages, device, int(job["dpi"]), job, args.force)
@@ -113,14 +121,15 @@ def page_lines(workdir: Path, p: int):
 
     data = json.loads((workdir / "ocr" / f"vi_{p:04d}.json").read_text(encoding="utf-8"))
     a = json.loads(readers.alt_file(workdir, "vietocr", p).read_text(encoding="utf-8"))
-    lines = vi_layout([OcrLine.from_dict(d) for d in data["lines"]], *a["size"])
+    lines = vi_layout([OcrLine.from_dict(d) for d in data["lines"]], *a["size"],
+                      region_mode=(workdir / "tbung_regions.json").exists())
     raws = [ln.text for ln in lines]
     strip_footnote_markers(lines)
     return lines, raws, a
 
 
 def cmd_export(args) -> int:
-    export(Path(args.workdir), Path(args.out))
+    export(Path(args.workdir), Path(args.out), [Path(p) for p in (args.reviews or [])])
     return 0
 
 
@@ -128,11 +137,21 @@ def cmd_review(args) -> int:
     from . import review  # noqa: PLC0415
 
     workdir = Path(args.workdir)
-    pdf = review.resolve_pdf(args.pdf, workdir)
-    return review.serve(workdir, Path(args.out), pdf, args.port, not args.no_browser)
+    state = Path(args.state) if args.state else None
+    pdf = review.resolve_pdf(args.pdf, workdir, state)
+    return review.serve(workdir, Path(args.out), pdf, args.port, not args.no_browser,
+                        state)
 
 
-def export(workdir: Path, out: Path) -> None:
+def export(workdir: Path, out: Path, reviews: list[Path] | None = None) -> None:
+    if reviews:
+        from . import review  # noqa: PLC0415
+        for state in reviews:
+            cache = review.read_cache(workdir, state)
+            review.apply_reviews(workdir, cache)
+            review.write_cache(workdir, cache, state)
+    region_file = workdir / "tbung_regions.json"
+    region_map = json.loads(region_file.read_text(encoding="utf-8")).get("regions", {}) if region_file.exists() else {}
     raw_dir, clean_dir = out / "02_ocr_tho" / "viet", out / "03_text_sach"
     raw_dir.mkdir(parents=True, exist_ok=True)
     clean_dir.mkdir(parents=True, exist_ok=True)
@@ -144,7 +163,10 @@ def export(workdir: Path, out: Path) -> None:
             raw = [ln["vt"] for ln in sorted(a["lines"], key=lambda d: (d["y0"] + d["y1"]) / 2)]
             (raw_dir / f"vi_{p:04d}.txt").write_text("\n".join(raw) + "\n", encoding="utf-8")
             for i, (ln, before) in enumerate(zip(lines, raws)):
+                region = region_map.get(str(p), {})
                 jl.write(json.dumps({"page": p, "idx": i, "kind": ln.kind, "text": ln.text, "merged": before,
+                                     **({"source_page": region.get("page"), "item_id": region.get("item_id"),
+                                        "region_kind": region.get("kind"), "region_line_kind": ln.kind} if region else {}),
                                      "flags": ln.flags, "conf": round(ln.conf, 3), "engine": ln.engine,
                                      "box": [ln.x0, ln.y0, ln.x1, ln.y1]}, ensure_ascii=False) + "\n")
                 n += 1
@@ -165,13 +187,16 @@ def cmd_bundle(args) -> int:
         keep = set(render.parse_pages(args.pages, 10**6))
         files = [f for f in files if int(f.stem.split("_")[1]) in keep]
     job = workdir / "job.json"
+    region_file = workdir / "tbung_regions.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-        z.writestr("manifest.json", json.dumps({"version": BUNDLE_VERSION, "ocr_vi": __version__, "files": len(files),
+        z.writestr("manifest.json", json.dumps({"version": BUNDLE_VERSION, "ocr_vi": __version__, "files": len(files) + int(region_file.exists()),
                                                 "job": json.loads(job.read_text(encoding="utf-8")) if job.exists() else {}}))
         for f in files:
             z.write(f, f.relative_to(workdir).as_posix())
-    print(f"{out}: {len(files)} files")
+        if region_file.exists():
+            z.write(region_file, "tbung_regions.json")
+    print(f"{out}: {len(files)} files" + (" + tbung_regions.json" if region_file.exists() else ""))
     return 0
 
 
@@ -190,6 +215,9 @@ def cmd_import(args) -> int:
                 dst.parent.mkdir(parents=True, exist_ok=True)
                 dst.write_bytes(z.read(name))
                 n += 1
+            elif name == "tbung_regions.json":
+                workdir.mkdir(parents=True, exist_ok=True)
+                (workdir / name).write_bytes(z.read(name))
     print(f"imported {n} files from {args.src} into {workdir}")
     return 0
 
@@ -247,12 +275,14 @@ def main(argv: list[str] | None = None) -> None:
     p = sub.add_parser("export", help="raw text, clean text, lines.jsonl, review list")
     p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
     p.add_argument("--out", required=True, help="e.g. out/kien-van-luc")
+    p.add_argument("--reviews", action="append", help="review state JSON to reapply (repeatable)")
     p.set_defaults(fn=cmd_export)
 
     p = sub.add_parser("review", help="web page to check the flagged lines against the PDF")
     p.add_argument("--workdir", required=True, help="one folder per book, e.g. work/kien-van-luc")
     p.add_argument("--out", required=True, help="e.g. out/kien-van-luc")
     p.add_argument("--pdf", help="PDF path, relative to the current folder (remembered in <workdir>/review.json)")
+    p.add_argument("--state", help="review JSON; e.g. review/tbung/ten.json")
     p.add_argument("--port", type=int, default=8765)
     p.add_argument("--no-browser", action="store_true")
     p.set_defaults(fn=cmd_review)

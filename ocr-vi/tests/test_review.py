@@ -2,7 +2,7 @@
 
 import json
 
-from ocr_vi import review
+from ocr_vi import cli, review
 
 
 def test_vietocr_text_picks_the_overlapping_line():
@@ -51,3 +51,28 @@ def test_apply_reports_a_conflict_when_the_line_changed(tmp_path):
                                             "text": "x", "status": "ok", "applied": False}}}
     assert review.apply_reviews(tmp_path, cache) == {"applied": 0, "conflicts": ["8:0"]}
     assert not cache["items"]["8:0"]["applied"]
+
+
+def test_review_cache_can_live_in_named_book_state(tmp_path):
+    state = tmp_path / "review" / "tbung" / "alice.json"
+    cache = {"pdf": "shared.pdf", "items": {"1:2": {"status": "ok"}}}
+    review.write_cache(tmp_path, cache, state)
+    assert review.read_cache(tmp_path, state) == cache
+
+
+def test_bundle_round_trips_region_map(tmp_path):
+    from ocr_vi import cli
+    import zipfile
+
+    work = tmp_path / "work"
+    work.mkdir()
+    regions = {"regions": {"1": {"page": 103, "item_id": "T001", "kind": "vi"}}}
+    (work / "tbung_regions.json").write_text(json.dumps(regions), encoding="utf-8")
+    bundle = tmp_path / "bundle.zip"
+    args = cli.argparse.Namespace(out=str(bundle), workdir=str(work), pages="")
+    assert cli.cmd_bundle(args) == 0
+    with zipfile.ZipFile(bundle) as z:
+        assert json.loads(z.read("tbung_regions.json")) == regions
+    imported = tmp_path / "imported"
+    cli.cmd_import(cli.argparse.Namespace(src=str(bundle), workdir=str(imported)))
+    assert json.loads((imported / "tbung_regions.json").read_text(encoding="utf-8")) == regions

@@ -1,7 +1,10 @@
 import json
+from io import BytesIO
+from PIL import Image
 
 from ocr_zh.cli import page_rows
 from ocr_zh.review.core import Review, flag_type, reading_order
+from ocr_zh.review.server import image_png
 
 
 def _flagged(rv):
@@ -80,6 +83,29 @@ def test_apply_writes_lines_and_conflicts(tmp_path):
     rv.save("1:1", "地地。", True, "q")
     rv.lines[1]["text"] = "別的。"
     assert rv.apply()["conflicts"] == ["1:1"]
+
+
+def test_tbung_kinds_are_reviewable_and_crop_uses_crop_page(tmp_path):
+    out = tmp_path / "out"
+    out.mkdir()
+    lines = [
+        {"page": 7, "source_page": 103, "item_id": "T001", "idx": i, "kind": kind,
+         "text": text, "merged": text, "flags": ["char_disagree"], "edits": [], "para": False,
+         "box": [10, 10 + i * 20, 80, 25 + i * 20]}
+        for i, (kind, text) in enumerate((("title_zh", "題目"), ("ann_zh", "小注"), ("poem_zh", "詩行")))
+    ]
+    (out / "lines.jsonl").write_text("\n".join(json.dumps(x, ensure_ascii=False) for x in lines), encoding="utf-8")
+    rv = Review(out, tmp_path / "work")
+    assert [row["kind"] for row in _flagged(rv)] == ["title_zh", "ann_zh", "poem_zh"]
+    assert rv.detail("7:0")["item_id"] == "T001" and rv.detail("7:0")["source_page"] == 103
+    assert page_rows(lines) == ["# 題目", "小注", "詩行"]
+
+    pages = tmp_path / "work" / "pages"
+    pages.mkdir(parents=True)
+    Image.new("RGB", (120, 90), "white").save(pages / "han_0007.png")
+    data = image_png(tmp_path / "work", 7, [10, 10, 80, 25], False)
+    with Image.open(BytesIO(data)) as crop:
+        assert crop.size == (120, 65)
 
 
 def _page():

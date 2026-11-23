@@ -45,12 +45,24 @@ def extend_columns(boxes: list[tuple], page_h: int) -> list[tuple]:
     return out
 
 
-def han_layout(lines: list[OcrLine], page_w: int, page_h: int) -> list[OcrLine]:
+def han_layout(lines: list[OcrLine], page_w: int, page_h: int, horizontal_rows: bool = False) -> list[OcrLine]:
     if not lines:
         return []
     for ln in lines:
         ln.text = _VLM_PREAMBLE.sub("", ln.text).strip()
         ln.vertical = ln.h > ln.w
+    if horizontal_rows:
+        heights = sorted(ln.h for ln in lines if ln.text.strip())
+        typical = heights[len(heights) // 2] if heights else 1
+        ordered = sorted(lines, key=lambda ln: ((ln.y0 + ln.y1) / 2, ln.x0))
+        for i, ln in enumerate(ordered):
+            if i == 0 and ln.h >= 1.2 * typical:
+                ln.kind = "title_zh"
+            elif ln.h < 0.78 * typical:
+                ln.kind = "ann_zh"
+            else:
+                ln.kind = "poem_zh"
+        return ordered
     verticals = [ln for ln in lines if ln.vertical and ln.h > 0.04 * page_h]
     if not verticals:      # e.g. a horizontal preface: top to bottom, left to right
         return sorted(lines, key=lambda ln: (round(ln.y0 / (0.02 * page_h)), ln.x0))

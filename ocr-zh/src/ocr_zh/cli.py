@@ -67,13 +67,15 @@ def page_rows(lines: list[dict]) -> list[str]:
     """Lines → the text page format of split_zh.read_page."""
     rows: list[str] = []
     for ln in lines:
-        if ln["kind"] == "heading":
+        if ln["kind"] in ("heading", "title_zh"):
             rows.append("# " + ln["text"])
-        elif ln["kind"] == "body":
+        elif ln["kind"] in ("body", "poem_zh"):
             if ln.get("para") and rows:
                 rows.append("")
             rows.append(ln["text"])
-    if rows and lines and next((ln for ln in lines if ln["kind"] in ("body", "heading")), {}).get("para"):
+        elif ln["kind"] == "ann_zh":
+            rows.append(ln["text"])
+    if rows and lines and next((ln for ln in lines if ln["kind"] in ("body", "heading", "poem_zh", "title_zh")), {}).get("para"):
         rows.insert(0, "")
     return rows
 
@@ -116,11 +118,19 @@ def edit_notes(edits: list[dict]) -> str:
 
 def cmd_run(args) -> int:
     job, workdir, pdf = _job(args), Path(args.workdir), find_pdf(args.pdf)
-    pages = render.parse_pages(job["pages"], render.page_count(pdf))
+    region_file = workdir / "tbung_regions.json"
+    if not region_file.exists() and job.get("regions") is not None:
+        workdir.mkdir(parents=True, exist_ok=True)
+        region_file.write_text(json.dumps({"regions": job["regions"]}, ensure_ascii=False, indent=1), encoding="utf-8")
+    region_map = json.loads(region_file.read_text(encoding="utf-8")).get("regions", {}) if region_file.exists() else {}
+    pages = render.parse_pages(job["pages"], max(map(int, region_map), default=0)) if region_file.exists() else \
+        render.parse_pages(job["pages"], render.page_count(pdf))
     print(f"ocr-zh: {len(pages)} pages of {pdf.name}, readers {job['readers']}, {job['dpi']} dpi", flush=True)
-    for p in pages:
-        render.render_page(pdf, p, int(job["dpi"]), readers.page_image(workdir, p))
-    (workdir / "job.json").write_text(json.dumps({**job, "pdf": pdf.name}, ensure_ascii=False), encoding="utf-8")
+    have_crops = region_file.exists() and all(readers.page_image(workdir, p).exists() for p in pages)
+    if not have_crops and (not region_file.exists() or job.get("crop_pdf")):
+        for p in pages:
+            render.render_page(pdf, p, int(job["dpi"]), readers.page_image(workdir, p))
+    (workdir / "job.json").write_text(json.dumps({**job, "pdf": pdf.name, "region_crops": bool(region_map)}, ensure_ascii=False), encoding="utf-8")
     readers.run_ensemble(workdir, pages, job, args.force)
     return 0
 
@@ -134,8 +144,48 @@ def cmd_status(args) -> int:
     return 1 if args.require and out["cols"]["pages"] < args.require else 0
 
 
+def _suspect_items(item_lines: dict[str, list[dict]], gram: int = 4, min_lines: int = 3) -> set[str]:
+    """Items whose OCR looks hallucinated: the same short phrase recurs on many rows."""
+    bad = set()
+    for item, rows in item_lines.items():
+        seen: dict[str, set[int]] = {}
+        for i, ln in enumerate(rows):
+            t = ln["text"]
+            for j in range(len(t) - gram + 1):
+                seen.setdefault(t[j:j + gram], set()).add(i)
+        if any(len(v) >= min_lines for v in seen.values()):
+            bad.add(item)
+    return bad
+
+
+def _region_postfix(merged: dict[int, list[dict]], region_map: dict) -> None:
+    """Region mode: only the first page of an item keeps title/annotation kinds; flag suspect items."""
+    first: dict[str, int] = {}
+    for p in sorted(merged):
+        item = region_map.get(str(p), {}).get("item_id")
+        if item and region_map[str(p)].get("kind") == "zh":
+            first.setdefault(item, p)
+    by_item: dict[str, list[dict]] = {}
+    for p in sorted(merged):
+        reg = region_map.get(str(p), {})
+        item = reg.get("item_id")
+        if not item:
+            continue
+        for ln in merged[p]:
+            if first.get(item) != p and ln["kind"] in ("title_zh", "ann_zh"):
+                ln["kind"] = "poem_zh"
+            by_item.setdefault(item, []).append(ln)
+    for item in _suspect_items(by_item):
+        for ln in by_item[item]:
+            if "suspect_item" not in ln["flags"]:
+                ln["flags"] = [*ln["flags"], "suspect_item"]
+
+
+
 def cmd_export(args) -> int:
     workdir, out = Path(args.workdir), Path(args.out)
+    region_file = workdir / "tbung_regions.json"
+    region_map = json.loads(region_file.read_text(encoding="utf-8")).get("regions", {}) if region_file.exists() else {}
     (out / "text").mkdir(parents=True, exist_ok=True)
     pages = _pages(workdir)
     if getattr(args, "pages", None):
@@ -143,7 +193,11 @@ def cmd_export(args) -> int:
         pages = [p for p in pages if p in keep]
     use = tuple(r for r in readers.READERS if r != "cols")
     raw = readers.merge_pages(workdir, pages, use=(), post=False, save=False)
-    merged = readers.merge_pages(workdir, pages, use=use, save=not args.dry, glossary=_glossary(args))
+    merged = readers.merge_pages(workdir, pages, use=use, post=not region_file.exists(),
+                                 punctuation=not region_file.exists(), save=not args.dry,
+                                 glossary=_glossary(args))
+    if region_map:
+        _region_postfix(merged, region_map)
     reviewed, conflicts = 0, []
     if args.reviews and Path(args.reviews).is_dir():
         from .review.core import apply_reviews  # noqa: PLC0415
@@ -158,13 +212,16 @@ def cmd_export(args) -> int:
         for p in sorted(merged):
             (out / "text" / f"han_{p:04d}.txt").write_text("\n".join(page_rows(merged[p])) + "\n", encoding="utf-8")
             for i, (ln, before) in enumerate(zip(merged[p], raw[p])):
+                region = region_map.get(str(p), {})
                 jl.write(json.dumps({"page": p, "idx": i, "kind": ln["kind"], "text": ln["text"], "merged": before["text"],
+                                     **({"source_page": region.get("page"), "item_id": region.get("item_id"),
+                                        "region_kind": region.get("kind"), "region_line_kind": ln["kind"]} if region else {}),
                                      "flags": ln["flags"], "conf": round(ln["conf"], 3), "engine": ln["engine"],
                                      "para": ln["para"], "edits": ln.get("edits", []),
                                      "box": [ln["x0"], ln["y0"], ln["x1"], ln["y1"]]},
                                     ensure_ascii=False) + "\n")
                 n += 1
-                if ln["kind"] == "body" and ln["flags"] and ln["flags"] != ["reviewed"]:
+                if ln["kind"] in ("body", "heading", "title_zh", "ann_zh", "poem_zh") and ln["flags"] and ln["flags"] != ["reviewed"]:
                     kind = flag_type(ln["flags"])
                     count[kind] += 1
                     flagged.append(f"{p}\t{i}\t{kind}\t{','.join(ln['flags'])}\t{edit_notes(ln.get('edits', []))}\t{ln['text']}")
@@ -214,11 +271,15 @@ def cmd_bundle(args) -> int:
         keep = set(render.parse_pages(args.pages, 10**6))
         files = [f for f in files if int(f.stem.split("_")[1]) in keep]
     reviews = [Path(r) for r in args.review or []]
+    region_file = workdir / "tbung_regions.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-        z.writestr("manifest.json", json.dumps({"version": BUNDLE_VERSION, "files": len(files) + len(reviews)}))
+        z.writestr("manifest.json", json.dumps({"version": BUNDLE_VERSION,
+                                                  "files": len(files) + len(reviews) + int(region_file.exists())}))
         for f in files:
             z.write(f, f.relative_to(workdir).as_posix())
+        if region_file.exists():
+            z.write(region_file, "tbung_regions.json")
         for r in reviews:
             z.write(r, f"review/{r.name}")
     print(f"{out}: {len(files)} files + {len(reviews)} review files")
@@ -240,6 +301,9 @@ def cmd_import(args) -> int:
                 dst.parent.mkdir(parents=True, exist_ok=True)
                 dst.write_bytes(z.read(name))
                 n += 1
+            elif name == "tbung_regions.json":
+                workdir.mkdir(parents=True, exist_ok=True)
+                (workdir / name).write_bytes(z.read(name))
             elif len(parts) == 2 and parts[0] == "review" and name.endswith(".json") and ".." not in name:
                 dst = Path(args.review_dir) / parts[1]
                 dst.parent.mkdir(parents=True, exist_ok=True)
