@@ -166,7 +166,8 @@ def export(workdir: Path, out: Path, reviews: list[Path] | None = None) -> None:
                 region = region_map.get(str(p), {})
                 jl.write(json.dumps({"page": p, "idx": i, "kind": ln.kind, "text": ln.text, "merged": before,
                                      **({"source_page": region.get("page"), "item_id": region.get("item_id"),
-                                        "region_kind": region.get("kind"), "region_line_kind": ln.kind} if region else {}),
+                                        "region_kind": region.get("kind"), "region_part": region.get("part", "pa"),
+                                        "region_line_kind": ln.kind} if region else {}),
                                      "flags": ln.flags, "conf": round(ln.conf, 3), "engine": ln.engine,
                                      "box": [ln.x0, ln.y0, ln.x1, ln.y1]}, ensure_ascii=False) + "\n")
                 n += 1

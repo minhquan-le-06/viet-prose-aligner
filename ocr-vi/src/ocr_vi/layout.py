@@ -18,7 +18,8 @@ def _is_tbung_label(text: str) -> bool:
     plain = unicodedata.normalize("NFD", text.casefold())
     plain = "".join(c for c in plain if unicodedata.category(c) != "Mn").replace("đ", "d")
     folded = re.sub(r"[^a-z]", "", plain)
-    return folded.startswith("phien") and difflib.SequenceMatcher(None, folded, "phienam").ratio() >= 0.78
+    return any(folded.startswith(word[:4]) and difflib.SequenceMatcher(None, folded, word).ratio() >= 0.78
+               for word in ("phienam", "dichnghia", "dichtho"))
 
 
 # ---------------- Việt: horizontal lines, footnotes at the bottom ----------------
@@ -70,6 +71,8 @@ def vi_layout(lines: list[OcrLine], page_w: int, page_h: int, region_mode: bool 
             ln.kind = "ann_vi"
         else:
             ln.kind = "body"
+    if region_mode:      # a region image is read top to bottom; reviewers count lines the same way
+        return sorted(lines, key=lambda ln: (ln.y0 + ln.y1) / 2)
     order = {"body": 0, "heading": 0, "title_vi": 0, "item_label": 0, "ann_vi": 0,
              "footnote": 1, "header": 2, "page_no": 2, "noise": 3}
     return sorted(lines, key=lambda ln: (order[ln.kind], (ln.y0 + ln.y1) / 2))

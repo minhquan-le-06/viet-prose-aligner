@@ -56,3 +56,22 @@ def test_vi_crop_stops_before_the_next_item_label():
     following = {"bb": [20, 210, 80, 230]}
     box = tbung_regions.clip_vi_box_after_label([10, 80, 90, 260], label, [label, following])
     assert box == [10, 80, 90, 208]
+
+
+def test_translation_regions_are_vi_crops_with_part(tmp_path):
+    import json
+    import sys
+    from pathlib import Path
+
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+    import tbung_regions as tr  # noqa: PLC0415
+
+    item = {"item_id": "T001", "han_rows": [{"page": 103, "bbox": [10, 10, 50, 40]}],
+            "pa": [{"page": 104, "bbox": [10, 10, 60, 40], "role": "verse"}],
+            "tr_region": [{"part": "dn", "regions": [{"page": 104, "bbox_px": [1, 50, 70, 90]}]},
+                          {"part": "dt", "regions": [{"page": 105, "bbox_px": [2, 5, 70, 60]}]}]}
+    f = tmp_path / "r.json"
+    f.write_text(json.dumps([item]), encoding="utf-8")
+    pages = tr.load_regions(f)
+    parts = [(p, r.get("part")) for p, regs in sorted(pages.items()) for r in regs if r["kind"] == "vi"]
+    assert parts == [(104, None), (104, "dn"), (105, "dt")]

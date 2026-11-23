@@ -1,8 +1,10 @@
 # Thơ văn Trạng Bùng: hướng dẫn OCR + review
 
-Sách này có Hán và phiên âm **chung một PDF**. Các bài đã được cắt sẵn thành hai PDF nhỏ (chỉ còn vùng chữ Hán và vùng
-phiên âm, bỏ dịch nghĩa/dịch thơ/chú thích/số trang). Bạn không phải cắt gì. Cách làm như hai quyển trước: upload
-lên Kaggle, chạy, tải kết quả về, review.
+Sách này có Hán và Việt **chung một PDF**. Các bài đã được cắt sẵn thành hai PDF nhỏ, chỉ giữ phần cần OCR:
+- `han.pdf` (198 vùng): chữ Hán của từng bài.
+- `vi.pdf` (487 vùng): **Phiên âm**, **Dịch nghĩa** và **Dịch thơ** của từng bài (cùng một luồng OCR tiếng Việt).
+Chú thích cuối trang, số trang, URL, lời tựa/phụ lục đã bị bỏ. Bạn không phải cắt gì. Cách làm như hai quyển trước:
+upload lên Kaggle, chạy, tải kết quả về, review.
 
 ## Bạn nhận được (`tbung-handover.zip`)
 | File | Dùng để |
@@ -23,7 +25,7 @@ lên Kaggle, chạy, tải kết quả về, review.
    *Add Input* gắn dataset `tbung-ocr` (gỡ mọi input khác), chọn **GPU T4 x2**, bật **Internet**, *Save & Run All*.
    Không sửa gì trong notebook. Nó chạy bản Hán trước, rồi bản phiên âm.
 3. Chạy xong, tab Output tải **`bundle_han.zip`** và **`bundle_vi.zip`** về.
-   Notebook tự dừng sau khoảng 10 giờ và vẫn ghi bundle. Chưa xong thì gắn output lần trước vào input rồi chạy lại,
+   Cả hai bản mất khoảng 8 giờ; notebook tự dừng sau khoảng 10 giờ và vẫn ghi bundle. Chưa xong thì gắn output lần trước vào input rồi chạy lại,
    phần đã xong được bỏ qua.
 
 ## 2. Nạp kết quả vào máy
@@ -57,7 +59,10 @@ Cách dùng giao diện giống hai quyển trước (xem `docs/HUONG_DAN.md`). 
 - Chữ Hán ở đây viết **ngang**, không có dấu câu: đừng thêm dấu câu cho bản Hán.
 - Dòng có cờ **`suspect_item`** nghĩa là cả bài đó OCR có vẻ bị bịa chữ (thường là bài tựa văn xuôi dài).
   Với bài này hãy gõ lại từ ảnh thay vì sửa từng chữ.
-- Chỉ cần Hán và phiên âm: không cần sửa dòng nhãn "Phiên âm:" hay số trang.
+- Bản Việt có 3 loại vùng của mỗi bài: Phiên âm, Dịch nghĩa, Dịch thơ. Mỗi vùng bắt đầu bằng dòng nhãn
+  ("Phiên âm:", "Dịch nghĩa:", "Dịch thơ:"), nhãn đó cũng được đếm là dòng 1. Cột `region_part` trong `lines.jsonl`
+  ghi vùng nào (`pa`, `dn`, `dt`). Không cần sửa dòng nhãn hay số trang.
+- Chữ nhỏ nâng (¹ ² ³) trong Dịch nghĩa/Dịch thơ là số chú thích, hệ thống tự bỏ; nếu còn sót thì xóa tay.
 
 Sửa xong, chạy lại lệnh `export` ở mục 2 (thêm `--reviews review/tbung/<tên-bạn>.json` cho bản phiên âm) để ra
 `lines.jsonl` cuối cùng (có cột `item_id`, `source_page`). Nộp file `review/tbung/<tên-bạn>.json` như hai quyển trước.

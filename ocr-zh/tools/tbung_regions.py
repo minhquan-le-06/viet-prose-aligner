@@ -353,7 +353,7 @@ def run(pdf=PDF):
     doc = pymupdf.open(pdf)
     pages = {n: Page(doc, n) for n in range(P0, P1 + 1) if n not in SKIP}
     ev = build_events([pages[n] for n in sorted(pages)])
-    st = {'queue': [], 'items': [], 'pa': None}
+    st = {'queue': [], 'items': [], 'pa': None, 'tr': None}
 
     def rows_of(x):
         if 'bands' not in x:
@@ -500,6 +500,20 @@ def run(pdf=PDF):
             'pa_title_line_idx': next((i for i, x in enumerate(sub) if x['role'] == 'title'), None),
             'n_han_rows': len(rows), 'n_pa_lines': nv, 'flags': flags})
 
+    def finish_tr():
+        """Close a Dịch nghĩa / Dịch thơ block (label line included) and attach it to the item just emitted."""
+        tr = st['tr']
+        st['tr'] = None
+        if tr is None or not st['items']:
+            return
+        boxes = defaultdict(list)
+        for l in tr['lines']:
+            boxes[l['page']].append(l['bb'])
+        boxes[tr['page']].append(tr['label_bb'])
+        st['items'][-1].setdefault('tr_region', []).append(
+            {'part': tr['part'],
+             'regions': [{'page': pg, 'bbox_px': union(bs)} for pg, bs in sorted(boxes.items())]})
+
     open_g, seen_verse = None, False
     for pg, y, kind, pl in ev:
         if kind == 'H':
@@ -508,6 +522,7 @@ def run(pdf=PDF):
                 if pg in PROSE_PAGES and prev['bands'][0]['page'] in PROSE_PAGES:
                     prev['bands'] += pl
                     continue
+            finish_tr()
             if st['pa'] is not None:
                 finish_pa()
             open_g = {'bands': list(pl), 'prose': pg in PROSE_PAGES}
@@ -517,16 +532,22 @@ def run(pdf=PDF):
         else:
             open_g = None
             if kind == 'PA':
+                finish_tr()
                 finish_pa()
                 st['pa'] = {'page': pg, 'lines': [], 'label_bb': pl['bb']}
                 seen_verse = False
             elif kind in ('DN', 'DT'):
+                finish_tr()
                 finish_pa()
+                st['tr'] = {'part': 'dn' if kind == 'DN' else 'dt', 'page': pg, 'lines': [], 'label_bb': pl['bb']}
             elif st['pa'] is not None:
                 r = pa_role(pl['t'], seen_verse, pl['bb'])
                 seen_verse = seen_verse or r == 'verse'
                 st['pa']['lines'].append({'page': pg, 'bb': pl['bb'], 't': pl['t'], 'role': r})
+            elif st['tr'] is not None:
+                st['tr']['lines'].append({'page': pg, 'bb': pl['bb'], 't': pl['t']})
     finish_pa()
+    finish_tr()
     while st['queue']:
         sk, hb = pop_block(0, 1)
         emit(hb, [], 0)
@@ -578,6 +599,10 @@ def load_regions(path):
             for page, boxes in vi.items():
                 pages[page].append({'kind': 'vi', 'item_id': item['item_id'],
                                     'box': _union_px(boxes), 'units': 'pixels'})
+            for tr in item.get('tr_region', []):        # Dịch nghĩa / Dịch thơ, same Vietnamese OCR stream
+                for r in tr['regions']:
+                    pages[int(r['page'])].append({'kind': 'vi', 'part': tr['part'], 'item_id': item['item_id'],
+                                                  'box': r['bbox_px'], 'units': 'pixels'})
         return dict(pages)
 
     rows = data.get('pages', data.get('regions', data)) if isinstance(data, dict) else data
@@ -645,7 +670,7 @@ def crop_regions(pdf, regions_file, zh_work='work/tbung-zh', vi_work='work/tbung
         image = Image.fromarray(page.g)
         for r in regions.get(page_no, []):
             raw_box = list(map(float, r['box']))
-            if r['kind'] == 'vi' and r.get('units') == 'pixels':
+            if r['kind'] == 'vi' and r.get('units') == 'pixels' and not r.get('part'):
                 labels = [line for line in page.lines if label_kind(line['t']) == 'PA']
                 nearest = [(raw_box[1] - line['bb'][3], line) for line in labels
                            if line['bb'][3] <= raw_box[1] + 4 and raw_box[1] - line['bb'][3] <= 300]
@@ -664,7 +689,7 @@ def crop_regions(pdf, regions_file, zh_work='work/tbung-zh', vi_work='work/tbung
                 x0, x1 = x0 * page.sx, x1 * page.sx
                 y0, y1 = y0 * page.sy, y1 * page.sy
             # The annotation row under a Han title can be wider than the verse rows that set the box: keep a side margin.
-            side = 40 if r['kind'] == 'zh' else 0
+            side = 40 if r['kind'] == 'zh' or r.get('part') else 0     # text-layer boxes of Dịch nghĩa/thơ lines run narrow
             box = (max(0, int(x0) - side), max(0, int(y0)), min(page.W, int(x1) + side), min(page.H, int(y1)))
             if box[2] <= box[0] or box[3] <= box[1]:
                 continue
@@ -680,7 +705,7 @@ def crop_regions(pdf, regions_file, zh_work='work/tbung-zh', vi_work='work/tbung
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             image.crop(box).save(dest)
             manifests[lang][str(n)] = {'page': page_no, 'item_id': item, 'kind': lang,
-                                       'box_px': list(box)}
+                                       **({'part': r['part']} if r.get('part') else {}), 'box_px': list(box)}
             count += 1
     for lang, work in targets.items():
         os.makedirs(work, exist_ok=True)
@@ -753,6 +778,8 @@ if __name__ == '__main__':
     ap.add_argument('--regions', help='existing item-list JSON (defaults to --out); used with --crop')
     ap.add_argument('--crop', action='store_true', help='crop an existing regions JSON into work/tbung-zh and work/tbung-vi')
     ap.add_argument('--detect-and-crop', action='store_true', help='detect, save --out, then crop the detected regions')
+    ap.add_argument('--add-translations', action='store_true',
+                    help='detect Dịch nghĩa / Dịch thơ blocks and add them (tr_region) to the --regions item list, written to --out')
     ap.add_argument('--zh-workdir', default='work/tbung-zh')
     ap.add_argument('--vi-workdir', default='work/tbung-vi')
     ap.add_argument('--pages', help='crop only PDF pages, e.g. 103-120,150')
@@ -771,6 +798,19 @@ if __name__ == '__main__':
         src = a.regions or a.out
         n = crop_regions(a.pdf, src, a.zh_workdir, a.vi_workdir, pages)
         print(n, 'region crops ->', a.zh_workdir, 'and', a.vi_workdir)
+        sys.exit(0)
+    if a.add_translations:
+        detected, _ = run(a.pdf)
+        found = {it['item_id']: it.get('tr_region', []) for it in detected}
+        ref = json.load(open(a.regions, encoding='utf-8'))
+        for it in ref:
+            it['tr_region'] = found.get(it['item_id'], [])
+        os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
+        with open(a.out, 'w', encoding='utf-8') as f:
+            json.dump(ref, f, ensure_ascii=False, indent=1)
+        n_dn = sum(any(t['part'] == 'dn' for t in it['tr_region']) for it in ref)
+        n_dt = sum(any(t['part'] == 'dt' for t in it['tr_region']) for it in ref)
+        print(len(ref), 'items;', n_dn, 'with Dịch nghĩa,', n_dt, 'with Dịch thơ ->', a.out)
         sys.exit(0)
     items, pages = run(a.pdf)
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
