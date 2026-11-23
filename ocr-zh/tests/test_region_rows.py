@@ -17,7 +17,7 @@ def test_long_row_fails():
 
 
 def test_qwen_used_when_clean():
-    src, rows, voters = pick_region_rows(GOOD, "足躡千重上\n身居第一層", "足躡千重上")
+    src, rows, voters = pick_region_rows(GOOD, GOOD, GOOD)
     assert src == "qwen" and rows == GOOD.splitlines()
     assert set(voters) == {"hpage", "cols"}
 
@@ -48,3 +48,10 @@ def test_earlier_qwen_rows_reused(tmp_path):
         {"text": "登佛迹山", "kind": "title_zh"}, {"text": "足躡千重上", "kind": "poem_zh"}]}), encoding="utf-8")
     assert _earlier_qwen_text(tmp_path, 6) == "登佛迹山\n足躡千重上"
     assert _earlier_qwen_text(tmp_path, 7) is None
+
+
+def test_row_major_misread_loses_to_column_readers():
+    cols = "男堪義談識參奮南\n齡未薄常猶與亦天\n妙兩流局人道潛聳\n七章多獨有忘龍角"
+    qwen = "男齡妙七四庚行\n堪未兩章文章行\n義薄流多變為世\n學因見獨局常談"
+    src, rows, voters = pick_region_rows(qwen, cols, cols)
+    assert src == "hpage" and rows == cols.split("\n")

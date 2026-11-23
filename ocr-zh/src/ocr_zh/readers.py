@@ -338,12 +338,31 @@ def pick_region_rows(qwen: str | None, hpage: str | None, cols: str | None) -> t
 
     Qwen gives the rows; Hunyuan (hpage) gives rows too. Qwen is used unless its rows fail the check and Hunyuan's
     pass it. The other readers (the remaining row reader and cols) then vote the characters of the chosen rows."""
-    qrows, hrows = _rows(qwen), _rows(hpage)
-    if rows_look_clean(qrows) or not rows_look_clean(hrows):
-        src, rows, other = "qwen", qrows, {"hpage": hpage, "cols": cols}
+    from difflib import SequenceMatcher  # noqa: PLC0415
+
+    qrows, hrows, crows = _rows(qwen), _rows(hpage), _rows(cols)
+
+    def agreement(rows: list[str], others: list[list[str]]) -> float:
+        # how well each row is matched by its best partner in each other reader (a row read across the columns of
+        # a vertical poem matches nothing; a row read down a column matches the other readers' column)
+        total, n = 0.0, 0
+        for other in others:
+            if not other or not rows:
+                continue
+            for r in rows:
+                total += max(SequenceMatcher(None, r, o).ratio() for o in other)
+                n += 1
+        return total / n if n else 0.0
+
+    if qrows and hrows and not rows_look_clean(qrows) and rows_look_clean(hrows):
+        pick_h = True
+    elif qrows and hrows:
+        pick_h = agreement(hrows, [crows, qrows]) > agreement(qrows, [crows, hrows])
     else:
-        src, rows, other = "hpage", hrows, {"qwen": qwen, "cols": cols}
-    return src, rows, {k: v for k, v in other.items() if v}
+        pick_h = bool(hrows) and not qrows
+    if pick_h and rows_look_clean(hrows):
+        return "hpage", hrows, {k: v for k, v in {"qwen": qwen, "cols": cols}.items() if v}
+    return "qwen", qrows, {k: v for k, v in {"hpage": hpage, "cols": cols}.items() if v}
 
 
 def merge_pages(workdir: Path, pages: list[int], use: tuple[str, ...] = ("hpage", "qwen"), post: bool = True,
