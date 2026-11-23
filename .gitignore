@@ -5,3 +5,8 @@ ocr-zh/out/
 ocr-vi/out/
 tbung-handover.zip
 tbung-ocr/
+tbung-handover/
+ocr-zh/work/tbung-vi/
+ocr-zh/work/tbung-zh/
+**/work/tbung*/
+*tbung*.zip
