@@ -349,7 +349,11 @@ def han_blocks(g, k=2):
     return blocks
 
 
+TR_BLOCKS = []      # every Dịch nghĩa / Dịch thơ block found by the last run(), in reading order
+
+
 def run(pdf=PDF):
+    TR_BLOCKS.clear()
     doc = pymupdf.open(pdf)
     pages = {n: Page(doc, n) for n in range(P0, P1 + 1) if n not in SKIP}
     ev = build_events([pages[n] for n in sorted(pages)])
@@ -504,15 +508,17 @@ def run(pdf=PDF):
         """Close a Dịch nghĩa / Dịch thơ block (label line included) and attach it to the item just emitted."""
         tr = st['tr']
         st['tr'] = None
-        if tr is None or not st['items']:
+        if tr is None:
             return
         boxes = defaultdict(list)
         for l in tr['lines']:
             boxes[l['page']].append(l['bb'])
         boxes[tr['page']].append(tr['label_bb'])
-        st['items'][-1].setdefault('tr_region', []).append(
-            {'part': tr['part'],
-             'regions': [{'page': pg, 'bbox_px': union(bs)} for pg, bs in sorted(boxes.items())]})
+        block = {'part': tr['part'], 'page': tr['page'], 'y': tr['label_bb'][1],
+                 'regions': [{'page': pg, 'bbox_px': union(bs)} for pg, bs in sorted(boxes.items())]}
+        TR_BLOCKS.append(block)
+        if st['items']:
+            st['items'][-1].setdefault('tr_region', []).append({'part': block['part'], 'regions': block['regions']})
 
     open_g, seen_verse = None, False
     for pg, y, kind, pl in ev:
@@ -553,6 +559,32 @@ def run(pdf=PDF):
         emit(hb, [], 0)
         st['items'][-1]['flags'] = [f for f in st['items'][-1]['flags'] if f != 'han_no_pa'] + ['han_no_pa']
     return st['items'], pages
+
+
+def assign_translations(items, blocks):
+    """Give every Dịch nghĩa / Dịch thơ block to the item whose Hán starts most closely before it.
+
+    Book order is Hán, Phiên âm, Dịch nghĩa, Dịch thơ, then the next item's Hán. The corrected item list is used for
+    positions instead of the detector's own pairing, so items whose phiên âm label was misread still get theirs."""
+    def start_of(it):
+        pos = []
+        for key in ('title_han', 'ann_han', 'ky_han'):
+            r = it.get(key)
+            if r and r.get('bbox'):
+                pos.append((int(r['page']), r['bbox'][1]))
+        pos += [(int(r['page']), r['bbox'][1]) for r in it.get('han_rows', []) if r and r.get('bbox')]
+        for r in it.get('han') or []:
+            bb = r.get('bbox_px') or r.get('bbox')
+            if r and bb:
+                pos.append((int(r['page']), bb[1]))
+        return min(pos) if pos else None
+    starts = [(start_of(it), it) for it in items]
+    for it in items:
+        it['tr_region'] = []
+    for b in sorted(blocks, key=lambda b: (b['page'], b['y'])):
+        cand = [(s, it) for s, it in starts if s is not None and s <= (b['page'], b['y'])]
+        if cand:
+            max(cand, key=lambda c: c[0])[1]['tr_region'].append({'part': b['part'], 'regions': b['regions']})
 
 
 def _union_px(boxes):
@@ -801,10 +833,8 @@ if __name__ == '__main__':
         sys.exit(0)
     if a.add_translations:
         detected, _ = run(a.pdf)
-        found = {it['item_id']: it.get('tr_region', []) for it in detected}
         ref = json.load(open(a.regions, encoding='utf-8'))
-        for it in ref:
-            it['tr_region'] = found.get(it['item_id'], [])
+        assign_translations(ref, TR_BLOCKS)
         os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
         with open(a.out, 'w', encoding='utf-8') as f:
             json.dump(ref, f, ensure_ascii=False, indent=1)
