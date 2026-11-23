@@ -304,6 +304,48 @@ def read_qwen(workdir: Path, pages: list[int], cfg: dict) -> None:
     _each_page("qwen", workdir, pages, one)
 
 
+def _earlier_qwen_text(workdir: Path, p: int) -> str | None:
+    """Qwen's rows of a page read by an earlier run: its merged result (work/ocr) had one line per Qwen row."""
+    data = _load(out_file(workdir, p))
+    if not data or data.get("engine") != "han_ensemble":
+        return None
+    rows = [ln["text"] for ln in data.get("lines", []) if ln.get("text", "").strip()]
+    return "\n".join(rows) or None
+
+
+def cols_text(a: dict) -> str:
+    """The cols reader's texts in reading order (top to bottom, right to left), as one voting text."""
+    ls = sorted((ln for ln in a["lines"] if ln["text"].strip()), key=lambda ln: (ln["y0"], -ln["x0"]))
+    return "\n".join(ln["text"] for ln in ls)
+
+
+def _rows(text: str | None) -> list[str]:
+    return [r.strip() for r in (text or "").splitlines() if r.strip()]
+
+
+def rows_look_clean(rows: list[str]) -> bool:
+    """A row list is usable unless it repeats a row or has a row far longer than the others (a column read as a row)."""
+    if not rows:
+        return False
+    if any(rows.count(r) > 1 for r in set(rows)):
+        return False
+    lens = sorted(len(r) for r in rows)
+    return lens[-1] <= 2 * lens[len(lens) // 2] + 2
+
+
+def pick_region_rows(qwen: str | None, hpage: str | None, cols: str | None) -> tuple[str, list[str], dict]:
+    """Choose the row list of a horizontal Han region from the readers that read rows.
+
+    Qwen gives the rows; Hunyuan (hpage) gives rows too. Qwen is used unless its rows fail the check and Hunyuan's
+    pass it. The other readers (the remaining row reader and cols) then vote the characters of the chosen rows."""
+    qrows, hrows = _rows(qwen), _rows(hpage)
+    if rows_look_clean(qrows) or not rows_look_clean(hrows):
+        src, rows, other = "qwen", qrows, {"hpage": hpage, "cols": cols}
+    else:
+        src, rows, other = "hpage", hrows, {"qwen": qwen, "cols": cols}
+    return src, rows, {k: v for k, v in other.items() if v}
+
+
 def merge_pages(workdir: Path, pages: list[int], use: tuple[str, ...] = ("hpage", "qwen"), post: bool = True,
                 save: bool = True, chars: bool = True, glossary: dict[str, str] | None = None,
                 punctuation: bool = True) -> dict[int, list[dict]]:
@@ -320,11 +362,15 @@ def merge_pages(workdir: Path, pages: list[int], use: tuple[str, ...] = ("hpage"
         if not a:
             continue
         qwen = (_load(alt_file(workdir, "qwen", p)) or {}).get("text") if horizontal_rows else None
+        if horizontal_rows and not qwen:
+            qwen = _earlier_qwen_text(workdir, p)      # a run done before the ensemble kept only the merged page
         if horizontal_rows and qwen:
-            lines = region_qwen_lines(qwen, a["size"], page_image(workdir, p))
-            # Hunyuan is a secondary character vote; its row order never frames output.
-            others = ({"hpage": (_load(alt_file(workdir, "hpage", p)) or {}).get("text")}
-                      if "hpage" in use else {})
+            hpage = (_load(alt_file(workdir, "hpage", p)) or {}).get("text") if "hpage" in use else None
+            src, rows, voters = pick_region_rows(qwen, hpage, cols_text(a))
+            lines = region_qwen_lines("\n".join(rows), a["size"], page_image(workdir, p))
+            for ln in lines:
+                ln["engine"] = src
+            others = voters
         else:
             lines = frame_lines(a, horizontal_rows=horizontal_rows)
             others = {r: (_load(alt_file(workdir, r, p)) or {}).get("text") for r in use}
@@ -332,7 +378,7 @@ def merge_pages(workdir: Path, pages: list[int], use: tuple[str, ...] = ("hpage"
             expected = strip_page_markers(lines, expected)
         lines, stats = merge_page(lines, others, chars=chars, punctuation=punctuation)
         if horizontal_rows and qwen:
-            stats["readers"][0] = "qwen"
+            stats["readers"][0] = src
         done[p] = (lines, stats)
     order = sorted(done)
     for i, p in enumerate(order):
@@ -370,6 +416,8 @@ def run_ensemble(workdir: Path, pages: list[int], job: dict, force: bool = False
             for p in pages:
                 alt_file(workdir, reader, p).unlink(missing_ok=True)
         todo = [p for p in pages if not alt_file(workdir, reader, p).exists()]
+        if reader == "qwen" and (workdir / "tbung_regions.json").exists():     # reuse Qwen rows of an earlier run
+            todo = [p for p in todo if _earlier_qwen_text(workdir, p) is None]
         if not todo or past_deadline():
             continue
         n = 1 if reader == "qwen" else min(gpus, len(todo))      # qwen needs both T4s for its weights
