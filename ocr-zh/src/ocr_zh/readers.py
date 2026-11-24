@@ -15,10 +15,12 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import time
 import traceback
+from difflib import SequenceMatcher
 from pathlib import Path
 
 READERS = ("cols", "hpage", "qwen")
@@ -127,40 +129,120 @@ def _chat_conf(proc, model, img, prompt: str, max_new: int, **gen) -> tuple[str,
 
 TBUNG_ROW_PROMPT = "這是一行橫排的漢字，從左到右讀。只輸出這一行的漢字，不要加標點，不要解釋。"
 TBUNG_ROW_RETRY_PROMPT = "圖中只有一行漢字，按從左到右的順序逐字抄錄，不要換行，不要解釋。"
+_NOT_HAN = re.compile("[^〇㐀-鿿豈-﫿\U00020000-\U0003ffff]")
 
 
-def row_texts(workdir: Path, p: int, read_line, retry_line=None) -> dict:
-    """Read a horizontal poem region one row at a time: read_line(crop) -> text for each row crop.
+def row_chars(text: str) -> str:
+    """The Han characters of a row reading: a poem row has no marks, no markup and no line breaks."""
+    from .vote_zh import clean_vlm  # noqa: PLC0415
 
-    A poem row that fails the drift check (multi-line, or not the poem's row length: the model read another order)
-    is read again with retry_line, in the same run. Returns {"layout": "rows", "header": n, "rows": [...],
-    "retried": [...], "left_bad": [...]} when the split looks like a poem, else {"layout": "refused", ...}."""
+    return _NOT_HAN.sub("", clean_vlm(text))
+
+
+def _drift(text: str, expected: int | None, max_chars: int | None = None) -> str | None:
+    """Why a row reading cannot be that row, or None. `expected` and `max_chars` are measured on the image."""
+    if not text:
+        return "empty"
+    if expected and abs(len(text) - expected) > 1:
+        return f"length {len(text)} of {expected}"
+    if max_chars and len(text) > max_chars:
+        return f"length {len(text)} over {max_chars}"
+    return None
+
+
+def read_backwards(text: str, left: str, share: float) -> bool | None:
+    """Was the row read right to left? `left` is a reading of the left part of the row alone, which holds `share` of
+    it: its characters must be the first ones of the row. None when they do not tell."""
+    from collections import Counter  # noqa: PLC0415
+
+    from .variants import fold_text  # noqa: PLC0415
+
+    text, left = fold_text(text), fold_text(left)
+    n = round(len(text) * share)
+    if not left or not 0 < n < len(text):
+        return None
+    head, tail = text[:n], text[::-1][:n]
+    got = Counter(left)
+    in_head, in_tail = (sum((got & Counter(part)).values()) for part in (head, tail))
+    return None if in_head == in_tail else in_tail > in_head
+
+
+def row_texts(workdir: Path, p: int, read_line, retries=()) -> dict | None:
+    """Read a horizontal poem region one row at a time: read_line(crop) -> text.
+
+    A row whose length is not the one measured on the image is read again in the same run, by each function of
+    `retries` in turn on a crop with a wider white margin; the reading nearest to the measured length is kept.
+    The book prints rows left to right, but a model may read a row right to left (old signboards run that way). The
+    left part of every row is read alone to find that out, and such a reading is turned round.
+    Returns None when the region cannot be split into rows."""
     import numpy as np  # noqa: PLC0415
-    from PIL import Image  # noqa: PLC0415
+    from PIL import Image, ImageOps  # noqa: PLC0415
 
-    from .rows import split_poem  # noqa: PLC0415
+    from .rows import middle_gap, split_rows, verse_length  # noqa: PLC0415
 
     img = Image.open(page_image(workdir, p)).convert("RGB")
-    split, why = split_poem(np.asarray(img.convert("L")))
-    if split is None:
-        return {"layout": "refused", "reason": why}
-    header, poem = split
-    crops = [img.crop((0, max(0, y0 - 8), img.width, min(img.height, y1 + 8))) for y0, y1 in header + poem]
-    out = [read_line(c).strip() for c in crops]
-    retried, left_bad = [], []
-    if retry_line is not None:
-        from collections import Counter  # noqa: PLC0415
+    gray = np.asarray(img.convert("L"))
+    rows, why = split_rows(gray)
+    if rows is None:
+        log(f"han page {p}: not split into rows ({why})")
+        return None
+    length = verse_length(gray, rows)
+    texts, retried, left_bad, turned, unsure = [], [], [], [], []
 
-        body = [len(t) for t in out[len(header):] if t and "\n" not in t]
-        expected = Counter(body).most_common(1)[0][0] if body else None
-        for i in range(len(header), len(out)):
-            if _drift(out[i], expected) is None:
-                continue
-            retried.append(i)
-            out[i] = retry_line(crops[i]).strip()
-            if _drift(out[i], expected) is not None:
-                left_bad.append(i)
-    return {"layout": "rows", "header": len(header), "rows": out, "retried": retried, "left_bad": left_bad}
+    def oriented(i: int, r, crop, text: str) -> str:
+        if len(text) < 2 or text == text[::-1]:
+            return text
+        x = middle_gap(gray, r)
+        part = crop.crop((max(0, r.x0 - 12), 0, x, crop.height))
+        back = read_backwards(text, row_chars(read_line(part)), (x - r.x0) / (r.x1 - r.x0))
+        if back is None:
+            unsure.append(i)
+        elif back:
+            turned.append(i)
+            return text[::-1]
+        return text
+
+    for i, r in enumerate(rows):
+        above = rows[i - 1].y1 if i else 0
+        below = rows[i + 1].y0 if i + 1 < len(rows) else img.height
+        crop = img.crop((0, max(r.y0 - 8, above), img.width, min(r.y1 + 8, below)))
+        expected = length if r.verse else None
+        best = row_chars(read_line(crop))
+        if best and (not expected or len(best) == expected) and len(best) <= r.max_chars:
+            texts.append(oriented(i, r, crop, best))
+            continue
+        retried.append(i)
+        for again in retries:
+            got = row_chars(again(ImageOps.expand(crop, border=40, fill="white")))
+            off = [abs(len(t) - expected) if expected else max(0, len(t) - r.max_chars) for t in (got, best)]
+            if got and (not best or off[0] < off[1]):
+                best = got
+            if best and (not expected or len(best) == expected) and len(best) <= r.max_chars:
+                break
+        if _drift(best, expected, r.max_chars):
+            left_bad.append(i)
+        texts.append(oriented(i, r, crop, best))
+    return {"layout": "rows", "size": list(img.size), "verse_length": length, "verse": [r.verse for r in rows],
+            "max_chars": [r.max_chars for r in rows], "rows": texts, "retried": retried, "left_bad": left_bad,
+            "turned": turned, "unsure": unsure}
+
+
+def _region_page(workdir: Path, p: int, read_line, retries, read_block) -> dict | None:
+    """Reading of one region crop: by row, or as one block (flagged when merged) when it has no separate rows."""
+    from PIL import Image  # noqa: PLC0415
+
+    got = row_texts(workdir, p, read_line, retries)
+    if got is not None:
+        return got
+    img = Image.open(page_image(workdir, p)).convert("RGB")
+    return {"layout": "block", "size": list(img.size), "text": read_block(img)}
+
+
+def _read_before(workdir: Path, reader: str, p: int) -> bool:
+    """A reading that can be kept. Region readings of older versions were whole blocks in a wrong order: read again."""
+    if not (workdir / "tbung_regions.json").exists():
+        return alt_file(workdir, reader, p).exists()
+    return bool((_load(alt_file(workdir, reader, p)) or {}).get("layout"))
 
 
 def _fit(img, max_side: int | None = None, max_pixels: int | None = None):
@@ -178,7 +260,7 @@ def _fit(img, max_side: int | None = None, max_pixels: int | None = None):
 def _each_page(reader: str, workdir: Path, pages: list[int], read_one) -> None:
     """read_one(page) -> dict to save, or None. One bad page does not stop the others."""
     for p in pages:
-        if alt_file(workdir, reader, p).exists():
+        if _read_before(workdir, reader, p):
             continue
         if past_deadline():
             log(f"han reader {reader}: time budget used up before page {p}; run again to continue")
@@ -207,7 +289,10 @@ def read_cols(workdir: Path, pages: list[int], cfg: dict, pad: int = 12) -> None
 
     def one(p: int) -> dict:
         if (workdir / "tbung_regions.json").exists():      # region crops: one row at a time
-            return row_texts(workdir, p, lambda c: _chat(proc, model, c, CROP_PROMPT, 200, repetition_penalty=1.08))
+            return _region_page(workdir, p, lambda c: _chat(proc, model, c, CROP_PROMPT, 120),
+                                (lambda c: _chat(proc, model, c, CROP_PROMPT, 120, repetition_penalty=1.08),
+                                 lambda c: _chat(proc, model, c, TBUNG_ROW_RETRY_PROMPT, 120)),
+                                lambda b: _chat(proc, model, b, CROP_PROMPT, 1024, repetition_penalty=1.08))
         path = page_image(workdir, p)
         img = Image.open(path).convert("RGB")
         lines = []
@@ -313,8 +398,10 @@ def read_hpage(workdir: Path, pages: list[int], cfg: dict) -> None:
 
     def one(p: int) -> dict | None:
         if (workdir / "tbung_regions.json").exists():      # region crops: one row at a time, no cols frame needed
-            return row_texts(workdir, p, lambda c: _chat(proc, model, c, HUNYUAN_DOC_PROMPT, 120,
-                                                         repetition_penalty=1.08))
+            return _region_page(workdir, p, lambda c: _chat(proc, model, c, HUNYUAN_DOC_PROMPT, 120),
+                                (lambda c: _chat(proc, model, c, HUNYUAN_DOC_PROMPT, 120, repetition_penalty=1.08),
+                                 lambda c: _chat(proc, model, c, TBUNG_ROW_PROMPT, 120)),
+                                lambda b: _chat(proc, model, b, TBUNG_HAN_PROMPT, 1024, repetition_penalty=1.08))
         a = _load(alt_file(workdir, "cols", p))
         if not a:
             raise RuntimeError("no column reading for this page yet")
@@ -322,8 +409,7 @@ def read_hpage(workdir: Path, pages: list[int], cfg: dict) -> None:
         if box is None:
             return None
         img = _fit(Image.open(page_image(workdir, p)).convert("RGB").crop(box), max_side=cfg["hunyuan_max_side"])
-        prompt = TBUNG_HAN_PROMPT if (workdir / "tbung_regions.json").exists() else HUNYUAN_DOC_PROMPT
-        text = _chat(proc, model, img, prompt, 2048, repetition_penalty=1.08)
+        text = _chat(proc, model, img, HUNYUAN_DOC_PROMPT, 2048, repetition_penalty=1.08)
         return {"text": text} if text else None
 
     _each_page("hpage", workdir, pages, one)
@@ -340,13 +426,10 @@ def read_qwen(workdir: Path, pages: list[int], cfg: dict) -> None:
 
     def one(p: int) -> dict | None:
         if (workdir / "tbung_regions.json").exists():
-            d = row_texts(workdir, p, lambda c: _chat(proc, model, c, TBUNG_ROW_PROMPT, 60),
-                          retry_line=lambda c: _chat(proc, model, c, TBUNG_ROW_RETRY_PROMPT, 40))
-            if d["layout"] == "rows":
-                return d
-            # a page that is not a poem layout is read whole, and flagged when it is merged
-            return {**d, "text": _chat(proc, model, Image.open(page_image(workdir, p)).convert("RGB"),
-                                       TBUNG_HAN_PROMPT, 2048)}
+            return _region_page(workdir, p, lambda c: _chat(proc, model, c, TBUNG_ROW_PROMPT, 120),
+                                (lambda c: _chat(proc, model, c, TBUNG_ROW_RETRY_PROMPT, 120),
+                                 lambda c: _chat(proc, model, c, CROP_PROMPT, 120)),
+                                lambda b: _chat(proc, model, b, TBUNG_HAN_PROMPT, 1024))
         img = _fit(Image.open(page_image(workdir, p)).convert("RGB"), max_pixels=cfg["qwen_max_pixels"])
         prompt = QWEN_PROMPT
         text = _chat(proc, model, img, prompt, 2048)
@@ -355,102 +438,142 @@ def read_qwen(workdir: Path, pages: list[int], cfg: dict) -> None:
     _each_page("qwen", workdir, pages, one)
 
 
-def _earlier_qwen_text(workdir: Path, p: int) -> str | None:
-    """Qwen's rows of a page read by an earlier run: its merged result (work/ocr) had one line per Qwen row."""
-    data = _load(out_file(workdir, p))
-    if not data or data.get("engine") != "han_ensemble":
-        return None
-    rows = [ln["text"] for ln in data.get("lines", []) if ln.get("text", "").strip()]
-    return "\n".join(rows) or None
+def _alike(a: str, b: str) -> float:
+    """Share of characters two readings have in common, in order (variant glyphs count as the same)."""
+    from .variants import fold_text  # noqa: PLC0415
+
+    return SequenceMatcher(None, fold_text(a), fold_text(b), autojunk=False).ratio() if a and b else 0.0
 
 
-def _text_rows(alt: dict | None) -> list[str] | None:
-    """The row texts of a page read by row (None when the page was refused or not read)."""
-    if not alt or alt.get("layout") != "rows":
-        return None
-    return [r.strip() for r in alt.get("rows", [])]
+REGION_READERS = ("qwen", "hpage", "cols")
+_NO_STATS = {"chars": 0, "marks_changed": 0, "marks_disputed": 0, "markers": 0, "char_voted": 0, "char_inserted": 0,
+             "char_disagree": 0, "char_extra": 0, "notes": 0}
 
 
-def _drift(text: str, expected: int | None) -> str | None:
-    """Why a row reading is not one poem row of about `expected` characters, or None when it is one."""
-    if "\n" in text or not text:
-        return "multi-line"
-    if expected and abs(len(text) - expected) > 1:
-        return f"length {len(text)}"
-    return None
+def merge_row(texts: dict[str, str], expected: int | None, max_chars: int | None) -> tuple[str | None, dict, list[str]]:
+    """(primary reader, usable readings, flags) of one row read by several readers.
+
+    Gate 1, the image: a reading whose length is not the measured one is out. Gate 2, the direction: a Hunyuan reading
+    (hpage, cols) that matches Qwen only when turned round is turned to Qwen's side. They are one model and make the
+    same mistake, so their two votes never decide the direction; it was checked on the image when the row was read.
+    Gate 3: a Hunyuan reading that matches nobody while the two others match is out. A row nobody read well keeps its
+    best reading, flagged."""
+    flags, ok = [], {}
+    for name, text in texts.items():
+        why = _drift(text, expected, max_chars)
+        if why is None:
+            ok[name] = text
+        else:
+            flags.append(f"row_drift:{name}:{why}")
+    if not ok:
+        left = {n: t for n, t in texts.items() if t}
+        if not left:
+            return None, {}, [*flags, "row_unread"]
+        name = min(left, key=lambda n: abs(len(left[n]) - (expected or max_chars or len(left[n]))))
+        return name, {name: left[name]}, [*flags, "row_all_drift"]
+    if "qwen" in ok:
+        for name in [n for n in ok if n != "qwen"]:
+            if _alike(ok[name][::-1], ok["qwen"]) >= 0.6 and _alike(ok[name], ok["qwen"]) < 0.5:
+                ok[name] = ok[name][::-1]
+                flags.append(f"row_direction:{name}")
+        for name in [n for n in ok if n != "qwen"]:
+            rest = [n for n in ok if n not in ("qwen", name)]
+            if rest and _alike(ok["qwen"], ok[rest[0]]) >= 0.6 and \
+                    max(_alike(ok[name], ok["qwen"]), _alike(ok[name], ok[rest[0]])) < 0.4:
+                flags.append(f"row_drift:{name}:unlike the others")
+                del ok[name]
+                break
+    primary = max(ok, key=lambda n: (len(ok[n]) == expected if expected else 0,
+                                     round(sum(_alike(ok[n], t) for m, t in ok.items() if m != n), 3)))
+    if len(ok) == 1:
+        flags.append("row_single")
+    elif min(_alike(ok["qwen"], t) for n, t in ok.items() if n != "qwen") < 0.5 if "qwen" in ok else False:
+        flags.append("row_disagree")
+    elif max(_alike(ok[primary], t) for n, t in ok.items() if n != primary) < 0.5:
+        flags.append("row_disagree")
+    return primary, ok, flags
 
 
-def merge_rows_page(workdir: Path, p: int, chars: bool = True) -> tuple[list[dict], dict]:
-    """Merge one poem region read row by row by qwen, hpage and cols.
+def majority_glyphs(ok: dict[str, str], primary: str) -> str:
+    """The primary reading with each glyph variant (開/开, 爲/為) settled: the book is printed in traditional glyphs, so
+    a simplified one loses to any reader's traditional one (Hunyuan slips into simplified in both its readings);
+    between the others the majority wins."""
+    from collections import Counter  # noqa: PLC0415
 
-    Each row is taken from the first reader whose row passes the drift gate, then the other readers vote its
-    characters. A reader whose row is multi-line or the wrong length has read the block in another order (down the
-    columns, or across a block), so that row is not used from it; the rejection is written on the line."""
+    from .variants import fold, is_simplified  # noqa: PLC0415
+
+    text = ok[primary]
+    others = [t for n, t in ok.items() if n != primary and len(t) == len(text)]
+    out = []
+    for a, *rest in zip(text, *others):
+        same = [a, *(c for c in rest if fold(c) == fold(a))]
+        pool = Counter([c for c in same if not is_simplified(c)] or same)
+        out.append(max(pool, key=lambda c: (pool[c], c == a)))
+    return "".join(out)
+
+
+def merge_rows_page(workdir: Path, p: int, chars: bool = True,
+                    use: tuple[str, ...] = REGION_READERS) -> tuple[list[dict], dict]:
+    """Merge one poem region read row by row by the three readers. Every row of the image gives one line."""
     from collections import Counter  # noqa: PLC0415
 
     from .base import OcrLine  # noqa: PLC0415
     from .vote_zh import merge_page  # noqa: PLC0415
 
-    import numpy as np  # noqa: PLC0415
-    from PIL import Image  # noqa: PLC0415
-
-    readers = {r: _text_rows(_load(alt_file(workdir, r, p))) for r in ("qwen", "hpage", "cols")}
-    layout = next((r for r in ("qwen", "hpage", "cols") if readers[r] is not None), None)
-    size = [0, 0]
-    with Image.open(page_image(workdir, p)) as im:
-        size = list(im.size)
-    if layout is None:      # no reader found a poem layout: keep the whole-block reading, flagged
-        whole = (_load(alt_file(workdir, "qwen", p)) or {}).get("text") or ""
-        lines = region_qwen_lines(whole, size, None)
-        for ln in lines:
-            ln["flags"] = ["layout_refused"]
-            ln["engine"] = "qwen"
-        return lines, {"readers": ["qwen"], "chars": 0, "marks_changed": 0, "marks_disputed": 0, "markers": 0,
-                       "char_voted": 0, "char_inserted": 0, "char_disagree": 0, "char_extra": 0, "notes": 0,
-                       "row_drift": 0}
-    n = len(readers[layout])
-    header = int((_load(alt_file(workdir, layout, p)) or {}).get("header", 0))
-    poem_len = Counter(len(t) for name in readers if readers[name] for t in readers[name][header:]
-                       ).most_common(1)[0][0] if n > header else 0
-    totals = Counter()
-    lines_out, drift_rows = [], 0
-    for i in range(n):
-        ok, rejected = {}, []
-        for name in ("qwen", "hpage", "cols"):
-            rows = readers[name]
-            if rows is None or i >= len(rows):
-                continue
-            text = rows[i]
-            if i < header:          # title / annotation: only needs a line
-                if text and "\n" not in text:
-                    ok[name] = text
-                continue
-            why = _drift(text, poem_len)
-            if why is None:
-                ok[name] = text
-            else:
-                rejected.append(f"{name}:{why}")
-        if not ok:
+    alts = {r: a for r in use if (a := _load(alt_file(workdir, r, p))) and a.get("layout") == "rows"}
+    if alts:      # every reader has the same split; a file of another split (another page image) is left out
+        most = Counter(len(a["rows"]) for a in alts.values()).most_common(1)[0][0]
+        alts = {r: a for r, a in alts.items() if len(a["rows"]) == most}
+    if not alts:
+        return _merge_block(workdir, p, chars, use)
+    ref = next(iter(alts.values()))
+    size, length = ref["size"], ref["verse_length"]
+    totals, lines_out, drift_rows = Counter(), [], 0
+    for i in range(len(ref["rows"])):
+        verse = bool(ref["verse"][i])
+        expected = length if verse else None
+        texts = {r: a["rows"][i] for r, a in alts.items()}
+        if verse and not expected:      # no clear grid: the length two readers agree on, for this row
+            votes = Counter(len(t) for t in texts.values() if t).most_common(1)
+            expected = votes[0][0] if votes and votes[0][1] >= 2 else None
+        primary, ok, flags = merge_row(texts, expected, ref["max_chars"][i])
+        kind = "poem_zh" if verse else "title_zh" if i == 0 else "ann_zh"
+        if primary is None:
+            line = OcrLine(0, 0, size[0], size[1], "□" * (expected or 1), 0.0, engine="rows", kind=kind).to_dict()
+            line["flags"], line["edits"] = flags, []
+            lines_out.append(line)
+            drift_rows += 1
             continue
-        drift_rows += bool(rejected)
-        primary = next(r for r in ("qwen", "hpage", "cols") if r in ok)
-        kind = "title_zh" if i == 0 else "ann_zh" if i < header else "poem_zh"
+        if i == 0 and length and len(ok) > 1 and all(len(t) != length for t in ok.values()):
+            kind, expected = "title_zh", None      # a title as wide as the verse rows
+        ok[primary] = majority_glyphs(ok, primary)
         line = OcrLine(0, 0, size[0], size[1], ok[primary], 1.0, engine=primary, kind=kind).to_dict()
-        others = {r: t for r, t in ok.items() if r != primary}
-        out, st = merge_page([line], others, chars=chars, punctuation=False)
+        out, st = merge_page([line], {r: t for r, t in ok.items() if r != primary}, chars=chars, punctuation=False)
         for ln in out:
-            ln["engine"] = "rows:" + "+".join(sorted(ok))
-            ln["flags"] = list(ln.get("flags") or []) + [f"row_drift:{x}" for x in rejected]
+            if expected and len(ln["text"]) != expected:
+                flags.append(f"row_length:{len(ln['text'])} of {expected}")
+            ln["flags"] = [f for f in ln.get("flags") or [] if f.startswith("char_")] + flags
+        drift_rows += any(f.startswith(("row_drift", "row_direction", "row_all_drift")) for f in flags)
         lines_out += out
-        for k, v in st.items():
-            if isinstance(v, int):
-                totals[k] += v
-    stats = {"readers": ["rows"] + [r for r in ("qwen", "hpage", "cols") if readers[r] is not None],
-             "chars": totals["chars"], "marks_changed": 0, "marks_disputed": 0, "markers": 0,
-             "char_voted": totals["char_voted"], "char_inserted": totals["char_inserted"],
-             "char_disagree": totals["char_disagree"], "char_extra": totals["char_extra"], "notes": 0,
-             "row_drift": drift_rows}
-    return lines_out, stats
+        totals.update({k: v for k, v in st.items() if isinstance(v, int)})
+    return lines_out, {**_NO_STATS, **{k: totals[k] for k in _NO_STATS}, "readers": ["rows", *alts],
+                       "row_drift": drift_rows}
+
+
+def _merge_block(workdir: Path, p: int, chars: bool, use: tuple[str, ...]) -> tuple[list[dict], dict]:
+    """A region without separate rows: the block reading that agrees most with the others, checked against them."""
+    from .vote_zh import merge_page  # noqa: PLC0415
+
+    texts = {r: a["text"] for r in use if (a := _load(alt_file(workdir, r, p))) and a.get("text")}
+    if not texts:
+        return [], {**_NO_STATS, "readers": ["none"], "row_drift": 0}
+    primary = max(texts, key=lambda n: sum(_alike(texts[n], t) for m, t in texts.items() if m != n))
+    size = (_load(alt_file(workdir, primary, p)) or {}).get("size") or [0, 0]
+    lines, stats = merge_page(region_qwen_lines(texts[primary], size),
+                              {r: t for r, t in texts.items() if r != primary}, chars=chars, punctuation=False)
+    for ln in lines:
+        ln["flags"] = [f for f in ln.get("flags") or [] if f.startswith("char_")] + ["layout_block"]
+    return lines, {**stats, "readers": ["block", *texts], "row_drift": 0}
 
 
 def merge_pages(workdir: Path, pages: list[int], use: tuple[str, ...] = ("hpage", "qwen"), post: bool = True,
@@ -459,13 +582,12 @@ def merge_pages(workdir: Path, pages: list[int], use: tuple[str, ...] = ("hpage"
     from .post_zh import post_page, strip_page_markers  # noqa: PLC0415
     from .vote_zh import merge_page  # noqa: PLC0415
 
-    region_file = workdir / "tbung_regions.json"
-    horizontal_rows = region_file.exists()
+    horizontal_rows = (workdir / "tbung_regions.json").exists()
     done: dict[int, tuple[list[dict], dict]] = {}
     expected = 1
     for p in sorted(pages):
         if horizontal_rows:      # poem regions: row by row, the three readers checked against each other
-            done[p] = merge_rows_page(workdir, p, chars=chars)
+            done[p] = merge_rows_page(workdir, p, chars=chars and bool(use))      # raw (use=()): same lines, no vote
             continue
         a = _load(alt_file(workdir, "cols", p))
         if not a:
@@ -504,6 +626,7 @@ def run_ensemble(workdir: Path, pages: list[int], job: dict, force: bool = False
     import torch  # noqa: PLC0415
 
     cfg = settings(job)
+    region_mode = (workdir / "tbung_regions.json").exists()
     gpus = torch.cuda.device_count()
     if not gpus:
         raise SystemExit("the Hán readers need a GPU (run them on Kaggle and import the bundle)")
@@ -511,9 +634,7 @@ def run_ensemble(workdir: Path, pages: list[int], job: dict, force: bool = False
         if force:
             for p in pages:
                 alt_file(workdir, reader, p).unlink(missing_ok=True)
-        todo = [p for p in pages if not alt_file(workdir, reader, p).exists()]
-        if reader == "qwen" and (workdir / "tbung_regions.json").exists():     # reuse Qwen rows of an earlier run
-            todo = [p for p in todo if _earlier_qwen_text(workdir, p) is None]
+        todo = [p for p in pages if not _read_before(workdir, reader, p)]
         if not todo or past_deadline():
             continue
         n = 1 if reader == "qwen" else min(gpus, len(todo))      # qwen needs both T4s for its weights
@@ -530,9 +651,8 @@ def run_ensemble(workdir: Path, pages: list[int], job: dict, force: bool = False
         rc = max(abs(pr.wait()) for pr in procs)
         if rc != 0:
             log(f"han reader {reader}: stopped with exit code {rc}; pages done so far are kept")
-        if reader == "cols":
+        if reader == "cols" and not region_mode:      # the other readers of a book page need its frame
             pages = [p for p in pages if alt_file(workdir, "cols", p).exists()]
-    region_mode = (workdir / "tbung_regions.json").exists()
     merge_pages(workdir, pages, tuple(r for r in cfg["readers"] if r != "cols"), post=not region_mode)
 
 

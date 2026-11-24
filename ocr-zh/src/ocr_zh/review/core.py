@@ -12,6 +12,7 @@ from pathlib import Path
 
 PUNCT_FLAGS = ("marker_removed", "marker_suspect", "punct_voted", "punct_disagree", "punct_added",
                "punct_fixed", "quote_unbalanced", "note_marked")
+CHAR_FLAGS = ("char_", "row_", "layout_", "suspect_item")      # poem regions have no punctuation review
 MUST_CHAR = ("char_disagree", "char_extra")      # char_voted / char_inserted / char_glossary: glance only
 STATE_NAME = "review_state.json"
 REVIEWED = "reviewed"
@@ -19,8 +20,8 @@ CONTEXT = 2          # lines shown before and after a flagged line when the cont
 
 
 def flag_type(flags: list[str]) -> str:
-    char = any(f.startswith("char_") for f in flags)
-    punct = any(not f.startswith("char_") for f in flags)
+    char = any(f.startswith(CHAR_FLAGS) for f in flags)
+    punct = any(not f.startswith(CHAR_FLAGS) for f in flags)
     return "both" if char and punct else "char" if char else "punct"
 
 
@@ -152,7 +153,7 @@ class Review:
         return {"key": k, "page": ln["page"], "source_page": ln.get("source_page", ln["page"]),
                 "item_id": ln.get("item_id"), "idx": ln["idx"], "kind": ln["kind"], "ctx": ctx, "anchors": anchors,
                 "type": flag_type(flags) if flags else "reviewed",
-                "flags": flags, "must": any(f in MUST_CHAR for f in flags),
+                "flags": flags, "must": any(f in MUST_CHAR or f.startswith(("row_", "layout_", "suspect_item")) for f in flags),
                 "text": ln["text"], "saved": s["text"] if s else None,
                 "done": bool(s and s["done"]) or applied_elsewhere,
                 "applied": bool(s and s.get("applied")) or applied_elsewhere,

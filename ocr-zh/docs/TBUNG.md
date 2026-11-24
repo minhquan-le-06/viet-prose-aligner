@@ -1,87 +1,85 @@
-# Thơ văn Trạng Bùng: hướng dẫn OCR + review
+# Thơ văn Trạng Bùng: OCR + review
 
-Có 3 phần (xem bảng dưới): phần 1–2 chỉ chạy lại OCR Hán, phần 3 chạy từ đầu cả Hán lẫn phiên âm.
+Sách này có Hán và Việt **chung một PDF**. Các bài đã được cắt sẵn, bạn không phải cắt gì:
+- `han.pdf`: chữ Hán của từng bài.
+- `vi.pdf`: **Phiên âm, Dịch nghĩa, Dịch thơ** của từng bài (chung một luồng OCR tiếng Việt).
 
-Sách này có Hán và Việt **chung một PDF**. Các bài đã được cắt sẵn thành hai PDF nhỏ, chỉ giữ phần cần OCR:
-- `han.pdf`: chữ Hán của từng bài (các vùng bài thơ, dịch nghĩa, dịch thơ).
-- `vi.pdf`: **Phiên âm**, **Dịch nghĩa** và **Dịch thơ** của từng bài (cùng một luồng OCR tiếng Việt).
+Chữ Hán trong sách in **ngang**: mỗi câu một hàng, đọc trái sang phải, trên xuống dưới. Bản cũ để model đọc cả bài một
+lần nên có bài bị đọc theo cột. Bản mới cắt từng hàng rồi cho 3 model đọc riêng; hàng nào sai số chữ so với ảnh thì đọc
+lại ngay trong lần chạy đó, rồi 3 model chấm chéo nhau.
 
-Chú thích cuối trang, số trang, URL, lời tựa/phụ lục đã bị bỏ. Bạn không phải cắt gì.
-Cách làm giống hai quyển trước: upload lên Kaggle, chạy, tải kết quả về, review.
-
-## Bạn nhận được
-Mỗi người nhận một phần sách, chỉ làm phần của mình:
-
+## Chia phần
 | Phần | Bài | Việc cần làm |
 |---|---|---|
-| 1 | T001–T052 | chỉ chạy lại OCR Hán |
-| 2 | T053–T105 | chỉ chạy lại OCR Hán |
-| 3 | T106–T160 | chạy từ đầu: OCR Hán + phiên âm |
+| 1 | T001–T052 (67 vùng Hán) | chạy lại OCR Hán; **giữ nguyên** kết quả OCR Việt đã chạy |
+| 2 | T053–T105 (65 vùng Hán) | chạy lại OCR Hán; **giữ nguyên** kết quả OCR Việt đã chạy |
+| 3 | T106–T159 (66 vùng Hán, 167 vùng Việt) | chạy từ đầu cả Hán và Việt |
 
-Trong file `tbung-phan{N}.zip` có:
+T104 và T160 là mã trống, T108, T118, T144 đã gộp vào T107, T117, T143: không có mấy mã này là bình thường.
 
-| File | Dùng để |
-|---|---|
-| `HUONG_DAN_TBUNG.md` | file này |
-| `kaggle_ocr_tbung.ipynb` | notebook import vào Kaggle |
-| `tbung-dataset.zip` | dataset Kaggle (có cả `zh/` và `vi/`) |
+Mỗi người nhận một `tbung-phanN.zip` gồm hướng dẫn riêng của phần đó (`HUONG_DAN_TBUNG.md`), notebook `kaggle_ocr_tbung.ipynb`
+và `tbung-dataset.zip`. Làm theo file hướng dẫn trong zip; dưới đây là các lệnh chung.
 
-## 0. Chuẩn bị (một lần)
-1. Pull git `main`, cài lại: `pip install -e ".[dev]"` trong `ocr-zh`, `pip install -e .` trong `ocr-vi`.
-2. Giải nén `tbung-phan{N}.zip` lấy `tbung-dataset.zip`, rồi giải nén tiếp vào **thư mục gốc của repo** thành `tbung-ocr/`.
-   Sau bước này phải có `tbung-ocr/zh/han.pdf` và `tbung-ocr/vi/vi.pdf`. Thư mục này đã được git bỏ qua.
+## Chuẩn bị
+1. Pull git `main` rồi cài lại (bắt buộc, code đã đổi):
+   ```powershell
+   git pull
+   pip install -e "ocr-zh[dev]"
+   pip install -e ocr-vi
+   ```
+2. Giải nén `tbung-dataset.zip` vào `tbung-ocr/` ở gốc repo. Phần 1–2 giữ nguyên `tbung-ocr/vi/` cũ, và đổi tên kết quả Hán cũ
+   (`ocr-zh/work/tbung-zh`, `ocr-zh/out/tbung-zh`, `ocr-zh/review/tbung`) trước khi nạp bản mới.
 
-## 1. OCR trên Kaggle
-1. kaggle.com → *Datasets → New Dataset*: upload **nguyên file `tbung-dataset.zip`** (Kaggle tự giải nén), đặt tên `tbung-ocr`, để **Private**.
-   Nếu đã có dataset `tbung-ocr` từ lần trước, chọn *New Version* và upload lại file này.
-2. *Code → New Notebook → File → Import Notebook*: chọn `kaggle_ocr_tbung.ipynb`.
-   *Add Input* gắn dataset `tbung-ocr` (gỡ mọi input khác), chọn **GPU T4 x2**, bật **Internet**, *Save & Run All*.
-   Không sửa gì trong notebook.
-3. Notebook chạy bản Hán trước, rồi bản phiên âm. Cả hai mất khoảng 8 giờ; notebook tự dừng sau khoảng 10 giờ và vẫn ghi bundle.
-   Tab Output tải về: **`bundle_han.zip`** và **`bundle_vi.zip`**.
-   Nếu notebook dừng giữa chừng (quá giờ), gắn output lần trước vào input rồi chạy lại: phần đã xong được bỏ qua.
-
-## 2. Nạp kết quả vào máy
-Bản Hán (trong thư mục `ocr-zh`):
+## Nạp kết quả
+Bản Hán (trong `ocr-zh`):
 ```powershell
-python -X utf8 -m ocr_zh.cli import bundle_han.zip --workdir work/tbung-zh --review-dir review/tbung
+python -X utf8 -m ocr_zh.cli import <đường-dẫn>/bundle_han.zip --workdir work/tbung-zh --review-dir review/tbung
 python -X utf8 -m ocr_zh.cli render --pdf ../tbung-ocr/zh/han.pdf --workdir work/tbung-zh
 python -X utf8 -m ocr_zh.cli export --workdir work/tbung-zh --out out/tbung-zh --reviews review/tbung
 ```
-(`render` dựng ảnh trang, bắt buộc chạy trước `export` và review.)
+(`render` dựng ảnh trang, bắt buộc chạy trước khi review.)
 
-Bản phiên âm (trong thư mục `ocr-vi`):
+Bản Việt (trong `ocr-vi`):
 ```powershell
-python -X utf8 -m ocr_vi.cli import bundle_vi.zip --workdir work/tbung-vi
+python -X utf8 -m ocr_vi.cli import <đường-dẫn>/bundle_vi.zip --workdir work/tbung-vi
 python -X utf8 -m ocr_vi.cli export --workdir work/tbung-vi --out out/tbung-vi
 ```
 
-## 3. Review
-Bản Hán (trang mở ở http://127.0.0.1:8766/):
+## Review
+Bản Hán (trong `ocr-zh`, mở http://127.0.0.1:8766/):
 ```powershell
 python -X utf8 -m ocr_zh.review --out out/tbung-zh --work work/tbung-zh --state review/tbung/<tên-bạn>.json
 ```
-Bản phiên âm (trang mở ở http://127.0.0.1:8765/):
+Bản Việt (trong `ocr-vi`, mở http://127.0.0.1:8765/):
 ```powershell
 python -X utf8 -m ocr_vi.cli review --workdir work/tbung-vi --out out/tbung-vi --pdf ../tbung-ocr/vi/vi.pdf --state review/tbung/<tên-bạn>.json
 ```
-Cách dùng giao diện giống hai quyển trước (xem `docs/HUONG_DAN.md`). Chỗ khác của sách này:
-- Mỗi vùng ảnh OCR có các dòng được **đánh số 1, 2, 3… từ trên xuống**. UI ghi "dòng N", bạn đếm từ trên xuống trong ảnh để tìm đúng dòng.
-- Bài thơ có tiêu đề và 8 câu (thất ngôn); mỗi câu là một dòng, đọc **từ trái sang phải, từ trên xuống**. Nếu thấy thứ tự lạ hoặc số dòng không khớp, ghi chú lại cho nhóm.
-- Bản Hán **không có dấu câu** cho thơ: đừng thêm dấu câu.
-- Dòng có cờ **`row_drift`** nghĩa là dòng đó đọc không giống một câu thơ (bị xuống dòng hoặc sai độ dài); hãy đối chiếu với ảnh và sửa tay.
-- Dòng có cờ **`suspect_item`** nghĩa là cả bài đó OCR có vẻ bị bịa chữ (thường là bài tựa văn xuôi dài). Với bài này gõ lại từ ảnh thay vì sửa từng chữ.
-- Bản phiên âm có 3 loại vùng của mỗi bài: Phiên âm, Dịch nghĩa, Dịch thơ. Mỗi vùng bắt đầu bằng dòng nhãn ("Phiên âm:", "Dịch nghĩa:", "Dịch thơ:"), nhãn đó cũng được đếm là dòng 1. Cột `region_part` trong `lines.jsonl` ghi vùng nào (`pa`, `dn`, `dt`). Không cần sửa dòng nhãn hay số trang.
-- Chữ nhỏ nâng (¹ ² ³) trong Dịch nghĩa/Dịch thơ là số chú thích, hệ thống tự bỏ; nếu còn sót thì xóa tay.
 
-Sửa xong, chạy lại lệnh `export` ở mục 2 (bản phiên âm thêm `--reviews review/tbung/<tên-bạn>.json`) để ra `lines.jsonl` cuối cùng (có cột `item_id`, `source_page`).
+- Mỗi vùng ảnh có các dòng **đánh số 1, 2, 3… từ trên xuống**; đếm từ trên xuống trong ảnh để tìm đúng dòng N.
+  Không cần quan tâm dòng nào là tiêu đề, chú thích hay thơ.
+- Thơ Hán **không có dấu câu**: đừng thêm.
+- Ý nghĩa các cờ ở bản Hán:
+  | Cờ | Nghĩa là |
+  |---|---|
+  | `char_voted` | 2 model thắng model còn lại ở một chữ; liếc qua là được |
+  | `char_disagree`, `char_extra` | các model không thống nhất một chữ: **nhìn ảnh** |
+  | `row_drift:<model>:…` | model đó đọc sai hàng này và đã bị loại; chữ lấy từ các model còn lại |
+  | `row_direction:<model>` | model đó đọc ngược chiều với Qwen, đã lật theo Qwen: **nhìn ảnh xem chữ đầu hàng bên trái có đúng không** |
+  | `row_single` | chỉ còn một model dùng được: **nhìn ảnh** |
+  | `row_disagree` | các model đọc khác hẳn nhau: **nhìn ảnh** |
+  | `row_length`, `row_all_drift` | số chữ không khớp với ảnh: **sửa theo ảnh** |
+  | `row_unread` (hàng toàn `□`) | không model nào đọc được: **gõ từ ảnh** |
+  | `suspect_item` | cụm chữ lặp lại trên nhiều hàng, có thể model bịa chữ: soát cả bài |
+- Bản Việt có 3 loại vùng mỗi bài: Phiên âm, Dịch nghĩa, Dịch thơ. Dòng nhãn ("Phiên âm:"…) cũng tính là một dòng, không cần
+  sửa. Cột `region_part` trong `lines.jsonl` ghi loại vùng (`pa`, `dn`, `dt`).
+- Số chú thích nhỏ (¹ ² ³) hệ thống tự bỏ; còn sót thì xóa tay.
+- 6 bài khó (số hàng Hán khác số dòng phiên âm): T058, T061, T087, T140, T152, T153. Làm tay và báo lại nhóm.
 
-## 4. Gửi lại
-Gửi cho người tổng hợp (một lần, qua chat riêng):
-- `review/tbung/<tên-bạn>.json` (file review)
-- `out/tbung-zh/lines.jsonl` và `out/tbung-vi/lines.jsonl`
-- Ghi rõ đã làm phần nào (1, 2 hoặc 3). Người tổng hợp sẽ ghép ba phần lại.
+Sửa xong, chạy lại hai lệnh `export` ở mục trên (bản Việt thêm `--reviews review/tbung/<tên-bạn>.json`).
 
-## Khi gặp sự cố
-- 6 bài khó (số dòng Hán khác số dòng phiên âm theo vùng cắt): T058, T061, T087, T140, T152, T153. Gặp thì làm tay, báo lại nhóm.
-- Xem tiến độ: `python -X utf8 -m ocr_zh.cli status --workdir work/tbung-zh`.
+## Gửi lại
+Gửi cho người tổng hợp qua chat riêng, một lần:
+- `ocr-zh/review/tbung/<tên-bạn>.json` và `ocr-vi/review/tbung/<tên-bạn>.json`
+- `ocr-zh/out/tbung-zh/lines.jsonl` và `ocr-vi/out/tbung-vi/lines.jsonl`
+- hai file `bundle_han.zip` và `bundle_vi.zip`
+- ghi rõ bạn làm phần nào (1, 2 hoặc 3). Người tổng hợp sẽ ghép ba phần.

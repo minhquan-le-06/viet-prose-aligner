@@ -92,10 +92,13 @@ def text_edits(lines: list[dict]) -> list[dict]:
     return [{"row": k, **e} for k, ln in enumerate(rows) for e in ln.get("edits", [])]
 
 
+CHAR_FLAGS = ("char_", "row_", "layout_", "suspect_item")      # poem regions have no punctuation review
+
+
 def flag_type(flags: list[str]) -> str:
     """Which review a flagged line belongs to: punct, char, or both."""
-    char = any(f.startswith("char_") for f in flags)
-    punct = any(not f.startswith("char_") for f in flags)
+    char = any(f.startswith(CHAR_FLAGS) for f in flags)
+    punct = any(not f.startswith(CHAR_FLAGS) for f in flags)
     return "both" if char and punct else "char" if char else "punct"
 
 

@@ -26,6 +26,18 @@ def fold(ch: str) -> str:
     return _EXTRA.get(out, out) if len(out) == 1 else ch
 
 
+@lru_cache(maxsize=1)
+def _to_traditional():
+    from opencc import OpenCC  # noqa: PLC0415
+
+    return OpenCC("s2t")
+
+
+def is_simplified(ch: str) -> bool:
+    """Is it a simplified form (诗, not 教 or 為)?"""
+    return _to_traditional().convert(ch) != ch
+
+
 def fold_text(text: str) -> str:
     return "".join(fold(ch) for ch in text)
 

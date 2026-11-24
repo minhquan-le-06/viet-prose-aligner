@@ -1,57 +1,97 @@
-"""Split a horizontal Han poem region into text rows, and check that the split looks like a poem.
+"""Split a horizontal Han poem region into text rows, and measure from the image what each row must look like.
 
 The region crop is already exact. Reading one row at a time removes the reading-order problem (a model that reads a
-block may go down the columns or across the rows); each row is a crop of its own. A split that does not look like a
-poem is refused, so the caller can flag the item instead of reading it wrongly.
+block may go down the columns or across the rows). The verse rows stand on a grid, so the image also says how many
+characters a verse row has; a reading with another length drifted, whatever model it came from.
 """
 from __future__ import annotations
 
+from dataclasses import dataclass
+
 import numpy as np
 
-POEM_ROW_COUNTS = (4, 6, 8)     # 絕句, 五言/七言 律詩 with 8 lines; 6 covers 排律 cut short
-MAX_HEIGHT_RATIO = 1.5          # poem rows have the same height; a bigger ratio is a merged or split band
+INK = 140                 # gray level under which a pixel is ink
+MAX_HEIGHT_RATIO = 1.8    # a row this much taller than the median is two rows that touch
+SAME_WIDTH = 0.05         # verse rows of one poem have the same ink width, within this share
+
+
+@dataclass
+class Row:
+    y0: int
+    y1: int
+    x0: int
+    x1: int
+    verse: bool = False
+
+    @property
+    def max_chars(self) -> int:
+        """Characters are about square, so a row cannot hold many more than width / height."""
+        return int(round(1.25 * (self.x1 - self.x0) / max(1, self.y1 - self.y0))) + 2
+
+
+def _runs(mask: np.ndarray, gap: int) -> list[tuple[int, int]]:
+    idx = np.flatnonzero(mask)
+    if not len(idx):
+        return []
+    cut = np.flatnonzero(np.diff(idx) > gap)
+    return [(int(a), int(b) + 1) for a, b in zip(idx[np.r_[0, cut + 1]], idx[np.r_[cut, len(idx) - 1]])]
 
 
 def ink_bands(gray: np.ndarray, min_ink: float = 0.004, gap: int = 4) -> list[tuple[int, int]]:
     """Horizontal bands (y0, y1) that contain ink, separated by gaps taller than `gap` pixels."""
-    ink = gray < 140
-    h, w = gray.shape
-    rows = np.flatnonzero(ink.sum(axis=1) >= max(2, min_ink * w))
-    if not len(rows):
-        return []
-    bands, start, prev = [], int(rows[0]), int(rows[0])
-    for y in rows[1:]:
-        y = int(y)
-        if y - prev > gap:
-            bands.append((start, prev + 1))
-            start = y
-        prev = y
-    bands.append((start, prev + 1))
-    return bands
+    return _runs((gray < INK).sum(axis=1) >= max(2, min_ink * gray.shape[1]), gap)
 
 
-def split_poem(gray: np.ndarray) -> tuple[tuple[list, list] | None, str]:
-    """Return ((header_bands, poem_bands), "ok") when the split looks like a poem, else (None, reason).
-
-    Layout: an optional header (title, and an annotation line when smaller) and then 4, 6 or 8 poem rows of equal
-    height. Anything else is refused so the caller can flag it."""
+def split_rows(gray: np.ndarray) -> tuple[list[Row] | None, str]:
+    """(rows top to bottom, "ok"), or (None, reason) when the bands do not look like separate text rows."""
+    ink, rows = gray < INK, []
     bands = ink_bands(gray)
     if not bands:
         return None, "no ink"
-    heights = np.array([b - a for a, b in bands])
-    # drop specks: a band under a quarter of the median height is not text
-    keep = heights >= 0.25 * np.median(heights)
-    bands = [b for b, k in zip(bands, keep) if k]
-    # try a header of 0, 1 or 2 bands (title, annotation); the rest must be 4, 6 or 8 rows of equal height
-    reasons = []
-    for header in (0, 1, 2):
-        poem = bands[header:]
-        if len(poem) not in POEM_ROW_COUNTS:
-            reasons.append(f"{len(poem)} rows after {header} header")
+    median = float(np.median([b - a for a, b in bands]))
+    for y0, y1 in bands:
+        xs = np.flatnonzero(ink[y0:y1].any(axis=0))
+        # specks go; a thin but long band is a row made of the character 一
+        if y1 - y0 < 0.25 * median and xs[-1] - xs[0] < 0.5 * median:
             continue
-        ph = np.array([b - a for a, b in poem])
-        if ph.max() > MAX_HEIGHT_RATIO * ph.min():
-            reasons.append(f"heights differ after {header} header")
-            continue
-        return (bands[:header], poem), "ok"
-    return None, "; ".join(reasons)
+        rows.append(Row(y0, y1, int(xs[0]), int(xs[-1]) + 1))
+    tallest = max(r.y1 - r.y0 for r in rows)
+    if tallest > MAX_HEIGHT_RATIO * median:
+        return None, f"row of height {tallest}, median {median:.0f}"
+    # verse rows: the largest group of full-height rows with the same ink width (a tie goes to the group of the last row)
+    tall = [r for r in rows if r.y1 - r.y0 >= 0.88 * median]
+    best: list[Row] = []
+    for ref in reversed(tall):
+        w = ref.x1 - ref.x0
+        group = [r for r in tall if abs((r.x1 - r.x0) - w) <= SAME_WIDTH * w and abs(r.x0 - ref.x0) <= SAME_WIDTH * w]
+        if len(group) > len(best):
+            best = group
+    for r in best:
+        r.verse = True
+    return rows, "ok"
+
+
+def verse_length(gray: np.ndarray, rows: list[Row]) -> int | None:
+    """Characters per verse row, counted on the column grid of the verse rows; None when there is no clear grid."""
+    verse = [r for r in rows if r.verse]
+    if len(verse) < 2:
+        return None
+    x0, x1 = min(r.x0 for r in verse), max(r.x1 for r in verse)
+    profile = np.zeros(x1 - x0)
+    for r in verse:
+        profile += (gray[r.y0:r.y1, x0:x1] < INK).any(axis=0)
+    height = float(np.median([r.y1 - r.y0 for r in verse]))
+    cells = [c for c in _runs(profile > 0.12 * len(verse), max(2, int(0.06 * height))) if c[1] - c[0] >= 0.3 * height]
+    if not 3 <= len(cells) <= 12:
+        return None
+    pitch = np.diff([(a + b) / 2 for a, b in cells])
+    return len(cells) if pitch.max() <= 1.35 * pitch.min() else None
+
+
+def middle_gap(gray: np.ndarray, row: Row) -> int:
+    """An x between two characters near the middle of the row (the widest gap there): it cuts the row in two."""
+    cells = _runs((gray[row.y0:row.y1, row.x0:row.x1] < INK).any(axis=0), 2)
+    mid, width = (row.x1 - row.x0) / 2, row.x1 - row.x0
+    gaps = [(b[0] - a[1], (a[1] + b[0]) / 2) for a, b in zip(cells, cells[1:])]
+    near = [g for g in gaps if abs(g[1] - mid) <= 0.2 * width]
+    return row.x0 + int(max(near)[1] if near else mid)

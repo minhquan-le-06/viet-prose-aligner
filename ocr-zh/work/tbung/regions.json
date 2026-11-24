@@ -24664,9 +24664,34 @@
    "cont_guess"
   ],
   "fix_notes": [
-   "rows split across page: merged with/into T108"
+   "rows split across page: merged with/into T108",
+   "tr_region moved from T108"
   ],
-  "tr_region": []
+  "tr_region": [
+   {
+    "part": "dn",
+    "regions": [
+     {
+      "page": 277,
+      "bbox_px": [
+       169.8427145638673,
+       987.6260423593905,
+       947.9884099157462,
+       1237.947840426305
+      ]
+     },
+     {
+      "page": 278,
+      "bbox_px": [
+       197.88293806351956,
+       126.61294555664062,
+       812.5945960470716,
+       288.7579040527344
+      ]
+     }
+    ]
+   }
+  ]
  },
  {
   "item_id": "T108",
@@ -24698,31 +24723,7 @@
    "pa rebuilt from text layer",
    "rows split across page: merged with/into T107"
   ],
-  "tr_region": [
-   {
-    "part": "dn",
-    "regions": [
-     {
-      "page": 277,
-      "bbox_px": [
-       169.8427145638673,
-       987.6260423593905,
-       947.9884099157462,
-       1237.947840426305
-      ]
-     },
-     {
-      "page": 278,
-      "bbox_px": [
-       197.88293806351956,
-       126.61294555664062,
-       812.5945960470716,
-       288.7579040527344
-      ]
-     }
-    ]
-   }
-  ]
+  "tr_region": []
  },
  {
   "item_id": "T109",
@@ -26666,9 +26667,34 @@
    "odd_row_count"
   ],
   "fix_notes": [
-   "rows split across page: merged with/into T118"
+   "rows split across page: merged with/into T118",
+   "tr_region moved from T118"
   ],
-  "tr_region": []
+  "tr_region": [
+   {
+    "part": "dn",
+    "regions": [
+     {
+      "page": 291,
+      "bbox_px": [
+       168.78577705945833,
+       794.9952150061587,
+       940.1809612157756,
+       1155.1524738214976
+      ]
+     },
+     {
+      "page": 292,
+      "bbox_px": [
+       231.78051519396422,
+       127.90744794015232,
+       743.1875625109046,
+       197.6055680739754
+      ]
+     }
+    ]
+   }
+  ]
  },
  {
   "item_id": "T118",
@@ -26700,31 +26726,7 @@
    "pa rebuilt from text layer",
    "rows split across page: merged with/into T117"
   ],
-  "tr_region": [
-   {
-    "part": "dn",
-    "regions": [
-     {
-      "page": 291,
-      "bbox_px": [
-       168.78577705945833,
-       794.9952150061587,
-       940.1809612157756,
-       1155.1524738214976
-      ]
-     },
-     {
-      "page": 292,
-      "bbox_px": [
-       231.78051519396422,
-       127.90744794015232,
-       743.1875625109046,
-       197.6055680739754
-      ]
-     }
-    ]
-   }
-  ]
+  "tr_region": []
  },
  {
   "item_id": "T119",
@@ -32482,40 +32484,8 @@
    "count_mismatch"
   ],
   "fix_notes": [
-   "merged Hán rows of T144"
-  ],
-  "tr_region": []
- },
- {
-  "item_id": "T144",
-  "section": "xuong-hoa",
-  "han": [
-   {
-    "page": 343,
-    "bbox_px": [
-     347,
-     120,
-     801,
-     378
-    ]
-   }
-  ],
-  "title_han": null,
-  "ann_han": null,
-  "ky_han": null,
-  "han_rows": [],
-  "pa": [],
-  "pa_title_line_idx": null,
-  "n_han_rows": 3,
-  "n_pa_lines": 0,
-  "flags": [
-   "han_no_pa",
-   "odd_row_count"
-  ],
-  "fix_notes": [
-   "pa rebuilt from text layer",
-   "merged into T143",
-   "pa dropped (merged into T143)"
+   "merged Hán rows of T144",
+   "tr_region moved from T144"
   ],
   "tr_region": [
    {
@@ -32556,6 +32526,39 @@
     ]
    }
   ]
+ },
+ {
+  "item_id": "T144",
+  "section": "xuong-hoa",
+  "han": [
+   {
+    "page": 343,
+    "bbox_px": [
+     347,
+     120,
+     801,
+     378
+    ]
+   }
+  ],
+  "title_han": null,
+  "ann_han": null,
+  "ky_han": null,
+  "han_rows": [],
+  "pa": [],
+  "pa_title_line_idx": null,
+  "n_han_rows": 3,
+  "n_pa_lines": 0,
+  "flags": [
+   "han_no_pa",
+   "odd_row_count"
+  ],
+  "fix_notes": [
+   "pa rebuilt from text layer",
+   "merged into T143",
+   "pa dropped (merged into T143)"
+  ],
+  "tr_region": []
  },
  {
   "item_id": "T145",
