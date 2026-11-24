@@ -1,0 +1,4315 @@
+{
+ "items": {
+  "10:1": {
+   "applied": false,
+   "at": "2026-11-24T22:08:07",
+   "base": "收來百室喜皆盈",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 23"
+   ],
+   "idx": 1,
+   "orig": "收來百室喜皆盈",
+   "page": 10,
+   "text": "收來百室喜皆盈"
+  },
+  "10:2": {
+   "applied": false,
+   "at": "2026-11-24T22:08:10",
+   "base": "矧今天啓興王瑞",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "矧今天啓興王瑞",
+   "page": 10,
+   "text": "矧今天啓興王瑞"
+  },
+  "11:1": {
+   "applied": false,
+   "at": "2026-11-24T22:08:14",
+   "base": "粵自神農初藝時",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "粵自神農初藝時",
+   "page": 11,
+   "text": "粵自神農初藝時"
+  },
+  "11:2": {
+   "applied": false,
+   "at": "2026-11-24T22:09:05",
+   "base": "穀名有黍土咸宜",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 2,
+   "orig": "穀名有黍土咸宜",
+   "page": 11,
+   "text": "穀名有黍土咸宜"
+  },
+  "11:3": {
+   "applied": false,
+   "at": "2026-11-24T22:09:10",
+   "base": "嘉苗得雨芃芃秀",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "嘉苗得雨芃芃秀",
+   "page": 11,
+   "text": "嘉苗得雨芃芃秀"
+  },
+  "11:4": {
+   "applied": false,
+   "at": "2026-11-24T22:09:16",
+   "base": "好穗如雲累累垂",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 4,
+   "orig": "好穗如雲累累垂",
+   "page": 11,
+   "text": "好穗如雲累累垂"
+  },
+  "11:6": {
+   "applied": false,
+   "at": "2026-11-24T22:09:20",
+   "base": "周公愛主寓陳詩",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "周公愛主寓陳詩",
+   "page": 11,
+   "text": "周公愛主寓陳詩"
+  },
+  "11:7": {
+   "applied": false,
+   "at": "2026-11-24T22:09:22",
+   "base": "蒸民乃粒功為大",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "蒸民乃粒功為大",
+   "page": 11,
+   "text": "蒸民乃粒功為大"
+  },
+  "11:8": {
+   "applied": false,
+   "at": "2026-11-24T22:09:26",
+   "base": "但願皇王稼穡知",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "但願皇王稼穡知",
+   "page": 11,
+   "text": "但願皇王稼穡知"
+  },
+  "12:1": {
+   "applied": false,
+   "at": "2026-11-24T22:09:53",
+   "base": "稻秫菰粱種種生",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "粱",
+     "kind": "disagree",
+     "pos": 3,
+     "text": "粱",
+     "votes": {
+      "hpage": "梁"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "稻秫菰粱種種生",
+   "page": 12,
+   "text": "稻秫菰梁種種生"
+  },
+  "12:2": {
+   "applied": false,
+   "at": "2026-11-24T22:10:00",
+   "base": "穀中亦有稷為名",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "穀中亦有稷為名",
+   "page": 12,
+   "text": "穀中亦有稷為名"
+  },
+  "12:3": {
+   "applied": false,
+   "at": "2026-11-24T22:10:04",
+   "base": "春來穟穟苗誇好",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 20"
+   ],
+   "idx": 3,
+   "orig": "春來穟穟苗誇好",
+   "page": 12,
+   "text": "春來穟穟苗誇好"
+  },
+  "12:4": {
+   "applied": false,
+   "at": "2026-11-24T22:10:08",
+   "base": "秋到穰穰穗競榮",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "秋到穰穰穗競榮",
+   "page": 12,
+   "text": "秋到穰穰穗競榮"
+  },
+  "13:1": {
+   "applied": false,
+   "at": "2026-11-24T22:10:14",
+   "base": "馨香廟薦備粢盛",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 1,
+   "orig": "馨香廟薦備粢盛",
+   "page": 13,
+   "text": "馨香廟薦備粢盛"
+  },
+  "13:2": {
+   "applied": false,
+   "at": "2026-11-24T22:10:19",
+   "base": "年豐正是農夫慶",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "年豐正是農夫慶",
+   "page": 13,
+   "text": "年豐正是農夫慶"
+  },
+  "13:3": {
+   "applied": false,
+   "at": "2026-11-24T22:10:21",
+   "base": "喜起歌賡樂太平",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "喜起歌賡樂太平",
+   "page": 13,
+   "text": "喜起歌賡樂太平"
+  },
+  "14:1": {
+   "applied": false,
+   "at": "2026-11-24T22:10:29",
+   "base": "說見葩經號接余",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "說見葩經號接余",
+   "page": 14,
+   "text": "說見葩經號接余"
+  },
+  "14:2": {
+   "applied": false,
+   "at": "2026-11-24T22:10:36",
+   "base": "根生水底異園蔬",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "根生水底異園蔬",
+   "page": 14,
+   "text": "根生水底異園蔬"
+  },
+  "14:3": {
+   "applied": false,
+   "at": "2026-11-24T22:10:41",
+   "base": "參差葉向波中泛",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "參差葉向波中泛",
+   "page": 14,
+   "text": "參差葉向波中泛"
+  },
+  "14:4": {
+   "applied": false,
+   "at": "2026-11-24T22:10:52",
+   "base": "肥嫩蕪常釵股如",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "蕪",
+     "kind": "disagree",
+     "pos": 2,
+     "text": "蕪",
+     "votes": {
+      "hpage": "莖"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "肥嫩蕪常釵股如",
+   "page": 14,
+   "text": "肥嫩莖常釵股如"
+  },
+  "14:5": {
+   "applied": false,
+   "at": "2026-11-24T22:11:05",
+   "base": "柔順有同文后德",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "柔順有同文后德",
+   "page": 14,
+   "text": "柔順有同文后德"
+  },
+  "14:6": {
+   "applied": false,
+   "at": "2026-11-24T22:11:19",
+   "base": "潔芳可為廟庭蒞",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "蒞",
+     "kind": "disagree",
+     "pos": 6,
+     "text": "蒞",
+     "votes": {
+      "hpage": "葅"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 6,
+   "orig": "潔芳可為廟庭蒞",
+   "page": 14,
+   "text": "潔芳可為廟庭葅"
+  },
+  "14:7": {
+   "applied": false,
+   "at": "2026-11-24T22:12:12",
+   "base": "况如脆美偏空酒",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "况如脆美偏空酒",
+   "page": 14,
+   "text": "况如脆美偏空酒"
+  },
+  "15:1": {
+   "applied": false,
+   "at": "2026-11-24T22:12:16",
+   "base": "葛類原來不一名",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "葛類原來不一名",
+   "page": 15,
+   "text": "葛類原來不一名"
+  },
+  "15:3": {
+   "applied": false,
+   "at": "2026-11-24T22:14:05",
+   "base": "花生夏仲爭開豔",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "花生夏仲爭開豔",
+   "page": 15,
+   "text": "花生夏仲爭開艷"
+  },
+  "15:4": {
+   "applied": false,
+   "at": "2026-11-24T22:14:13",
+   "base": "實向秋先早結成",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:multi-line"
+   ],
+   "idx": 4,
+   "orig": "實向秋先早結成",
+   "page": 15,
+   "text": "實向秋先早結成"
+  },
+  "15:5": {
+   "applied": false,
+   "at": "2026-11-24T22:14:21",
+   "base": "樛木曾聞稱樂德",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "樛木曾聞稱樂德",
+   "page": 15,
+   "text": "樛木曾聞稱樂德"
+  },
+  "15:6": {
+   "applied": false,
+   "at": "2026-11-24T22:14:28",
+   "base": "旄丘何至動憂情",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "旄丘何至動憂情",
+   "page": 15,
+   "text": "旄丘何至動憂情"
+  },
+  "16:0": {
+   "applied": false,
+   "at": "2026-11-24T22:14:32",
+   "base": "一般物有一般理",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 0,
+   "orig": "一般物有一般理",
+   "page": 16,
+   "text": "一般物有一般理"
+  },
+  "16:1": {
+   "applied": false,
+   "at": "2026-11-24T22:14:37",
+   "base": "君子須當格致精",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 1,
+   "orig": "君子須當格致精",
+   "page": 16,
+   "text": "君子須當格致精"
+  },
+  "17:2": {
+   "applied": false,
+   "at": "2026-11-24T22:14:42",
+   "base": "酷愛江東水上蘋",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:length 9",
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "酷愛江東水上蘋",
+   "page": 17,
+   "text": "酷愛江東水上蘋"
+  },
+  "17:3": {
+   "applied": false,
+   "at": "2026-11-24T22:15:05",
+   "base": "茁葉每於春以後",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "茁葉每於春以後",
+   "page": 17,
+   "text": "茁葉每於春以後"
+  },
+  "17:4": {
+   "applied": false,
+   "at": "2026-11-24T22:15:12",
+   "base": "托根都是水之濱",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "托根都是水之濱",
+   "page": 17,
+   "text": "托根都是水之濱"
+  },
+  "17:6": {
+   "applied": false,
+   "at": "2026-11-24T22:15:21",
+   "base": "宗廟虔將禮意新",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "宗廟虔將禮意新",
+   "page": 17,
+   "text": "宗廟虔將禮意新"
+  },
+  "17:8": {
+   "applied": false,
+   "at": "2026-11-24T22:15:34",
+   "base": "釋來葩傳豈無因",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "釋來葩傳豈無因",
+   "page": 17,
+   "text": "釋來葩傳豈無因"
+  },
+  "18:2": {
+   "applied": false,
+   "at": "2026-11-24T22:15:49",
+   "base": "生來種種異而同",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "生來種種異而同",
+   "page": 18,
+   "text": "生來種種異而同"
+  },
+  "18:3": {
+   "applied": false,
+   "at": "2026-11-24T22:15:56",
+   "base": "葉浮荇上青鋪水",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "葉浮荇上青鋪水",
+   "page": 18,
+   "text": "葉浮荇上青鋪水"
+  },
+  "18:4": {
+   "applied": false,
+   "at": "2026-11-24T22:16:45",
+   "base": "風起白邊蘋長莖",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "風起白邊蘋長莖",
+   "page": 18,
+   "text": "莖長蘋邊白起風"
+  },
+  "19:0": {
+   "applied": false,
+   "at": "2026-11-24T22:16:54",
+   "base": "仙指薄於行潦采",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 0,
+   "orig": "仙指薄於行潦采",
+   "page": 19,
+   "text": "仙指薄於行潦采"
+  },
+  "19:1": {
+   "applied": false,
+   "at": "2026-11-24T22:16:58",
+   "base": "敬心厚可廟庭供",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 23"
+   ],
+   "idx": 1,
+   "orig": "敬心厚可廟庭供",
+   "page": 19,
+   "text": "敬心厚可廟庭供"
+  },
+  "19:2": {
+   "applied": false,
+   "at": "2026-11-24T22:17:04",
+   "base": "服章况又施文采",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:multi-line"
+   ],
+   "idx": 2,
+   "orig": "服章况又施文采",
+   "page": 19,
+   "text": "服章况又施文采"
+  },
+  "19:3": {
+   "applied": false,
+   "at": "2026-11-24T22:17:09",
+   "base": "這裡方知有化工",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "這裡方知有化工",
+   "page": 19,
+   "text": "這裡方知有化工"
+  },
+  "1:2": {
+   "applied": false,
+   "at": "2026-11-24T21:58:59",
+   "base": "禽中惟爾異諸禽",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "禽中惟爾異諸禽",
+   "page": 1,
+   "text": "禽中惟爾異諸禽"
+  },
+  "1:3": {
+   "applied": false,
+   "at": "2026-11-24T21:59:08",
+   "base": "于飛日弄差池羽",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 3,
+   "orig": "于飛日弄差池羽",
+   "page": 1,
+   "text": "于飛日弄差池羽"
+  },
+  "1:4": {
+   "applied": false,
+   "at": "2026-11-24T21:59:14",
+   "base": "學語時聞上下音",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "學語時聞上下音",
+   "page": 1,
+   "text": "學語時聞上下音"
+  },
+  "1:5": {
+   "applied": false,
+   "at": "2026-11-24T21:59:20",
+   "base": "遺卵曾呈商契瑞",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 5,
+   "orig": "遺卵曾呈商契瑞",
+   "page": 1,
+   "text": "遺卵曾呈商契瑞"
+  },
+  "1:6": {
+   "applied": false,
+   "at": "2026-11-24T21:59:58",
+   "base": "述懷易起衛姜吟",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 6,
+   "orig": "述懷易起衛姜吟",
+   "page": 1,
+   "text": "述懷易起衛姜吟"
+  },
+  "1:8": {
+   "applied": false,
+   "at": "2026-11-24T22:00:04",
+   "base": "鷹隼無勞搏擊心",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "鷹隼無勞搏擊心",
+   "page": 1,
+   "text": "鷹隼無勞搏擊心"
+  },
+  "20:1": {
+   "applied": false,
+   "at": "2026-11-24T22:17:13",
+   "base": "時惟首夏尚清和",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "時惟首夏尚清和",
+   "page": 20,
+   "text": "時惟首夏尚清和"
+  },
+  "20:2": {
+   "applied": false,
+   "at": "2026-11-24T22:17:18",
+   "base": "彼澤之陂花有荷",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "彼澤之陂花有荷",
+   "page": 20,
+   "text": "彼澤之陂花有荷"
+  },
+  "20:3": {
+   "applied": false,
+   "at": "2026-11-24T22:17:23",
+   "base": "西子曉粧紅映水",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "西子曉粧紅映水",
+   "page": 20,
+   "text": "西子曉粧紅映水"
+  },
+  "20:4": {
+   "applied": false,
+   "at": "2026-11-24T22:17:30",
+   "base": "太真新浴白澄波",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "太真新浴白澄波",
+   "page": 20,
+   "text": "太真新浴白澄波"
+  },
+  "20:7": {
+   "applied": false,
+   "at": "2026-11-24T22:17:38",
+   "base": "君子方知君子操",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "君子方知君子操",
+   "page": 20,
+   "text": "君子方知君子操"
+  },
+  "21:2": {
+   "applied": false,
+   "at": "2026-11-24T22:17:46",
+   "base": "芳標人仰聖之清",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "芳標人仰聖之清",
+   "page": 21,
+   "text": "芳標人仰聖之清"
+  },
+  "21:4": {
+   "applied": false,
+   "at": "2026-11-24T22:17:51",
+   "base": "風月相知耐久情",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "風月相知耐久情",
+   "page": 21,
+   "text": "風月相知耐久情"
+  },
+  "21:5": {
+   "applied": false,
+   "at": "2026-11-24T22:17:57",
+   "base": "肯向西湖誇逸節",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "肯向西湖誇逸節",
+   "page": 21,
+   "text": "肯向西湖誇逸節"
+  },
+  "21:6": {
+   "applied": false,
+   "at": "2026-11-24T22:18:00",
+   "base": "好來東閣掇奇英",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "好來東閣掇奇英",
+   "page": 21,
+   "text": "好來東閣掇奇英"
+  },
+  "22:0": {
+   "applied": false,
+   "at": "2026-11-24T22:18:19",
+   "base": "用名相宰時孚鼎調春占",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 0,
+   "orig": "用名相宰時孚鼎調春占",
+   "page": 22,
+   "text": "占春調鼎孚時宰相名用"
+  },
+  "22:1": {
+   "applied": false,
+   "at": "2026-11-24T22:19:28",
+   "base": "不負花中宰",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 1,
+   "orig": "不負花中宰",
+   "page": 22,
+   "text": "不負花中宰相名"
+  },
+  "23:2": {
+   "applied": false,
+   "at": "2026-11-24T22:19:33",
+   "base": "紫綺青房惹得名",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "紫綺青房惹得名",
+   "page": 23,
+   "text": "紫綺青房惹得名"
+  },
+  "23:4": {
+   "applied": false,
+   "at": "2026-11-24T22:19:40",
+   "base": "照鄰實結映星明",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "照鄰實結映星明",
+   "page": 23,
+   "text": "照鄰實結映星明"
+  },
+  "23:5": {
+   "applied": false,
+   "at": "2026-11-24T22:19:45",
+   "base": "譽騰物二桃其弟",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "譽騰物二桃其弟",
+   "page": 23,
+   "text": "譽騰物二桃其弟"
+  },
+  "23:7": {
+   "applied": false,
+   "at": "2026-11-24T22:19:50",
+   "base": "擅得中州聲價重",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "擅得中州聲價重",
+   "page": 23,
+   "text": "擅得中州聲價重"
+  },
+  "23:8": {
+   "applied": false,
+   "at": "2026-11-24T22:19:54",
+   "base": "果珍端可報之瓊",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "果珍端可報之瓊",
+   "page": 23,
+   "text": "果珍端可報之瓊"
+  },
+  "24:3": {
+   "applied": false,
+   "at": "2026-11-24T22:20:02",
+   "base": "高標挺出雲霄迥",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:length 5",
+    "row_drift:cols:length 15"
+   ],
+   "idx": 3,
+   "orig": "高標挺出雲霄迥",
+   "page": 24,
+   "text": "高標挺出雲霄迥"
+  },
+  "24:6": {
+   "applied": false,
+   "at": "2026-11-24T22:20:07",
+   "base": "溫公望久注生靈",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "溫公望久注生靈",
+   "page": 24,
+   "text": "溫公望久注生靈"
+  },
+  "24:7": {
+   "applied": false,
+   "at": "2026-11-24T22:20:11",
+   "base": "春來更喜龍孫長",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "春來更喜龍孫長",
+   "page": 24,
+   "text": "春來更喜龍孫長"
+  },
+  "24:8": {
+   "applied": false,
+   "at": "2026-11-24T22:20:15",
+   "base": "繼襲侯封列筍庭",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "繼襲侯封列筍庭",
+   "page": 24,
+   "text": "繼襲侯封列筍庭"
+  },
+  "25:1": {
+   "applied": false,
+   "at": "2026-11-24T22:20:19",
+   "base": "氣得於天物物同",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 15"
+   ],
+   "idx": 1,
+   "orig": "氣得於天物物同",
+   "page": 25,
+   "text": "氣得於天物物同"
+  },
+  "25:2": {
+   "applied": false,
+   "at": "2026-11-24T22:20:34",
+   "base": "誰將四種別梧桐",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "誰將四種別梧桐",
+   "page": 25,
+   "text": "誰將四種別梧桐"
+  },
+  "25:3": {
+   "applied": false,
+   "at": "2026-11-24T22:20:42",
+   "base": "高岡夜照千枝月",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "高岡夜照千枝月",
+   "page": 25,
+   "text": "高岡夜照千枝月"
+  },
+  "25:4": {
+   "applied": false,
+   "at": "2026-11-24T22:20:53",
+   "base": "金井秋傳萬葉風",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "金井秋傳萬葉風",
+   "page": 25,
+   "text": "金井秋傳萬葉風"
+  },
+  "25:6": {
+   "applied": false,
+   "at": "2026-11-24T22:20:56",
+   "base": "歌形伐瑟衛文公",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "歌形伐瑟衛文公",
+   "page": 25,
+   "text": "歌形伐瑟衛文公"
+  },
+  "26:0": {
+   "applied": false,
+   "at": "2026-11-24T22:21:02",
+   "base": "有詩引得鳴朝鳳",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 0,
+   "orig": "有詩引得鳴朝鳳",
+   "page": 26,
+   "text": "有詩引得鳴朝鳳"
+  },
+  "26:1": {
+   "applied": false,
+   "at": "2026-11-24T22:21:06",
+   "base": "壓倒園林百萬叢",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 1,
+   "orig": "壓倒園林百萬叢",
+   "page": 26,
+   "text": "壓倒園林百萬叢"
+  },
+  "27:1": {
+   "applied": false,
+   "at": "2026-11-24T22:21:09",
+   "base": "柏葉松身異種生",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 23"
+   ],
+   "idx": 1,
+   "orig": "柏葉松身異種生",
+   "page": 27,
+   "text": "柏葉松身異種生"
+  },
+  "27:2": {
+   "applied": false,
+   "at": "2026-11-24T22:21:13",
+   "base": "阿誰木以檜為名",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "阿誰木以檜為名",
+   "page": 27,
+   "text": "阿誰木以檜為名"
+  },
+  "27:3": {
+   "applied": false,
+   "at": "2026-11-24T22:21:17",
+   "base": "昂霄聳壑標堪仰",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 3,
+   "orig": "昂霄聳壑標堪仰",
+   "page": 27,
+   "text": "昂霄聳壑標堪仰"
+  },
+  "27:5": {
+   "applied": false,
+   "at": "2026-11-24T22:21:25",
+   "base": "譜在葩詩時取重",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "譜在葩詩時取重",
+   "page": 27,
+   "text": "譜在葩詩時取重"
+  },
+  "27:6": {
+   "applied": false,
+   "at": "2026-11-24T22:21:28",
+   "base": "名垂禹貢價非輕",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "名垂禹貢價非輕",
+   "page": 27,
+   "text": "名垂禹貢價非輕"
+  },
+  "27:7": {
+   "applied": false,
+   "at": "2026-11-24T22:21:31",
+   "base": "濟川用汝作舟楫",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "濟川用汝作舟楫",
+   "page": 27,
+   "text": "濟川用汝作舟楫"
+  },
+  "27:8": {
+   "applied": false,
+   "at": "2026-11-24T22:21:37",
+   "base": "副我皇王倚望情",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "副我皇王倚望情",
+   "page": 27,
+   "text": "副我皇王倚望情"
+  },
+  "28:0": {
+   "applied": false,
+   "at": "2026-11-24T22:21:39",
+   "base": "檀",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 0,
+   "orig": "檀",
+   "page": 28,
+   "text": "檀"
+  },
+  "28:1": {
+   "applied": false,
+   "at": "2026-11-24T22:21:42",
+   "base": "許多物有許多般",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 1,
+   "orig": "許多物有許多般",
+   "page": 28,
+   "text": "許多物有許多般"
+  },
+  "28:2": {
+   "applied": false,
+   "at": "2026-11-24T22:21:45",
+   "base": "這裡那知樹有檀",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 2,
+   "orig": "這裡那知樹有檀",
+   "page": 28,
+   "text": "這裡那知樹有檀"
+  },
+  "29:0": {
+   "applied": false,
+   "at": "2026-11-24T22:21:50",
+   "base": "滑澤青皮滋雨潤",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 0,
+   "orig": "滑澤青皮滋雨潤",
+   "page": 29,
+   "text": "滑澤青皮滋雨潤"
+  },
+  "29:1": {
+   "applied": false,
+   "at": "2026-11-24T22:21:53",
+   "base": "堅貞素節傲霜寒",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 1,
+   "orig": "堅貞素節傲霜寒",
+   "page": 29,
+   "text": "堅貞素節傲霜寒"
+  },
+  "29:2": {
+   "applied": false,
+   "at": "2026-11-24T22:21:58",
+   "base": "材生本是天心厚",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "材生本是天心厚",
+   "page": 29,
+   "text": "材生本是天心厚"
+  },
+  "29:3": {
+   "applied": false,
+   "at": "2026-11-24T22:22:03",
+   "base": "輪琢全歸梓匠觀",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "輪琢全歸梓匠觀",
+   "page": 29,
+   "text": "輪琢全歸梓匠觀"
+  },
+  "29:4": {
+   "applied": false,
+   "at": "2026-11-24T22:22:07",
+   "base": "一入葩詩形品藻",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "一入葩詩形品藻",
+   "page": 29,
+   "text": "一入葩詩形品藻"
+  },
+  "29:5": {
+   "applied": false,
+   "at": "2026-11-24T22:22:13",
+   "base": "香聲留取後人看",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "香聲留取後人看",
+   "page": 29,
+   "text": "香聲留取後人看"
+  },
+  "2:0": {
+   "applied": false,
+   "at": "2026-11-24T22:00:06",
+   "base": "雁",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 0,
+   "orig": "雁",
+   "page": 2,
+   "text": "雁"
+  },
+  "2:1": {
+   "applied": false,
+   "at": "2026-11-24T22:04:42",
+   "base": "生陽得氣正天受",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 1,
+   "orig": "生陽得氣正天受",
+   "page": 2,
+   "text": "受天正氣得陽生"
+  },
+  "2:2": {
+   "applied": false,
+   "at": "2026-11-24T22:05:24",
+   "base": "名識共人南國北",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 2,
+   "orig": "名識共人南國北",
+   "page": 2,
+   "text": "北國南人共識名"
+  },
+  "30:2": {
+   "applied": false,
+   "at": "2026-11-24T22:22:21",
+   "base": "才非專對使奚堪",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "才非專對使奚堪",
+   "page": 30,
+   "text": "才非專對使奚堪"
+  },
+  "30:6": {
+   "applied": false,
+   "at": "2026-11-24T22:22:32",
+   "base": "皇華五善愧非諳",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "皇華五善愧非諳",
+   "page": 30,
+   "text": "皇華五善愧非諳"
+  },
+  "30:8": {
+   "applied": false,
+   "at": "2026-11-24T22:23:01",
+   "base": "南北生活維萬億",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "南北生活維萬億",
+   "page": 30,
+   "text": "億萬維活生北南"
+  },
+  "31:2": {
+   "applied": false,
+   "at": "2026-11-24T22:23:47",
+   "base": "萬里馳驅原隰間",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "萬里馳驅原隰間",
+   "page": 31,
+   "text": "萬里馳驅原隰間"
+  },
+  "31:3": {
+   "applied": false,
+   "at": "2026-11-24T22:23:57",
+   "base": "越溪渡壑到穿山",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "越溪渡壑到穿山",
+   "page": 31,
+   "text": "越溪渡壑到穿山"
+  },
+  "31:4": {
+   "applied": false,
+   "at": "2026-11-24T22:24:01",
+   "base": "迎人鳥弄娛歌舌",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "迎人鳥弄娛歌舌",
+   "page": 31,
+   "text": "迎人鳥弄娛歌舌"
+  },
+  "31:5": {
+   "applied": false,
+   "at": "2026-11-24T22:24:15",
+   "base": "邀客花開粲笑顏",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "邀客花開粲笑顏",
+   "page": 31,
+   "text": "邀客花開粲笑顏"
+  },
+  "31:6": {
+   "applied": false,
+   "at": "2026-11-24T22:24:19",
+   "base": "命速郵傳行上德",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "命速郵傳行上德",
+   "page": 31,
+   "text": "命速郵傳行上德"
+  },
+  "31:7": {
+   "applied": false,
+   "at": "2026-11-24T22:24:27",
+   "base": "貢隨輦至達重關",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "貢隨輦至達重關",
+   "page": 31,
+   "text": "貢隨輦至達重關"
+  },
+  "31:8": {
+   "applied": false,
+   "at": "2026-11-24T22:24:33",
+   "base": "朝廷有道民無事",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "朝廷有道民無事",
+   "page": 31,
+   "text": "朝廷有道民無事"
+  },
+  "31:9": {
+   "applied": false,
+   "at": "2026-11-24T22:24:39",
+   "base": "肥馬輕裘任往還",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 9,
+   "orig": "肥馬輕裘任往還",
+   "page": 31,
+   "text": "肥馬輕裘任往還"
+  },
+  "32:1": {
+   "applied": false,
+   "at": "2026-11-24T22:24:45",
+   "base": "客自山西到廣西",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "客自山西到廣西",
+   "page": 32,
+   "text": "客自山西到廣西"
+  },
+  "32:2": {
+   "applied": false,
+   "at": "2026-11-24T22:24:51",
+   "base": "越來行禮執璋圭",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "越來行禮執璋圭",
+   "page": 32,
+   "text": "越來行禮執璋圭"
+  },
+  "32:4": {
+   "applied": false,
+   "at": "2026-11-24T22:24:56",
+   "base": "夾道人迎新使黎",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "夾道人迎新使黎",
+   "page": 32,
+   "text": "夾道人迎新使黎"
+  },
+  "32:5": {
+   "applied": false,
+   "at": "2026-11-24T22:25:02",
+   "base": "禮樂衣冠千里共",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "禮樂衣冠千里共",
+   "page": 32,
+   "text": "禮樂衣冠千里共"
+  },
+  "32:8": {
+   "applied": false,
+   "at": "2026-11-24T22:25:09",
+   "base": "恆北衡南高與齊",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "恆北衡南高與齊",
+   "page": 32,
+   "text": "恆北衡南高與齊"
+  },
+  "33:0": {
+   "applied": false,
+   "at": "2026-11-24T22:25:11",
+   "base": "瘦嶺梅",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 0,
+   "orig": "瘦嶺梅",
+   "page": 33,
+   "text": "瘦嶺梅"
+  },
+  "33:1": {
+   "applied": false,
+   "at": "2026-11-24T22:25:16",
+   "base": "嶽北有古梅六七株",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 1,
+   "orig": "嶽北有古梅六七株",
+   "page": 33,
+   "text": "嶽北有古梅六七株"
+  },
+  "33:10": {
+   "applied": false,
+   "at": "2026-11-24T22:26:12",
+   "base": "不負花中第一魁",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 10,
+   "orig": "不負花中第一魁",
+   "page": 33,
+   "text": "不負花中第一魁"
+  },
+  "33:2": {
+   "applied": false,
+   "at": "2026-11-24T22:25:20",
+   "base": "英州司寇所植三十株",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 2,
+   "orig": "英州司寇所植三十株",
+   "page": 33,
+   "text": "英州司寇所植三十株"
+  },
+  "33:3": {
+   "applied": false,
+   "at": "2026-11-24T22:25:26",
+   "base": "我是梅巖試問梅",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 3,
+   "orig": "我是梅巖試問梅",
+   "page": 33,
+   "text": "我是梅巖試問梅"
+  },
+  "33:4": {
+   "applied": false,
+   "at": "2026-11-24T22:25:31",
+   "base": "今逢大瘦嶺頭來",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 4,
+   "orig": "今逢大瘦嶺頭來",
+   "page": 33,
+   "text": "今逢大瘦嶺頭來"
+  },
+  "33:5": {
+   "applied": false,
+   "at": "2026-11-24T22:25:36",
+   "base": "霜前霜後經年耐",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 5,
+   "orig": "霜前霜後經年耐",
+   "page": 33,
+   "text": "霜前霜後經年耐"
+  },
+  "33:6": {
+   "applied": false,
+   "at": "2026-11-24T22:25:44",
+   "base": "枝北枝南幾度開",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 6,
+   "orig": "枝北枝南幾度開",
+   "page": 33,
+   "text": "枝北枝南幾度開"
+  },
+  "33:7": {
+   "applied": false,
+   "at": "2026-11-24T22:25:56",
+   "base": "疏影暗香風月客",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 7,
+   "orig": "疏影暗香風月客",
+   "page": 33,
+   "text": "疏影暗香風月客"
+  },
+  "33:8": {
+   "applied": false,
+   "at": "2026-11-24T22:26:02",
+   "base": "芳名佳實廟堂材",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 8,
+   "orig": "芳名佳實廟堂材",
+   "page": 33,
+   "text": "芳名佳實廟堂材"
+  },
+  "33:9": {
+   "applied": false,
+   "at": "2026-11-24T22:26:07",
+   "base": "調羹相有調羹子",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 9,
+   "orig": "調羹相有調羹子",
+   "page": 33,
+   "text": "調羹相有調羹子"
+  },
+  "34:1": {
+   "applied": false,
+   "at": "2026-11-24T22:26:17",
+   "base": "薰風隨我自南來",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "薰風隨我自南來",
+   "page": 34,
+   "text": "薰風隨我自南來"
+  },
+  "34:3": {
+   "applied": false,
+   "at": "2026-11-24T22:26:23",
+   "base": "擬向帝前歌帝德",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 3,
+   "orig": "擬向帝前歌帝德",
+   "page": 34,
+   "text": "擬向帝前歌帝德"
+  },
+  "34:4": {
+   "applied": false,
+   "at": "2026-11-24T22:26:27",
+   "base": "解吾民愠阜民財",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "解吾民愠阜民財",
+   "page": 34,
+   "text": "解吾民愠阜民財"
+  },
+  "35:1": {
+   "applied": false,
+   "at": "2026-11-24T22:26:31",
+   "base": "望外廬山山又山",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "望外廬山山又山",
+   "page": 35,
+   "text": "望外廬山山又山"
+  },
+  "35:2": {
+   "applied": false,
+   "at": "2026-11-24T22:26:36",
+   "base": "鄱陽湖上到觀瀾",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "鄱陽湖上到觀瀾",
+   "page": 35,
+   "text": "鄱陽湖上到觀瀾"
+  },
+  "35:4": {
+   "applied": false,
+   "at": "2026-11-24T22:26:42",
+   "base": "逐浪花開芍藥盤",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "逐浪花開芍藥盤",
+   "page": 35,
+   "text": "逐浪花開芍藥盤"
+  },
+  "35:5": {
+   "applied": false,
+   "at": "2026-11-24T22:26:46",
+   "base": "范子從來鳧兩棹",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "范子從來鳧兩棹",
+   "page": 35,
+   "text": "范子從來鳧兩棹"
+  },
+  "35:6": {
+   "applied": false,
+   "at": "2026-11-24T22:26:50",
+   "base": "呂翁飛過鶴雙翰",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:length 9",
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "呂翁飛過鶴雙翰",
+   "page": 35,
+   "text": "呂翁飛過鶴雙翰"
+  },
+  "35:8": {
+   "applied": false,
+   "at": "2026-11-24T22:27:02",
+   "base": "蠱側何人漫淺看",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "蠱",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "蠱",
+     "votes": {
+      "hpage": "蠡"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "蠱側何人漫淺看",
+   "page": 35,
+   "text": "蠡側何人漫淺看"
+  },
+  "36:4": {
+   "applied": false,
+   "at": "2026-11-24T22:27:15",
+   "base": "三竿檣掛三竿日",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "櫓",
+     "kind": "voted",
+     "pos": 2,
+     "text": "檣",
+     "votes": {
+      "cols": "檣",
+      "hpage": "檣"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "三竿檣掛三竿日",
+   "page": 36,
+   "text": "三竿檣掛三竿日"
+  },
+  "36:7": {
+   "applied": false,
+   "at": "2026-11-24T22:27:22",
+   "base": "水程通使使程通",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 13"
+   ],
+   "idx": 7,
+   "orig": "水程通使使程通",
+   "page": 36,
+   "text": "水程通使使程通"
+  },
+  "37:0": {
+   "applied": false,
+   "at": "2026-11-24T22:28:09",
+   "base": "萬壽聖節慶賀詩",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:multi-line",
+    "row_drift:cols:length 17"
+   ],
+   "idx": 0,
+   "orig": "萬壽聖節慶賀詩",
+   "page": 37,
+   "text": "萬壽聖節慶賀詩"
+  },
+  "37:2": {
+   "applied": false,
+   "at": "2026-11-24T22:28:21",
+   "base": "萬邦悉集大明宮",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "萬邦悉集大明宮",
+   "page": 37,
+   "text": "萬邦悉集大明宮"
+  },
+  "37:3": {
+   "applied": false,
+   "at": "2026-11-24T22:28:27",
+   "base": "堯眉舜目天資異",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "堯眉舜目天資異",
+   "page": 37,
+   "text": "堯眉舜目天資異"
+  },
+  "37:5": {
+   "applied": false,
+   "at": "2026-11-24T22:28:38",
+   "base": "御座冕旒籠瑞日",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "御座冕旒籠瑞日",
+   "page": 37,
+   "text": "御座冕旒籠瑞日"
+  },
+  "37:6": {
+   "applied": false,
+   "at": "2026-11-24T22:28:43",
+   "base": "貢廷玉帛惹香風",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "貢廷玉帛惹香風",
+   "page": 37,
+   "text": "貢廷玉帛惹香風"
+  },
+  "38:0": {
+   "applied": false,
+   "at": "2026-11-24T22:28:48",
+   "base": "鴛行舞蹈同懽祝",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 0,
+   "orig": "鴛行舞蹈同懽祝",
+   "page": 38,
+   "text": "鴛行舞蹈同懽祝"
+  },
+  "38:1": {
+   "applied": false,
+   "at": "2026-11-24T22:28:52",
+   "base": "帝壽增高天比崇",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 1,
+   "orig": "帝壽增高天比崇",
+   "page": 38,
+   "text": "帝壽增高天比崇"
+  },
+  "39:1": {
+   "applied": false,
+   "at": "2026-11-24T22:28:55",
+   "base": "百世宗親百世支",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "百世宗親百世支",
+   "page": 39,
+   "text": "百世宗親百世支"
+  },
+  "39:2": {
+   "applied": false,
+   "at": "2026-11-24T22:29:00",
+   "base": "仁培一脈福生基",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "仁培一脈福生基",
+   "page": 39,
+   "text": "仁培一脈福生基"
+  },
+  "39:3": {
+   "applied": false,
+   "at": "2026-11-24T22:29:04",
+   "base": "舜無荒怠存中處",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "舜無荒怠存中處",
+   "page": 39,
+   "text": "舜無荒怠存中處"
+  },
+  "39:4": {
+   "applied": false,
+   "at": "2026-11-24T22:29:09",
+   "base": "湯克寬仁臨下時",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "湯克寬仁臨下時",
+   "page": 39,
+   "text": "湯克寬仁臨下時"
+  },
+  "39:5": {
+   "applied": false,
+   "at": "2026-11-24T22:29:14",
+   "base": "周藻肆開魚鹿宴",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "周藻肆開魚鹿宴",
+   "page": 39,
+   "text": "周藻肆開魚鹿宴"
+  },
+  "39:6": {
+   "applied": false,
+   "at": "2026-11-24T22:29:18",
+   "base": "羲桐迭奏鳳凰池",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "羲桐迭奏鳳凰池",
+   "page": 39,
+   "text": "羲桐迭奏鳳凰池"
+  },
+  "39:7": {
+   "applied": false,
+   "at": "2026-11-24T22:29:22",
+   "base": "下臣忝奉南來使",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 7,
+   "orig": "下臣忝奉南來使",
+   "page": 39,
+   "text": "下臣忝奉南來使"
+  },
+  "39:8": {
+   "applied": false,
+   "at": "2026-11-24T22:29:27",
+   "base": "願上南山萬壽詩",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "願上南山萬壽詩",
+   "page": 39,
+   "text": "願上南山萬壽詩"
+  },
+  "3:0": {
+   "applied": false,
+   "at": "2026-11-24T22:05:29",
+   "base": "肅肅飛時輕健翮",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:length 5",
+    "row_drift:cols:length 5"
+   ],
+   "idx": 0,
+   "orig": "肅肅飛時輕健翮",
+   "page": 3,
+   "text": "肅肅飛時輕健翮"
+  },
+  "3:2": {
+   "applied": false,
+   "at": "2026-11-24T22:05:42",
+   "base": "泮冰禮重新婚贄",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "泮冰禮重新婚贄",
+   "page": 3,
+   "text": "泮冰禮重新婚贄"
+  },
+  "3:3": {
+   "applied": false,
+   "at": "2026-11-24T22:05:46",
+   "base": "帶雪書通故國情",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "帶雪書通故國情",
+   "page": 3,
+   "text": "帶雪書通故國情"
+  },
+  "3:5": {
+   "applied": false,
+   "at": "2026-11-24T22:05:48",
+   "base": "人而格物要當明",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "人而格物要當明",
+   "page": 3,
+   "text": "人而格物要當明"
+  },
+  "40:1": {
+   "applied": false,
+   "at": "2026-11-24T22:29:34",
+   "base": "一朵祥光照紫微",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "一朵祥光照紫微",
+   "page": 40,
+   "text": "一朵祥光照紫微"
+  },
+  "40:3": {
+   "applied": false,
+   "at": "2026-11-24T22:30:32",
+   "base": "金鐘雅奏韶韻樂",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "韻",
+     "kind": "disagree",
+     "pos": 5,
+     "text": "韻",
+     "votes": {
+      "hpage": "諫"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "金鐘雅奏韶韻樂",
+   "page": 40,
+   "text": "金鐘雅奏韶韺樂"
+  },
+  "40:4": {
+   "applied": false,
+   "at": "2026-11-24T22:30:41",
+   "base": "寶鼎香凝黼衰衣",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 4,
+   "orig": "寶鼎香凝黼衰衣",
+   "page": 40,
+   "text": "寶鼎香凝黼衰衣"
+  },
+  "41:1": {
+   "applied": false,
+   "at": "2026-11-24T22:30:47",
+   "base": "聖節欣逢賦蓼蕭",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 1,
+   "orig": "聖節欣逢賦蓼蕭",
+   "page": 41,
+   "text": "聖節欣逢賦蓼蕭"
+  },
+  "41:2": {
+   "applied": false,
+   "at": "2026-11-24T22:30:51",
+   "base": "澤加四海仰天朝",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "澤加四海仰天朝",
+   "page": 41,
+   "text": "澤加四海仰天朝"
+  },
+  "41:3": {
+   "applied": false,
+   "at": "2026-11-24T22:30:57",
+   "base": "撫華便是深恩布",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "撫華便是深恩布",
+   "page": 41,
+   "text": "撫華便是深恩布"
+  },
+  "41:4": {
+   "applied": false,
+   "at": "2026-11-24T22:31:02",
+   "base": "致遠尤弘令德昭",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "致遠尤弘令德昭",
+   "page": 41,
+   "text": "致遠尤弘令德昭"
+  },
+  "41:5": {
+   "applied": false,
+   "at": "2026-11-24T22:31:36",
+   "base": "一轍同歸九州合",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "一轍同歸九州合",
+   "page": 41,
+   "text": "合九州歸同轍一"
+  },
+  "42:0": {
+   "applied": false,
+   "at": "2026-11-24T22:31:41",
+   "base": "遠臣喜近階三尺",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 0,
+   "orig": "遠臣喜近階三尺",
+   "page": 42,
+   "text": "遠臣喜近階三尺"
+  },
+  "42:1": {
+   "applied": false,
+   "at": "2026-11-24T22:31:44",
+   "base": "願效封人祝壽堯",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 1,
+   "orig": "願效封人祝壽堯",
+   "page": 42,
+   "text": "願效封人祝壽堯"
+  },
+  "43:1": {
+   "applied": false,
+   "at": "2026-11-24T22:31:48",
+   "base": "聖御中區澤普覃",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "聖御中區澤普覃",
+   "page": 43,
+   "text": "聖御中區澤普覃"
+  },
+  "43:2": {
+   "applied": false,
+   "at": "2026-11-24T22:31:52",
+   "base": "騰騰瑞氣滿與堪",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 2,
+   "orig": "騰騰瑞氣滿與堪",
+   "page": 43,
+   "text": "騰騰瑞氣滿與堪"
+  },
+  "43:3": {
+   "applied": false,
+   "at": "2026-11-24T22:31:57",
+   "base": "帝星台月輝辰北",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 3,
+   "orig": "帝星台月輝辰北",
+   "page": 43,
+   "text": "帝星台月輝辰北"
+  },
+  "43:4": {
+   "applied": false,
+   "at": "2026-11-24T22:32:00",
+   "base": "教雨仁風暨日南",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "教雨仁風暨日南",
+   "page": 43,
+   "text": "教雨仁風暨日南"
+  },
+  "43:5": {
+   "applied": false,
+   "at": "2026-11-24T22:32:04",
+   "base": "廷入九州歸轍一",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 5,
+   "orig": "廷入九州歸轍一",
+   "page": 43,
+   "text": "廷入九州歸轍一"
+  },
+  "43:6": {
+   "applied": false,
+   "at": "2026-11-24T22:32:07",
+   "base": "殿呼萬歲祝嵩三",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "殿呼萬歲祝嵩三",
+   "page": 43,
+   "text": "殿呼萬歲祝嵩三"
+  },
+  "43:7": {
+   "applied": false,
+   "at": "2026-11-24T22:32:13",
+   "base": "財成天地人之道",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "財成天地人之道",
+   "page": 43,
+   "text": "財成天地人之道"
+  },
+  "43:8": {
+   "applied": false,
+   "at": "2026-11-24T22:32:17",
+   "base": "所望皇王心與參",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 8,
+   "orig": "所望皇王心與參",
+   "page": 43,
+   "text": "所望皇王心與參"
+  },
+  "44:2": {
+   "applied": false,
+   "at": "2026-11-24T22:39:28",
+   "base": "天皇帝御筆批云賢才何代無之",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 23"
+   ],
+   "idx": 2,
+   "orig": "天皇帝御筆批云賢才何代無之",
+   "page": 44,
+   "text": "天皇帝御筆批云賢才何代無之"
+  },
+  "44:3": {
+   "applied": false,
+   "at": "2026-11-24T22:39:49",
+   "base": "朕覽詩集具見馮克寬忠悃殊可深",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 27"
+   ],
+   "idx": 3,
+   "orig": "朕覽詩集具見馮克寬忠悃殊可深",
+   "page": 44,
+   "text": "朕覽詩集具見馮克寬忠悃殊可深"
+  },
+  "44:4": {
+   "applied": false,
+   "at": "2026-11-24T22:39:58",
+   "base": "嘉褒美即命下刻板頒行天下",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 22"
+   ],
+   "idx": 4,
+   "orig": "嘉褒美即命下刻板頒行天下",
+   "page": 44,
+   "text": "嘉褒美即命下刻板頒行天下"
+  },
+  "45:1": {
+   "applied": false,
+   "at": "2026-11-24T22:40:06",
+   "base": "萬里來從瘴癘鄉",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "萬里來從瘴癘鄉",
+   "page": 45,
+   "text": "萬里來從瘴癘鄉"
+  },
+  "45:2": {
+   "applied": false,
+   "at": "2026-11-24T22:41:19",
+   "base": "王君謁譯重憑遠",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:length 40",
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "王君謁譯重憑遠",
+   "page": 45,
+   "text": "遠憑重譯謁君王"
+  },
+  "45:3": {
+   "applied": false,
+   "at": "2026-11-24T22:41:24",
+   "base": "提封漢代新銅柱",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "提封漢代新銅柱",
+   "page": 45,
+   "text": "提封漢代新銅柱"
+  },
+  "45:4": {
+   "applied": false,
+   "at": "2026-11-24T22:41:30",
+   "base": "貢獻周家舊越裳",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "貢獻周家舊越裳",
+   "page": 45,
+   "text": "貢獻周家舊越裳"
+  },
+  "45:5": {
+   "applied": false,
+   "at": "2026-11-24T22:41:37",
+   "base": "山出異形饒象骨",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "山出異形饒象骨",
+   "page": 45,
+   "text": "山出異形饒象骨"
+  },
+  "45:6": {
+   "applied": false,
+   "at": "2026-11-24T22:41:43",
+   "base": "地蒸靈氣產龍香",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 6,
+   "orig": "地蒸靈氣產龍香",
+   "page": 45,
+   "text": "地蒸靈氣產龍香"
+  },
+  "46:0": {
+   "applied": false,
+   "at": "2026-11-24T22:41:48",
+   "base": "即今中國逢神聖",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 0,
+   "orig": "即今中國逢神聖",
+   "page": 46,
+   "text": "即今中國逢神聖"
+  },
+  "46:1": {
+   "applied": false,
+   "at": "2026-11-24T22:41:52",
+   "base": "千載風恬波不揚",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 1,
+   "orig": "千載風恬波不揚",
+   "page": 46,
+   "text": "千載風恬波不揚"
+  },
+  "47:0": {
+   "applied": false,
+   "at": "2026-11-24T22:41:58",
+   "base": "聞君家在九真居",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 0,
+   "orig": "聞君家在九真居",
+   "page": 47,
+   "text": "聞君家在九真居"
+  },
+  "47:1": {
+   "applied": false,
+   "at": "2026-11-24T22:42:04",
+   "base": "水驛山程萬里餘",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "水驛山程萬里餘",
+   "page": 47,
+   "text": "水驛山程萬里餘"
+  },
+  "47:3": {
+   "applied": false,
+   "at": "2026-11-24T22:42:10",
+   "base": "卻將文字共詩書",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:length 9",
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "卻將文字共詩書",
+   "page": 47,
+   "text": "卻將文字共詩書"
+  },
+  "48:0": {
+   "applied": false,
+   "at": "2026-11-24T22:42:16",
+   "base": "來因獻雉通蠻徼",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 0,
+   "orig": "來因獻雉通蠻徼",
+   "page": 48,
+   "text": "來因獻雉通蠻徼"
+  },
+  "48:1": {
+   "applied": false,
+   "at": "2026-11-24T22:42:27",
+   "base": "貢為包茅覲象與",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "與",
+     "kind": "disagree",
+     "pos": 6,
+     "text": "與",
+     "votes": {
+      "hpage": "輿"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 1,
+   "orig": "貢為包茅覲象與",
+   "page": 48,
+   "text": "貢為包茅覲象輿"
+  },
+  "48:2": {
+   "applied": false,
+   "at": "2026-11-24T22:42:33",
+   "base": "回首炎州歸路遠",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "回首炎州歸路遠",
+   "page": 48,
+   "text": "回首炎州歸路遠"
+  },
+  "48:3": {
+   "applied": false,
+   "at": "2026-11-24T22:42:44",
+   "base": "有誰重作指南車",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "有誰重作指南車",
+   "page": 48,
+   "text": "有誰重作指南車"
+  },
+  "49:2": {
+   "applied": false,
+   "at": "2026-11-24T22:42:51",
+   "base": "異域同歸禮義鄉",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "異域同歸禮義鄉",
+   "page": 49,
+   "text": "異域同歸禮義鄉"
+  },
+  "49:3": {
+   "applied": false,
+   "at": "2026-11-24T22:42:55",
+   "base": "喜逢今日共來王",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "喜逢今日共來王",
+   "page": 49,
+   "text": "喜逢今日共來王"
+  },
+  "49:4": {
+   "applied": false,
+   "at": "2026-11-24T22:47:18",
+   "base": "趨朝接武殷冠曷",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "曷",
+     "kind": "disagree",
+     "pos": 6,
+     "text": "曷",
+     "votes": {
+      "cols": "嘼"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "row_drift:hpage:length 18"
+   ],
+   "idx": 4,
+   "orig": "趨朝接武殷冠曷",
+   "page": 49,
+   "text": "趨朝接武殷冠冔"
+  },
+  "49:5": {
+   "applied": false,
+   "at": "2026-11-24T22:43:32",
+   "base": "觀國瞻光舜冕裳",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "觀國瞻光舜冕裳",
+   "page": 49,
+   "text": "觀國瞻光舜冕裳"
+  },
+  "4:1": {
+   "applied": false,
+   "at": "2026-11-24T22:05:52",
+   "base": "知渠原不墨之徒",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "知渠原不墨之徒",
+   "page": 4,
+   "text": "知渠原不墨之徒"
+  },
+  "4:3": {
+   "applied": false,
+   "at": "2026-11-24T22:05:57",
+   "base": "雙翼飛來紅日裡",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "雙翼飛來紅日裡",
+   "page": 4,
+   "text": "雙翼飛來紅日裡"
+  },
+  "4:8": {
+   "applied": false,
+   "at": "2026-11-24T22:06:05",
+   "base": "阿吳視汝愧心無",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "阿吳視汝愧心無",
+   "page": 4,
+   "text": "阿吳視汝愧心無"
+  },
+  "50:0": {
+   "applied": false,
+   "at": "2026-11-24T22:43:50",
+   "base": "宴饗在庭霑帝澤",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 15"
+   ],
+   "idx": 0,
+   "orig": "宴饗在庭霑帝澤",
+   "page": 50,
+   "text": "宴饗在庭霑帝澤"
+  },
+  "50:1": {
+   "applied": false,
+   "at": "2026-11-24T22:43:56",
+   "base": "歸來滿袖惹天香",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 1,
+   "orig": "歸來滿袖惹天香",
+   "page": 50,
+   "text": "歸來滿袖惹天香"
+  },
+  "51:0": {
+   "applied": false,
+   "at": "2026-11-24T22:44:06",
+   "base": "義安何地不安居",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 0,
+   "orig": "義安何地不安居",
+   "page": 51,
+   "text": "義安何地不安居"
+  },
+  "51:1": {
+   "applied": false,
+   "at": "2026-11-24T22:44:14",
+   "base": "禮接誠交樂有餘",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "禮接誠交樂有餘",
+   "page": 51,
+   "text": "禮接誠交樂有餘"
+  },
+  "51:2": {
+   "applied": false,
+   "at": "2026-11-24T22:44:24",
+   "base": "彼此雖殊山海域",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "彼此雖殊山海域",
+   "page": 51,
+   "text": "彼此雖殊山海域"
+  },
+  "51:3": {
+   "applied": false,
+   "at": "2026-11-24T22:44:30",
+   "base": "淵源同一聖賢書",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "淵源同一聖賢書",
+   "page": 51,
+   "text": "淵源同一聖賢書"
+  },
+  "51:5": {
+   "applied": false,
+   "at": "2026-11-24T22:45:36",
+   "base": "進德深惟敬作與",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "與",
+     "kind": "disagree",
+     "pos": 6,
+     "text": "與",
+     "votes": {
+      "hpage": "輿"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "進德深惟敬作與",
+   "page": 51,
+   "text": "進德深惟敬作輿"
+  },
+  "52:0": {
+   "applied": false,
+   "at": "2026-11-24T22:45:52",
+   "base": "日國回軺使取記",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 0,
+   "orig": "日國回軺使取記",
+   "page": 52,
+   "text": "記取使軺回國日"
+  },
+  "52:1": {
+   "applied": false,
+   "at": "2026-11-24T22:46:10",
+   "base": "車雲望色五南東",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "layout_refused"
+   ],
+   "idx": 1,
+   "orig": "車雲望色五南東",
+   "page": 52,
+   "text": "東南五色望雲車"
+  },
+  "53:3": {
+   "applied": false,
+   "at": "2026-11-24T22:46:18",
+   "base": "文軌由來共百王",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:length 20",
+    "row_drift:cols:length 9"
+   ],
+   "idx": 3,
+   "orig": "文軌由來共百王",
+   "page": 53,
+   "text": "文軌由來共百王"
+  },
+  "53:6": {
+   "applied": false,
+   "at": "2026-11-24T22:46:36",
+   "base": "雲移殿陸迷仙杖",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "陸",
+     "kind": "disagree",
+     "pos": 3,
+     "text": "陸",
+     "votes": {
+      "hpage": "陛"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "row_drift:cols:length 13"
+   ],
+   "idx": 6,
+   "orig": "雲移殿陸迷仙杖",
+   "page": 53,
+   "text": "雲移殿陛迷仙杖"
+  },
+  "53:7": {
+   "applied": false,
+   "at": "2026-11-24T22:46:56",
+   "base": "煙矗宮爐識御香",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "煙矗宮爐識御香",
+   "page": 53,
+   "text": "煙矗宮爐識御香"
+  },
+  "53:8": {
+   "applied": false,
+   "at": "2026-11-24T22:47:03",
+   "base": "同沐聖恩瞻盛事",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "同沐聖恩瞻盛事",
+   "page": 53,
+   "text": "同沐聖恩瞻盛事"
+  },
+  "54:0": {
+   "applied": false,
+   "at": "2026-11-24T22:47:24",
+   "base": "辛苦梯航走帝居",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 0,
+   "orig": "辛苦梯航走帝居",
+   "page": 54,
+   "text": "辛苦梯航走帝居"
+  },
+  "54:1": {
+   "applied": false,
+   "at": "2026-11-24T22:47:27",
+   "base": "越中歸路一年餘",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "越中歸路一年餘",
+   "page": 54,
+   "text": "越中歸路一年餘"
+  },
+  "54:2": {
+   "applied": false,
+   "at": "2026-11-24T22:47:33",
+   "base": "相逢海外難逢客",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "相逢海外難逢客",
+   "page": 54,
+   "text": "相逢海外難逢客"
+  },
+  "54:4": {
+   "applied": false,
+   "at": "2026-11-24T22:47:39",
+   "base": "蠻館旅懷無竹葉",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "蠻館旅懷無竹葉",
+   "page": 54,
+   "text": "蠻館旅懷無竹葉"
+  },
+  "54:6": {
+   "applied": false,
+   "at": "2026-11-24T22:47:44",
+   "base": "君還正值春風早",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 6,
+   "orig": "君還正值春風早",
+   "page": 54,
+   "text": "君還正值春風早"
+  },
+  "54:7": {
+   "applied": false,
+   "at": "2026-11-24T22:47:51",
+   "base": "梅嶺清香想滿車",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "梅嶺清香想滿車",
+   "page": 54,
+   "text": "梅嶺清香想滿車"
+  },
+  "55:2": {
+   "applied": false,
+   "at": "2026-11-24T22:48:06",
+   "base": "居鄉必擇魯鄒鄉",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "居鄉必擇魯鄒鄉",
+   "page": 55,
+   "text": "居鄉必擇魯鄒鄉"
+  },
+  "55:3": {
+   "applied": false,
+   "at": "2026-11-24T22:48:11",
+   "base": "講道同師孔素王",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "講道同師孔素王",
+   "page": 55,
+   "text": "講道同師孔素王"
+  },
+  "55:4": {
+   "applied": false,
+   "at": "2026-11-24T22:48:16",
+   "base": "學海浚源淵浩浩",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "學海浚源淵浩浩",
+   "page": 55,
+   "text": "學海浚源淵浩浩"
+  },
+  "55:5": {
+   "applied": false,
+   "at": "2026-11-24T22:48:21",
+   "base": "筆花生彩色裳裳",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "筆花生彩色裳裳",
+   "page": 55,
+   "text": "筆花生彩色裳裳"
+  },
+  "55:7": {
+   "applied": false,
+   "at": "2026-11-24T22:48:28",
+   "base": "藥籠參苓朮桂香",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "藥籠參苓朮桂香",
+   "page": 55,
+   "text": "藥籠參苓朮桂香"
+  },
+  "55:8": {
+   "applied": false,
+   "at": "2026-11-24T22:48:33",
+   "base": "公我迭為賓與主",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "公我迭為賓與主",
+   "page": 55,
+   "text": "公我迭為賓與主"
+  },
+  "55:9": {
+   "applied": false,
+   "at": "2026-11-24T22:48:37",
+   "base": "儘東南美任稱揚",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 9,
+   "orig": "儘東南美任稱揚",
+   "page": 55,
+   "text": "儘東南美任稱揚"
+  },
+  "56:0": {
+   "applied": false,
+   "at": "2026-11-24T22:48:44",
+   "base": "往往來來閱日居",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 0,
+   "orig": "往往來來閱日居",
+   "page": 56,
+   "text": "往往來來閱日居"
+  },
+  "56:1": {
+   "applied": false,
+   "at": "2026-11-24T22:48:48",
+   "base": "客中二十又旬餘",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "客中二十又旬餘",
+   "page": 56,
+   "text": "客中二十又旬餘"
+  },
+  "56:3": {
+   "applied": false,
+   "at": "2026-11-24T22:48:53",
+   "base": "交臂良朋有古書",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "交臂良朋有古書",
+   "page": 56,
+   "text": "交臂良朋有古書"
+  },
+  "56:4": {
+   "applied": false,
+   "at": "2026-11-24T22:49:00",
+   "base": "迎至禮行胥鼓舞",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "迎至禮行胥鼓舞",
+   "page": 56,
+   "text": "迎至禮行胥鼓舞"
+  },
+  "56:5": {
+   "applied": false,
+   "at": "2026-11-24T22:49:09",
+   "base": "生陽氣復已權輿",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "與",
+     "kind": "voted",
+     "pos": 6,
+     "text": "輿",
+     "votes": {
+      "cols": "輿",
+      "hpage": "輿"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 5,
+   "orig": "生陽氣復已權輿",
+   "page": 56,
+   "text": "生陽氣復已權輿"
+  },
+  "56:6": {
+   "applied": false,
+   "at": "2026-11-24T22:49:14",
+   "base": "途長馬快遄歸早",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "途長馬快遄歸早",
+   "page": 56,
+   "text": "途長馬快遄歸早"
+  },
+  "56:7": {
+   "applied": false,
+   "at": "2026-11-24T22:49:18",
+   "base": "任重方知是大車",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "任重方知是大車",
+   "page": 56,
+   "text": "任重方知是大車"
+  },
+  "59:0": {
+   "applied": false,
+   "at": "2026-11-24T22:54:24",
+   "base": "肅次芝峰使公長律十韻",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "津",
+     "kind": "voted",
+     "pos": 7,
+     "text": "律",
+     "votes": {
+      "cols": "律",
+      "hpage": "律"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 0,
+   "orig": "肅次芝峰使公長律十韻",
+   "page": 59,
+   "text": "肅次芝峰使公長律十韻"
+  },
+  "59:2": {
+   "applied": false,
+   "at": "2026-11-24T22:54:35",
+   "base": "極判洪濛氣",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:length 7",
+    "row_drift:cols:length 15"
+   ],
+   "idx": 2,
+   "orig": "極判洪濛氣",
+   "page": 59,
+   "text": "極判洪濛氣"
+  },
+  "59:3": {
+   "applied": false,
+   "at": "2026-11-24T22:54:42",
+   "base": "區分上下墌",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "墌",
+     "kind": "disagree",
+     "pos": 4,
+     "text": "墌",
+     "votes": {
+      "hpage": "堧"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "row_drift:cols:length 15"
+   ],
+   "idx": 3,
+   "orig": "區分上下墌",
+   "page": 59,
+   "text": "區分上下堧"
+  },
+  "59:5": {
+   "applied": false,
+   "at": "2026-11-24T22:54:47",
+   "base": "淮海濟河川",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 15"
+   ],
+   "idx": 5,
+   "orig": "淮海濟河川",
+   "page": 59,
+   "text": "淮海濟河川"
+  },
+  "5:1": {
+   "applied": false,
+   "at": "2026-11-24T22:06:09",
+   "base": "鬣角吾知馬與牛",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "鬣角吾知馬與牛",
+   "page": 5,
+   "text": "鬣角吾知馬與牛"
+  },
+  "5:2": {
+   "applied": false,
+   "at": "2026-11-24T22:06:12",
+   "base": "獸名誰識有騶虞",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "獸名誰識有騶虞",
+   "page": 5,
+   "text": "獸名誰識有騶虞"
+  },
+  "5:3": {
+   "applied": false,
+   "at": "2026-11-24T22:06:18",
+   "base": "質同於虎文非虎",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 3,
+   "orig": "質同於虎文非虎",
+   "page": 5,
+   "text": "質同於虎文非虎"
+  },
+  "5:4": {
+   "applied": false,
+   "at": "2026-11-24T22:06:25",
+   "base": "形類乎貙性異貙",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "形類乎貙性異貙",
+   "page": 5,
+   "text": "形類乎貙性異貙"
+  },
+  "5:5": {
+   "applied": false,
+   "at": "2026-11-24T22:06:30",
+   "base": "近被侯邦仁徧及",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "近被侯邦仁徧及",
+   "page": 5,
+   "text": "近被侯邦仁徧及"
+  },
+  "5:6": {
+   "applied": false,
+   "at": "2026-11-24T22:06:36",
+   "base": "遠霑王者德旁敷",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "遠霑王者德旁敷",
+   "page": 5,
+   "text": "遠霑王者德旁敷"
+  },
+  "5:7": {
+   "applied": false,
+   "at": "2026-11-24T22:06:41",
+   "base": "毛蟲若論誰堪比",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "毛蟲若論誰堪比",
+   "page": 5,
+   "text": "毛蟲若論誰堪比"
+  },
+  "5:8": {
+   "applied": false,
+   "at": "2026-11-24T22:06:44",
+   "base": "惟有麒麟可並驅",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "惟有麒麟可並驅",
+   "page": 5,
+   "text": "惟有麒麟可並驅"
+  },
+  "62:1": {
+   "applied": false,
+   "at": "2026-11-24T22:55:02",
+   "base": "為緣王事久離居",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "為緣王事久離居",
+   "page": 62,
+   "text": "為緣王事久離居"
+  },
+  "62:2": {
+   "applied": false,
+   "at": "2026-11-24T22:55:06",
+   "base": "黃髮飄然七十餘",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "黃髮飄然七十餘",
+   "page": 62,
+   "text": "黃髮飄然七十餘"
+  },
+  "62:3": {
+   "applied": false,
+   "at": "2026-11-24T22:55:11",
+   "base": "貢獻野雞周史筆",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "貢獻野雞周史筆",
+   "page": 62,
+   "text": "貢獻野雞周史筆"
+  },
+  "62:4": {
+   "applied": false,
+   "at": "2026-11-24T22:55:13",
+   "base": "境分銅柱漢家書",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:length 9"
+   ],
+   "idx": 4,
+   "orig": "境分銅柱漢家書",
+   "page": 62,
+   "text": "境分銅柱漢家書"
+  },
+  "62:6": {
+   "applied": false,
+   "at": "2026-11-24T22:55:21",
+   "base": "萬里行程一竹輿",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "萬里行程一竹輿",
+   "page": 62,
+   "text": "萬里行程一竹輿"
+  },
+  "62:7": {
+   "applied": false,
+   "at": "2026-11-24T22:55:26",
+   "base": "公館偶同閒日話",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "公館偶同閒日話",
+   "page": 62,
+   "text": "公館偶同閒日話"
+  },
+  "62:8": {
+   "applied": false,
+   "at": "2026-11-24T22:55:32",
+   "base": "腹中能運惠施車",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "腹中能運惠施車",
+   "page": 62,
+   "text": "腹中能運惠施車"
+  },
+  "63:1": {
+   "applied": false,
+   "at": "2026-11-24T22:55:37",
+   "base": "海東舊是浴龍鄉",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "海東舊是浴龍鄉",
+   "page": 63,
+   "text": "海東舊是浴龍鄉"
+  },
+  "63:2": {
+   "applied": false,
+   "at": "2026-11-24T22:55:40",
+   "base": "秀發英才可佐王",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 2,
+   "orig": "秀發英才可佐王",
+   "page": 63,
+   "text": "秀發英才可佐王"
+  },
+  "63:3": {
+   "applied": false,
+   "at": "2026-11-24T22:55:43",
+   "base": "八斗高名曹子建",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "八斗高名曹子建",
+   "page": 63,
+   "text": "八斗高名曹子建"
+  },
+  "63:4": {
+   "applied": false,
+   "at": "2026-11-24T22:55:47",
+   "base": "一篇正論杜黃裳",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "一篇正論杜黃裳",
+   "page": 63,
+   "text": "一篇正論杜黃裳"
+  },
+  "64:0": {
+   "applied": false,
+   "at": "2026-11-24T22:56:09",
+   "base": "駿駿車驟行軺肅",
+   "by": "Back",
+   "done": true,
+   "edits": [
+    {
+     "a": "駿",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "駿",
+     "votes": {
+      "hpage": "驂"
+     }
+    },
+    {
+     "a": "駿",
+     "kind": "disagree",
+     "pos": 1,
+     "text": "駿",
+     "votes": {
+      "hpage": "駸"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "row_drift:cols:length 16"
+   ],
+   "idx": 0,
+   "orig": "駿駿車驟行軺肅",
+   "page": 64,
+   "text": "駸駸車驟行軺肅"
+  },
+  "64:1": {
+   "applied": false,
+   "at": "2026-11-24T22:56:14",
+   "base": "馥馥衣熏坐席香",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 1,
+   "orig": "馥馥衣熏坐席香",
+   "page": 64,
+   "text": "馥馥衣熏坐席香"
+  },
+  "64:3": {
+   "applied": false,
+   "at": "2026-11-24T22:56:21",
+   "base": "蜚聲萬古共傳揚",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "蜚聲萬古共傳揚",
+   "page": 64,
+   "text": "蜚聲萬古共傳揚"
+  },
+  "65:2": {
+   "applied": false,
+   "at": "2026-11-24T22:56:27",
+   "base": "日相薰德有香餘",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "日相薰德有香餘",
+   "page": 65,
+   "text": "日相薰德有香餘"
+  },
+  "65:3": {
+   "applied": false,
+   "at": "2026-11-24T22:56:32",
+   "base": "氣排栗烈三冬雪",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 23"
+   ],
+   "idx": 3,
+   "orig": "氣排栗烈三冬雪",
+   "page": 65,
+   "text": "氣排栗烈三冬雪"
+  },
+  "65:4": {
+   "applied": false,
+   "at": "2026-11-24T22:56:38",
+   "base": "信報平安萬里書",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "信報平安萬里書",
+   "page": 65,
+   "text": "信報平安萬里書"
+  },
+  "66:0": {
+   "applied": false,
+   "at": "2026-11-24T22:56:45",
+   "base": "南暨東漸陶教化",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 0,
+   "orig": "南暨東漸陶教化",
+   "page": 66,
+   "text": "南暨東漸陶教化"
+  },
+  "66:1": {
+   "applied": false,
+   "at": "2026-11-24T22:56:49",
+   "base": "春回陽煥滿堪與",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "春回陽煥滿堪與",
+   "page": 66,
+   "text": "春回陽煥滿堪與"
+  },
+  "66:2": {
+   "applied": false,
+   "at": "2026-11-24T22:56:59",
+   "base": "古云四海皆兄弟",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "古云四海皆兄弟",
+   "page": 66,
+   "text": "古云四海皆兄弟"
+  },
+  "66:3": {
+   "applied": false,
+   "at": "2026-11-24T22:57:03",
+   "base": "相濟同舟出共車",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "相濟同舟出共車",
+   "page": 66,
+   "text": "相濟同舟出共車"
+  },
+  "6:1": {
+   "applied": false,
+   "at": "2026-11-24T22:06:48",
+   "base": "禮稱龜龜種難分",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 1,
+   "orig": "禮稱龜龜種難分",
+   "page": 6,
+   "text": "禮稱龜龜種難分"
+  },
+  "6:2": {
+   "applied": false,
+   "at": "2026-11-24T22:06:52",
+   "base": "穴處胡為聚以群",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 2,
+   "orig": "穴處胡為聚以群",
+   "page": 6,
+   "text": "穴處胡為聚以群"
+  },
+  "6:3": {
+   "applied": false,
+   "at": "2026-11-24T22:06:55",
+   "base": "資厥廩倉愚太甚",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "資厥廩倉愚太甚",
+   "page": 6,
+   "text": "資厥廩倉愚太甚"
+  },
+  "6:4": {
+   "applied": false,
+   "at": "2026-11-24T22:06:59",
+   "base": "驅之陷阱智奚云",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 4,
+   "orig": "驅之陷阱智奚云",
+   "page": 6,
+   "text": "驅之陷阱智奚云"
+  },
+  "7:0": {
+   "applied": false,
+   "at": "2026-11-24T22:07:04",
+   "base": "穿墉未免詩人刺",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 16"
+   ],
+   "idx": 0,
+   "orig": "穿墉未免詩人刺",
+   "page": 7,
+   "text": "穿墉未免詩人刺"
+  },
+  "7:1": {
+   "applied": false,
+   "at": "2026-11-24T22:07:07",
+   "base": "依社難逃烈焰薰",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 1,
+   "orig": "依社難逃烈焰薰",
+   "page": 7,
+   "text": "依社難逃烈焰薰"
+  },
+  "7:3": {
+   "applied": false,
+   "at": "2026-11-24T22:07:14",
+   "base": "劾投每用草湯文",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:length 10",
+    "row_drift:cols:length 16"
+   ],
+   "idx": 3,
+   "orig": "劾投每用草湯文",
+   "page": 7,
+   "text": "劾投每用草湯文"
+  },
+  "8:3": {
+   "applied": false,
+   "at": "2026-11-24T22:07:19",
+   "base": "脂凝於粉難施粉",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "脂凝於粉難施粉",
+   "page": 8,
+   "text": "脂凝於粉難施粉"
+  },
+  "8:4": {
+   "applied": false,
+   "at": "2026-11-24T22:07:24",
+   "base": "身出于泥不染泥",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "身出于泥不染泥",
+   "page": 8,
+   "text": "身出于泥不染泥"
+  },
+  "8:5": {
+   "applied": false,
+   "at": "2026-11-24T22:07:27",
+   "base": "伸屈無非天理者",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 5,
+   "orig": "伸屈無非天理者",
+   "page": 8,
+   "text": "伸屈無非天理者"
+  },
+  "8:6": {
+   "applied": false,
+   "at": "2026-11-24T22:07:43",
+   "base": "清揚可譬美人兮",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 6,
+   "orig": "清揚可譬美人兮",
+   "page": 8,
+   "text": "清揚可譬美人兮"
+  },
+  "8:7": {
+   "applied": false,
+   "at": "2026-11-24T22:07:45",
+   "base": "誰知一箇無知物",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 7,
+   "orig": "誰知一箇無知物",
+   "page": 8,
+   "text": "誰知一箇無知物"
+  },
+  "8:8": {
+   "applied": false,
+   "at": "2026-11-24T22:07:48",
+   "base": "千古騷人有品題",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 8,
+   "orig": "千古騷人有品題",
+   "page": 8,
+   "text": "千古騷人有品題"
+  },
+  "9:2": {
+   "applied": false,
+   "at": "2026-11-24T22:07:52",
+   "base": "芃芃其麥得全生",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 2,
+   "orig": "芃芃其麥得全生",
+   "page": 9,
+   "text": "芃芃其麥得全生"
+  },
+  "9:3": {
+   "applied": false,
+   "at": "2026-11-24T22:07:58",
+   "base": "頃浮翠浪當秋茂",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 3,
+   "orig": "頃浮翠浪當秋茂",
+   "page": 9,
+   "text": "頃浮翠浪當秋茂"
+  },
+  "9:4": {
+   "applied": false,
+   "at": "2026-11-24T22:08:00",
+   "base": "隴覆黃雲正夏成",
+   "by": "Back",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 17"
+   ],
+   "idx": 4,
+   "orig": "隴覆黃雲正夏成",
+   "page": 9,
+   "text": "隴覆黃雲正夏成"
+  }
+ }
+}

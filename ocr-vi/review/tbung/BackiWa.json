@@ -1,0 +1,845 @@
+{
+ "pdf": "../tbung-ocr/vi/vi.pdf",
+ "items": {
+  "4:1": {
+   "page": 4,
+   "idx": 1,
+   "box": [
+    1462.0,
+    200.0,
+    1826.0,
+    332.0
+   ],
+   "merged": "NHẬN",
+   "text": "NHẠN",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "5:4": {
+   "page": 5,
+   "idx": 4,
+   "box": [
+    432.0,
+    727.0,
+    2551.0,
+    865.0
+   ],
+   "merged": "Khi bay chăm chấm, nhẹ đôi cánh khỏe,",
+   "text": "Khi bay chăm chắm, nhẹ đôi cánh khỏe,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "10:4": {
+   "page": 10,
+   "idx": 4,
+   "box": [
+    571.0,
+    782.0,
+    2526.0,
+    921.0
+   ],
+   "merged": "Chất giống hổ mà vàn không phải hổ,",
+   "text": "Chất giống hổ mà vằn không phải hổ,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "14:1": {
+   "page": 14,
+   "idx": 1,
+   "box": [
+    1412.0,
+    205.0,
+    1869.0,
+    364.0
+   ],
+   "merged": "THỦ TÊ",
+   "text": "THÙ TÊ",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "14:2": {
+   "page": 14,
+   "idx": 2,
+   "box": [
+    819.0,
+    428.0,
+    2336.0,
+    571.0
+   ],
+   "merged": "Cao hạ hồng tiêm vật bất tẻ,",
+   "text": "Cao hạ hồng tiêm vật bất tề,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "20:1": {
+   "page": 20,
+   "idx": 1,
+   "box": [
+    1500.0,
+    194.0,
+    1791.0,
+    363.0
+   ],
+   "merged": "THỬ",
+   "text": "THỬ",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "23:1": {
+   "page": 23,
+   "idx": 1,
+   "box": [
+    1489.0,
+    150.0,
+    1774.0,
+    338.0
+   ],
+   "merged": "TẮC",
+   "text": "TẮC",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "40:1": {
+   "page": 40,
+   "idx": 1,
+   "box": [
+    1557.0,
+    221.0,
+    2058.0,
+    333.0
+   ],
+   "merged": "hoasen",
+   "text": "HOA SEN",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "46:4": {
+   "page": 46,
+   "idx": 4,
+   "box": [
+    822.0,
+    777.0,
+    2691.0,
+    925.0
+   ],
+   "merged": "Cao tiêu đỉnh xuất vân tiêu quýnh,",
+   "text": "Cao tiêu đĩnh xuất vân tiêu quýnh,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "57:1": {
+   "page": 57,
+   "idx": 1,
+   "box": [
+    1122.0,
+    341.0,
+    2853.0,
+    460.0
+   ],
+   "merged": "MAI LÌNH SỨ HOA THI TẬP TỰ",
+   "text": "MAI LĨNH SỨ HOA THI TẬP TỰ",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "57:17": {
+   "page": 57,
+   "idx": 17,
+   "box": [
+    155.0,
+    3605.0,
+    3832.0,
+    3750.0
+   ],
+   "merged": "trên này. Ông vốn có tài hào kiệt, đỉnh đạc vào bậc tướng văn tướng",
+   "text": "trên này. Ông vốn có tài hào kiệt, đĩnh đạc vào bậc tướng văn tướng",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "60:14": {
+   "page": 60,
+   "idx": 14,
+   "box": [
+    1416.0,
+    2817.0,
+    3622.0,
+    2932.0
+   ],
+   "merged": "Tiến sĩ cập đệ khoa Bính thin, Đặc tiến Kim",
+   "text": "Tiến sĩ cập đệ khoa Bính thìn, Đặc tiến Kim",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "60:18": {
+   "page": 60,
+   "idx": 18,
+   "box": [
+    1416.0,
+    3490.0,
+    3471.0,
+    3606.0
+   ],
+   "merged": "Đôn Phu, hiệu Phúc Lâm làm bài tựa này.",
+   "text": "Độn Phu, hiệu Phúc Lâm làm bài tựa này.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "61:0": {
+   "page": 61,
+   "idx": 0,
+   "box": [
+    845.0,
+    8.0,
+    3113.0,
+    134.0
+   ],
+   "merged": "BẮC SỨ ĐĂNG TRÌNH TỰ THUẬT THI",
+   "text": "BẮC SỨ ĐĂNG TRÌNH TỰ THUẬT THI",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "69:1": {
+   "page": 69,
+   "idx": 1,
+   "box": [
+    1381.0,
+    195.0,
+    2613.0,
+    349.0
+   ],
+   "merged": "ĐỂ TRẠM XUYÊN SƠN",
+   "text": "ĐỀ TRẠM XUYÊN SƠN",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "71:1": {
+   "page": 71,
+   "idx": 1,
+   "box": [
+    1033.0,
+    189.0,
+    2636.0,
+    340.0
+   ],
+   "merged": "THƠ ĐỀ LƯU LẠI QUÀNG TÂY",
+   "text": "THƠ ĐỀ LƯU LẠI QUẢNG TÂY",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "73:1": {
+   "page": 73,
+   "idx": 1,
+   "box": [
+    1207.0,
+    200.0,
+    2096.0,
+    335.0
+   ],
+   "merged": "SẤU LÌNH MAI",
+   "text": "SẤU LĨNH MAI",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "73:2": {
+   "page": 73,
+   "idx": 2,
+   "box": [
+    684.0,
+    440.0,
+    2691.0,
+    564.0
+   ],
+   "merged": "(Nhạc bắc hữu cờ mai lục thất chu. Anh",
+   "text": "(Nhạc bắc hữu cổ mai lục thất chu. Anh",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "74:15": {
+   "page": 74,
+   "idx": 15,
+   "box": [
+    236.0,
+    2990.0,
+    3853.0,
+    3113.0
+   ],
+   "merged": "điều canh, nhữ duy diêm mai” (Nếu như điều hòa canh, người làm mơ và",
+   "text": "điều canh, nhữ duy diêm mai” (Nếu như điều hòa canh, ngươi làm mơ và",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "74:16": {
+   "page": 74,
+   "idx": 16,
+   "box": [
+    244.0,
+    3156.0,
+    3819.0,
+    3258.0
+   ],
+   "merged": "muối), về sau thành điển cố chỉ tài tế tướng giúp vua điều hành mọi công việc.",
+   "text": "muối), về sau thành điển cố chỉ tài tể tướng giúp vua điều hành mọi công việc.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "75:4": {
+   "page": 75,
+   "idx": 4,
+   "box": [
+    855.0,
+    770.0,
+    2663.0,
+    903.0
+   ],
+   "merged": "Cành Bắc, cành Nam hoa trổ dậy.",
+   "text": "Cành Bắc, cành Nam hoa trổ đầy.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "79:5": {
+   "page": 79,
+   "idx": 5,
+   "box": [
+    446.0,
+    1058.0,
+    2693.0,
+    1194.0
+   ],
+   "merged": "Sóng nối nhau thành bông như thước dược.",
+   "text": "Sóng nối nhau thành bông như thược dược.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "81:1": {
+   "page": 81,
+   "idx": 1,
+   "box": [
+    163.0,
+    180.0,
+    2238.0,
+    329.0
+   ],
+   "merged": "Khua nước khoe mình thươc dược bông.",
+   "text": "Khua nước khoe mình thược dược bông.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "81:6": {
+   "page": 81,
+   "idx": 6,
+   "box": [
+    1399.0,
+    1149.0,
+    2369.0,
+    1281.0
+   ],
+   "merged": "Trân Lê Sáng dịch",
+   "text": "Trần Lê Sáng dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "85:1": {
+   "page": 85,
+   "idx": 1,
+   "box": [
+    930.0,
+    193.0,
+    3036.0,
+    319.0
+   ],
+   "merged": "(Tập thơ chúc mừng vạn thọ thánh tiết)",
+   "text": "(Tập thơ chúc mừng vạn thọ thánh tiết)",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "86:1": {
+   "page": 86,
+   "idx": 1,
+   "box": [
+    811.0,
+    185.0,
+    3164.0,
+    316.0
+   ],
+   "merged": "AN NAM SỨ THẦN VẠN THỌ THÁNH TIẾT",
+   "text": "AN NAM SỨ THẦN VẠN THỌ THÁNH TIẾT",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "86:3": {
+   "page": 86,
+   "idx": 3,
+   "box": [
+    291.0,
+    613.0,
+    3689.0,
+    729.0
+   ],
+   "merged": "(Bài tụa tập thơ chúc mừng Vạn thọ thánh tiết của sứ thần An Nam)",
+   "text": "(Bài tụa tập thơ chúc mừng Vạn thọ thánh tiết của sứ thần An Nam)",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "87:5": {
+   "page": 87,
+   "idx": 5,
+   "box": [
+    168.0,
+    1002.0,
+    3819.0,
+    1120.0
+   ],
+   "merged": "bàng hoàng như cưỡi xe mây ngựa gió, thần hồn chơi nơi biển lửa,",
+   "text": "bàng hoàng như cưỡi xe mây ngựa gió, thần hồn chơi nơi biển lửa,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "88:1": {
+   "page": 88,
+   "idx": 1,
+   "box": [
+    596.0,
+    195.0,
+    2833.0,
+    363.0
+   ],
+   "merged": "VẠN THỌ THÁNH TIẾT KHÁNH HẠ THỊ",
+   "text": "VẠN THỌ THÁNH TIẾT KHÁNH HẠ THỊ",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "91:5": {
+   "page": 91,
+   "idx": 5,
+   "box": [
+    855.0,
+    975.0,
+    2441.0,
+    1104.0
+   ],
+   "merged": "Điện bệ xiêm y ngòi thụy nhật,",
+   "text": "Điện bệ xiêm y ngời thụy nhật,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "93:7": {
+   "page": 93,
+   "idx": 7,
+   "box": [
+    443.0,
+    1385.0,
+    3587.0,
+    1551.0
+   ],
+   "merged": "Cử âm nhạc như đàn vua Phục Hy gầy ở ao Phượng Hoàng.",
+   "text": "Cử âm nhạc như đàn vua Phục Hy gẩy ở ao Phượng Hoàng.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "94:0": {
+   "page": 94,
+   "idx": 0,
+   "box": [
+    0.0,
+    3.0,
+    581.0,
+    137.0
+   ],
+   "merged": "Phien âm:",
+   "text": "Phiên âm:",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "94:5": {
+   "page": 94,
+   "idx": 5,
+   "box": [
+    752.0,
+    973.0,
+    2583.0,
+    1122.0
+   ],
+   "merged": "Bảo đinh hương ngưng phủ cồn y.",
+   "text": "Bảo đỉnh hương ngưng phủ cồn y.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "101:5": {
+   "page": 101,
+   "idx": 5,
+   "box": [
+    818.0,
+    1003.0,
+    2706.0,
+    1154.0
+   ],
+   "merged": "Giáo vũ nhân phong kỵ Nhật Nam.",
+   "text": "Giáo vũ nhân phong kỵ Nhật Nam.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "102:1": {
+   "page": 102,
+   "idx": 1,
+   "box": [
+    1300.0,
+    224.0,
+    2400.0,
+    350.0
+   ],
+   "merged": "BÀI HAI MUƠI CHÍN",
+   "text": "BÀI HAI MUƠI CHÍN",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "104:4": {
+   "page": 104,
+   "idx": 4,
+   "box": [
+    0.0,
+    844.0,
+    3665.0,
+    985.0
+   ],
+   "merged": "Trầm lãm thi tập, cụ kiến Phùng Khắc Khoan trung khốn, thù khả",
+   "text": "Trẫm lãm thi tập, cụ kiến Phùng Khắc Khoan trung khổn, thù khả",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "105:5": {
+   "page": 105,
+   "idx": 5,
+   "box": [
+    163.0,
+    989.0,
+    3828.0,
+    1122.0
+   ],
+   "merged": "mà không có, Trầm xem tập thơ này, đủ thấy rõ tấm lòng trung",
+   "text": "mà không có, Trẫm xem tập thơ này, đủ thấy rõ tấm lòng trung",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "106:15": {
+   "page": 106,
+   "idx": 15,
+   "box": [
+    216.0,
+    3137.0,
+    3830.0,
+    3269.0
+   ],
+   "merged": "Lý Túy Quang được tập hợp trong: An Nam quốc sứ thần xướng họa vấn đáp",
+   "text": "Lý Túy Quang được tập hợp trong: An Nam quốc sứ thần xướng họa vấn đáp",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "106:26": {
+   "page": 106,
+   "idx": 26,
+   "box": [
+    234.0,
+    4865.0,
+    3836.0,
+    4985.0
+   ],
+   "merged": "Các bài thơ xướng họa giữa Phùng Khắc Khoan và Kim Dương dạt sĩ là rút",
+   "text": "Các bài thơ xướng họa giữa Phùng Khắc Khoan và Kim Dương dật sĩ là rút",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "106:28": {
+   "page": 106,
+   "idx": 28,
+   "box": [
+    234.0,
+    5184.0,
+    3836.0,
+    5304.0
+   ],
+   "merged": "của Phùng Khắc Khoan, ở phần sau Ngôn chi thi tập (VHv.1442) có chép tay",
+   "text": "của Phùng Khắc Khoan, ở phần sau Ngôn chí thi tập (VHv.1442) có chép tay",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "106:31": {
+   "page": 106,
+   "idx": 31,
+   "box": [
+    234.0,
+    5648.0,
+    3602.0,
+    5768.0
+   ],
+   "merged": "dức. Đối chiếu thì thấy bản sao này khá giống với bản in của Hàn Quốc.",
+   "text": "đức. Đối chiếu thì thấy bản sao này khá giống với bản in của Hàn Quốc.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "113:9": {
+   "page": 113,
+   "idx": 9,
+   "box": [
+    830.0,
+    1746.0,
+    2825.0,
+    1878.0
+   ],
+   "merged": "Hữu thủy trùng tác chỉ nam xư (xưa).",
+   "text": "Hữu thùy trùng tác chỉ nam xư (xưa).",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "115:0": {
+   "page": 115,
+   "idx": 0,
+   "box": [
+    160.0,
+    3.0,
+    2823.0,
+    111.0
+   ],
+   "merged": "Ngoánh đầu nhìn viêm châu, đường vê xa xôi quá a,",
+   "text": "Ngoảnh đầu nhìn viêm châu, đường vê xa xôi quá,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "121:0": {
+   "page": 121,
+   "idx": 0,
+   "box": [
+    166.0,
+    0.0,
+    1913.0,
+    150.0
+   ],
+   "merged": "221272/2",
+   "text": "記取使軺回國日",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "126:2": {
+   "page": 126,
+   "idx": 2,
+   "box": [
+    987.0,
+    360.0,
+    2454.0,
+    511.0
+   ],
+   "merged": "ĐIỆP TIỀN VẬN (NHỊ THỦ)",
+   "text": "ĐIỆP TIỀN VẬN (NHỊ THỦ)",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "127:2": {
+   "page": 127,
+   "idx": 2,
+   "box": [
+    1075.0,
+    415.0,
+    2640.0,
+    563.0
+   ],
+   "merged": "THEO VẦN TRUỐC (HAI BÀI)",
+   "text": "THEO VẦN TRƯỚC (HAI BÀI)",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "131:7": {
+   "page": 131,
+   "idx": 7,
+   "box": [
+    578.0,
+    1394.0,
+    3035.0,
+    1562.0
+   ],
+   "merged": "Hành lý chốn chướng giang có cỗ xe mẫu lam",
+   "text": "Hành lý chốn chướng giang có cỗ xe mẫu lam",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "136:8": {
+   "page": 136,
+   "idx": 8,
+   "box": [
+    450.0,
+    1588.0,
+    2188.0,
+    1719.0
+   ],
+   "merged": "Bút hoa sinh vẻ, đủ mọi mẫu sắc.",
+   "text": "Bút hoa sinh vẻ, đủ mọi mầu sắc.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "140:4": {
+   "page": 140,
+   "idx": 4,
+   "box": [
+    570.0,
+    806.0,
+    3370.0,
+    943.0
+   ],
+   "merged": "Đây tớ khỏe để bảo vệ mình chỉ một thanh gươm dài,",
+   "text": "Đầy tớ khỏe để bảo vệ mình chỉ một thanh gươm dài,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "142:0": {
+   "page": 142,
+   "idx": 0,
+   "box": [
+    0.0,
+    0.0,
+    215.0,
+    2719.0
+   ],
+   "merged": "03",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "142:1": {
+   "page": 142,
+   "idx": 1,
+   "box": [
+    771.0,
+    0.0,
+    986.0,
+    2719.0
+   ],
+   "merged": "03",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "142:3": {
+   "page": 142,
+   "idx": 3,
+   "box": [
+    512.0,
+    0.0,
+    730.0,
+    2721.0
+   ],
+   "merged": "019",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "147:6": {
+   "page": 147,
+   "idx": 6,
+   "box": [
+    157.0,
+    1173.0,
+    1542.0,
+    1319.0
+   ],
+   "merged": "Voi thuần trẻ thường cười,",
+   "text": "Voi thuần trẻ thường cưỡi,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "142:2": {
+   "page": 142,
+   "idx": 2,
+   "box": [
+    256.0,
+    0.0,
+    471.0,
+    2719.0
+   ],
+   "merged": "03",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "121:1": {
+   "page": 121,
+   "idx": 1,
+   "box": [
+    165.0,
+    209.0,
+    1951.0,
+    461.0
+   ],
+   "merged": "RAIZEE",
+   "text": "東南五色望雲車",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "165:0": {
+   "page": 165,
+   "idx": 0,
+   "box": [
+    190.0,
+    0.0,
+    1938.0,
+    138.0
+   ],
+   "merged": "TÊN THỊ TER",
+   "text": "相濟同舟出共車",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  }
+ }
+}
