@@ -1,0 +1,1992 @@
+{
+ "book": "kien-van-luc",
+ "sec": "1.7",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-23T03:24:22+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.7-0001"
+   ],
+   "vi": [
+    "vi1.7-0001",
+    "vi1.7-0002",
+    "vi1.7-0003"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    1,
+    3,
+    1,
+    4
+   ],
+   "zh": [
+    "zh1.7-0002"
+   ],
+   "vi": [
+    "vi1.7-0004",
+    "vi1.7-0005",
+    "vi1.7-0006",
+    "vi1.7-0007"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    2,
+    7,
+    1,
+    6
+   ],
+   "zh": [
+    "zh1.7-0003"
+   ],
+   "vi": [
+    "vi1.7-0008",
+    "vi1.7-0009",
+    "vi1.7-0010",
+    "vi1.7-0011",
+    "vi1.7-0012",
+    "vi1.7-0013"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    3,
+    13,
+    1,
+    5
+   ],
+   "zh": [
+    "zh1.7-0004"
+   ],
+   "vi": [
+    "vi1.7-0014",
+    "vi1.7-0015",
+    "vi1.7-0016",
+    "vi1.7-0017",
+    "vi1.7-0018"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    4,
+    18,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.7-0005"
+   ],
+   "vi": [
+    "vi1.7-0019",
+    "vi1.7-0020",
+    "vi1.7-0021"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    5,
+    21,
+    1,
+    4
+   ],
+   "zh": [
+    "zh1.7-0006"
+   ],
+   "vi": [
+    "vi1.7-0022",
+    "vi1.7-0023",
+    "vi1.7-0024",
+    "vi1.7-0025"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    6,
+    25,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0007"
+   ],
+   "vi": [
+    "vi1.7-0026",
+    "vi1.7-0027"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    7,
+    27,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.7-0008"
+   ],
+   "vi": [
+    "vi1.7-0028",
+    "vi1.7-0029",
+    "vi1.7-0030"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    8,
+    30,
+    1,
+    11
+   ],
+   "zh": [
+    "zh1.7-0009"
+   ],
+   "vi": [
+    "vi1.7-0031",
+    "vi1.7-0032",
+    "vi1.7-0033",
+    "vi1.7-0034",
+    "vi1.7-0035",
+    "vi1.7-0036",
+    "vi1.7-0037",
+    "vi1.7-0038",
+    "vi1.7-0039",
+    "vi1.7-0040",
+    "vi1.7-0041"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    9,
+    41,
+    1,
+    5
+   ],
+   "zh": [
+    "zh1.7-0010"
+   ],
+   "vi": [
+    "vi1.7-0042",
+    "vi1.7-0043",
+    "vi1.7-0044",
+    "vi1.7-0045",
+    "vi1.7-0046"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    10,
+    46,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0011"
+   ],
+   "vi": [
+    "vi1.7-0047",
+    "vi1.7-0048"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    11,
+    48,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0012"
+   ],
+   "vi": [
+    "vi1.7-0049",
+    "vi1.7-0050"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    12,
+    50,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0013"
+   ],
+   "vi": [
+    "vi1.7-0051",
+    "vi1.7-0052"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    13,
+    52,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0014"
+   ],
+   "vi": [
+    "vi1.7-0053",
+    "vi1.7-0054"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    14,
+    54,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.7-0015"
+   ],
+   "vi": [
+    "vi1.7-0055"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    15,
+    55,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0016"
+   ],
+   "vi": [
+    "vi1.7-0056",
+    "vi1.7-0057"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    16,
+    57,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0017"
+   ],
+   "vi": [
+    "vi1.7-0058",
+    "vi1.7-0059"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    17,
+    59,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0018"
+   ],
+   "vi": [
+    "vi1.7-0060",
+    "vi1.7-0061"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    18,
+    61,
+    1,
+    7
+   ],
+   "zh": [
+    "zh1.7-0019"
+   ],
+   "vi": [
+    "vi1.7-0062",
+    "vi1.7-0063",
+    "vi1.7-0064",
+    "vi1.7-0065",
+    "vi1.7-0066",
+    "vi1.7-0067",
+    "vi1.7-0068"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    19,
+    68,
+    1,
+    5
+   ],
+   "zh": [
+    "zh1.7-0020"
+   ],
+   "vi": [
+    "vi1.7-0069",
+    "vi1.7-0070",
+    "vi1.7-0071",
+    "vi1.7-0072",
+    "vi1.7-0073"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    20,
+    73,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0021"
+   ],
+   "vi": [
+    "vi1.7-0074",
+    "vi1.7-0075"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    21,
+    75,
+    1,
+    4
+   ],
+   "zh": [
+    "zh1.7-0022"
+   ],
+   "vi": [
+    "vi1.7-0076",
+    "vi1.7-0077",
+    "vi1.7-0078",
+    "vi1.7-0079"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    22,
+    79,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0023"
+   ],
+   "vi": [
+    "vi1.7-0080",
+    "vi1.7-0081"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    23,
+    81,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0024"
+   ],
+   "vi": [
+    "vi1.7-0082",
+    "vi1.7-0083"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    24,
+    83,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0025"
+   ],
+   "vi": [
+    "vi1.7-0084",
+    "vi1.7-0085"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    25,
+    85,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0026"
+   ],
+   "vi": [
+    "vi1.7-0086",
+    "vi1.7-0087"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    26,
+    87,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.7-0027"
+   ],
+   "vi": [
+    "vi1.7-0088",
+    "vi1.7-0089",
+    "vi1.7-0090"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    27,
+    90,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0028"
+   ],
+   "vi": [
+    "vi1.7-0091",
+    "vi1.7-0092"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    28,
+    92,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.7-0029"
+   ],
+   "vi": [
+    "vi1.7-0093",
+    "vi1.7-0094",
+    "vi1.7-0095"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    29,
+    95,
+    1,
+    7
+   ],
+   "zh": [
+    "zh1.7-0030"
+   ],
+   "vi": [
+    "vi1.7-0096",
+    "vi1.7-0097",
+    "vi1.7-0098",
+    "vi1.7-0099",
+    "vi1.7-0100",
+    "vi1.7-0101",
+    "vi1.7-0102"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:22:09+00:00"
+  },
+  {
+   "b": [
+    30,
+    102,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.7-0031"
+   ],
+   "vi": [
+    "vi1.7-0103"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:22:12+00:00"
+  },
+  {
+   "b": [
+    31,
+    103,
+    1,
+    8
+   ],
+   "zh": [
+    "zh1.7-0032"
+   ],
+   "vi": [
+    "vi1.7-0104",
+    "vi1.7-0105",
+    "vi1.7-0106",
+    "vi1.7-0107",
+    "vi1.7-0108",
+    "vi1.7-0109",
+    "vi1.7-0110",
+    "vi1.7-0111"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    32,
+    111,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.7-0033"
+   ],
+   "vi": [
+    "vi1.7-0112"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    33,
+    112,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.7-0034"
+   ],
+   "vi": [
+    "vi1.7-0113",
+    "vi1.7-0114",
+    "vi1.7-0115"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    34,
+    115,
+    1,
+    4
+   ],
+   "zh": [
+    "zh1.7-0035"
+   ],
+   "vi": [
+    "vi1.7-0116",
+    "vi1.7-0117",
+    "vi1.7-0118",
+    "vi1.7-0119"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    35,
+    119,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.7-0036"
+   ],
+   "vi": [
+    "vi1.7-0120",
+    "vi1.7-0121",
+    "vi1.7-0122"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    36,
+    122,
+    1,
+    6
+   ],
+   "zh": [
+    "zh1.7-0037"
+   ],
+   "vi": [
+    "vi1.7-0123",
+    "vi1.7-0124",
+    "vi1.7-0125",
+    "vi1.7-0126",
+    "vi1.7-0127",
+    "vi1.7-0128"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    37,
+    128,
+    1,
+    11
+   ],
+   "zh": [
+    "zh1.7-0038"
+   ],
+   "vi": [
+    "vi1.7-0129",
+    "vi1.7-0130",
+    "vi1.7-0131",
+    "vi1.7-0132",
+    "vi1.7-0133",
+    "vi1.7-0134",
+    "vi1.7-0135",
+    "vi1.7-0136",
+    "vi1.7-0137",
+    "vi1.7-0138",
+    "vi1.7-0139"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    38,
+    139,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.7-0039"
+   ],
+   "vi": [
+    "vi1.7-0140",
+    "vi1.7-0141",
+    "vi1.7-0142"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    39,
+    142,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.7-0040"
+   ],
+   "vi": [
+    "vi1.7-0143",
+    "vi1.7-0144"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    40,
+    144,
+    1,
+    5
+   ],
+   "zh": [
+    "zh1.7-0041"
+   ],
+   "vi": [
+    "vi1.7-0145",
+    "vi1.7-0146",
+    "vi1.7-0147",
+    "vi1.7-0148",
+    "vi1.7-0149"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    41,
+    149,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.7-0042"
+   ],
+   "vi": [
+    "vi1.7-0150"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    42,
+    150,
+    1,
+    4
+   ],
+   "zh": [
+    "zh1.7-0043"
+   ],
+   "vi": [
+    "vi1.7-0151",
+    "vi1.7-0152",
+    "vi1.7-0153",
+    "vi1.7-0154"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    43,
+    154,
+    1,
+    7
+   ],
+   "zh": [
+    "zh1.7-0044"
+   ],
+   "vi": [
+    "vi1.7-0155",
+    "vi1.7-0156",
+    "vi1.7-0157",
+    "vi1.7-0158",
+    "vi1.7-0159",
+    "vi1.7-0160",
+    "vi1.7-0161"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    44,
+    161,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.7-0045"
+   ],
+   "vi": [
+    "vi1.7-0162",
+    "vi1.7-0163",
+    "vi1.7-0164"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    45,
+    164,
+    1,
+    6
+   ],
+   "zh": [
+    "zh1.7-0046"
+   ],
+   "vi": [
+    "vi1.7-0165",
+    "vi1.7-0166",
+    "vi1.7-0167",
+    "vi1.7-0168",
+    "vi1.7-0169",
+    "vi1.7-0170"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    46,
+    170,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.7-0047"
+   ],
+   "vi": [
+    "vi1.7-0171"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    47,
+    171,
+    1,
+    5
+   ],
+   "zh": [
+    "zh1.7-0048"
+   ],
+   "vi": [
+    "vi1.7-0172",
+    "vi1.7-0173",
+    "vi1.7-0174",
+    "vi1.7-0175",
+    "vi1.7-0176"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  },
+  {
+   "b": [
+    48,
+    176,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.7-0049"
+   ],
+   "vi": [
+    "vi1.7-0177"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:24:21+00:00"
+  }
+ ],
+ "edits": {
+  "vi1.7-0096": "Ất được vàng,",
+  "vi1.7-0097": "giấu kín,",
+  "vi1.7-0098": "không nói hở cho ai biết,",
+  "vi1.7-0099": "sang nhà Phú-ông hỏi vay tiền,",
+  "vi1.7-0100": "nói dối là để đi buôn,",
+  "vi1.7-0101": "rồi giắt dần vàng ra Kinh-đô bán,",
+  "vi1.7-0102": "",
+  "vi1.7-0103": "mỗi năm đi vài bốn lần. Mới bán hết nửa số vàng đã được số tiền hàng ức vạn."
+ },
+ "splits": [],
+ "log": [
+  {
+   "ts": "2026-11-23T03:22:09+00:00",
+   "reviewer": "GiaHuy",
+   "op": "edit",
+   "k": 29,
+   "args": {
+    "flow": false,
+    "zh": "乙得金仍秘之，就富家借貸，托言商賣，囊金赴都，售而歸。",
+    "vi": "Ất được vàng, giấu kín, không nói hở cho ai biết, sang nhà Phú-ông hỏi vay tiền, nói dối là để đi buôn, rồi giắt dần vàng ra Kinh-đô bán,"
+   },
+   "at": [
+    29,
+    95
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [],
+    "edits": {},
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-23T03:22:12+00:00",
+   "reviewer": "GiaHuy",
+   "op": "edit",
+   "k": 30,
+   "args": {
+    "flow": false,
+    "zh": "歲三四往，盡金之半，得錢巨萬矣。",
+    "vi": "mỗi năm đi vài bốn lần. Mới bán hết nửa số vàng đã được số tiền hàng ức vạn."
+   },
+   "at": [
+    30,
+    102
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       29,
+       95,
+       1,
+       7
+      ],
+      "zh": [
+       "zh1.7-0030"
+      ],
+      "vi": [
+       "vi1.7-0096",
+       "vi1.7-0097",
+       "vi1.7-0098",
+       "vi1.7-0099",
+       "vi1.7-0100",
+       "vi1.7-0101",
+       "vi1.7-0102"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "GiaHuy",
+      "ts": "2026-11-23T03:22:09+00:00"
+     }
+    ],
+    "edits": {
+     "vi1.7-0096": "Ất được vàng,",
+     "vi1.7-0097": "giấu kín,",
+     "vi1.7-0098": "không nói hở cho ai biết,",
+     "vi1.7-0099": "sang nhà Phú-ông hỏi vay tiền,",
+     "vi1.7-0100": "nói dối là để đi buôn,",
+     "vi1.7-0101": "rồi giắt dần vàng ra Kinh-đô bán,",
+     "vi1.7-0102": ""
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-23T03:24:21+00:00",
+   "reviewer": "GiaHuy",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       29,
+       95,
+       1,
+       7
+      ],
+      "zh": [
+       "zh1.7-0030"
+      ],
+      "vi": [
+       "vi1.7-0096",
+       "vi1.7-0097",
+       "vi1.7-0098",
+       "vi1.7-0099",
+       "vi1.7-0100",
+       "vi1.7-0101",
+       "vi1.7-0102"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "GiaHuy",
+      "ts": "2026-11-23T03:22:09+00:00"
+     },
+     {
+      "b": [
+       30,
+       102,
+       1,
+       1
+      ],
+      "zh": [
+       "zh1.7-0031"
+      ],
+      "vi": [
+       "vi1.7-0103"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "GiaHuy",
+      "ts": "2026-11-23T03:22:12+00:00"
+     }
+    ],
+    "edits": {
+     "vi1.7-0096": "Ất được vàng,",
+     "vi1.7-0097": "giấu kín,",
+     "vi1.7-0098": "không nói hở cho ai biết,",
+     "vi1.7-0099": "sang nhà Phú-ông hỏi vay tiền,",
+     "vi1.7-0100": "nói dối là để đi buôn,",
+     "vi1.7-0101": "rồi giắt dần vàng ra Kinh-đô bán,",
+     "vi1.7-0102": "",
+     "vi1.7-0103": "mỗi năm đi vài bốn lần. Mới bán hết nửa số vàng đã được số tiền hàng ức vạn."
+    },
+    "splits": []
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh1.7-0001"
+   ],
+   "vi": [
+    "vi1.7-0001",
+    "vi1.7-0002",
+    "vi1.7-0003"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0002"
+   ],
+   "vi": [
+    "vi1.7-0004",
+    "vi1.7-0005",
+    "vi1.7-0006",
+    "vi1.7-0007"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0003"
+   ],
+   "vi": [
+    "vi1.7-0008",
+    "vi1.7-0009",
+    "vi1.7-0010",
+    "vi1.7-0011",
+    "vi1.7-0012",
+    "vi1.7-0013"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0004"
+   ],
+   "vi": [
+    "vi1.7-0014",
+    "vi1.7-0015",
+    "vi1.7-0016",
+    "vi1.7-0017",
+    "vi1.7-0018"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0005"
+   ],
+   "vi": [
+    "vi1.7-0019",
+    "vi1.7-0020",
+    "vi1.7-0021"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0006"
+   ],
+   "vi": [
+    "vi1.7-0022",
+    "vi1.7-0023",
+    "vi1.7-0024",
+    "vi1.7-0025"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0007"
+   ],
+   "vi": [
+    "vi1.7-0026",
+    "vi1.7-0027"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0008"
+   ],
+   "vi": [
+    "vi1.7-0028",
+    "vi1.7-0029",
+    "vi1.7-0030"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0009"
+   ],
+   "vi": [
+    "vi1.7-0031",
+    "vi1.7-0032",
+    "vi1.7-0033",
+    "vi1.7-0034",
+    "vi1.7-0035",
+    "vi1.7-0036",
+    "vi1.7-0037",
+    "vi1.7-0038",
+    "vi1.7-0039",
+    "vi1.7-0040",
+    "vi1.7-0041"
+   ],
+   "type": "1-11",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0010"
+   ],
+   "vi": [
+    "vi1.7-0042",
+    "vi1.7-0043",
+    "vi1.7-0044",
+    "vi1.7-0045",
+    "vi1.7-0046"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0011"
+   ],
+   "vi": [
+    "vi1.7-0047",
+    "vi1.7-0048"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0012"
+   ],
+   "vi": [
+    "vi1.7-0049",
+    "vi1.7-0050"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0013"
+   ],
+   "vi": [
+    "vi1.7-0051",
+    "vi1.7-0052"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0014"
+   ],
+   "vi": [
+    "vi1.7-0053",
+    "vi1.7-0054"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0015"
+   ],
+   "vi": [
+    "vi1.7-0055"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0016"
+   ],
+   "vi": [
+    "vi1.7-0056",
+    "vi1.7-0057"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0017"
+   ],
+   "vi": [
+    "vi1.7-0058",
+    "vi1.7-0059"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0018"
+   ],
+   "vi": [
+    "vi1.7-0060",
+    "vi1.7-0061"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0019"
+   ],
+   "vi": [
+    "vi1.7-0062",
+    "vi1.7-0063",
+    "vi1.7-0064",
+    "vi1.7-0065",
+    "vi1.7-0066",
+    "vi1.7-0067",
+    "vi1.7-0068"
+   ],
+   "type": "1-7",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0020"
+   ],
+   "vi": [
+    "vi1.7-0069",
+    "vi1.7-0070",
+    "vi1.7-0071",
+    "vi1.7-0072",
+    "vi1.7-0073"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0021"
+   ],
+   "vi": [
+    "vi1.7-0074",
+    "vi1.7-0075"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0022"
+   ],
+   "vi": [
+    "vi1.7-0076",
+    "vi1.7-0077",
+    "vi1.7-0078",
+    "vi1.7-0079"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0023"
+   ],
+   "vi": [
+    "vi1.7-0080",
+    "vi1.7-0081"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0024"
+   ],
+   "vi": [
+    "vi1.7-0082",
+    "vi1.7-0083"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0025"
+   ],
+   "vi": [
+    "vi1.7-0084",
+    "vi1.7-0085"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0026"
+   ],
+   "vi": [
+    "vi1.7-0086",
+    "vi1.7-0087"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0027"
+   ],
+   "vi": [
+    "vi1.7-0088",
+    "vi1.7-0089",
+    "vi1.7-0090"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0028"
+   ],
+   "vi": [
+    "vi1.7-0091",
+    "vi1.7-0092"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0029"
+   ],
+   "vi": [
+    "vi1.7-0093",
+    "vi1.7-0094",
+    "vi1.7-0095"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0030"
+   ],
+   "vi": [
+    "vi1.7-0096",
+    "vi1.7-0097",
+    "vi1.7-0098",
+    "vi1.7-0099",
+    "vi1.7-0100",
+    "vi1.7-0101",
+    "vi1.7-0102"
+   ],
+   "type": "1-7",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0031"
+   ],
+   "vi": [
+    "vi1.7-0103"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0032"
+   ],
+   "vi": [
+    "vi1.7-0104",
+    "vi1.7-0105",
+    "vi1.7-0106",
+    "vi1.7-0107",
+    "vi1.7-0108",
+    "vi1.7-0109",
+    "vi1.7-0110",
+    "vi1.7-0111"
+   ],
+   "type": "1-8",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0033"
+   ],
+   "vi": [
+    "vi1.7-0112"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0034"
+   ],
+   "vi": [
+    "vi1.7-0113",
+    "vi1.7-0114",
+    "vi1.7-0115"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0035"
+   ],
+   "vi": [
+    "vi1.7-0116",
+    "vi1.7-0117",
+    "vi1.7-0118",
+    "vi1.7-0119"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0036"
+   ],
+   "vi": [
+    "vi1.7-0120",
+    "vi1.7-0121",
+    "vi1.7-0122"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0037"
+   ],
+   "vi": [
+    "vi1.7-0123",
+    "vi1.7-0124",
+    "vi1.7-0125",
+    "vi1.7-0126",
+    "vi1.7-0127",
+    "vi1.7-0128"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0038"
+   ],
+   "vi": [
+    "vi1.7-0129",
+    "vi1.7-0130",
+    "vi1.7-0131",
+    "vi1.7-0132",
+    "vi1.7-0133",
+    "vi1.7-0134",
+    "vi1.7-0135",
+    "vi1.7-0136",
+    "vi1.7-0137",
+    "vi1.7-0138",
+    "vi1.7-0139"
+   ],
+   "type": "1-11",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0039"
+   ],
+   "vi": [
+    "vi1.7-0140",
+    "vi1.7-0141",
+    "vi1.7-0142"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0040"
+   ],
+   "vi": [
+    "vi1.7-0143",
+    "vi1.7-0144"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0041"
+   ],
+   "vi": [
+    "vi1.7-0145",
+    "vi1.7-0146",
+    "vi1.7-0147",
+    "vi1.7-0148",
+    "vi1.7-0149"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0042"
+   ],
+   "vi": [
+    "vi1.7-0150"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0043"
+   ],
+   "vi": [
+    "vi1.7-0151",
+    "vi1.7-0152",
+    "vi1.7-0153",
+    "vi1.7-0154"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0044"
+   ],
+   "vi": [
+    "vi1.7-0155",
+    "vi1.7-0156",
+    "vi1.7-0157",
+    "vi1.7-0158",
+    "vi1.7-0159",
+    "vi1.7-0160",
+    "vi1.7-0161"
+   ],
+   "type": "1-7",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0045"
+   ],
+   "vi": [
+    "vi1.7-0162",
+    "vi1.7-0163",
+    "vi1.7-0164"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0046"
+   ],
+   "vi": [
+    "vi1.7-0165",
+    "vi1.7-0166",
+    "vi1.7-0167",
+    "vi1.7-0168",
+    "vi1.7-0169",
+    "vi1.7-0170"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0047"
+   ],
+   "vi": [
+    "vi1.7-0171"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0048"
+   ],
+   "vi": [
+    "vi1.7-0172",
+    "vi1.7-0173",
+    "vi1.7-0174",
+    "vi1.7-0175",
+    "vi1.7-0176"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.7-0049"
+   ],
+   "vi": [
+    "vi1.7-0177"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}

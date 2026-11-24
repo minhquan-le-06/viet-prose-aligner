@@ -1,0 +1,532 @@
+{
+ "book": "kien-van-luc",
+ "sec": "1.9",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-23T03:30:06+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    5
+   ],
+   "zh": [
+    "zh1.9-0001"
+   ],
+   "vi": [
+    "vi1.9-0001",
+    "vi1.9-0002",
+    "vi1.9-0003",
+    "vi1.9-0004",
+    "vi1.9-0005"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:30:05+00:00"
+  },
+  {
+   "b": [
+    1,
+    5,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.9-0002"
+   ],
+   "vi": [
+    "vi1.9-0006",
+    "vi1.9-0007"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:30:05+00:00"
+  },
+  {
+   "b": [
+    2,
+    7,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.9-0003"
+   ],
+   "vi": [
+    "vi1.9-0008"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:30:05+00:00"
+  },
+  {
+   "b": [
+    3,
+    8,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.9-0004"
+   ],
+   "vi": [
+    "vi1.9-0009"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:30:05+00:00"
+  },
+  {
+   "b": [
+    4,
+    9,
+    1,
+    9
+   ],
+   "zh": [
+    "zh1.9-0005"
+   ],
+   "vi": [
+    "vi1.9-0010",
+    "vi1.9-0011",
+    "vi1.9-0012",
+    "vi1.9-0013",
+    "vi1.9-0014",
+    "vi1.9-0015",
+    "vi1.9-0016",
+    "vi1.9-0017",
+    "vi1.9-0018"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:29:10+00:00"
+  },
+  {
+   "b": [
+    5,
+    18,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.9-0006"
+   ],
+   "vi": [
+    "vi1.9-0019"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:30:05+00:00"
+  },
+  {
+   "b": [
+    6,
+    19,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.9-0007"
+   ],
+   "vi": [
+    "vi1.9-0020"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:30:05+00:00"
+  },
+  {
+   "b": [
+    7,
+    20,
+    1,
+    4
+   ],
+   "zh": [
+    "zh1.9-0008"
+   ],
+   "vi": [
+    "vi1.9-0021",
+    "vi1.9-0022",
+    "vi1.9-0023",
+    "vi1.9-0024"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:30:05+00:00"
+  },
+  {
+   "b": [
+    8,
+    24,
+    1,
+    6
+   ],
+   "zh": [
+    "zh1.9-0009"
+   ],
+   "vi": [
+    "vi1.9-0025",
+    "vi1.9-0026",
+    "vi1.9-0027",
+    "vi1.9-0028",
+    "vi1.9-0029",
+    "vi1.9-0030"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:30:05+00:00"
+  },
+  {
+   "b": [
+    9,
+    30,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.9-0010"
+   ],
+   "vi": [
+    "vi1.9-0031",
+    "vi1.9-0032"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:30:05+00:00"
+  },
+  {
+   "b": [
+    10,
+    32,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.9-0011"
+   ],
+   "vi": [
+    "vi1.9-0033",
+    "vi1.9-0034"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:30:05+00:00"
+  },
+  {
+   "b": [
+    11,
+    34,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.9-0012"
+   ],
+   "vi": [
+    "vi1.9-0035",
+    "vi1.9-0036"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-23T03:30:05+00:00"
+  }
+ ],
+ "edits": {
+  "vi1.9-0010": "Được mươi hôm,",
+  "vi1.9-0011": "khi mụ đến mua,",
+  "vi1.9-0012": "bà hỏi mua làm gì,",
+  "vi1.9-0013": "thì mụ nói:",
+  "vi1.9-0014": "Tôi mới đẻ,",
+  "vi1.9-0015": "không có sữa,",
+  "vi1.9-0016": "khổ quá,",
+  "vi1.9-0017": "cháu nó khóc không chịu được,",
+  "vi1.9-0018": "mua về để mớm cho cháu."
+ },
+ "splits": [],
+ "log": [
+  {
+   "ts": "2026-11-23T03:29:10+00:00",
+   "reviewer": "GiaHuy",
+   "op": "edit",
+   "k": 4,
+   "args": {
+    "flow": false,
+    "zh": "僅十日，嫗問買何爲，曰：「初產苦無乳，兒啼不可耐，用哺兒耳。」",
+    "vi": "Được mươi hôm, khi mụ đến mua, bà hỏi mua làm gì, thì mụ nói: Tôi mới đẻ, không có sữa, khổ quá, cháu nó khóc không chịu được, mua về để mớm cho cháu."
+   },
+   "at": [
+    4,
+    9
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [],
+    "edits": {},
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-23T03:30:05+00:00",
+   "reviewer": "GiaHuy",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       4,
+       9,
+       1,
+       9
+      ],
+      "zh": [
+       "zh1.9-0005"
+      ],
+      "vi": [
+       "vi1.9-0010",
+       "vi1.9-0011",
+       "vi1.9-0012",
+       "vi1.9-0013",
+       "vi1.9-0014",
+       "vi1.9-0015",
+       "vi1.9-0016",
+       "vi1.9-0017",
+       "vi1.9-0018"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "GiaHuy",
+      "ts": "2026-11-23T03:29:10+00:00"
+     }
+    ],
+    "edits": {
+     "vi1.9-0010": "Được mươi hôm,",
+     "vi1.9-0011": "khi mụ đến mua,",
+     "vi1.9-0012": "bà hỏi mua làm gì,",
+     "vi1.9-0013": "thì mụ nói:",
+     "vi1.9-0014": "Tôi mới đẻ,",
+     "vi1.9-0015": "không có sữa,",
+     "vi1.9-0016": "khổ quá,",
+     "vi1.9-0017": "cháu nó khóc không chịu được,",
+     "vi1.9-0018": "mua về để mớm cho cháu."
+    },
+    "splits": []
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh1.9-0001"
+   ],
+   "vi": [
+    "vi1.9-0001",
+    "vi1.9-0002",
+    "vi1.9-0003",
+    "vi1.9-0004",
+    "vi1.9-0005"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.9-0002"
+   ],
+   "vi": [
+    "vi1.9-0006",
+    "vi1.9-0007"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.9-0003"
+   ],
+   "vi": [
+    "vi1.9-0008"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.9-0004"
+   ],
+   "vi": [
+    "vi1.9-0009"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.9-0005"
+   ],
+   "vi": [
+    "vi1.9-0010",
+    "vi1.9-0011",
+    "vi1.9-0012",
+    "vi1.9-0013",
+    "vi1.9-0014",
+    "vi1.9-0015",
+    "vi1.9-0016",
+    "vi1.9-0017",
+    "vi1.9-0018"
+   ],
+   "type": "1-9",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.9-0006"
+   ],
+   "vi": [
+    "vi1.9-0019"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.9-0007"
+   ],
+   "vi": [
+    "vi1.9-0020"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.9-0008"
+   ],
+   "vi": [
+    "vi1.9-0021",
+    "vi1.9-0022",
+    "vi1.9-0023",
+    "vi1.9-0024"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.9-0009"
+   ],
+   "vi": [
+    "vi1.9-0025",
+    "vi1.9-0026",
+    "vi1.9-0027",
+    "vi1.9-0028",
+    "vi1.9-0029",
+    "vi1.9-0030"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.9-0010"
+   ],
+   "vi": [
+    "vi1.9-0031",
+    "vi1.9-0032"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.9-0011"
+   ],
+   "vi": [
+    "vi1.9-0033",
+    "vi1.9-0034"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.9-0012"
+   ],
+   "vi": [
+    "vi1.9-0035",
+    "vi1.9-0036"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}

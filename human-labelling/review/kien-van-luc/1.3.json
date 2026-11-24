@@ -1,0 +1,642 @@
+{
+ "book": "kien-van-luc",
+ "sec": "1.3",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-22T15:37:38+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.3-0001"
+   ],
+   "vi": [
+    "vi1.3-0001",
+    "vi1.3-0002",
+    "vi1.3-0003"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:37:37+00:00"
+  },
+  {
+   "b": [
+    1,
+    3,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.3-0002"
+   ],
+   "vi": [
+    "vi1.3-0004"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:37:37+00:00"
+  },
+  {
+   "b": [
+    2,
+    4,
+    1,
+    6
+   ],
+   "zh": [
+    "zh1.3-0003"
+   ],
+   "vi": [
+    "vi1.3-0005",
+    "vi1.3-0006",
+    "vi1.3-0007",
+    "vi1.3-0008",
+    "vi1.3-0009",
+    "vi1.3-0010"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:37:37+00:00"
+  },
+  {
+   "b": [
+    3,
+    10,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.3-0004"
+   ],
+   "vi": [
+    "vi1.3-0011"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:37:37+00:00"
+  },
+  {
+   "b": [
+    4,
+    11,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.3-0005"
+   ],
+   "vi": [
+    "vi1.3-0012"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:37:37+00:00"
+  },
+  {
+   "b": [
+    5,
+    12,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.3-0006"
+   ],
+   "vi": [
+    "vi1.3-0013",
+    "vi1.3-0014"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:37:37+00:00"
+  },
+  {
+   "b": [
+    6,
+    14,
+    1,
+    7
+   ],
+   "zh": [
+    "zh1.3-0007"
+   ],
+   "vi": [
+    "vi1.3-0015",
+    "vi1.3-0016",
+    "vi1.3-0017",
+    "vi1.3-0018",
+    "vi1.3-0019",
+    "vi1.3-0020",
+    "vi1.3-0021"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:36:29+00:00"
+  },
+  {
+   "b": [
+    7,
+    21,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.3-0008"
+   ],
+   "vi": [
+    "vi1.3-0022",
+    "vi1.3-0023",
+    "vi1.3-0024"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:36:24+00:00"
+  },
+  {
+   "b": [
+    8,
+    24,
+    1,
+    6
+   ],
+   "zh": [
+    "zh1.3-0009"
+   ],
+   "vi": [
+    "vi1.3-0025",
+    "vi1.3-0026",
+    "vi1.3-0027",
+    "vi1.3-0028",
+    "vi1.3-0029",
+    "vi1.3-0030"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:37:37+00:00"
+  },
+  {
+   "b": [
+    9,
+    30,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.3-0010"
+   ],
+   "vi": [
+    "vi1.3-0031",
+    "vi1.3-0032"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:37:37+00:00"
+  },
+  {
+   "b": [
+    10,
+    32,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.3-0011"
+   ],
+   "vi": [
+    "vi1.3-0033"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:37:37+00:00"
+  },
+  {
+   "b": [
+    11,
+    33,
+    1,
+    5
+   ],
+   "zh": [
+    "zh1.3-0012"
+   ],
+   "vi": [
+    "vi1.3-0034",
+    "vi1.3-0035",
+    "vi1.3-0036",
+    "vi1.3-0037",
+    "vi1.3-0038"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:37:37+00:00"
+  },
+  {
+   "b": [
+    12,
+    38,
+    1,
+    5
+   ],
+   "zh": [
+    "zh1.3-0013"
+   ],
+   "vi": [
+    "vi1.3-0039",
+    "vi1.3-0040",
+    "vi1.3-0041",
+    "vi1.3-0042",
+    "vi1.3-0043"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:37:37+00:00"
+  }
+ ],
+ "edits": {
+  "vi1.3-0022": "",
+  "vi1.3-0023": "nói sợ anh giận nên phải giấu.",
+  "vi1.3-0024": "Nay anh lại bảo là rắn thì không đúng.",
+  "vi1.3-0015": "chồng mới kể hết sự đã thấy cho nghe.",
+  "vi1.3-0016": "Vợ thẹn thùng nói :",
+  "vi1.3-0017": "« Tôi đi đốn củi đến chỗ bụi cây ấy,",
+  "vi1.3-0018": "mỏi nằm nghỉ một chút cho đỡ mệt,",
+  "vi1.3-0019": "bỗng thấy một người đàn ông đẹp trai sấn lại cưỡng ép.",
+  "vi1.3-0020": "Tôi hết sức chống cự,",
+  "vi1.3-0021": "nhưng chân tay như bị trói lại, nên bị nó làm ầu,"
+ },
+ "splits": [],
+ "log": [
+  {
+   "ts": "2026-11-22T15:36:24+00:00",
+   "reviewer": "GiaHuy",
+   "op": "edit",
+   "k": 7,
+   "args": {
+    "flow": false,
+    "zh": "恐爲君怒，不敢以告，然謂之蛇則妄矣。」",
+    "vi": "nói sợ anh giận nên phải giấu. Nay anh lại bảo là rắn thì không đúng."
+   },
+   "at": [
+    7,
+    21
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [],
+    "edits": {},
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T15:36:29+00:00",
+   "reviewer": "GiaHuy",
+   "op": "edit",
+   "k": 6,
+   "args": {
+    "flow": false,
+    "zh": "夫歷叙所見，婦始忸怩曰：「妾採薪至叢所，倦而少憩，忽見美丈夫突來相迫，力與撐拒，四體如縛，遂爲所輕薄。",
+    "vi": "chồng mới kể hết sự đã thấy cho nghe. Vợ thẹn thùng nói : « Tôi đi đốn củi đến chỗ bụi cây ấy, mỏi nằm nghỉ một chút cho đỡ mệt, bỗng thấy một người đàn ông đẹp trai sấn lại cưỡng ép. Tôi hết sức chống cự, nhưng chân tay như bị trói lại, nên bị nó làm ầu,"
+   },
+   "at": [
+    6,
+    14
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       7,
+       21,
+       1,
+       3
+      ],
+      "zh": [
+       "zh1.3-0008"
+      ],
+      "vi": [
+       "vi1.3-0022",
+       "vi1.3-0023",
+       "vi1.3-0024"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "GiaHuy",
+      "ts": "2026-11-22T15:36:24+00:00"
+     }
+    ],
+    "edits": {
+     "vi1.3-0022": "",
+     "vi1.3-0023": "nói sợ anh giận nên phải giấu.",
+     "vi1.3-0024": "Nay anh lại bảo là rắn thì không đúng."
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T15:37:37+00:00",
+   "reviewer": "GiaHuy",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       6,
+       14,
+       1,
+       7
+      ],
+      "zh": [
+       "zh1.3-0007"
+      ],
+      "vi": [
+       "vi1.3-0015",
+       "vi1.3-0016",
+       "vi1.3-0017",
+       "vi1.3-0018",
+       "vi1.3-0019",
+       "vi1.3-0020",
+       "vi1.3-0021"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "GiaHuy",
+      "ts": "2026-11-22T15:36:29+00:00"
+     },
+     {
+      "b": [
+       7,
+       21,
+       1,
+       3
+      ],
+      "zh": [
+       "zh1.3-0008"
+      ],
+      "vi": [
+       "vi1.3-0022",
+       "vi1.3-0023",
+       "vi1.3-0024"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "GiaHuy",
+      "ts": "2026-11-22T15:36:24+00:00"
+     }
+    ],
+    "edits": {
+     "vi1.3-0022": "",
+     "vi1.3-0023": "nói sợ anh giận nên phải giấu.",
+     "vi1.3-0024": "Nay anh lại bảo là rắn thì không đúng.",
+     "vi1.3-0015": "chồng mới kể hết sự đã thấy cho nghe.",
+     "vi1.3-0016": "Vợ thẹn thùng nói :",
+     "vi1.3-0017": "« Tôi đi đốn củi đến chỗ bụi cây ấy,",
+     "vi1.3-0018": "mỏi nằm nghỉ một chút cho đỡ mệt,",
+     "vi1.3-0019": "bỗng thấy một người đàn ông đẹp trai sấn lại cưỡng ép.",
+     "vi1.3-0020": "Tôi hết sức chống cự,",
+     "vi1.3-0021": "nhưng chân tay như bị trói lại, nên bị nó làm ầu,"
+    },
+    "splits": []
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh1.3-0001"
+   ],
+   "vi": [
+    "vi1.3-0001",
+    "vi1.3-0002",
+    "vi1.3-0003"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0002"
+   ],
+   "vi": [
+    "vi1.3-0004"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0003"
+   ],
+   "vi": [
+    "vi1.3-0005",
+    "vi1.3-0006",
+    "vi1.3-0007",
+    "vi1.3-0008",
+    "vi1.3-0009",
+    "vi1.3-0010"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0004"
+   ],
+   "vi": [
+    "vi1.3-0011"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0005"
+   ],
+   "vi": [
+    "vi1.3-0012"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0006"
+   ],
+   "vi": [
+    "vi1.3-0013",
+    "vi1.3-0014"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0007"
+   ],
+   "vi": [
+    "vi1.3-0015",
+    "vi1.3-0016",
+    "vi1.3-0017",
+    "vi1.3-0018",
+    "vi1.3-0019",
+    "vi1.3-0020",
+    "vi1.3-0021"
+   ],
+   "type": "1-7",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0008"
+   ],
+   "vi": [
+    "vi1.3-0022",
+    "vi1.3-0023",
+    "vi1.3-0024"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0009"
+   ],
+   "vi": [
+    "vi1.3-0025",
+    "vi1.3-0026",
+    "vi1.3-0027",
+    "vi1.3-0028",
+    "vi1.3-0029",
+    "vi1.3-0030"
+   ],
+   "type": "1-6",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0010"
+   ],
+   "vi": [
+    "vi1.3-0031",
+    "vi1.3-0032"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0011"
+   ],
+   "vi": [
+    "vi1.3-0033"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0012"
+   ],
+   "vi": [
+    "vi1.3-0034",
+    "vi1.3-0035",
+    "vi1.3-0036",
+    "vi1.3-0037",
+    "vi1.3-0038"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.3-0013"
+   ],
+   "vi": [
+    "vi1.3-0039",
+    "vi1.3-0040",
+    "vi1.3-0041",
+    "vi1.3-0042",
+    "vi1.3-0043"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}

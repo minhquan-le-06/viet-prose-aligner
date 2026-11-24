@@ -1,0 +1,784 @@
+{
+ "book": "kien-van-luc",
+ "sec": "1.4",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-22T15:40:11+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    4
+   ],
+   "zh": [
+    "zh1.4-0001"
+   ],
+   "vi": [
+    "vi1.4-0001",
+    "vi1.4-0002",
+    "vi1.4-0003",
+    "vi1.4-0004"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    1,
+    4,
+    1,
+    5
+   ],
+   "zh": [
+    "zh1.4-0002"
+   ],
+   "vi": [
+    "vi1.4-0005",
+    "vi1.4-0006",
+    "vi1.4-0007",
+    "vi1.4-0008",
+    "vi1.4-0009"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    2,
+    9,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.4-0003"
+   ],
+   "vi": [
+    "vi1.4-0010",
+    "vi1.4-0011",
+    "vi1.4-0012"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    3,
+    12,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.4-0004"
+   ],
+   "vi": [
+    "vi1.4-0013",
+    "vi1.4-0014",
+    "vi1.4-0015"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    4,
+    15,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.4-0005"
+   ],
+   "vi": [
+    "vi1.4-0016"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    5,
+    16,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.4-0006"
+   ],
+   "vi": [
+    "vi1.4-0017",
+    "vi1.4-0018",
+    "vi1.4-0019"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    6,
+    19,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.4-0007"
+   ],
+   "vi": [
+    "vi1.4-0020",
+    "vi1.4-0021"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    7,
+    21,
+    1,
+    9
+   ],
+   "zh": [
+    "zh1.4-0008"
+   ],
+   "vi": [
+    "vi1.4-0022",
+    "vi1.4-0023",
+    "vi1.4-0024",
+    "vi1.4-0025",
+    "vi1.4-0026",
+    "vi1.4-0027",
+    "vi1.4-0028",
+    "vi1.4-0029",
+    "vi1.4-0030"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:38:42+00:00"
+  },
+  {
+   "b": [
+    8,
+    30,
+    1,
+    5
+   ],
+   "zh": [
+    "zh1.4-0009"
+   ],
+   "vi": [
+    "vi1.4-0031",
+    "vi1.4-0032",
+    "vi1.4-0033",
+    "vi1.4-0034",
+    "vi1.4-0035"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:38:46+00:00"
+  },
+  {
+   "b": [
+    9,
+    35,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.4-0010"
+   ],
+   "vi": [
+    "vi1.4-0036",
+    "vi1.4-0037",
+    "vi1.4-0038"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    10,
+    38,
+    1,
+    4
+   ],
+   "zh": [
+    "zh1.4-0011"
+   ],
+   "vi": [
+    "vi1.4-0039",
+    "vi1.4-0040",
+    "vi1.4-0041",
+    "vi1.4-0042"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    11,
+    42,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.4-0012"
+   ],
+   "vi": [
+    "vi1.4-0043",
+    "vi1.4-0044"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    12,
+    44,
+    1,
+    7
+   ],
+   "zh": [
+    "zh1.4-0013"
+   ],
+   "vi": [
+    "vi1.4-0045",
+    "vi1.4-0046",
+    "vi1.4-0047",
+    "vi1.4-0048",
+    "vi1.4-0049",
+    "vi1.4-0050",
+    "vi1.4-0051"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    13,
+    51,
+    1,
+    3
+   ],
+   "zh": [
+    "zh1.4-0014"
+   ],
+   "vi": [
+    "vi1.4-0052",
+    "vi1.4-0053",
+    "vi1.4-0054"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    14,
+    54,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.4-0015"
+   ],
+   "vi": [
+    "vi1.4-0055"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  },
+  {
+   "b": [
+    15,
+    55,
+    1,
+    2
+   ],
+   "zh": [
+    "zh1.4-0016"
+   ],
+   "vi": [
+    "vi1.4-0056",
+    "vi1.4-0057"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "GiaHuy",
+   "ts": "2026-11-22T15:40:10+00:00"
+  }
+ ],
+ "edits": {
+  "vi1.4-0022": "Bỗng nghe phía bên kia chòm cây có tiếng người cười,",
+  "vi1.4-0023": "chàng ngờ là ma quỷ,",
+  "vi1.4-0024": "càng sợ hãi,",
+  "vi1.4-0025": "chắc là thế nào cũng chết,",
+  "vi1.4-0026": "mới nghĩ ra một kế:",
+  "vi1.4-0027": "Chi bằng liều đến gặp nhau là hơn,",
+  "vi1.4-0028": "",
+  "vi1.4-0029": "",
+  "vi1.4-0030": "",
+  "vi1.4-0031": "bèn cời thắt lưng ra, mặc áo chỉnh tề, rồi thong thả tụt xuống. Đi được vài mươi bước thì thấy một phiến đá mặt phẳng như cái mâm,",
+  "vi1.4-0032": "rộng độ hơn một trượng,",
+  "vi1.4-0033": "có hai cụ già ngồi đánh cờ vây ở trên,",
+  "vi1.4-0034": "một thằng hầu nhỏ đương pha trà,",
+  "vi1.4-0035": "trên sạp đá lại có bầy các thực phẩm như lê, táo."
+ },
+ "splits": [],
+ "log": [
+  {
+   "ts": "2026-11-22T15:38:42+00:00",
+   "reviewer": "GiaHuy",
+   "op": "edit",
+   "k": 7,
+   "args": {
+    "flow": false,
+    "zh": "忽聞隔樹有人笑聲，意是鬼魅，駭甚，自分必死，心生一計，不如往而相見。",
+    "vi": "Bỗng nghe phía bên kia chòm cây có tiếng người cười, chàng ngờ là ma quỷ, càng sợ hãi, chắc là thế nào cũng chết, mới nghĩ ra một kế: Chi bằng liều đến gặp nhau là hơn,"
+   },
+   "at": [
+    7,
+    21
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [],
+    "edits": {},
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T15:38:46+00:00",
+   "reviewer": "GiaHuy",
+   "op": "edit",
+   "k": 8,
+   "args": {
+    "flow": false,
+    "zh": "乃解帶整衣，徐下數十步，見石盤丈許，二叟圍棋其上，有小奴行茶，上列棃棗等品。",
+    "vi": "bèn cời thắt lưng ra, mặc áo chỉnh tề, rồi thong thả tụt xuống. Đi được vài mươi bước thì thấy một phiến đá mặt phẳng như cái mâm, rộng độ hơn một trượng, có hai cụ già ngồi đánh cờ vây ở trên, một thằng hầu nhỏ đương pha trà, trên sạp đá lại có bầy các thực phẩm như lê, táo."
+   },
+   "at": [
+    8,
+    30
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       7,
+       21,
+       1,
+       9
+      ],
+      "zh": [
+       "zh1.4-0008"
+      ],
+      "vi": [
+       "vi1.4-0022",
+       "vi1.4-0023",
+       "vi1.4-0024",
+       "vi1.4-0025",
+       "vi1.4-0026",
+       "vi1.4-0027",
+       "vi1.4-0028",
+       "vi1.4-0029",
+       "vi1.4-0030"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "GiaHuy",
+      "ts": "2026-11-22T15:38:42+00:00"
+     }
+    ],
+    "edits": {
+     "vi1.4-0022": "Bỗng nghe phía bên kia chòm cây có tiếng người cười,",
+     "vi1.4-0023": "chàng ngờ là ma quỷ,",
+     "vi1.4-0024": "càng sợ hãi,",
+     "vi1.4-0025": "chắc là thế nào cũng chết,",
+     "vi1.4-0026": "mới nghĩ ra một kế:",
+     "vi1.4-0027": "Chi bằng liều đến gặp nhau là hơn,",
+     "vi1.4-0028": "",
+     "vi1.4-0029": "",
+     "vi1.4-0030": ""
+    },
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-22T15:40:10+00:00",
+   "reviewer": "GiaHuy",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       7,
+       21,
+       1,
+       9
+      ],
+      "zh": [
+       "zh1.4-0008"
+      ],
+      "vi": [
+       "vi1.4-0022",
+       "vi1.4-0023",
+       "vi1.4-0024",
+       "vi1.4-0025",
+       "vi1.4-0026",
+       "vi1.4-0027",
+       "vi1.4-0028",
+       "vi1.4-0029",
+       "vi1.4-0030"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "GiaHuy",
+      "ts": "2026-11-22T15:38:42+00:00"
+     },
+     {
+      "b": [
+       8,
+       30,
+       1,
+       5
+      ],
+      "zh": [
+       "zh1.4-0009"
+      ],
+      "vi": [
+       "vi1.4-0031",
+       "vi1.4-0032",
+       "vi1.4-0033",
+       "vi1.4-0034",
+       "vi1.4-0035"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "GiaHuy",
+      "ts": "2026-11-22T15:38:46+00:00"
+     }
+    ],
+    "edits": {
+     "vi1.4-0022": "Bỗng nghe phía bên kia chòm cây có tiếng người cười,",
+     "vi1.4-0023": "chàng ngờ là ma quỷ,",
+     "vi1.4-0024": "càng sợ hãi,",
+     "vi1.4-0025": "chắc là thế nào cũng chết,",
+     "vi1.4-0026": "mới nghĩ ra một kế:",
+     "vi1.4-0027": "Chi bằng liều đến gặp nhau là hơn,",
+     "vi1.4-0028": "",
+     "vi1.4-0029": "",
+     "vi1.4-0030": "",
+     "vi1.4-0031": "bèn cời thắt lưng ra, mặc áo chỉnh tề, rồi thong thả tụt xuống. Đi được vài mươi bước thì thấy một phiến đá mặt phẳng như cái mâm,",
+     "vi1.4-0032": "rộng độ hơn một trượng,",
+     "vi1.4-0033": "có hai cụ già ngồi đánh cờ vây ở trên,",
+     "vi1.4-0034": "một thằng hầu nhỏ đương pha trà,",
+     "vi1.4-0035": "trên sạp đá lại có bầy các thực phẩm như lê, táo."
+    },
+    "splits": []
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh1.4-0001"
+   ],
+   "vi": [
+    "vi1.4-0001",
+    "vi1.4-0002",
+    "vi1.4-0003",
+    "vi1.4-0004"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0002"
+   ],
+   "vi": [
+    "vi1.4-0005",
+    "vi1.4-0006",
+    "vi1.4-0007",
+    "vi1.4-0008",
+    "vi1.4-0009"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0003"
+   ],
+   "vi": [
+    "vi1.4-0010",
+    "vi1.4-0011",
+    "vi1.4-0012"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0004"
+   ],
+   "vi": [
+    "vi1.4-0013",
+    "vi1.4-0014",
+    "vi1.4-0015"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0005"
+   ],
+   "vi": [
+    "vi1.4-0016"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0006"
+   ],
+   "vi": [
+    "vi1.4-0017",
+    "vi1.4-0018",
+    "vi1.4-0019"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0007"
+   ],
+   "vi": [
+    "vi1.4-0020",
+    "vi1.4-0021"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0008"
+   ],
+   "vi": [
+    "vi1.4-0022",
+    "vi1.4-0023",
+    "vi1.4-0024",
+    "vi1.4-0025",
+    "vi1.4-0026",
+    "vi1.4-0027",
+    "vi1.4-0028",
+    "vi1.4-0029",
+    "vi1.4-0030"
+   ],
+   "type": "1-9",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0009"
+   ],
+   "vi": [
+    "vi1.4-0031",
+    "vi1.4-0032",
+    "vi1.4-0033",
+    "vi1.4-0034",
+    "vi1.4-0035"
+   ],
+   "type": "1-5",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0010"
+   ],
+   "vi": [
+    "vi1.4-0036",
+    "vi1.4-0037",
+    "vi1.4-0038"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0011"
+   ],
+   "vi": [
+    "vi1.4-0039",
+    "vi1.4-0040",
+    "vi1.4-0041",
+    "vi1.4-0042"
+   ],
+   "type": "1-4",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0012"
+   ],
+   "vi": [
+    "vi1.4-0043",
+    "vi1.4-0044"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0013"
+   ],
+   "vi": [
+    "vi1.4-0045",
+    "vi1.4-0046",
+    "vi1.4-0047",
+    "vi1.4-0048",
+    "vi1.4-0049",
+    "vi1.4-0050",
+    "vi1.4-0051"
+   ],
+   "type": "1-7",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0014"
+   ],
+   "vi": [
+    "vi1.4-0052",
+    "vi1.4-0053",
+    "vi1.4-0054"
+   ],
+   "type": "1-3",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0015"
+   ],
+   "vi": [
+    "vi1.4-0055"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.4-0016"
+   ],
+   "vi": [
+    "vi1.4-0056",
+    "vi1.4-0057"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}
