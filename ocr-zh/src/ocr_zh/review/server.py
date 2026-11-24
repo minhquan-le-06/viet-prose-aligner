@@ -56,12 +56,13 @@ def make_handler(rv: Review, work: Path):
 
         def do_GET(self):
             u = urlparse(self.path)
-            key = (parse_qs(u.query).get("key") or [""])[0]
+            q = parse_qs(u.query)
+            key = (q.get("key") or [""])[0]
             try:
                 if u.path == "/":
                     self._send(200, HTML.read_bytes(), "text/html; charset=utf-8")
                 elif u.path == "/api/items":
-                    self._json({"context": CONTEXT, "items": rv.items()})
+                    self._json({"context": CONTEXT, "items": rv.items(every="all" in q)})
                 elif u.path == "/api/item":
                     d = rv.detail(key)
                     self._json(d, 200) if d else self._json({"error": "unknown key"}, 404)

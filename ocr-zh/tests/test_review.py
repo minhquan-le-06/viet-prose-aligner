@@ -141,6 +141,8 @@ def test_context_lines_around_a_flagged_column(tmp_path):
     rows = rv.items()
     assert [(r["idx"], r["ctx"]) for r in rows] == [(0, True), (1, True), (2, False), (3, True), (4, True)]
     assert rows[0]["anchors"] == ["5:2"] and rows[0]["kind"] == "body"
+    every = rv.items(every=True)                           # the all-lines switch: the rest of the page as well
+    assert [r["key"] for r in every] == rv.order and [r["key"] for r in every if not r["ctx"]] == ["5:2"]
     d = rv.detail("5:2")
     assert [n["key"] for n in d["before"]] == ["5:0", "5:1"] and [n["key"] for n in d["after"]] == ["5:3", "5:4"]
     assert d["anchor"] and not rv.detail("5:3")["anchor"]

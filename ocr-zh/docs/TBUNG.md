@@ -58,6 +58,8 @@ python -X utf8 -m ocr_vi.cli review --workdir work/tbung-vi --out out/tbung-vi -
 - Mỗi vùng ảnh có các dòng **đánh số 1, 2, 3… từ trên xuống**; đếm từ trên xuống trong ảnh để tìm đúng dòng N.
   Không cần quan tâm dòng nào là tiêu đề, chú thích hay thơ.
 - Thơ Hán **không có dấu câu**: đừng thêm.
+- UI Hán mở lên chỉ hiện hàng có cờ (rất ít). Bấm nút **Tất cả hàng** (cạnh nút Ngữ cảnh) để soát **mọi hàng** theo ảnh:
+  hàng không cờ vẫn có thể sai khi cả 3 model cùng đọc sai. Hàng đúng thì Ctrl+Enter, sai thì sửa rồi Ctrl+Enter.
 - Ý nghĩa các cờ ở bản Hán:
   | Cờ | Nghĩa là |
   |---|---|

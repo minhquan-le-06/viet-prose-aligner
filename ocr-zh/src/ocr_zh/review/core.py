@@ -159,9 +159,10 @@ class Review:
                 "applied": bool(s and s.get("applied")) or applied_elsewhere,
                 "by": s["by"] if s else "", "at": s["at"] if s else ""}
 
-    def items(self) -> list[dict]:
+    def items(self, every: bool = False) -> list[dict]:
         """The flagged lines and, marked `ctx`, the CONTEXT lines of any kind before and after each of them on the
-        same page, in reading order. `anchors` of a context line: the flagged lines it is shown for."""
+        same page, in reading order. `anchors` of a context line: the flagged lines it is shown for.
+        every: the other lines too (`ctx` with no anchors), for a review of the whole book."""
         anchor = {k for k in self.order if self._anchor(self.by_key[k])}
         rows = []
         for k in self.order:
@@ -170,7 +171,7 @@ class Review:
             else:
                 b, a = self.near[k]
                 around = [x for x in b + a if x in anchor]
-                if around:
+                if around or every:
                     rows.append(self._row(k, True, around))
         return rows
 
