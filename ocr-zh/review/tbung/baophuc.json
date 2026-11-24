@@ -1,0 +1,149 @@
+{
+ "items": {
+  "18:0": {
+   "applied": true,
+   "at": "2026-11-24T21:17:26",
+   "base": "銅鉦晻曖騰書壁",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "晻",
+     "kind": "disagree",
+     "pos": 2,
+     "text": "晻",
+     "votes": {
+      "cols": "腌",
+      "hpage": "掩"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 0,
+   "orig": "銅鉦晻曖騰書壁",
+   "page": 18,
+   "text": "銅鉦晻曖騰書壁"
+  },
+  "29:4": {
+   "applied": true,
+   "at": "2026-11-24T21:17:32",
+   "base": "水火性情都默會",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:cols:length 5 of 7"
+   ],
+   "idx": 4,
+   "orig": "水火性情都默會",
+   "page": 29,
+   "text": "水火性情都默會"
+  },
+  "41:1": {
+   "applied": true,
+   "at": "2026-11-24T21:17:52",
+   "base": "道過玉樓即事",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_length:6 of 7"
+   ],
+   "idx": 1,
+   "orig": "道過玉樓即事",
+   "page": 41,
+   "text": "道過玉樓即事"
+  },
+  "58:6": {
+   "applied": true,
+   "at": "2026-11-24T21:18:13",
+   "base": "掌稻人歡樂歲逢",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "歡",
+     "kind": "extra",
+     "pos": 3,
+     "text": "歡",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 6,
+   "orig": "掌稻人歡樂歲逢",
+   "page": 58,
+   "text": "掌稻人歡樂歲逢"
+  },
+  "63:0": {
+   "applied": true,
+   "at": "2026-11-24T21:18:23",
+   "base": "庭前梅",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_direction:hpage"
+   ],
+   "idx": 0,
+   "orig": "庭前梅",
+   "page": 63,
+   "text": "庭前梅"
+  },
+  "6:8": {
+   "applied": true,
+   "at": "2026-11-24T21:16:47",
+   "base": "崢嶸頭角聳天南",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "嶺",
+     "kind": "disagree",
+     "pos": 1,
+     "text": "嶺",
+     "votes": {
+      "hpage": "嶾"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "row_direction:hpage"
+   ],
+   "idx": 8,
+   "orig": "崢嶺頭角聳天南",
+   "page": 6,
+   "text": "崢嶸頭角聳天南"
+  },
+  "9:3": {
+   "applied": true,
+   "at": "2026-11-24T21:16:58",
+   "base": "人間岣嶁天台",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "岣",
+     "kind": "disagree",
+     "pos": 2,
+     "text": "岣",
+     "votes": {
+      "cols": "岞"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 3,
+   "orig": "人間岣嶁天台",
+   "page": 9,
+   "text": "人間岣嶁天台"
+  }
+ }
+}
