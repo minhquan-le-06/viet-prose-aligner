@@ -23,7 +23,23 @@ def _is_tbung_label(text: str) -> bool:
 
 
 # ---------------- Việt: horizontal lines, footnotes at the bottom ----------------
-def vi_layout(lines: list[OcrLine], page_w: int, page_h: int, region_mode: bool = False) -> list[OcrLine]:
+# woodblock profile (work/<book>/book.json): a book of short lives under generation titles.
+_WB_HEAD = re.compile(r"^(Thế hệ thứ|Thiền sư)\b", re.IGNORECASE)
+_WB_YEAR = re.compile(r"\d{3,4}\)\s*$")           # "(? – 957)", "(1025–1096)"; a garbled "3?626)" too
+_WB_SHORT = 0.6                                   # a title line is shorter than this share of the body width
+
+
+def book_profile(workdir) -> dict:
+    """work/<book>/book.json, e.g. {"profile": "woodblock"}. Absent: the default rules."""
+    import json  # noqa: PLC0415
+    from pathlib import Path  # noqa: PLC0415
+
+    f = Path(workdir) / "book.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+
+
+def vi_layout(lines: list[OcrLine], page_w: int, page_h: int, region_mode: bool = False,
+              woodblock: bool = False) -> list[OcrLine]:
     if not lines:
         return []
     lines = sorted(lines, key=lambda ln: (ln.y0 + ln.y1) / 2)
@@ -41,7 +57,7 @@ def vi_layout(lines: list[OcrLine], page_w: int, page_h: int, region_mode: bool 
     for ln in lines:
         lower = ln.y0 > 0.55 * page_h
         small = ln.h < 0.88 * line_h
-        gap = prev is not None and ln.y0 - prev.y1 > 1.2 * line_h
+        gap = prev is not None and ln.y0 - prev.y1 > (0.5 if woodblock else 1.2) * line_h      # footnotes are set as tight as body
         if lower and _FOOTNOTE_START.match(ln.text.strip()) and (small or gap):
             foot_y = ln.y0 - 2
             break
@@ -64,7 +80,10 @@ def vi_layout(lines: list[OcrLine], page_w: int, page_h: int, region_mode: bool 
         elif region_mode and label_seen and not title_seen:
             ln.kind = "title_vi"
             title_seen = True
-        elif (_VI_HEADING.match(text) or (text.isupper() and len(text) > 3)) and \
+        elif ((_VI_HEADING.match(text) and not (woodblock and ln.w >= _WB_SHORT * (right - left))) or
+              (text.isupper() and len(text) > 3) or
+              (woodblock and ln.w < _WB_SHORT * (right - left) and len(text) < 60
+               and (_WB_HEAD.match(text) or _WB_YEAR.search(text)))) and \
                 abs(center - (left + right) / 2) < 0.12 * page_w:
             ln.kind = "title_vi" if region_mode else "heading"
         elif region_mode and ln.h < 0.78 * line_h and (ln.y0 > 0.15 * page_h or len(text) < 80):
@@ -112,5 +131,5 @@ def strip_footnote_markers(lines: list[OcrLine]) -> None:
         text = re.sub(r"\s*[\[(](\d{1,3})[\])]", lambda m: "" if m.group(1) in notes else m.group(), text)
         for n in notes:
             # "Đại Đồng 1 tìm", "cái ăn 2 ." : a lone note number after a word
-            text = re.sub(rf"(?<=[^\W\d_])\s+{n}(?=\s*(?:[.,;:!?\"”’)]|\s+[^\W\d_]|$))", "", text)
+            text = re.sub(rf"(?<=[^\W\d_])(?<![Tt]hứ)\s+{n}(?=\s*(?:[.,;:!?\"”’)]|\s+[^\W\d_]|$))", "", text)
         ln.text = re.sub(r"\s+([.,;:!?])", r"\1", text) if text != ln.text else text

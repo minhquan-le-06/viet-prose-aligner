@@ -13,6 +13,11 @@ from .base import OcrLine
 _VLM_PREAMBLE = re.compile(r"^\s*(图片中的文本内容是|圖片中的文本內容是|图片中的文字内容是)[：:]\s*")
 _PAGE_NO = re.compile(r"^[〇一二三四五六七八九十百千\d]+$")
 _CHAPTER = re.compile(r"^第[〇一二三四五六七八九十百千]+[回卷章節节]")
+# woodblock profile (work/<book>/book.json): generation headings 第三世, volume titles 卷上, 卷下
+_WOODBLOCK_HEAD = re.compile(r"^第[〇一二三四五六七八九十百千]+世|卷[上中下]$")
+# what the VLM says about a picture or an empty crop instead of reading it
+_WOODBLOCK_JUNK = re.compile(r"^(图片中的(文本|文字)(内容)?是[：:]?|图片中没有(任何)?文字。?|图片[：:])\s*")
+NOTE_W = 0.75         # a small-print note column is narrower than this share of a body column
 # A column that starts this share of the page height below the body top opens a paragraph (the indent is two
 # characters, about 0.034; box widths vary too much from page to page to measure it in column widths).
 INDENT = 0.02
@@ -45,11 +50,39 @@ def extend_columns(boxes: list[tuple], page_h: int) -> list[tuple]:
     return out
 
 
-def han_layout(lines: list[OcrLine], page_w: int, page_h: int, horizontal_rows: bool = False) -> list[OcrLine]:
+def pair_notes(lines: list[OcrLine], col_w: float, page_h: int) -> list[OcrLine]:
+    """Two-line small print inside a column: two narrow boxes side by side and level with each other become one
+    `note_pair` line, right box first (reading order). The wrapping （） is added after the vote, which would
+    drop it."""
+    cand = sorted((ln for ln in lines if ln.kind == "body" and ln.vertical and ln.w < NOTE_W * col_w
+                   and ln.h < 0.5 * page_h), key=lambda ln: -(ln.x0 + ln.x1))
+    used: set[int] = set()
+    out: list[OcrLine] = []
+    for i, a in enumerate(cand):
+        if id(a) in used:
+            continue
+        for b in cand[i + 1:]:
+            if id(b) in used or b.x1 > a.x0 + 0.4 * col_w or a.x0 - b.x1 > 0.5 * col_w:
+                continue
+            if _overlap(a.y0, a.y1, b.y0, b.y1) < 0.6 * min(a.h, b.h):
+                continue
+            if max(a.x1, b.x1) - min(a.x0, b.x0) > 1.3 * col_w:
+                continue
+            used.update((id(a), id(b)))
+            out.append(OcrLine(min(a.x0, b.x0), min(a.y0, b.y0), max(a.x1, b.x1), max(a.y1, b.y1), a.text + b.text,
+                               min(a.conf, b.conf), vertical=True, engine=a.engine, kind="body", flags=["note_pair"]))
+            break
+    return [ln for ln in lines if id(ln) not in used] + out
+
+
+def han_layout(lines: list[OcrLine], page_w: int, page_h: int, horizontal_rows: bool = False,
+               woodblock: bool = False) -> list[OcrLine]:
     if not lines:
         return []
     for ln in lines:
         ln.text = _VLM_PREAMBLE.sub("", ln.text).strip()
+        if woodblock:
+            ln.text = _WOODBLOCK_JUNK.sub("", ln.text.replace(chr(0xFEFF), "").strip()).strip()
         ln.vertical = ln.h > ln.w
     if horizontal_rows:
         heights = sorted(ln.h for ln in lines if ln.text.strip())
@@ -75,7 +108,8 @@ def han_layout(lines: list[OcrLine], page_w: int, page_h: int, horizontal_rows: 
 
     for ln in lines:
         text = ln.text
-        if ln.vertical and _CHAPTER.match(text) and ln.w > 0.7 * col_w and ln.x1 > body_x0 - 0.5 * col_w:
+        is_head = bool(_CHAPTER.match(text) or (woodblock and _WOODBLOCK_HEAD.search(text)))
+        if ln.vertical and is_head and ln.w > 0.7 * col_w and ln.x1 > body_x0 - 0.5 * col_w:
             ln.kind = "heading"      # full-size title, may stand right of the body columns
         elif not ln.vertical:
             ln.kind = "page_no" if _PAGE_NO.match(text) else "header"
@@ -86,10 +120,12 @@ def han_layout(lines: list[OcrLine], page_w: int, page_h: int, horizontal_rows: 
         elif re.search(r"[A-Za-z]{2,}", text) or (len(text) <= 2 and ln.conf < 0.7) or ln.w > 2.2 * col_w:
             ln.kind = "noise"        # seal fragments; a box over several columns would repeat their text
             ln.flags.append("low_conf")
-        elif _CHAPTER.match(text):
+        elif is_head:
             ln.kind = "heading"
         else:
             ln.kind = "body"
+    if woodblock:
+        lines = pair_notes(lines, col_w, page_h)
 
     bodies = [ln for ln in lines if ln.kind == "body"]
     for ln in bodies:                # a box mostly inside a bigger one was read twice

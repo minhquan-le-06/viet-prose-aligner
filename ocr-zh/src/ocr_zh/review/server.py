@@ -20,11 +20,15 @@ PAD = 40
 
 
 def image_png(work: Path, page: int, box: list[float] | None, mark: bool) -> bytes | None:
-    from PIL import Image, ImageDraw  # noqa: PLC0415
-
     p = work / "pages" / f"han_{page:04d}.png"
     if not p.exists():
         return None
+    try:
+        from PIL import Image, ImageDraw  # noqa: PLC0415
+    except ImportError:      # a review package on a machine without Pillow
+        from .png1 import page_png  # noqa: PLC0415
+
+        return page_png(p, box, mark, PAD)
     im = Image.open(p).convert("RGB")
     buf = io.BytesIO()
     if box is None:

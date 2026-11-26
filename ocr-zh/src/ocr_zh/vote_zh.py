@@ -13,14 +13,19 @@ import re
 from collections import Counter
 from difflib import SequenceMatcher
 
-from .post_zh import _BRACKETED, MARKS, OPEN, normalise
+from .post_zh import _BRACKETED, MARKS, OPEN, PUNCT, normalise
 from .variants import fold, fold_text
 
 NOTE = "（）"
 VOTED = "".join(m for m in MARKS if m not in NOTE)
 MAX_NOTE = 12                  # longest inline note taken from a reader, in characters
+BLIND = 0.4                    # a reader with a smaller share of the marks of the best reader does not see rings
+SPARSE = 0.62                  # a page with a smaller share of the usual marks per character lost some
 MAX_INSERT = 8                 # longest run of characters taken from the other readers when A has nothing there
 _MARKERISH = set("一二三四五六七八九十口囗□〕]］")
+_HAN = re.compile("[\u3400-\u9fff\uf900-\ufaff\U00020000-\U0003ffff]")
+_CHATTER = re.compile(r"[图圖]片中的[^\s是]{1,8}是[：:]?\s*")
+_MADE_UP = re.compile(r"[图圖]片?中|没有文字")       # simplified-Chinese chatter of the VLM about an empty crop
 _PREAMBLE = re.compile(r"^\s*(图片中的文本内容是|圖片中的文本內容是|图片中的文字内容是)[：:]\s*")
 _MARKDOWN = re.compile(r"(?m)^\s{0,3}(#{1,6}|[-*>])\s+|\*\*|__|`|<[^>]{1,12}>|\$[^$\n]{0,24}\$")   # $ {}^{〔二〕} $
 _QUOTES = str.maketrans({"“": "「", "”": "」", "‘": "『", "’": "』", "[": "〔", "]": "〕"})
@@ -125,12 +130,145 @@ def vote_chars(a_chars: str, a_gaps: list[str], owner: list[int], readers: list[
     return "".join(chars), gaps, own, edits
 
 
+def ring_vote(votes: dict[str, str], sighted: set[str]) -> tuple[str, str | None]:
+    """Mark of one gap in a book whose only printed mark is the small ring 。, and the flag it deserves.
+
+    Readers overlook rings far more often than they invent them, so one reader is enough. A reader that sees
+    (almost) no marks on the page is not `sighted`: its silence is no evidence. `punct_single` = another sighted
+    reader saw nothing there."""
+    seen = {name for name, marks in votes.items() if any(m in PUNCT for m in marks)}
+    if not seen:
+        return "", None
+    against = {name for name in votes if name in sighted and name not in seen}
+    return "。", "punct_single" if len(seen) == 1 and against else None
+
+
+def _known(text: str, page: str) -> bool:
+    """Does a short column stand in a page text? A third of it in runs of two, or half of it within one window."""
+    blocks = SequenceMatcher(None, text, page, autojunk=False).get_matching_blocks()
+    if sum(b.size for b in blocks if b.size >= min(2, len(text))) >= 0.3 * len(text):
+        return True
+    need = max(2, 0.5 * len(text))
+    if len(text) > 12 or sum(c in page for c in text) < need:
+        return False
+    size = len(text) + 1
+    return any(sum(b.size for b in SequenceMatcher(None, text, page[k:k + size], autojunk=False).get_matching_blocks())
+               >= need for k in range(max(1, len(page) - size + 1)))
+
+
+def _between(prev: str, nxt: str, page: str, folded: str) -> str:
+    """What a page text has between two columns."""
+    start, end = 0, len(page)
+    if prev:
+        last = [b for b in SequenceMatcher(None, prev, folded, autojunk=False).get_matching_blocks() if b.size >= 3]
+        if not last:
+            return ""
+        start = last[-1].b + len(prev) - last[-1].a
+    if nxt:
+        first = [b for b in SequenceMatcher(None, nxt, folded[start:], autojunk=False).get_matching_blocks()
+                 if b.size >= 3]
+        if not first:
+            return ""
+        end = start + first[0].b - first[0].a
+    return page[start:end]
+
+
+def drop_junk(lines: list[dict], others: dict[str, str | None]) -> int:
+    """Columns of reader A that are no text of the page (page numbers, frame ornaments, seal fragments, a sentence
+    the VLM made up for an empty crop) become `noise`; returns how many.
+
+    Without a Hán character a column always goes. Otherwise the page readers must not know it, and it must also
+    look unlike a text column: narrower than 0.75 of one. Unknown but full-width: kept (a damaged column). When A
+    read nothing in a full-width column, it takes what a page reader has there (`char_filled`)."""
+    pages = {name: skeleton(clean_vlm(t), MARKS)[0] for name, t in others.items() if t and t.strip()}
+    texts = [fold_text(t) for t in pages.values()]
+    body = [ln for ln in lines if ln.get("kind", "body") in ("body", "heading")]
+    widths = sorted(ln["x1"] - ln["x0"] for ln in body if ln["y1"] - ln["y0"] > 4 * (ln["x1"] - ln["x0"]))
+    if not widths:
+        return 0
+    wide = widths[len(widths) * 3 // 4]      # not the median: ornaments are narrow and may be many
+    n, empty = 0, []
+    for ln in body:
+        ln["text"] = _CHATTER.sub("", ln["text"]).strip()
+        narrow = ln["x1"] - ln["x0"] < 0.75 * wide
+        if _MADE_UP.search(ln["text"]):
+            ln["text"] = ""
+            if not narrow:
+                empty.append(ln)
+                continue
+        text = fold_text("".join(c for c in ln["text"] if _HAN.match(c)))
+        if not text or (texts and narrow and not any(_known(text, t) for t in texts)):
+            ln["kind"] = "noise"
+            ln["flags"] = sorted(set(ln.get("flags") or []) | {"low_conf", "junk_column"})
+            n += 1
+    body = [ln for ln in body if ln["kind"] != "noise"]
+    plain = {id(ln): fold_text(skeleton(ln["text"], MARKS)[0]) for ln in body}
+    for ln in empty:
+        k = body.index(ln)
+        prev = next((plain[id(x)] for x in body[k - 1::-1] if plain[id(x)]), "") if k else ""
+        nxt = next((plain[id(x)] for x in body[k + 1:] if plain[id(x)]), "")
+        for name in ("qwen", "hpage", *pages):
+            got = _between(prev, nxt, pages[name], fold_text(pages[name])) if name in pages else ""
+            if 0 < len(got) <= 30:
+                ln["text"] = got
+                ln["flags"] = sorted(set(ln.get("flags") or []) | {"char_filled"})
+                break
+        else:
+            ln["kind"] = "noise"
+            ln["flags"] = sorted(set(ln.get("flags") or []) | {"low_conf", "junk_column"})
+            n += 1
+    return n
+
+
+def flag_sparse(pages: list[list[dict]]) -> int:
+    """Flag (`punct_sparse`) the columns of a ring book that probably lost marks: a long column without any, and
+    every column of a page with far fewer marks than the book usually has. Returns how many."""
+    def count(ln: dict) -> tuple[int, int]:
+        chars, gaps = skeleton(ln["text"])
+        return len(chars), sum(m in PUNCT for g in gaps for m in g)
+
+    rate = {}
+    for k, lines in enumerate(pages):
+        counts = [count(ln) for ln in lines if ln["kind"] == "body"]
+        chars = sum(c for c, _ in counts)
+        if chars:
+            rate[k] = sum(m for _, m in counts) / chars
+    if not rate:
+        return 0
+    usual = sorted(rate.values())[len(rate) // 2]
+    n = 0
+    for k, lines in enumerate(pages):
+        poor = rate.get(k, usual) < SPARSE * usual
+        for ln in lines:
+            chars, marks = count(ln) if ln["kind"] == "body" else (0, 0)
+            if chars and (poor or (chars >= 12 and not marks)):
+                ln["flags"] = sorted(set(ln["flags"]) | {"punct_sparse"})
+                n += 1
+    return n
+
+
+def missing_runs(a_chars: str, readers: list[tuple[str, str]], least: int = 3) -> list[int]:
+    """Indices of the characters of A after which two readers agree that text is missing."""
+    runs = []
+    for _, c in readers:
+        a, b = fold_text(a_chars), fold_text(c)
+        runs.append([(i0, i1, b[j0:j1]) for tag, i0, i1, j0, j1 in
+                     SequenceMatcher(None, a, b, autojunk=False).get_opcodes()
+                     if tag in ("insert", "replace") and (j1 - j0) - (i1 - i0) >= least])
+    if len(runs) < 2:
+        return []
+    return sorted({max(0, i0 - 1) for i0, i1, x in runs[0] for k0, k1, y in runs[1]
+                   if abs(i0 - k0) <= 4 and sum(b.size for b in SequenceMatcher(None, x, y, autojunk=False)
+                                                .get_matching_blocks()) >= 0.6 * min(len(x), len(y))})
+
+
 def merge_page(lines: list[dict], others: dict[str, str | None], chars: bool = True,
-               punctuation: bool = True) -> tuple[list[dict], dict]:
+               punctuation: bool = True, rings: bool = False) -> tuple[list[dict], dict]:
     """Vote the frame lines of reader A against the page texts of the other readers.
 
     Returns the lines (text, flags and edits changed in place) and counts for the log. chars=False leaves A's
-    characters as they are and votes the marks only."""
+    characters as they are and votes the marks only. rings=True: a woodblock that prints 。 and no other mark, and
+    has no footnote markers (see ring_vote)."""
     frame = [ln for ln in lines if ln.get("kind", "body") in
              ("body", "heading", "title_zh", "ann_zh", "poem_zh")]
     for ln in frame:
@@ -166,7 +304,7 @@ def merge_page(lines: list[dict], others: dict[str, str | None], chars: bool = T
     drop = set()
     # footnote markers that only A read as text
     for i, ch in enumerate(a_chars):
-        if ch not in _MARKERISH or not (a_gaps[i + 1] or (i + 1 < n and a_chars[i + 1] in _MARKERISH)):
+        if rings or ch not in _MARKERISH or not (a_gaps[i + 1] or (i + 1 < n and a_chars[i + 1] in _MARKERISH)):
             continue
         seen = [i in pos for _, _, pos in used.values() if i - 1 in pos or i + 1 in pos]
         if seen and not any(seen):
@@ -194,7 +332,22 @@ def merge_page(lines: list[dict], others: dict[str, str | None], chars: bool = T
         readers.append((name, c, g, align(a_chars, c), ng))
 
     gaps = list(a_gaps)
-    if punctuation:
+    if rings:
+        for i in missing_runs(a_chars, [(name, c) for name, c, *_ in readers]):
+            flags[owner[i]].add("char_missing")
+        marks = {"cols": a_gaps, **{name: rg for name, _, rg, _, _ in readers}}
+        count = {name: sum(any(m in PUNCT for m in x) for x in g) for name, g in marks.items()}
+        sighted = {name for name, c in count.items() if c >= BLIND * max(count.values())}
+        for g in range(n + 1):
+            votes = {"cols": a_gaps[g]}
+            votes |= {name: rg[h] for name, _, rg, pos, _ in readers if (h := gap_of(pos, g, n)) is not None}
+            gaps[g], flag = ring_vote(votes, sighted) if g else ("", None)      # nothing before the first character
+            if gaps[g] != a_gaps[g]:
+                stats["marks_changed"] += 1
+            if flag:
+                flags[owner[g - 1]].add(flag)
+                stats["marks_disputed"] += 1
+    elif punctuation:
         # marks: majority per gap, A wins a tie
         for g in range(n + 1):
             votes = [a_gaps[g]] + [rg[h] for _, _, rg, pos, _ in readers if (h := gap_of(pos, g, n)) is not None]

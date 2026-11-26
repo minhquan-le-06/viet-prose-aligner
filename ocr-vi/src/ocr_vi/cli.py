@@ -117,12 +117,13 @@ def cmd_status(args) -> int:
 def page_lines(workdir: Path, p: int):
     """Merged lines of one page after layout and footnote-marker removal (what the aligner gets)."""
     from .base import OcrLine  # noqa: PLC0415
-    from .layout import strip_footnote_markers, vi_layout  # noqa: PLC0415
+    from .layout import book_profile, strip_footnote_markers, vi_layout  # noqa: PLC0415
 
     data = json.loads((workdir / "ocr" / f"vi_{p:04d}.json").read_text(encoding="utf-8"))
     a = json.loads(readers.alt_file(workdir, "vietocr", p).read_text(encoding="utf-8"))
     lines = vi_layout([OcrLine.from_dict(d) for d in data["lines"]], *a["size"],
-                      region_mode=(workdir / "tbung_regions.json").exists())
+                      region_mode=(workdir / "tbung_regions.json").exists(),
+                      woodblock=book_profile(workdir).get("profile") == "woodblock")
     raws = [ln.text for ln in lines]
     strip_footnote_markers(lines)
     return lines, raws, a

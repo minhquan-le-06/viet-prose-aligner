@@ -115,10 +115,13 @@ def strip_page_markers(lines: list[dict], expected: int = 1) -> int:
     return expected
 
 
-def post_page(lines: list[dict], expected: int = 1, next_starts_para: bool = False, markers: bool = True) -> int:
+def post_page(lines: list[dict], expected: int = 1, next_starts_para: bool = False, markers: bool = True,
+              stops: bool = True) -> int:
     """Fix the lines of one page in place; returns the next expected marker number.
 
     `markers=False` when strip_page_markers already ran (before the vote).
+
+    `stops=False` (woodblock books, which print no punctuation) adds no 。 at paragraph ends.
 
     `next_starts_para` says the following page opens with an indented column, so this page's last
     paragraph is complete."""
@@ -128,10 +131,10 @@ def post_page(lines: list[dict], expected: int = 1, next_starts_para: bool = Fal
     for i, group in enumerate(groups):
         complete = i + 1 < len(groups) or next_starts_para
         last = group[-1]
-        if complete and last["text"] and last["text"][-1] in "·‧・":      # 又曰： read as 又曰·
+        if stops and complete and last["text"] and last["text"][-1] in "·‧・":      # 又曰： read as 又曰·
             last["text"] = last["text"][:-1] + "："
             last["flags"] = sorted(set(last["flags"]) | {"punct_fixed"})
-        if complete and last["text"] and last["text"][-1] not in ENDERS:
+        if stops and complete and last["text"] and last["text"][-1] not in ENDERS:
             last["text"] += "。"
             last["flags"] = sorted(set(last["flags"]) | {"punct_added"})
         if complete and balance("".join(ln["text"] for ln in group)):

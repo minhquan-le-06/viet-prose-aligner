@@ -11,9 +11,9 @@ from datetime import datetime
 from pathlib import Path
 
 PUNCT_FLAGS = ("marker_removed", "marker_suspect", "punct_voted", "punct_disagree", "punct_added",
-               "punct_fixed", "quote_unbalanced", "note_marked")
+               "punct_fixed", "punct_single", "punct_sparse", "quote_unbalanced", "note_marked")
 CHAR_FLAGS = ("char_", "row_", "layout_", "suspect_item")      # poem regions have no punctuation review
-MUST_CHAR = ("char_disagree", "char_extra")      # char_voted / char_inserted / char_glossary: glance only
+MUST_CHAR = ("char_disagree", "char_extra", "punct_sparse")      # char_voted / char_inserted / char_glossary: glance only
 STATE_NAME = "review_state.json"
 REVIEWED = "reviewed"
 CONTEXT = 2          # lines shown before and after a flagged line when the context switch is on

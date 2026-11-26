@@ -306,7 +306,7 @@ def read_cols(workdir: Path, pages: list[int], cfg: dict, pad: int = 12) -> None
     _each_page("cols", workdir, pages, one)
 
 
-def frame_lines(a: dict, horizontal_rows: bool = False) -> list[dict]:
+def frame_lines(a: dict, horizontal_rows: bool = False, woodblock: bool = False) -> list[dict]:
     """Reader `cols` page → lines in reading order with layout kinds and paragraph starts."""
     from .base import OcrLine  # noqa: PLC0415
     from .layout_zh import han_layout  # noqa: PLC0415
@@ -314,7 +314,7 @@ def frame_lines(a: dict, horizontal_rows: bool = False) -> list[dict]:
     w, h = a["size"]
     ols = [OcrLine(ln["x0"], ln["y0"], ln["x1"], ln["y1"], ln["text"], float(ln.get("conf", 1.0)), engine="cols")
            for ln in a["lines"] if ln["text"].strip()]
-    return [o.to_dict() for o in han_layout(ols, w, h, horizontal_rows=horizontal_rows) if o.text]
+    return [o.to_dict() for o in han_layout(ols, w, h, horizontal_rows=horizontal_rows, woodblock=woodblock) if o.text]
 
 
 def ink_rows(image_path, n_rows: int) -> list[tuple[int, int, int, int]] | None:
@@ -576,13 +576,22 @@ def _merge_block(workdir: Path, p: int, chars: bool, use: tuple[str, ...]) -> tu
     return lines, {**stats, "readers": ["block", *texts], "row_drift": 0}
 
 
+def book_profile(workdir: Path) -> dict:
+    """work/<book>/book.json, e.g. {"profile": "woodblock"}: a printed-without-punctuation book; with
+    "marks": "ring" it prints 。 and no other mark. Absent: defaults."""
+    f = workdir / "book.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+
+
 def merge_pages(workdir: Path, pages: list[int], use: tuple[str, ...] = ("hpage", "qwen"), post: bool = True,
                 save: bool = True, chars: bool = True, glossary: dict[str, str] | None = None) -> dict[int, list[dict]]:
     """Vote and post-process the pages in order (the marker count and paragraph ends run across pages)."""
     from .post_zh import post_page, strip_page_markers  # noqa: PLC0415
-    from .vote_zh import merge_page  # noqa: PLC0415
+    from .vote_zh import drop_junk, flag_sparse, merge_page  # noqa: PLC0415
 
     horizontal_rows = (workdir / "tbung_regions.json").exists()
+    profile = book_profile(workdir)
+    woodblock, rings = profile.get("profile") == "woodblock", profile.get("marks") == "ring"
     done: dict[int, tuple[list[dict], dict]] = {}
     expected = 1
     for p in sorted(pages):
@@ -592,19 +601,27 @@ def merge_pages(workdir: Path, pages: list[int], use: tuple[str, ...] = ("hpage"
         a = _load(alt_file(workdir, "cols", p))
         if not a:
             continue
-        lines = frame_lines(a, horizontal_rows=False)
+        lines = frame_lines(a, horizontal_rows=False, woodblock=woodblock and not rings)   # ornaments look like notes
         others = {r: (_load(alt_file(workdir, r, p)) or {}).get("text") for r in use}
-        if post:      # markers first, in page order: their count must not depend on the other readers
+        if rings and use:
+            drop_junk(lines, others)
+        if post and not rings:      # markers first, in page order: their count must not depend on the other readers
             expected = strip_page_markers(lines, expected)
-        lines, stats = merge_page(lines, others, chars=chars)
+        lines, stats = merge_page(lines, others, chars=chars, punctuation=not woodblock, rings=rings and bool(use))
+        for ln in lines:      # small-print note of two columns: the vote would have dropped the brackets
+            if "note_pair" in ln["flags"] and not ln["text"].startswith("（"):
+                ln["text"] = "（" + ln["text"] + "）"
         done[p] = (lines, stats)
+    if rings and use:
+        flag_sparse([lines for lines, _ in done.values()])
     order = sorted(done)
     for i, p in enumerate(order):
         lines, stats = done[p]
         if post:
             nxt = done[order[i + 1]][0] if i + 1 < len(order) and order[i + 1] == p + 1 else []
             first = next((ln for ln in nxt if ln["kind"] in ("body", "heading")), None)
-            post_page(lines, next_starts_para=bool(first and (first["para"] or first["kind"] == "heading")), markers=False)
+            post_page(lines, next_starts_para=bool(first and (first["para"] or first["kind"] == "heading")), markers=False,
+                      stops=not woodblock)
         if glossary:
             from .variants import apply_glossary  # noqa: PLC0415
 
