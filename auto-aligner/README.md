@@ -198,3 +198,32 @@ Lưu ý: Việt/Hán ký tự lệch nhiều ở vài truyện (2.9 = 2,2; 2.14 
 ```
 
 `tests/test_hoan_chau_ky.py` chạy trên dữ liệu thật; nếu chưa export `ocr-*/out/` thì test này được bỏ qua.
+
+## Thơ (`tbung`, Thơ văn Trạng Bùng)
+
+`mode: "poems"` trong `books.py`, mã ở `poetry.py`. Bài = `item_id` (4 bài bị tách hai mã được gộp bằng `merge`), hàng của bảng = một dòng thơ Hán, bốn cột Hán / phiên âm / dịch nghĩa / dịch thơ. Chấm bằng âm Hán-Việt, không MT/embedding/GPU.
+
+- **Không bỏ dòng Việt nào.** Mỗi dòng có `lane` (`pa`, `dn`, `dt`, `khac` = nhãn phần/tên người dịch/dòng lạc), sửa tự động khi bảng âm cho phép (`lane_auto` ghi lại).
+- **Mục đề** (đề, số thứ tự, lời chú đứng trước câu thơ đầu) gộp thành một hàng đầu bài (`head`), tính như một câu; export có cột `loại` = `đề` / `dẫn` / `thơ`. Hàng đề không tham gia chấm điểm.
+- Phiên âm gióng theo âm.
+- **Dịch nghĩa / dịch thơ** gióng theo câu Hán (câu Hán làm chuẩn, mỗi dòng thơ ↔ một cụm Việt):
+  - Dòng OCR xuống hàng theo khổ trang chứ không theo câu, nên văn bản được cắt lại thành cụm. Chỗ cắt là sau dấu câu khi chữ kế tiếp viết hoa, đầu dòng viết hoa, và chỗ bắt đầu chú thích chân trang.
+  - Một DP đơn điệu cho mỗi câu Hán 1–4 cụm (hoặc hai câu Hán chung một cụm). Điểm dựa trên tỉ lệ độ dài của cả sách, âm Hán-Việt trùng và dấu câu.
+  - Cụm thừa ở hai đầu (lời bàn, bài khác dán sau) và chú thích chân trang đi vào `other`.
+  - Cờ: `dn_thap` / `dt_thap` (độ tin thấp), `dn_thua` / `dt_thua` (có cụm bị bỏ ra), `dn_gop` / `dt_gop` (hai câu Hán chung một cụm). Bài không có câu Hán thì cả khối nằm ở hàng đầu (`dn_khoi`).
+- **Bài dẫn** (văn xuôi trước khối thơ, như T017):
+  - Nhận ra khi phần Hán dài hơn dòng thơ được phiên âm đọc trúng. Mỗi câu Hán thành một hàng `dan` (loại `dẫn` khi export).
+  - Với bài từ (詞, câu dài ngắn khác nhau, như T058), bài dẫn là ≥ 2 hàng Hán (≥ 30 chữ) ở cuối phần đề được phiên âm kết bằng ":" đọc trúng.
+  - Hai câu Hán được dịch gộp thành một thì nằm chung một hàng dẫn.
+  - Câu Hán cắt theo dấu chấm của phiên âm, chiếu sang chữ Hán bằng LCS.
+  - Dịch nghĩa gióng bằng scorer văn xuôi CPU `work/kien-van-luc/scorer.json`; thiếu file thì cả khối nằm ở hàng dẫn đầu. Cờ `dan_thap`.
+- `align` ghi `05_align.jsonl`, `06_poem_rows.jsonl` (đầu vào của review), `poem_table.md/.tsv`, `align_report.md` (cờ từng bài).
+- `export` đọc thêm `--review` (bài đã lưu trên UI) và ghi `tbung_parallel.tsv/.xlsx` 4 cột.
+
+```
+auto-aligner prep --book tbung --vi ../ocr-vi/out/tbung-vi/lines.jsonl --zh ../ocr-zh/out/tbung-zh/lines.jsonl --work work/tbung --out out/tbung
+auto-aligner align --work work/tbung
+auto-aligner export --book tbung --work work/tbung --review ../human-labelling/review/tbung --out out/tbung
+```
+
+Review: xem `human-labelling/README.md`, mục "Thơ". Chạy lại `prep` sau khi đã review làm đổi mã dòng; bài đã lưu khi đó bị từ chối mở. Triage chưa hỗ trợ. Chữ thiếu trong OCR (cả khối hay vài câu) không bù được ở đây: phải cắt vùng và OCR lại.

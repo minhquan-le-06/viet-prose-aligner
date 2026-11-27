@@ -46,6 +46,19 @@ class Crops:
                     d[page - 1].get_pixmap(dpi=self.dpi[side] * scale, colorspace=pymupdf.csGRAY).save(out)
         return out
 
+    def page_boxes(self, side: str, page: int) -> dict | None:
+        """{pages in the side's PDF, boxes of this page's lines (pixels of `page()`)}."""
+        pdf = self.pdfs.get(side)
+        if not pdf or not Path(pdf).exists():
+            return None
+        try:
+            import pymupdf
+        except ImportError:
+            return None
+        with self.lock, pymupdf.open(pdf) as d:
+            pages = len(d)
+        return {"pages": pages, "boxes": {i: box for (p, i), box in self.boxes.get(side, {}).items() if p == page}}
+
     def png(self, side: str, page: int, idx: int, scale: int = 1) -> bytes | None:
         """Line crop; scale 2-3 re-renders the page at that multiple of the DPI (cached) for the zoom view."""
         scale = max(1, min(3, int(scale)))
@@ -63,7 +76,61 @@ class Crops:
             return buf.getvalue()
 
 
-def make_handler(eng: Engine, crops: Crops):
+class SourceBook:
+    """The scanned book the region crops were cut from: a whole page, and where a crop line sits on it.
+    `regions[side][n]` = {page, box_px} says that page n of that side's crop PDF is `box_px` (pixels of the
+    book page's embedded scan) of book page `page`; that crop page is 1 point per scan pixel."""
+
+    DPI = 150
+
+    def __init__(self, pdf: Path, crops: Crops, offset: int = 0):
+        self.pdf, self.crops, self.offset = Path(pdf), crops, offset
+        self.regions: dict[str, dict] = {}
+        for side, crop in crops.pdfs.items():
+            found = list(Path(crop).parent.glob("*_regions.json")) if crop else []
+            if found:
+                self.regions[side] = json.loads(found[0].read_text(encoding="utf-8"))["regions"]
+
+    def info(self) -> dict | None:
+        if not self.regions or not self.pdf.is_file():
+            return None
+        try:
+            import pymupdf
+        except ImportError:
+            return None
+        with pymupdf.open(self.pdf) as d:
+            return {"pages": len(d), "offset": self.offset}  # printed page = PDF page - offset
+
+    def png(self, page: int) -> Path:
+        out = self.crops.cache / f"book_{page:04d}.png"
+        with self.crops.lock:
+            if not out.exists():
+                import pymupdf
+                with pymupdf.open(self.pdf) as d:
+                    if not 1 <= page <= len(d):
+                        raise IndexError(f"trang {page}")
+                    out.parent.mkdir(parents=True, exist_ok=True)
+                    d[page - 1].get_pixmap(dpi=self.DPI, colorspace=pymupdf.csGRAY).save(out)
+        return out
+
+    def locate(self, side: str, page: int, idx: int | None = None) -> dict:
+        """{page: book page, rect: [x0, y0, x1, y1] as fractions of it} of a crop line, or of the whole region
+        when there is no line box."""
+        import pymupdf
+        region = self.regions[side][str(page)]
+        x0, y0, x1, y1 = region["box_px"]
+        box = None if idx is None else self.crops.boxes.get(side, {}).get((page, idx))
+        if box:
+            k = 72 / self.crops.dpi[side]  # line boxes are pixels of the crop page at the OCR dpi
+            x0, y0, x1, y1 = x0 + box[0] * k, y0 + box[1] * k, x0 + box[2] * k, y0 + box[3] * k
+        with pymupdf.open(self.pdf) as d:
+            width, height = d[region["page"] - 1].get_images()[0][2:4]
+        return {"page": region["page"], "rect": [x0 / width, y0 / height, x1 / width, y1 / height]}
+
+
+def make_handler(eng: Engine, crops: Crops, book: SourceBook | None = None):
+    info = book.info() if book else None
+
     class H(BaseHTTPRequestHandler):
         def log_message(self, *a):
             pass
@@ -84,14 +151,27 @@ def make_handler(eng: Engine, crops: Crops):
             q = {k: v[0] for k, v in parse_qs(u.query).items()}
             try:
                 if u.path == "/":
-                    self._send(200, HTML.read_bytes(), "text/html; charset=utf-8")
+                    self._send(200, getattr(eng, "html", HTML).read_bytes(), "text/html; charset=utf-8")
                 elif u.path == "/api/state":
                     self._json({"book": eng.book, "reviewer": eng.reviewer, "sections": eng.overview(),
-                                "triage": eng.has_triage, "images": crops.available(), "dirty": sorted(eng.dirty)})
+                                "triage": eng.has_triage, "images": crops.available(), "source": info, "dirty": sorted(eng.dirty)})
                 elif u.path == "/api/section":
                     self._json(eng.section_payload(q["sec"]))
                 elif u.path == "/api/queue":
                     self._json(eng.queue())
+                elif u.path == "/api/page":  # a whole page of the side's PDF
+                    page = crops.page(q["side"], max(1, int(q["page"])))
+                    if page is None:
+                        self._send(404, b"no image", "text/plain")
+                    else:
+                        self._send(200, page.read_bytes(), "image/png", "no-cache")
+                elif u.path == "/api/boxes":
+                    r = crops.page_boxes(q["side"], int(q["page"]))
+                    self._json(r if r else {"error": "không có PDF trang"}, 200 if r else 404)
+                elif u.path == "/api/locate" and info:
+                    self._json(book.locate(q["side"], int(q["page"]), int(q["idx"]) if "idx" in q else None))
+                elif u.path == "/api/bookpage" and info:
+                    self._send(200, book.png(int(q["page"])).read_bytes(), "image/png", "no-cache")
                 elif u.path == "/api/crop":
                     data = crops.png(q["side"], int(q["page"]), int(q["idx"]), int(q.get("scale", 1)))
                     if data is None:
@@ -102,7 +182,7 @@ def make_handler(eng: Engine, crops: Crops):
                     self._send(404, b"not found", "text/plain")
             except UserError as e:
                 self._json({"error": str(e)}, 400)
-            except KeyError as e:
+            except (KeyError, ValueError, IndexError) as e:
                 self._json({"error": f"thiếu hoặc sai tham số {e}"}, 400)
 
         def do_POST(self):
@@ -135,8 +215,8 @@ def make_handler(eng: Engine, crops: Crops):
     return H
 
 
-def serve(eng: Engine, crops: Crops, port: int, open_browser: bool = True) -> int:
-    srv = ThreadingHTTPServer(("127.0.0.1", port), make_handler(eng, crops))
+def serve(eng: Engine, crops: Crops, port: int, open_browser: bool = True, book: SourceBook | None = None) -> int:
+    srv = ThreadingHTTPServer(("127.0.0.1", port), make_handler(eng, crops, book))
     url = f"http://127.0.0.1:{srv.server_address[1]}/"
     print(f"human-labelling: {url}  (Ctrl+C to stop)", flush=True)
     if open_browser:

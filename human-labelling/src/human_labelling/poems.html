@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review thơ</title>
+<style>
+  :root{--line:#d8d8d8;--sel:#1a73e8;--moved:#fff3c4;--edited:#dff3df;--bad:#fde2e1;--muted:#777}
+  *{box-sizing:border-box}
+  body{margin:0;height:100vh;display:flex;flex-direction:column;overflow:hidden;font:14px/1.45 "Segoe UI",system-ui,sans-serif;color:#1c1c1c;background:#fff}
+  .pane{display:flex;flex-direction:column;min-height:0;flex:11 1 0}
+  .pane+.pane{flex-grow:9;border-top:3px solid #bbb}
+  .pane.min{flex:0 0 auto}
+  .pane.min>.body{display:none}
+  .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:2px 10px;background:#e9e9e9;font-weight:600;font-size:13px}
+  .body{flex:1;min-height:0;display:flex;flex-direction:column}
+  #images{flex-direction:row}
+  .side{flex:1;min-width:0;overflow:auto;padding:4px 10px;border-left:1px solid var(--line)}
+  .side img{max-width:100%;display:block;margin:6px 0;border:1px solid var(--line)}
+  .row.head-row{background:#faf6ee}
+  .row.dan-row{background:#f3f7fb}
+  #book{position:fixed;inset:0;z-index:10;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center}
+  #book[hidden]{display:none}
+  #book>div{background:#fff;width:min(900px,94vw);height:94vh;display:flex;flex-direction:column;border-radius:6px;overflow:hidden}
+  #book .bar{gap:8px;justify-content:flex-start}
+  #book-title{flex:1}
+  #book-scroll{flex:1;overflow:auto}
+  #book-page{position:relative}
+  #book-page img{display:block;width:100%}
+  .mark{position:absolute;border:2px solid #e8710a;background:rgba(255,200,0,.18);border-radius:3px;pointer-events:none}
+  header{background:#f6f6f6;border-bottom:1px solid var(--line);padding:6px 10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  button,select{font:inherit;padding:2px 8px}
+  button.on{background:var(--edited)}
+  .sp{flex-basis:100%;height:0}
+  #msg{color:var(--muted)}
+  #flags span{display:inline-block;background:#eee;border-radius:3px;padding:0 5px;margin-right:4px;font-size:12px}
+  main{flex:1;min-height:0;overflow:auto;padding:0 10px 12px}
+  .row{display:grid;grid-template-columns:74px 1fr 1.35fr 1.5fr 1.35fr;border-bottom:1px solid var(--line)}
+  .row>div{padding:3px 6px;border-left:1px solid var(--line);min-width:0}
+  .row>div:first-child{border-left:0;color:var(--muted);font-size:12px}
+  .head{font-weight:600;background:#fafafa}
+  .row.cur{background:#f3f7fd}
+  .zh{font-size:17px}
+  .ln{border:1px solid transparent;border-radius:3px;padding:0 3px;cursor:pointer;overflow-wrap:anywhere}
+  .ln.moved{background:var(--moved)}
+  .ln.edited{background:var(--edited)}
+  .ln.sel{border-color:var(--sel);box-shadow:0 0 0 1px var(--sel)}
+  .low{color:#b3261e}
+  .tag{background:var(--bad);border-radius:3px;padding:0 3px}
+  h3{margin:14px 0 4px;font-size:14px}
+  #other{columns:2;column-gap:20px}
+  #other .ln{break-inside:avoid}
+  footer{flex:0 0 auto;border-top:1px solid var(--line);padding:6px 10px;max-height:45%;overflow:auto}
+  footer img{max-width:100%;max-height:150px;display:block;margin:4px 0;border:1px solid var(--line)}
+  textarea{width:100%;font:inherit;font-size:16px}
+  small{color:var(--muted)}
+  /* column accents */
+  :root{--c-zh:#c27c0e;--c-pa:#2f6fd0;--c-dn:#2e8b57;--c-dt:#7e57c2}
+  .bar{background:#34495e;color:#fff}
+  .bar button{color:#1c1c1c}
+  header{background:#f3f6fa}
+  button,select{border:1px solid #c3ccd8;border-radius:6px;background:#fff;cursor:pointer}
+  button:hover{background:#eaf1fb}
+  #save{background:var(--sel);border-color:var(--sel);color:#fff}
+  #rev{border-color:var(--c-dn);color:var(--c-dn)}
+  #rev.on{background:var(--c-dn);color:#fff}
+  .row>div:nth-child(2){border-left:3px solid #f1d9b0}
+  .row>div:nth-child(3){border-left:3px solid #c3d6f3}
+  .row>div:nth-child(4){border-left:3px solid #c2e0cf}
+  .row>div:nth-child(5){border-left:3px solid #d9ccee}
+  .row.head>div:nth-child(2){border-bottom:3px solid var(--c-zh)}
+  .row.head>div:nth-child(3){border-bottom:3px solid var(--c-pa)}
+  .row.head>div:nth-child(4){border-bottom:3px solid var(--c-dn)}
+  .row.head>div:nth-child(5){border-bottom:3px solid var(--c-dt)}
+  .row.cur{background:#e8f0fd}
+  #flags span.bad{background:var(--bad);color:#8c1d18}
+  #flags span.weak{background:#ffe7c7;color:#7a4a00}
+  /* reading hints */
+  ruby{ruby-position:under}
+  rt{font-size:11px;color:var(--muted);padding:0 2px;user-select:none}
+  ruby.miss rt{color:#b3261e;font-weight:600}
+  mark{background:none;color:inherit;border-radius:3px}
+  mark.miss{text-decoration:underline 2px #d93025;text-underline-offset:3px}
+  mark.same{background:#cdeccf}
+  mark.near{background:#ffd8a8}
+  .nohint rt{display:none}
+  .nohint mark{background:none;text-decoration:none}
+</style>
+</head>
+<body>
+<section class="pane" id="p-edit">
+<div class="bar"><span>Bảng 4 cột</span><button data-min="p-edit">Thu nhỏ</button></div>
+<div class="body">
+<header>
+  <button id="prev" title="O hoặc PageUp: bài trước">‹ O</button>
+  <select id="sec"></select>
+  <button id="next" title="P hoặc PageDown: bài sau">P ›</button>
+  <label><input type="checkbox" id="flagged"> Ẩn bài không có cờ</label>
+  <span id="flags"></span>
+  <span class="sp"></span>
+  <button data-act="up" title="Alt+↑: dòng này và các dòng trên nó trong ô lên hàng trên">Hàng ↑</button>
+  <button data-act="down" title="Alt+↓: dòng này và các dòng dưới nó trong ô xuống hàng dưới">Hàng ↓</button>
+  <button data-act="pa" title="1">1 phiên âm</button>
+  <button data-act="dn" title="2">2 dịch nghĩa</button>
+  <button data-act="dt" title="3">3 dịch thơ</button>
+  <button data-act="khac" title="0">0 khác</button>
+  <button data-act="edit" title="E hoặc nhấp đúp">Sửa / tách</button>
+  <button data-act="join" title="J: nối với dòng sau trong ô">Nối</button>
+  <button data-act="flag" title="M: đánh dấu hàng thiếu / ghi chú">Ghi chú hàng</button>
+  <button id="hint" class="on" title="A: bật/tắt âm Hán-Việt và màu gợi ý">Gợi ý âm</button>
+  <button data-act="undo" title="Ctrl+Z">Hoàn tác</button>
+  <button id="rev" title="F">Đã duyệt</button>
+  <button id="save" title="Ctrl+S">Lưu</button>
+  <span id="msg"></span>
+</header>
+<main>
+  <div class="row head"><div>hàng</div><div>Hán</div><div>Phiên âm</div><div>Dịch nghĩa</div><div>Dịch thơ</div></div>
+  <div id="grid"></div>
+  <h3>Khác (nhãn phần, tên người dịch, chú giữa bài, dòng lạc): không vào corpus</h3>
+  <div id="other"></div>
+</main>
+<footer>
+  <div id="info"><small>↑↓←→ chọn · Alt+↑↓ chuyển hàng · 1/2/3/0 đổi cột · E sửa, J nối · M ghi chú hàng · F đã duyệt · Ctrl+S lưu · O / P hoặc PgUp/PgDn đổi bài · A bật/tắt gợi ý âm · H / V xem Hán / Việt trong sách. Vàng = máy đã đổi cột, xanh = đã sửa chữ.<br>Gợi ý: âm Hán-Việt dưới mỗi chữ, <mark class="miss">gạch đỏ / âm đỏ</mark> = phiên âm không khớp chữ; trong bản dịch <mark class="same">xanh</mark> = từ đọc được từ chữ Hán cùng hàng, <mark class="near">cam</mark> = chỉ có ở hàng kề (xem lại có lệch hàng không).</small></div>
+  <div id="editor" hidden>
+    <textarea id="text" rows="2"></textarea>
+    <button id="ok">Lưu chữ (Enter)</button>
+    <button id="cut">Tách tại con trỏ (Ctrl+Enter)</button>
+    <button id="cancel">Thôi (Esc)</button>
+  </div>
+  <div id="crops"></div>
+</footer>
+</div>
+</section>
+<section class="pane" id="p-img">
+<div class="bar"><span>Ảnh PDF của cả bài: Hán (trái) · Việt (phải)</span><span><button class="in-book" data-side="zh" title="H: chữ Hán trên trang sách gốc" hidden>Hán trong sách (H)</button> <button class="in-book" data-side="vi" title="V: chữ Việt trên trang sách gốc" hidden>Việt trong sách (V)</button> <button data-min="p-img">Thu nhỏ</button></span></div>
+<div class="body" id="images"><div class="side" id="img-zh"></div><div class="side" id="img-vi"></div></div>
+</section>
+<div id="book" hidden>
+  <div>
+    <div class="bar">
+      <button id="book-prev" title="←">‹ Trang trước</button>
+      <button id="book-next" title="→">Trang sau ›</button>
+      <span id="book-title"></span>
+      <button id="book-close" title="Esc">Đóng ✕</button>
+    </div>
+    <div id="book-scroll"><div id="book-page"><img id="book-img" alt="trang sách"></div></div>
+  </div>
+</div>
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+const COLS=["zh","pa","dn","dt"], NAMES={zh:"Hán",pa:"phiên âm",dn:"dịch nghĩa",dt:"dịch thơ",khac:"khác"};
+let ALL=[], shown=null, ST=null, S=null, sel=null, curRow=0, dirty=[], chain=Promise.resolve();
+
+const HELP=$("#info").innerHTML;
+const msg=t=>{$("#msg").textContent=t||""};
+async function api(path,body){
+  const r=await fetch(path,body===undefined?undefined:{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+  const j=await r.json();
+  if(!r.ok){msg(j.error||r.status);return null}
+  return j;
+}
+const queue=fn=>{chain=chain.then(fn).catch(e=>msg(String(e)));return chain};
+
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
+
+function sections(list){
+  const rank=s=>[s.reviewed?1:0,-s.flags.filter(f=>f!=="gop_ma"&&f!=="doi_lan").length,s.sec];
+  ALL=list;
+  const only=$("#flagged").checked;
+  const sorted=list.filter(s=>!only||s.flags.length||(S&&s.sec===S.sec)).sort((a,b)=>{const x=rank(a),y=rank(b);return x[0]-y[0]||x[1]-y[1]||x[2].localeCompare(y[2])});
+  const box=$("#sec");box.replaceChildren();
+  for(const s of sorted){const o=el("option",null,`${s.reviewed?"✓ ":""}${s.sec}${s.flags.length?" · "+s.flags.join(", "):""}`);o.value=s.sec;box.append(o)}
+  if(S)box.value=S.sec;
+  $("#sec").title=`${list.filter(s=>s.reviewed).length}/${list.length} bài đã duyệt`;
+}
+
+// Hán: each character with its reading under it
+function ruby(e,cells){
+  for(const [ch,rd,state] of cells){
+    if(!rd){e.append(ch);continue}
+    const r=el("ruby",state==="miss"?"miss":null,ch);r.append(el("rt",null,rd));e.append(r);
+  }
+}
+
+// Vietnamese: [start, end, class] ranges (code points, as the server counts them)
+function marked(e,text,spans){
+  const t=Array.from(text);let at=0;
+  for(const [a,b,cls] of spans){e.append(t.slice(at,a).join(""),el("mark",cls,t.slice(a,b).join("")));at=b}
+  e.append(t.slice(at).join(""));
+}
+
+function lineEl(id,hint,col){
+  const l=S.lines[id], e=el("div","ln"), h=hint&&hint[col]&&hint[col][id];
+  if(h&&col==="zh")ruby(e,h);else if(h)marked(e,l.text,h);else e.textContent=l.text;
+  e.dataset.id=id;
+  if(l.lane_auto)e.classList.add("moved");
+  if(l.edited)e.classList.add("edited");
+  if(id===sel)e.classList.add("sel");
+  e.onclick=ev=>{ev.stopPropagation();select(id)};
+  e.ondblclick=()=>{select(id);edit()};
+  return e;
+}
+
+// heading = "đề"; preface sentences (bài dẫn) = "dẫn 1, 2, …"; verses numbered from 1 after them
+const rowName=n=>{const r=S.rows[n];if(r.head)return "đề";
+  const same=S.rows.slice(0,n+1).filter(x=>!x.head&&!!x.dan===!!r.dan).length;
+  return r.dan?"dẫn "+same:String(same)};
+
+function pages(){
+  for(const side of ["zh","vi"]){
+    const box=$("#img-"+side);box.replaceChildren();box.scrollTop=0;
+    if(!ST.images[side]){box.append(el("small",null,"không có PDF "+(side==="zh"?"Hán":"Việt")));continue}
+    for(const p of S.pages[side]){const im=el("img");im.loading="lazy";im.src=`/api/page?side=${side}&page=${p}&b=${ST.book}`;box.append(im)}
+  }
+}
+
+function render(){
+  const grid=$("#grid");grid.replaceChildren();
+  S.rows.forEach((r,n)=>{
+    const row=el("div","row"+(r.head?" head-row":r.dan?" dan-row":"")+(n===curRow?" cur":""));
+    const meta=el("div",null,rowName(n));
+    if(!r.head&&r.pa.length&&r.score<0.6)meta.append(" ",el("span","low",r.score.toFixed(2)));
+    if(!r.head&&r.zh.length&&!r.pa.length)meta.append(" ",el("span","low","thiếu âm"));
+    if(r.flag||r.note)meta.append(el("div","tag",[r.flag,r.note].filter(Boolean).join(": ")));
+    row.append(meta);
+    for(const c of COLS){const cell=el("div",c==="zh"?"zh":"");cell.append(...r[c].map(id=>lineEl(id,(S.hints||[])[n],c)));row.append(cell)}
+    row.onclick=()=>{curRow=n;render();msg("")};
+    grid.append(row);
+  });
+  $("#other").replaceChildren(...S.other.map(id=>lineEl(id)));
+  $("#flags").replaceChildren(...S.flags.map(f=>el("span",/thap|thieu|lech|khoi/.test(f)?"bad":/thua|gop/.test(f)&&f!=="gop_ma"?"weak":null,f)),...(S.codes.length>1?[el("span",null,S.codes.join(" + "))]:[]));
+  $("#rev").classList.toggle("on",S.reviewed);
+  $("#rev").textContent=S.reviewed?"✓ Đã duyệt":"Đã duyệt";
+  $("#save").textContent=dirty.length?`Lưu (${dirty.length})`:"Lưu";
+}
+
+function where(id){
+  if(S.other.includes(id))return {row:null,col:"khac",list:S.other};
+  for(let n=0;n<S.rows.length;n++)for(const c of COLS)if(S.rows[n][c].includes(id))return {row:n,col:c,list:S.rows[n][c]};
+  return null;
+}
+
+function select(id){
+  sel=id;
+  const w=id&&where(id);
+  if(w&&w.row!==null)curRow=w.row;
+  closeEditor();
+  render();
+  details();
+  const e=document.querySelector(".ln.sel");
+  if(e)e.scrollIntoView({block:"nearest"});
+}
+
+function details(){
+  const info=$("#info"),crops=$("#crops");crops.replaceChildren();
+  if(!sel)info.innerHTML=HELP;
+  if(!sel||!S.lines[sel])return;
+  const l=S.lines[sel], w=where(sel);
+  const bits=[NAMES[w.col],l.code,l.kind&&"nhãn OCR "+l.kind,l.lane_auto&&"máy đổi: "+l.lane_auto,l.edited&&"chữ gốc: "+l.orig].filter(Boolean);
+  info.replaceChildren(el("small",null,bits.join(" · ")));
+  const side=l.side;
+  if(!ST.images[side])return;
+  const seen=new Set();
+  for(const [p,i] of l.src){
+    const key=side==="zh"?String(p):p+":"+i;   // Hán boxes cover the whole block
+    if(seen.has(key))continue;
+    seen.add(key);
+    const im=el("img");im.src=`/api/crop?side=${side}&page=${p}&idx=${i}&b=${ST.book}`;crops.append(im);
+  }
+}
+
+function apply(r){
+  S=r;dirty=r.dirty;
+  if(r.sections)sections(r.sections);
+  if(r.focus_id&&S.lines[r.focus_id])sel=r.focus_id;
+  if(sel&&!where(sel))sel=null;
+  curRow=Math.min(curRow,S.rows.length-1);
+  const w=sel&&where(sel);
+  if(w&&w.row!==null)curRow=w.row;
+  render();details();
+  if(shown!==S.sec){shown=S.sec;pages()}
+}
+
+const op=(name,args={})=>queue(async()=>{msg("");const r=await api("/api/op",{sec:S.sec,op:name,...args});if(r)apply(r)});
+
+function load(sec){return queue(async()=>{
+  const r=await api("/api/section?sec="+encodeURIComponent(sec));
+  if(!r)return;
+  sel=null;curRow=0;closeEditor();apply(r);
+  sections(ALL);location.hash=sec;$("main").scrollTop=0;msg("");
+})}
+
+function step(d){const o=[...$("#sec").options].map(x=>x.value);const k=o.indexOf(S.sec)+d;if(k>=0&&k<o.length)load(o[k])}
+
+function openEditor(){return !$("#editor").hidden}
+function edit(){
+  if(!sel)return msg("chọn một dòng trước");
+  $("#editor").hidden=false;
+  const t=$("#text");t.value=S.lines[sel].text;t.focus();
+}
+function closeEditor(){$("#editor").hidden=true}
+function saveText(){const id=sel,text=$("#text").value;closeEditor();op("edit",{id,text})}
+function splitText(){
+  const t=$("#text"),at=t.selectionStart,id=sel;
+  closeEditor();
+  op("split",{id,texts:[t.value.slice(0,at),t.value.slice(at)]});
+}
+
+// ---- whole book page in a popup, with the selected line (or the start of the poem) marked
+let BOOK=null;  // {page, at: the page that has the marks, marks: [rect]}
+
+// the line to mark on one side: the selected one, else that side's line in the same row
+function lineOn(side){
+  if(!sel||!S.lines[sel])return null;
+  if(S.lines[sel].side===side)return sel;
+  const w=where(sel), r=S.rows[w.row===null?curRow:w.row];
+  return (side==="zh"?r.zh:[...r.pa,...r.dn,...r.dt])[0]||null;
+}
+
+async function openBook(side){
+  if(!ST.source)return msg("không có file sách gốc");
+  const id=lineOn(side);
+  const refs=id?S.lines[id].src.map(([p,i])=>`page=${p}&idx=${i}`):S.pages[side].slice(0,1).map(p=>`page=${p}`);
+  if(!refs.length)return msg("bài này không có ảnh "+(side==="zh"?"Hán":"Việt"));
+  const found=(await Promise.all(refs.map(q=>api(`/api/locate?side=${side}&${q}`)))).filter(Boolean);
+  if(!found.length)return;
+  const at=found[0].page;
+  BOOK={page:at,at,marks:found.filter(f=>f.page===at).map(f=>f.rect)};
+  $("#book").hidden=false;
+  showPage();
+}
+
+function showPage(){
+  const {page,at,marks}=BOOK, box=$("#book-page"), im=$("#book-img"), printed=page-ST.source.offset;
+  box.querySelectorAll(".mark").forEach(m=>m.remove());
+  $("#book-title").textContent=`${S.sec} · trang in ${printed>0?printed:"—"} (PDF ${page}/${ST.source.pages})`;
+  const drawn=page===at?marks.map(([x0,y0,x1,y1])=>{
+    const m=el("div","mark");
+    Object.assign(m.style,{left:x0*100+"%",top:y0*100+"%",width:(x1-x0)*100+"%",height:(y1-y0)*100+"%"});
+    box.append(m);return m;
+  }):[];
+  im.onload=()=>{if(drawn.length)drawn[0].scrollIntoView({block:"center"});else $("#book-scroll").scrollTop=0};
+  const src=`/api/bookpage?page=${page}&b=${ST.book}`;
+  if(im.getAttribute("src")===src)im.onload();else im.src=src;
+}
+
+function turn(d){const p=BOOK.page+d;if(p>=1&&p<=ST.source.pages){BOOK.page=p;showPage()}}
+const closeBook=()=>{$("#book").hidden=true;BOOK=null};
+
+function act(name){
+  if(name==="undo")return op("undo");
+  if(name==="flag"){
+    const r=S.rows[curRow];
+    const flag=prompt(`Hàng ${rowName(curRow)}: MISSING (thiếu), OTHER (khác) hoặc để trống để bỏ`,r.flag||"MISSING");
+    if(flag===null)return;
+    const note=prompt("Ghi chú ngắn (có thể để trống)",r.note||"");
+    if(note===null)return;
+    return op("flag",{k:curRow,flag:flag.trim().toUpperCase(),note});
+  }
+  if(!sel)return msg("chọn một dòng trước");
+  if(name==="up"||name==="down")return op("move_row",{id:sel,dir:name==="up"?-1:1});
+  if(name==="edit")return edit();
+  if(name==="join")return op("join",{id:sel});
+  const args={id:sel,lane:name};
+  if(where(sel).col==="khac"&&name!=="khac")args.row=curRow;   // a stray line goes to the highlighted row
+  return op("move_lane",args);
+}
+
+// a line of `other` has no row: clicking a grid row after selecting it sets the destination
+function navigate(key){
+  const all=()=>{const out=[];for(const c of [...COLS,"khac"]){out.push(c==="khac"?S.other.map(id=>id):S.rows.flatMap(r=>r[c]))}return out};
+  const cols=all(), names=[...COLS,"khac"];
+  if(!sel){const first=cols.find(c=>c.length);if(first)select(first[0]);return}
+  const w=where(sel), c=names.indexOf(w.col), at=cols[c].indexOf(sel);
+  if(key==="ArrowUp"&&at>0)select(cols[c][at-1]);
+  if(key==="ArrowDown"&&at<cols[c].length-1)select(cols[c][at+1]);
+  if(key==="ArrowLeft"||key==="ArrowRight"){
+    const d=key==="ArrowLeft"?-1:1;
+    for(let k=c+d;k>=0&&k<names.length;k+=d){
+      if(!cols[k].length)continue;
+      const near=cols[k].find(id=>{const x=where(id);return x.row===null||x.row>=curRow})||cols[k][cols[k].length-1];
+      return select(near);
+    }
+  }
+}
+
+document.addEventListener("keydown",e=>{
+  if(!S)return;
+  if(BOOK){  // the popup takes the keyboard
+    const b=e.key.toLowerCase();
+    if(e.key==="Escape"){e.preventDefault();closeBook()}
+    else if(b==="h"||b==="v"){e.preventDefault();openBook(b==="h"?"zh":"vi")}
+    else if(e.key==="ArrowLeft"||e.key==="["){e.preventDefault();turn(-1)}
+    else if(e.key==="ArrowRight"||e.key==="]"){e.preventDefault();turn(1)}
+    return;
+  }
+  if(openEditor()){
+    if(e.key==="Escape"){e.preventDefault();closeEditor()}
+    else if(e.key==="Enter"){e.preventDefault();(e.ctrlKey?splitText:saveText)()}
+    return;
+  }
+  const k=e.key.toLowerCase();
+  if(e.ctrlKey&&k==="s"){e.preventDefault();return save()}
+  if(e.ctrlKey&&k==="z"){e.preventDefault();return act("undo")}
+  if(e.ctrlKey||e.metaKey||e.target.tagName==="SELECT")return;
+  if(e.altKey&&(e.key==="ArrowUp"||e.key==="ArrowDown")){e.preventDefault();return act(e.key==="ArrowUp"?"up":"down")}
+  if(e.key.startsWith("Arrow")){e.preventDefault();return navigate(e.key)}
+  if(["PageUp","PageDown"].includes(e.key)||k==="o"||k==="p"){e.preventDefault();return step(e.key==="PageUp"||k==="o"?-1:1)}
+  if(k==="a"){e.preventDefault();return toggleHints()}
+  const map={"1":"pa","2":"dn","3":"dt","0":"khac",e:"edit",j:"join",m:"flag"};
+  if(map[k]){e.preventDefault();return act(map[k])}
+  if(k==="f"){e.preventDefault();return toggleReviewed()}
+  if(k==="h"||k==="v"){e.preventDefault();return openBook(k==="h"?"zh":"vi")}
+});
+
+function toggleHints(){
+  const off=$("#p-edit").classList.toggle("nohint");
+  $("#hint").classList.toggle("on",!off);
+}
+$("#hint").onclick=e=>{toggleHints();e.target.blur()};
+
+function toggleReviewed(){queue(async()=>{const r=await api("/api/reviewed",{sec:S.sec,value:!S.reviewed});if(r){apply(r);msg(r.reviewed?"đã duyệt (bấm Lưu để ghi)":"đã bỏ dấu duyệt")}})}
+function save(){queue(async()=>{const r=await api("/api/save",{sec:S.sec});if(r){apply(r);msg(r.done.length?"đã lưu "+r.done.join(", "):"không có gì cần lưu")}})}
+
+document.querySelectorAll("button[data-act]").forEach(b=>b.onclick=()=>{act(b.dataset.act);b.blur()});
+$("#rev").onclick=e=>{toggleReviewed();e.target.blur()};
+$("#save").onclick=e=>{save();e.target.blur()};
+$("#prev").onclick=()=>step(-1);
+$("#next").onclick=()=>step(1);
+$("#sec").onchange=e=>{load(e.target.value);e.target.blur()};
+$("#flagged").checked=localStorage.getItem("poems.flagged")==="1";
+$("#flagged").onchange=e=>{localStorage.setItem("poems.flagged",e.target.checked?"1":"0");sections(ALL);e.target.blur()};
+function minimize(id,on){
+  $("#"+id).classList.toggle("min",on);
+  document.querySelector(`[data-min="${id}"]`).textContent=on?"Mở lại":"Thu nhỏ";
+  localStorage.setItem("poems.min."+id,on?"1":"0");
+}
+document.querySelectorAll("button[data-min]").forEach(b=>{
+  const id=b.dataset.min;
+  minimize(id,localStorage.getItem("poems.min."+id)==="1");
+  b.onclick=()=>{minimize(id,!$("#"+id).classList.contains("min"));b.blur()};
+});
+document.querySelectorAll(".in-book").forEach(b=>b.onclick=()=>{openBook(b.dataset.side);b.blur()});
+$("#book-prev").onclick=e=>{turn(-1);e.target.blur()};
+$("#book-next").onclick=e=>{turn(1);e.target.blur()};
+$("#book-close").onclick=closeBook;
+$("#book").onclick=e=>{if(e.target.id==="book")closeBook()};
+$("#ok").onclick=saveText;$("#cut").onclick=splitText;$("#cancel").onclick=closeEditor;
+window.onhashchange=()=>{const s=location.hash.slice(1);if(S&&s!==S.sec&&ALL.some(x=>x.sec===s))load(s)};
+window.onbeforeunload=e=>{if(dirty.length){e.preventDefault();e.returnValue=""}};
+
+(async()=>{
+  ST=await api("/api/state");
+  if(!ST)return;
+  document.title=`Review thơ · ${ST.book}`;
+  document.querySelectorAll(".in-book").forEach(b=>b.hidden=!ST.source);
+  sections(ST.sections);
+  dirty=ST.dirty;
+  const want=location.hash.slice(1);
+  await load(ST.sections.some(s=>s.sec===want)?want:$("#sec").options[0].value);
+})();
+</script>
+</body>
+</html>

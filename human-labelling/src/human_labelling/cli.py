@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 from .loader import load_engine
-from .server import Crops, serve
+from .server import Crops, serve, SourceBook
 
 REPO = Path(__file__).resolve().parents[3]
 
@@ -26,8 +26,30 @@ def cache_dir(a: argparse.Namespace) -> Path:
     return Path(a.cache) if getattr(a, "cache", None) else Path(a.review).resolve().parents[1] / ".cache" / a.book
 
 
+def is_poetry(work: str) -> bool:
+    return (Path(work) / "06_poem_rows.jsonl").exists()
+
+
+def ocr_sources(book: str) -> tuple[dict, dict]:
+    """Defaults for books whose OCR runs live in `out/<book>-vi|zh` and whose line boxes refer to the cropped
+    page PDF the OCR job read (`work/<book>-vi/vi.pdf`, `work/<book>-zh/han.pdf`)."""
+    lines, pdfs = {}, {}
+    for side, root, short, name in (("vi", "ocr-vi", "vi", "vi.pdf"), ("zh", "ocr-zh", "zh", "han.pdf")):
+        run = REPO / root / "out" / f"{book}-{short}" / "lines.jsonl"
+        if run.exists() and not (REPO / root / "out" / book / "lines.jsonl").exists():
+            lines[side], pdfs[side] = run, REPO / root / "work" / f"{book}-{short}" / name
+    return lines, pdfs
+
+
+# scanned books outside the repo, for "view in book": (default path, PDF page - printed page)
+SOURCE_BOOKS = {"tbung": (Path(r"D:\University\Sem5\IntroToNLP\Lab\Midterm\ThoVanTrangBungPhungKhacKhoan_BuiDuyTan.pdf"), 5)}
+
+
 def build(a: argparse.Namespace):
     review = Path(a.review)
+    if is_poetry(a.work):
+        from .poems import PoemEngine
+        return PoemEngine(a.book, Path(a.work), review, a.reviewer)
     eng, _ = load_engine(a.book, Path(a.work), review, a.reviewer, fit=a.cmd == "serve" and not a.no_fit,
                          cache=cache_dir(a))
     return eng
@@ -35,14 +57,19 @@ def build(a: argparse.Namespace):
 
 def cmd_serve(a: argparse.Namespace) -> int:
     eng = build(a)
-    vi_lines = Path(a.vi_lines or REPO / "ocr-vi" / "out" / a.book / "lines.jsonl")
-    zh_lines = Path(a.zh_lines or REPO / "ocr-zh" / "out" / a.book / "lines.jsonl")
-    pdfs = {"vi": Path(a.vi_pdf) if a.vi_pdf else find_pdf(REPO / "ocr-vi" / "docs" / "pdf", "vi", a.book),
-            "zh": Path(a.zh_pdf) if a.zh_pdf else find_pdf(REPO / "ocr-zh" / "docs" / "pdf", "han", a.book)}
+    lines, run_pdfs = ocr_sources(a.book)
+    vi_lines = Path(a.vi_lines or lines.get("vi") or REPO / "ocr-vi" / "out" / a.book / "lines.jsonl")
+    zh_lines = Path(a.zh_lines or lines.get("zh") or REPO / "ocr-zh" / "out" / a.book / "lines.jsonl")
+    pdfs = {"vi": Path(a.vi_pdf) if a.vi_pdf else run_pdfs.get("vi") or find_pdf(REPO / "ocr-vi" / "docs" / "pdf", "vi", a.book),
+            "zh": Path(a.zh_pdf) if a.zh_pdf else run_pdfs.get("zh") or find_pdf(REPO / "ocr-zh" / "docs" / "pdf", "han", a.book)}
     crops = Crops({"vi": vi_lines, "zh": zh_lines}, pdfs, {"vi": a.vi_dpi, "zh": a.zh_dpi},
                   cache_dir(a))
     print("images:", crops.available(), flush=True)
-    return serve(eng, crops, a.port, not a.no_browser)
+    path, offset = SOURCE_BOOKS.get(a.book, (None, 0))
+    path = Path(a.book_pdf) if a.book_pdf else path
+    book = SourceBook(path, crops, offset) if path else None
+    print("source book:", bool(book and book.info()), flush=True)
+    return serve(eng, crops, a.port, not a.no_browser, book)
 
 
 def cmd_export(a: argparse.Namespace) -> int:
@@ -76,6 +103,7 @@ def main(argv=None) -> int:
     p.add_argument("--no-browser", action="store_true")
     p.add_argument("--no-fit", action="store_true", help="skip refitting the scorer (re-align is then unavailable)")
     p.add_argument("--vi-pdf"), p.add_argument("--zh-pdf")
+    p.add_argument("--book-pdf", help="the whole scanned book (poem mode: view a line on its page)")
     p.add_argument("--vi-lines"), p.add_argument("--zh-lines")
     p.add_argument("--vi-dpi", type=int, default=300)
     p.add_argument("--zh-dpi", type=int, default=200)

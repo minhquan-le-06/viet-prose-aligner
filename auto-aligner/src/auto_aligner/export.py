@@ -306,6 +306,9 @@ def stat_table(book: str, st: dict, info: dict) -> list[list]:
 # ---------------------------------------------------------------- entry point
 
 def run(book: str, work: Path, review: Path | None, out: Path) -> tuple[Path, list[str]]:
+    from . import poetry
+    if poetry.is_poem_work(work):  # four columns, one row per Hán verse line
+        return poetry.export(book, work, review, out)
     rows, info = collect(work, review)
     tsv, xlsx = out / f"{book}_parallel.tsv", out / f"{book}_parallel.xlsx"
     write_tsv(tsv, rows)

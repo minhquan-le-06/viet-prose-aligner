@@ -28,6 +28,10 @@ BOOKS = {
                       (65, 2), (66, 0), (68, 0), (70, 0), (72, 0), (74, 0), (76, 0), (77, 2), (78, 0), (79, 2),
                       (80, 0), (81, 2)],
     },
+    # Thơ văn Trạng Bùng: poetry. One section per poem (`item_id`), unit = poem row, Hán ↔ phiên âm (poetry.py).
+    "tbung": {"mode": "poems",
+              # one poem split over two item codes by the cut (data left as is): code -> poem it belongs to
+              "merge": {"T146": "T145", "T152": "T151", "T154": "T153", "T159": "T158"}},
 }
 
 

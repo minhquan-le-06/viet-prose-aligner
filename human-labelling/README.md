@@ -120,3 +120,30 @@ human-labelling/.venv/Scripts/human-labelling.exe serve --book kien-van-luc --wo
 ```
 
 `review/kien-van-luc/` ghi review của người soát (tạo khi lưu lần đầu). Đã kiểm: UI mở được với `--no-fit` (843 bead, 54% posterior ≥ 0.9; chưa chạy triage LLM nên không có `06_triage.jsonl`). Bỏ `--no-fit` để gióng lại sau khi sửa (cần `04_signals.npz`, tạo bằng `auto-aligner signals-local`).
+
+## Thơ (`tbung`)
+
+Tự nhận chế độ thơ khi work dir có `06_poem_rows.jsonl` (`poems.py`, `poems.html`; UI văn xuôi không đổi). Chạy từ thư mục repo:
+
+```
+human-labelling/.venv/Scripts/human-labelling serve --book tbung --work auto-aligner/work/tbung --review human-labelling/review/tbung
+```
+
+**Gợi ý âm** (cho người không đọc được chữ Hán): âm Hán-Việt hiện dưới mỗi chữ; âm đỏ / gạch đỏ = phiên âm không khớp chữ. Trong bản dịch, nền xanh = từ đọc được từ chữ Hán cùng hàng, nền cam = chỉ có ở hàng kề (xem lại có lệch hàng không). Hàng không có màu nào thì gợi ý không nói được gì, không có nghĩa là đúng hay sai.
+
+Khung trên là bảng; khung dưới là toàn bộ ảnh cắt từ PDF của bài (Hán trái, Việt phải). Mỗi khung có nút thu nhỏ. Ảnh là các vùng đã đưa vào OCR, nên phần bị sót khi cắt vùng không hiện ở đây. Ô "Ẩn bài không có cờ" lọc danh sách.\n\n**Xem trong sách** (hai nút trên khung ảnh: Hán phím `H`, Việt phím `V`): popup hiện nguyên trang sách gốc và tô dòng đang chọn, hoặc dòng bên kia ở cùng hàng (chưa chọn thì vùng đầu bài); `←` `→` lật trang, `Esc` đóng. Dòng Việt tô đúng dòng, chữ Hán tô cả khối. File sách nằm ngoài repo: mặc định theo `SOURCE_BOOKS` trong `cli.py`, đổi bằng `--book-pdf`; không có file thì nút bị ẩn.
+
+Lưới: hàng đầu là mục đề (đề, số thứ tự, lời chú); nếu bài có bài dẫn văn xuôi thì tiếp theo là các hàng `dẫn 1, 2, …` (mỗi hàng một câu Hán, nền xanh nhạt, `dan` trong gold); sau đó mỗi hàng một dòng thơ Hán, cột Hán / phiên âm / dịch nghĩa / dịch thơ; cuối bài là `Khác` (không vào corpus). Danh sách bài xếp bài nhiều cờ lên trước. Vàng = máy đã đổi cột, xanh = đã sửa chữ; chọn dòng để xem ảnh cắt.
+
+| Phím | Việc |
+|---|---|
+| ↑↓←→ | chọn dòng |
+| Alt+↑ / Alt+↓ | dòng này và các dòng trên / dưới nó trong ô lên / xuống một hàng |
+| 1 / 2 / 3 / 0 | chuyển sang phiên âm / dịch nghĩa / dịch thơ / khác (dòng lấy từ `Khác`: bấm vào hàng đích trước khi bấm số) |
+| E | sửa chữ (Enter lưu, Ctrl+Enter tách tại con trỏ) |
+| J | nối với dòng sau trong ô |
+| M | đánh dấu hàng MISSING / OTHER kèm ghi chú |
+| F, Ctrl+S, Ctrl+Z, O / P (hoặc PgUp/PgDn) | đã duyệt, lưu, hoàn tác, bài trước / sau |
+| A | bật/tắt gợi ý âm Hán-Việt |
+
+Tách khối dịch để cả ở hàng thơ 1: chọn dòng thứ hai, Alt+↓; chọn dòng kế, Alt+↓; cứ thế. Chỉ ghi file khi lưu; sửa bài đã duyệt thì phải đánh dấu duyệt lại. `gold.jsonl` chỉ gồm bài đã duyệt.

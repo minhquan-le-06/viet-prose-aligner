@@ -14,6 +14,14 @@ from .io import read_jsonl, write_jsonl, write_lines
 def cmd_prep(a: argparse.Namespace) -> None:
     cfg = book_config(a.book)
     work, out = Path(a.work), Path(a.out)
+    items = getattr(a, "items", None)
+    if cfg.get("mode") == "poems":
+        from . import poetry
+        print(poetry.run_prep(a.vi, a.zh, work, out, items.split(",") if items else None,
+                              cfg.get("merge")).split("\n## ")[0])
+        return
+    if items:
+        raise SystemExit("--items is only for poetry books")
     vi_lines, vi_rep = clean.clean_vi(read_jsonl(a.vi), cfg["vi_pages"], cfg.get("vi_starts"))
     zh_lines, zh_rep = clean.clean_zh(read_jsonl(a.zh), cfg["zh_pages"], cfg.get("zh_starts"))
 
@@ -147,6 +155,10 @@ def cmd_resegment(a: argparse.Namespace) -> None:
 def cmd_signals_local(a: argparse.Namespace) -> None:
     from . import hanviet, signals
     work = Path(a.work)
+    from . import poetry
+    if poetry.is_poem_work(work):
+        print("poetry work dir: nothing to build, `align` scores Hán-Việt readings directly")
+        return
     zh, vi, mt, emb = signals.load(work)
     ct, t, ck, k = hanviet.coverage(u["text"] for u in zh)
     print(f"Han-Viet coverage: {ct}/{t} char types, {ck}/{k} tokens ({ck / k:.2%})")
@@ -164,6 +176,12 @@ def cmd_signals_local(a: argparse.Namespace) -> None:
 def cmd_align(a: argparse.Namespace) -> None:
     from . import report, signals
     work = Path(a.work)
+    from . import poetry
+    if poetry.is_poem_work(work):
+        rows = poetry.run_align(work)
+        bad = sum(map(poetry.needs_check, rows))
+        print(f"{len(rows)} beads, {bad} to check -> {work / '05_align.jsonl'}, {work / 'align_report.md'}")
+        return
     from . import scorer
     secs = signals.load_saved(work / "04_signals.npz")
     # precedence: command line > work/scorer.json (+ grid params of 04_signals.npz) > v1 defaults
@@ -272,6 +290,7 @@ def main(argv=None) -> None:
     p.add_argument("--out", required=True, help="e.g. out/<book>")
     p.add_argument("--conj-split", action="store_true",
                    help="proposal 6: also cut long Việt clauses before thì / rồi / bèn (needs new embeddings)")
+    p.add_argument("--items", help="poetry books: comma-separated item_id subset, e.g. T001,T004")
     p.set_defaults(func=cmd_prep)
     p = sub.add_parser("resegment", help="re-cut Việt units from 01_lines.jsonl into another folder (proposal 6)")
     p.add_argument("--work", required=True)
