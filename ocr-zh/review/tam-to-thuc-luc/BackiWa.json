@@ -1,0 +1,8524 @@
+{
+ "items": {
+  "10:0": {
+   "applied": true,
+   "at": "2026-11-26T17:01:57",
+   "base": "竟作麼生。速道速道。僧擬議調御復",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "竟作麽生速道速道僧擬議調御復",
+   "page": 10,
+   "text": "竟作麼生。速道速道。僧擬議調御復"
+  },
+  "10:1": {
+   "applied": true,
+   "at": "2026-11-26T17:02:05",
+   "base": "一喝云。這野狐精。適來惺惺靈。今在",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "一喝云。這野狐精。適來惺惺靈。今在",
+   "page": 10,
+   "text": "一喝云。這野狐精。適來惺惺靈。今在"
+  },
+  "10:6": {
+   "applied": true,
+   "at": "2026-11-26T17:02:11",
+   "base": "如來悉見。僧竪起拳頭云。既能悉知",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "監",
+     "kind": "voted",
+     "pos": 6,
+     "text": "竪",
+     "votes": {
+      "hpage": "竪",
+      "qwen": "豎"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 6,
+   "orig": "如來悉見。僧竪起拳頭云。既能悉知",
+   "page": 10,
+   "text": "如來悉見。僧竪起拳頭云。既能悉知"
+  },
+  "11:0": {
+   "applied": true,
+   "at": "2026-11-26T17:02:23",
+   "base": "無。非空非色。問。昔僧問瑯琊和尚。清",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "儈",
+     "kind": "voted",
+     "pos": 7,
+     "text": "僧",
+     "votes": {
+      "hpage": "僧",
+      "qwen": "僧"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "無非空非色問昔僧問瑯琊和尚清",
+   "page": 11,
+   "text": "無。非空非色。問。昔僧問瑯琊和尚。清"
+  },
+  "11:1": {
+   "applied": true,
+   "at": "2026-11-26T17:02:32",
+   "base": "淨本然。云何忽生山河大地。意旨是",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 1,
+   "orig": "淨本然云何忽生山河大地意旨是",
+   "page": 11,
+   "text": "淨本然。云何忽生山河大地。意旨是"
+  },
+  "11:2": {
+   "applied": true,
+   "at": "2026-11-26T17:02:38",
+   "base": "如何。曰。大似漁船出海。進云。此意如",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "如何。曰。大似漁船出海。進云。此意如",
+   "page": 11,
+   "text": "如何。曰。大似漁船出海。進云。此意如"
+  },
+  "11:3": {
+   "applied": true,
+   "at": "2026-11-26T17:02:48",
+   "base": "何。曰。誰知遠煙浪別有好商量。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 1,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 3,
+   "orig": "何曰誰知遠煙浪別有好商量",
+   "page": 11,
+   "text": "何。曰。誰知遠煙浪別有好商量。"
+  },
+  "11:4": {
+   "applied": true,
+   "at": "2026-11-26T17:02:56",
+   "base": "問。如何是過去佛家風。曰。園林寂寞",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 4,
+   "orig": "問。如何是過去佛家風。曰。園林寂寞",
+   "page": 11,
+   "text": "問。如何是過去佛家風。曰。園林寂寞"
+  },
+  "11:5": {
+   "applied": true,
+   "at": "2026-11-26T17:03:02",
+   "base": "無人管。李白桃紅自在華。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "自",
+     "kind": "voted",
+     "pos": 5,
+     "text": "白",
+     "votes": {
+      "hpage": "白",
+      "qwen": "白"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 5,
+   "orig": "無人管。李白桃紅自在華。",
+   "page": 11,
+   "text": "無人管。李白桃紅自在華。"
+  },
+  "11:6": {
+   "applied": true,
+   "at": "2026-11-26T17:03:18",
+   "base": "如何是現在佛家風。曰。白水家風迷",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "extra",
+     "pos": 8,
+     "text": "日",
+     "votes": {}
+    },
+    {
+     "a": "自",
+     "kind": "voted",
+     "pos": 10,
+     "text": "白",
+     "votes": {
+      "hpage": "白",
+      "qwen": "白"
+     }
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 6,
+   "orig": "如何是現在佛家風日曰白水家風迷",
+   "page": 11,
+   "text": "如何是現在佛家風。曰。白水家風迷"
+  },
+  "11:7": {
+   "applied": true,
+   "at": "2026-11-26T17:03:22",
+   "base": "曉燕。紅桃僊苑醉春風。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 7,
+   "orig": "曉燕紅桃僊苑醉春風",
+   "page": 11,
+   "text": "曉燕。紅桃僊苑醉春風。"
+  },
+  "12:1": {
+   "applied": true,
+   "at": "2026-11-26T17:03:32",
+   "base": "進曰。如何是未來佛家風曰。海浦待",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "進曰。如何是未來佛家風曰。海浦待",
+   "page": 12,
+   "text": "進曰。如何是未來佛家風曰。海浦待"
+  },
+  "12:2": {
+   "applied": true,
+   "at": "2026-11-26T17:03:40",
+   "base": "潮天落月。漁村聞笛客思家。進云。如",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "潮天欲月。漁村聞笛客思家。進云。如",
+   "page": 12,
+   "text": "潮天落月。漁村聞笛客思家。進云。如"
+  },
+  "12:3": {
+   "applied": true,
+   "at": "2026-11-26T17:03:48",
+   "base": "何是和尙家風。曰。破衲擁雲朝喫粥。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "何是和尙家風曰。破衲擁雲朝喫粥。",
+   "page": 12,
+   "text": "何是和尙家風。曰。破衲擁雲朝喫粥。"
+  },
+  "12:4": {
+   "applied": true,
+   "at": "2026-11-26T17:04:53",
+   "base": "古瓶瀉月夜煎茶。問。靈雲悟桃華時",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "古瓶瀉月夜煎茶。問靈雲悟桃華時",
+   "page": 12,
+   "text": "古瓶瀉月夜煎茶。問。靈雲悟桃華時"
+  },
+  "12:6": {
+   "applied": true,
+   "at": "2026-11-26T17:05:00",
+   "base": "總不知。進云。殺人不眨眼時如何。曰。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "總不知。進云。殺人不貶眼時如何。曰。",
+   "page": 12,
+   "text": "總不知。進云。殺人不眨眼時如何。曰。"
+  },
+  "12:7": {
+   "applied": true,
+   "at": "2026-11-26T17:05:05",
+   "base": "通身是膽。問。大修行底人。還落因果",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "通身是膽。問大修行底人。還落因果",
+   "page": 12,
+   "text": "通身是膽。問。大修行底人。還落因果"
+  },
+  "12:8": {
+   "applied": true,
+   "at": "2026-11-26T17:05:12",
+   "base": "也無。曰。口似血盆呵佛祖。牙如劍樹",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 8,
+   "orig": "也無。曰。口似血盆呵佛祖。牙如劍樹",
+   "page": 12,
+   "text": "也無。曰。口似血盆呵佛祖。牙如劍樹"
+  },
+  "13:0": {
+   "applied": true,
+   "at": "2026-11-26T17:05:18",
+   "base": "觜禪林。一朝死入阿鼻獄。笑殺南無",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "觜禪林。一朝死入阿鼻獄。笑殺南無",
+   "page": 13,
+   "text": "觜禪林。一朝死入阿鼻獄。笑殺南無"
+  },
+  "13:1": {
+   "applied": true,
+   "at": "2026-11-26T17:05:33",
+   "base": "觀世音。問。白鷺下田千點雪。黃鶯樹",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "觀世音。問白鷺下田千點雪黃鶯樹",
+   "page": 13,
+   "text": "觀世音。問。白鷺下田千點雪。黃鶯樹"
+  },
+  "13:2": {
+   "applied": true,
+   "at": "2026-11-26T17:05:40",
+   "base": "上一枝華時如何。曰。錯。進云。大尊德",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "上一枝華時如何。曰。錯。進云。大尊德",
+   "page": 13,
+   "text": "上一枝華時如何。曰。錯。進云。大尊德"
+  },
+  "13:3": {
+   "applied": true,
+   "at": "2026-11-26T17:05:46",
+   "base": "作麼生。曰。白鷺下田千點雪。黃鶯樹",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "作麼生。曰白鷺下田千點雪。黃鶯樹",
+   "page": 13,
+   "text": "作麼生。曰。白鷺下田千點雪。黃鶯樹"
+  },
+  "13:4": {
+   "applied": true,
+   "at": "2026-11-26T17:05:52",
+   "base": "上一枝華。進云。是某甲話。曰。要識神",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "上一枝華。進云。是杲甲話。曰。要識神",
+   "page": 13,
+   "text": "上一枝華。進云。是某甲話。曰。要識神"
+  },
+  "13:5": {
+   "applied": true,
+   "at": "2026-11-26T17:05:58",
+   "base": "僊爐火術。丹頭元是紫硃砂。問。如何",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "僊爐火術。丹頭元是紫硃砂。問。如何",
+   "page": 13,
+   "text": "僊爐火術。丹頭元是紫硃砂。問。如何"
+  },
+  "13:7": {
+   "applied": true,
+   "at": "2026-11-26T17:06:05",
+   "base": "崑崙上鷓鴣班。進云。學人不會。曰。不",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "崑崙上鷓鴣班。進云。學人不會。曰。不",
+   "page": 13,
+   "text": "崑崙上鷓鴣班。進云。學人不會。曰。不"
+  },
+  "14:0": {
+   "applied": true,
+   "at": "2026-11-26T17:06:17",
+   "base": "得賈胡語索價。笑眞他賈苦相瞞進",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "得賈胡諳索價笑眞他賈苦相瞞進",
+   "page": 14,
+   "text": "得賈胡語索價。笑眞他賈苦相瞞進"
+  },
+  "14:2": {
+   "applied": true,
+   "at": "2026-11-26T17:06:25",
+   "base": "力定。麗珠冷滑海波清。僧禮拜。調御",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "力定麗珠冷滑海波清僧禮拜調御",
+   "page": 14,
+   "text": "力定。麗珠冷滑海波清。僧禮拜。調御"
+  },
+  "14:4": {
+   "applied": true,
+   "at": "2026-11-26T17:06:33",
+   "base": "成。進云。如何是千百億化身。曰。拏雲",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "目",
+     "kind": "voted",
+     "pos": 11,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 4,
+   "orig": "成進云如何是千百億化身曰拏雲",
+   "page": 14,
+   "text": "成。進云。如何是千百億化身。曰。拏雲"
+  },
+  "14:6": {
+   "applied": true,
+   "at": "2026-11-26T17:06:43",
+   "base": "如是。調御曰。笑殺集雲峯下漢。四面",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 6,
+   "orig": "如是調御曰笑殺集雲峯下漢四面",
+   "page": 14,
+   "text": "如是。調御曰。笑殺集雲峯下漢。四面"
+  },
+  "15:1": {
+   "applied": true,
+   "at": "2026-11-26T17:06:48",
+   "base": "句。作麼生道。曰。東風淡蕩千華發。格",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 5,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 1,
+   "orig": "句作何生道曰東風淡蕩千華發格",
+   "page": 15,
+   "text": "句。作麼生道。曰。東風淡蕩千華發。格"
+  },
+  "15:4": {
+   "applied": true,
+   "at": "2026-11-26T17:07:40",
+   "base": "舊暮雲橫。進云。萬里雲收時如何。曰。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 15,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "舊暮雲橫進云。萬里雲收時如何。曰",
+   "page": 15,
+   "text": "舊暮雲橫。進云。萬里雲收時如何。曰。"
+  },
+  "15:5": {
+   "applied": true,
+   "at": "2026-11-26T17:07:47",
+   "base": "雨漫漫。進云。萬里雲鎖時如何。曰。月",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 13,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 5,
+   "orig": "雨漫漫進云萬里雲鎖時如何。曰月",
+   "page": 15,
+   "text": "雨漫漫。進云。萬里雲鎖時如何。曰。月"
+  },
+  "16:0": {
+   "applied": true,
+   "at": "2026-11-26T17:07:57",
+   "base": "久曰。會麼云。不會。調御便打。問。如何",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "久曰會麼云。不會調御便打問。如何",
+   "page": 16,
+   "text": "久曰。會麼云。不會。調御便打。問。如何"
+  },
+  "16:2": {
+   "applied": true,
+   "at": "2026-11-26T17:08:14",
+   "base": "我。以音聲求我。是人行邪道。不能見",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "我。以音聲求我。是人行邪道。不能見",
+   "page": 16,
+   "text": "我。以音聲求我。是人行邪道。不能見"
+  },
+  "16:3": {
+   "applied": true,
+   "at": "2026-11-26T17:08:26",
+   "base": "如來。問。如何是佛。曰。碓下糟糠。問。如",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "如來。問。如何是佛。曰。碓下糟糠。問。如",
+   "page": 16,
+   "text": "如來。問。如何是佛。曰。碓下糟糠。問。如"
+  },
+  "16:4": {
+   "applied": true,
+   "at": "2026-11-26T17:08:44",
+   "base": "何祖師西來意。曰。畫餅。問。如何是佛",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "書",
+     "kind": "voted",
+     "pos": 9,
+     "text": "畫",
+     "votes": {
+      "hpage": "畫",
+      "qwen": "畫"
+     }
+    },
+    {
+     "a": "餠",
+     "kind": "voted",
+     "pos": 10,
+     "text": "餅",
+     "votes": {
+      "hpage": "餅",
+      "qwen": "餅"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "何祖師西來意。曰。畫餅。問。如何是佛。",
+   "page": 16,
+   "text": "何祖師西來意。曰。畫餅。問。如何是佛"
+  },
+  "16:5": {
+   "applied": true,
+   "at": "2026-11-26T17:08:54",
+   "base": "法大意。曰。同坑無異土。問。昔僧問趙",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "儈",
+     "kind": "voted",
+     "pos": 15,
+     "text": "僧",
+     "votes": {
+      "hpage": "僧",
+      "qwen": "僧"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 5,
+   "orig": "法大意。曰。同坑無異土。問。昔僧問趙",
+   "page": 16,
+   "text": "法大意。曰。同坑無異土。問。昔僧問趙"
+  },
+  "16:6": {
+   "applied": true,
+   "at": "2026-11-26T17:09:03",
+   "base": "州狗子還有佛性也無。州云無。意旨",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "州狗子還有佛性也無。州云。無。意旨。",
+   "page": 16,
+   "text": "州狗子還有佛性也無。州云無。意旨"
+  },
+  "16:7": {
+   "applied": true,
+   "at": "2026-11-26T17:09:10",
+   "base": "如何。曰。水中鹽味。色裡膠青。問。有句",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "如何。曰。水中鹽味。色。裡膠青。問。有句",
+   "page": 16,
+   "text": "如何。曰。水中鹽味。色裡膠青。問。有句"
+  },
+  "17:0": {
+   "applied": true,
+   "at": "2026-11-26T17:09:33",
+   "base": "無句。如藤倚樹。時。如何。調御乃曰。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "無句。如藤倚樹。時如何。調御乃曰。",
+   "page": 17,
+   "text": "無句。如藤倚樹。時。如何。調御乃曰。"
+  },
+  "17:1": {
+   "applied": true,
+   "at": "2026-11-26T17:09:43",
+   "base": "有句無句。藤枯樹倒。幾箇衲僧。撞頭",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "有句無句。藤枯樹倒。幾箇柄僧。撞頭。",
+   "page": 17,
+   "text": "有句無句。藤枯樹倒。幾箇衲僧。撞頭"
+  },
+  "17:2": {
+   "applied": true,
+   "at": "2026-11-26T17:10:16",
+   "base": "磕腦。有句無句。體露金風。殑伽沙數。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "殘",
+     "kind": "disagree",
+     "pos": 13,
+     "text": "殘",
+     "votes": {
+      "hpage": "殑",
+      "qwen": "苑"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "磕腦。有句無句。體露金風。殘伽沙數。",
+   "page": 17,
+   "text": "磕腦。有句無句。體露金風。殑伽沙數。"
+  },
+  "18:0": {
+   "applied": true,
+   "at": "2026-11-26T17:10:26",
+   "base": "無句。如是如是。八字打開全無巴鼻",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "無句。如是。如是八字打開。全無巴鼻。",
+   "page": 18,
+   "text": "無句。如是如是。八字打開全無巴鼻"
+  },
+  "18:1": {
+   "applied": true,
+   "at": "2026-11-26T17:10:39",
+   "base": "有句無句。顧左顧右。阿剌剌地。鬧聒",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "廣",
+     "kind": "voted",
+     "pos": 5,
+     "text": "顧",
+     "votes": {
+      "hpage": "顧",
+      "qwen": "顧"
+     }
+    },
+    {
+     "a": "開",
+     "kind": "voted",
+     "pos": 15,
+     "text": "鬧",
+     "votes": {
+      "hpage": "鬧",
+      "qwen": "鬧"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "有句無句。顧左顧右。阿剌剌地。鬧聒",
+   "page": 18,
+   "text": "有句無句。顧左顧右。阿剌剌地。鬧聒"
+  },
+  "18:2": {
+   "applied": true,
+   "at": "2026-11-26T17:10:48",
+   "base": "聒地。有句無句。忉忉怛怛。截斷葛藤。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "馬",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "馬",
+     "votes": {
+      "hpage": "聤",
+      "qwen": "聒"
+     }
+    },
+    {
+     "a": "烜烜",
+     "kind": "extra",
+     "pos": 12,
+     "text": "烜烜",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_extra",
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "馬地。有句無句。忉忉怛怛烜烜。截斷葛藤。",
+   "page": 18,
+   "text": "聒地。有句無句。忉忉怛怛。截斷葛藤。"
+  },
+  "18:4": {
+   "applied": true,
+   "at": "2026-11-26T17:11:41",
+   "base": "戊申年正月初一日。命法螺於超類",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "戊申年正月初一日。命法螺於超類",
+   "page": 18,
+   "text": "戊申年正月初一日。命法螺於超類"
+  },
+  "18:7": {
+   "applied": true,
+   "at": "2026-11-26T17:11:45",
+   "base": "調御講傳燈錄。命國師道一。爲眾講",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "調御講傳燈錄。命國師道一。爲眾講",
+   "page": 18,
+   "text": "調御講傳燈錄。命國師道一。爲眾講"
+  },
+  "19:1": {
+   "applied": true,
+   "at": "2026-11-26T17:11:53",
+   "base": "三寶奴。不得如前奉侍。惟侍者十人。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "三寶奴。不得如前奉侍。惟侍者十人。",
+   "page": 19,
+   "text": "三寶奴。不得如前奉侍。惟侍者十人。"
+  },
+  "19:2": {
+   "applied": true,
+   "at": "2026-11-26T17:11:59",
+   "base": "常隨調御。上居紫霄庵。爲法螺講傳",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "常隨調御。上居紫霄庵。爲法螺講傳。",
+   "page": 19,
+   "text": "常隨調御。上居紫霄庵。爲法螺講傳"
+  },
+  "19:3": {
+   "applied": true,
+   "at": "2026-11-26T17:12:03",
+   "base": "燈錄。侍者稍稍下山殆盡。唯上足弟",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "燈錄。侍者稍稍下山。殆盡。唯上足弟",
+   "page": 19,
+   "text": "燈錄。侍者稍稍下山殆盡。唯上足弟"
+  },
+  "19:5": {
+   "applied": true,
+   "at": "2026-11-26T17:12:10",
+   "base": "坐一石室。寶剎白曰。尊德春秋高邁。而",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "自",
+     "kind": "voted",
+     "pos": 7,
+     "text": "白",
+     "votes": {
+      "hpage": "白",
+      "qwen": "白"
+     }
+    },
+    {
+     "a": "目",
+     "kind": "voted",
+     "pos": 8,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 5,
+   "orig": "坐一石室。寶剎白曰。尊德春秋高邁。而",
+   "page": 19,
+   "text": "坐一石室。寶剎白曰。尊德春秋高邁。而"
+  },
+  "19:8": {
+   "applied": true,
+   "at": "2026-11-26T17:12:17",
+   "base": "曰。吾時至矣。欲作長往計耳。十月初",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 8,
+   "orig": "曰。吾時至矣。欲作長往計耳。十月初",
+   "page": 19,
+   "text": "曰。吾時至矣。欲作長往計耳。十月初"
+  },
+  "20:3": {
+   "applied": true,
+   "at": "2026-11-26T17:12:22",
+   "base": "人隨行。十日至京。十五日付囑了還",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "人隨行。十日至京。十五日付囑了還。",
+   "page": 20,
+   "text": "人隨行。十日至京。十五日付囑了還"
+  },
+  "20:4": {
+   "applied": true,
+   "at": "2026-11-26T17:12:29",
+   "base": "山。宿超類寺。明日纔早。步行。至古州",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "山。宿超類寺。明日纔早。步行至古州",
+   "page": 20,
+   "text": "山。宿超類寺。明日纔早。步行。至古州"
+  },
+  "20:5": {
+   "applied": true,
+   "at": "2026-11-26T17:12:33",
+   "base": "鄉村寺。自題偈云。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "鄕",
+     "kind": "voted",
+     "pos": 0,
+     "text": "鄉",
+     "votes": {
+      "hpage": "鄉",
+      "qwen": "鄉"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 5,
+   "orig": "鄉村寺。自題偈二云。",
+   "page": 20,
+   "text": "鄉村寺。自題偈云。"
+  },
+  "20:6": {
+   "applied": true,
+   "at": "2026-11-26T17:12:40",
+   "base": "世數一索莫。時情兩海銀。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "世數一索莫。時情兩海銀。",
+   "page": 20,
+   "text": "世數一索莫。時情兩海銀。"
+  },
+  "20:7": {
+   "applied": true,
+   "at": "2026-11-26T17:12:42",
+   "base": "魔宮渾管甚。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "魔宮渾管甚。",
+   "page": 20,
+   "text": "魔宮渾管甚。"
+  },
+  "21:0": {
+   "applied": true,
+   "at": "2026-11-26T17:12:48",
+   "base": "十七日。宿靈山崇嚴寺。宣慈皇太后。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "十七日。宿靈山崇嚴寺。宣慈皇太后。",
+   "page": 21,
+   "text": "十七日。宿靈山崇嚴寺。宣慈皇太后。"
+  },
+  "21:1": {
+   "applied": true,
+   "at": "2026-11-26T17:12:54",
+   "base": "請就平陽庵設齋。調御欣然曰。此是",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "請就平陽庵設齋。調御欣然曰。此是",
+   "page": 21,
+   "text": "請就平陽庵設齋。調御欣然曰。此是"
+  },
+  "21:2": {
+   "applied": true,
+   "at": "2026-11-26T17:13:02",
+   "base": "最後供也。乃受之。十八日。又步行。至",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "最後供也。乃受之。十八日。又步行。至",
+   "page": 21,
+   "text": "最後供也。乃受之。十八日。又步行。至"
+  },
+  "21:3": {
+   "applied": true,
+   "at": "2026-11-26T17:13:17",
+   "base": "安生奇特峰。秀林寺。覺頭痛。乃謂子",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "請",
+     "kind": "voted",
+     "pos": 15,
+     "text": "謂",
+     "votes": {
+      "hpage": "謂",
+      "qwen": "謂"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "安生奇特峰。秀林寺。覺頭痛。乃謂子",
+   "page": 21,
+   "text": "安生奇特峰。秀林寺。覺頭痛。乃謂子"
+  },
+  "21:5": {
+   "applied": true,
+   "at": "2026-11-26T17:13:23",
+   "base": "腳力不能行。將柰之何。二比丘曰。弟",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "目",
+     "kind": "voted",
+     "pos": 14,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "腳力不能行。將柰之何。二比丘曰。弟",
+   "page": 21,
+   "text": "腳力不能行。將柰之何。二比丘曰。弟"
+  },
+  "21:6": {
+   "applied": true,
+   "at": "2026-11-26T17:13:28",
+   "base": "子二人能助矣。纔至臥雲。便謝二比",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "三",
+     "kind": "voted",
+     "pos": 14,
+     "text": "二",
+     "votes": {
+      "hpage": "二",
+      "qwen": "二"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 6,
+   "orig": "子二人能助矣。纔至臥雲。便謝二比",
+   "page": 21,
+   "text": "子二人能助矣。纔至臥雲。便謝二比"
+  },
+  "22:0": {
+   "applied": true,
+   "at": "2026-11-26T17:13:35",
+   "base": "事十九日。差侍者法空。上安子山紫",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "事十九日。差侍者法空。上安子山紫",
+   "page": 22,
+   "text": "事十九日。差侍者法空。上安子山紫"
+  },
+  "22:1": {
+   "applied": true,
+   "at": "2026-11-26T17:13:45",
+   "base": "霄庵。逐寶刹速來此閒。二十日。寶刹",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "霿",
+     "kind": "voted",
+     "pos": 0,
+     "text": "霄",
+     "votes": {
+      "hpage": "霄",
+      "qwen": "霄"
+     }
+    },
+    {
+     "a": "寳",
+     "kind": "voted",
+     "pos": 4,
+     "text": "寶",
+     "votes": {
+      "hpage": "寶",
+      "qwen": "寶"
+     }
+    },
+    {
+     "a": "目",
+     "kind": "voted",
+     "pos": 13,
+     "text": "日",
+     "votes": {
+      "hpage": "日",
+      "qwen": "日"
+     }
+    },
+    {
+     "a": "寳",
+     "kind": "voted",
+     "pos": 15,
+     "text": "寶",
+     "votes": {
+      "hpage": "寶",
+      "qwen": "寶"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "霄庵。逐寶刹速來此閒。二十日。寶刹",
+   "page": 22,
+   "text": "霄庵。逐寶刹速來此閒。二十日。寶刹"
+  },
+  "22:2": {
+   "applied": true,
+   "at": "2026-11-26T17:13:53",
+   "base": "挑包經去。至瀛泉。見黑雲一陣。從臥",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "挑包經去。至瀛泉。見黑雲一陣。從臥",
+   "page": 22,
+   "text": "挑包經去。至瀛泉。見黑雲一陣。從臥"
+  },
+  "22:3": {
+   "applied": true,
+   "at": "2026-11-26T17:14:04",
+   "base": "雲峯過磊山。下至瀛泉。大水瀑漲。高",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "雲峯過磊山。下至瀛泉。大水瀑漲。高",
+   "page": 22,
+   "text": "雲峯過磊山。下至瀛泉。大水瀑漲。高"
+  },
+  "22:4": {
+   "applied": true,
+   "at": "2026-11-26T17:17:07",
+   "base": "數丈。少頃復平。見二龍頭大如馬。舉",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "數丈。少頃復平。見二龍頭大如馬。舉",
+   "page": 22,
+   "text": "數丈。少頃復平。見二龍頭大如馬。舉"
+  },
+  "23:0": {
+   "applied": true,
+   "at": "2026-11-26T17:17:14",
+   "base": "來何晚乎。汝於佛法。有甚處未了。速",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "來何晚乎。汝於佛法。有甚處未了。速",
+   "page": 23,
+   "text": "來何晚乎。汝於佛法。有甚處未了。速"
+  },
+  "23:1": {
+   "applied": true,
+   "at": "2026-11-26T17:17:20",
+   "base": "向將來。寶剎進問云。只如馬大師不",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "實",
+     "kind": "voted",
+     "pos": 4,
+     "text": "寶",
+     "votes": {
+      "hpage": "寶",
+      "qwen": "寶"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "向將來。寶剎進問云。只如馬大師不",
+   "page": 23,
+   "text": "向將來。寶剎進問云。只如馬大師不"
+  },
+  "23:2": {
+   "applied": true,
+   "at": "2026-11-26T17:17:29",
+   "base": "安。院主問。近日尊位如何。馬曰。日面",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "安。院主問。近日尊位如何。馬曰。日面",
+   "page": 23,
+   "text": "安。院主問。近日尊位如何。馬曰。日面"
+  },
+  "23:3": {
+   "applied": true,
+   "at": "2026-11-26T17:17:40",
+   "base": "佛月面佛。意旨如何。調御厲聲曰。五",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "目",
+     "kind": "voted",
+     "pos": 15,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "佛。月面佛。意旨如何。調御厲聲曰。五",
+   "page": 23,
+   "text": "佛月面佛。意旨如何。調御厲聲曰。五"
+  },
+  "23:5": {
+   "applied": true,
+   "at": "2026-11-26T17:17:46",
+   "base": "錦簇簇。南地竹兮北地木。又作麼生。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "錦簇簇。南地竹兮北地木。又作麼生。",
+   "page": 23,
+   "text": "錦簇簇。南地竹兮北地木。又作麼生。"
+  },
+  "23:6": {
+   "applied": true,
+   "at": "2026-11-26T17:17:51",
+   "base": "調御曰。瞎卻儞眼。剎便休。從此四數",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "調御曰。瞎卻儞眼。剎便休。從此四數",
+   "page": 23,
+   "text": "調御曰。瞎卻儞眼。剎便休。從此四數"
+  },
+  "23:7": {
+   "applied": true,
+   "at": "2026-11-26T17:17:57",
+   "base": "日。天地晦冥。暴風大作。雨雪擁木。猿",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "曰",
+     "kind": "voted",
+     "pos": 0,
+     "text": "日",
+     "votes": {
+      "hpage": "日",
+      "qwen": "日"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 7,
+   "orig": "日。天地晦冥。暴風大作。雨雪擁木。猿",
+   "page": 23,
+   "text": "日。天地晦冥。暴風大作。雨雪擁木。猿"
+  },
+  "24:0": {
+   "applied": true,
+   "at": "2026-11-26T17:18:00",
+   "base": "犺繞庵號泣山禽哀鳴",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "伉",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "伉",
+     "votes": {
+      "hpage": "犺",
+      "qwen": "杭"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_missing"
+   ],
+   "idx": 0,
+   "orig": "伉繞庵號泣山禽哀鳴",
+   "page": 24,
+   "text": "犺繞庵號泣山禽哀鳴"
+  },
+  "24:1": {
+   "applied": true,
+   "at": "2026-11-26T17:18:06",
+   "base": "日。午夜。明星朗然。調御問曰。此何時",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "日。午夜。明星朗然。調御問曰。此何時",
+   "page": 24,
+   "text": "日。午夜。明星朗然。調御問曰。此何時"
+  },
+  "24:2": {
+   "applied": true,
+   "at": "2026-11-26T17:18:12",
+   "base": "也。寶刹答曰。子時。調御以手撥開牕",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "聰",
+     "kind": "disagree",
+     "pos": 16,
+     "text": "聰",
+     "votes": {
+      "hpage": "牕",
+      "qwen": "聽"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "也。寶刹答曰。子時。調御以手撥開聰",
+   "page": 24,
+   "text": "也。寶刹答曰。子時。調御以手撥開牕"
+  },
+  "24:3": {
+   "applied": true,
+   "at": "2026-11-26T17:18:17",
+   "base": "牖視之曰。是吾時也。寶剎問曰。尊德",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "牖視之曰。是吾時也。寶剎問曰。尊德",
+   "page": 24,
+   "text": "牖視之曰。是吾時也。寶剎問曰。尊德"
+  },
+  "24:8": {
+   "applied": true,
+   "at": "2026-11-26T17:18:21",
+   "base": "來之有也。進云。只如不生不滅時如",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 8,
+   "orig": "來之有也。進云。只如不生不滅時如",
+   "page": 24,
+   "text": "來之有也。進云。只如不生不滅時如"
+  },
+  "25:0": {
+   "applied": true,
+   "at": "2026-11-26T17:18:34",
+   "base": "何。調御驀然口掌之曰。莫寐語。言訖。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日許",
+     "kind": "extra",
+     "pos": 13,
+     "text": "日許",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "何調御驀然口掌之日莫寐語三日許",
+   "page": 25,
+   "text": "何。調御驀然口掌之曰。莫寐語。言訖。"
+  },
+  "25:1": {
+   "applied": true,
+   "at": "2026-11-26T17:18:40",
+   "base": "乃獅子臥。奄然順化。至二日夜間。寶",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "頗",
+     "kind": "disagree",
+     "pos": 7,
+     "text": "頗",
+     "votes": {
+      "hpage": "頎",
+      "qwen": "順"
+     }
+    },
+    {
+     "a": "",
+     "kind": "inserted",
+     "pos": 11,
+     "text": "二",
+     "votes": {
+      "hpage": "二",
+      "qwen": "二"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_inserted",
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "乃獅子臥。奄然頗化。至二日夜聞寳",
+   "page": 25,
+   "text": "乃獅子臥。奄然順化。至二日夜間。寶"
+  },
+  "25:2": {
+   "applied": true,
+   "at": "2026-11-26T17:18:45",
+   "base": "剎奉遺囑。以所居庵閣維之。異香上",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "剎奉遺囑。以所居庵閣維之。異香上",
+   "page": 25,
+   "text": "剎奉遺囑。以所居庵閣維之。異香上"
+  },
+  "25:3": {
+   "applied": true,
+   "at": "2026-11-26T17:18:50",
+   "base": "遠。天樂盈空。有五色雲。覆火壇上。四",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "",
+     "kind": "inserted",
+     "pos": 14,
+     "text": "四",
+     "votes": {
+      "hpage": "四",
+      "qwen": "四"
+     }
+    }
+   ],
+   "flags": [
+    "char_inserted",
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "遠。天樂盈空有五色雲覆火壇上四",
+   "page": 25,
+   "text": "遠。天樂盈空。有五色雲。覆火壇上。四"
+  },
+  "25:4": {
+   "applied": true,
+   "at": "2026-11-26T17:18:57",
+   "base": "日普慧尊者從安子山。匍匐而至。以",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 4,
+   "orig": "日普慧尊者從安子山匍匐而至以",
+   "page": 25,
+   "text": "日普慧尊者從安子山。匍匐而至。以"
+  },
+  "25:5": {
+   "applied": true,
+   "at": "2026-11-26T17:19:03",
+   "base": "香水灑火壇作禮。收玉骨了。又拾五",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "香水灑火壇作禮。收玉骨了。又拾五",
+   "page": 25,
+   "text": "香水灑火壇作禮。收玉骨了。又拾五"
+  },
+  "25:6": {
+   "applied": true,
+   "at": "2026-11-26T17:19:08",
+   "base": "色舍利。大者五百餘粒。如芥粟者不",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "色舍利。大者五百餘粒。如芥粟者不",
+   "page": 25,
+   "text": "色舍利。大者五百餘粒。如芥粟者不"
+  },
+  "25:7": {
+   "applied": true,
+   "at": "2026-11-26T17:19:12",
+   "base": "計。時英宗皇帝國父上宰。率朝廷將",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "計。時英宗皇帝國父上宰。率朝廷將",
+   "page": 25,
+   "text": "計。時英宗皇帝國父上宰。率朝廷將"
+  },
+  "27:1": {
+   "applied": true,
+   "at": "2026-11-26T17:19:16",
+   "base": "利作二分。各貯以七寶金壇。齋事畢。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "塲",
+     "kind": "disagree",
+     "pos": 11,
+     "text": "塲",
+     "votes": {
+      "hpage": "塽",
+      "qwen": "壇"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 1,
+   "orig": "利作二分。各貯以七寶金塲。齋事畢。",
+   "page": 27,
+   "text": "利作二分。各貯以七寶金壇。齋事畢。"
+  },
+  "27:2": {
+   "applied": true,
+   "at": "2026-11-26T17:19:49",
+   "base": "迎玉骨入于德陵。廟。號仁宗。以一分",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "迎玉骨入于德陵廟。號仁宗。以一分",
+   "page": 27,
+   "text": "迎玉骨入于德陵。廟。號仁宗。以一分"
+  },
+  "27:3": {
+   "applied": true,
+   "at": "2026-11-26T17:19:59",
+   "base": "舍利入寶塔。鎮于興隆之德陵上。一",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "舍利入寶塔。鎮于興隆之德陵土。一",
+   "page": 27,
+   "text": "舍利入寶塔。鎮于興隆之德陵上。一"
+  },
+  "27:4": {
+   "applied": true,
+   "at": "2026-11-26T17:20:03",
+   "base": "分封入金塔。鎭于安子山之雲煙寺。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "分封入金塔。鎭于安子山之雲煙寺。",
+   "page": 27,
+   "text": "分封入金塔。鎭于安子山之雲煙寺。"
+  },
+  "27:5": {
+   "applied": true,
+   "at": "2026-11-26T17:20:09",
+   "base": "額曰。惠光金塔。前英宗鑄金像二尊。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "額曰。惠光金塔。前英宗鑄金像二尊。",
+   "page": 27,
+   "text": "額曰。惠光金塔。前英宗鑄金像二尊。"
+  },
+  "28:0": {
+   "applied": true,
+   "at": "2026-11-26T17:20:15",
+   "base": "觜語錄。及後錄。大香海印詩集。僧伽",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "嘴",
+     "kind": "voted",
+     "pos": 0,
+     "text": "觜",
+     "votes": {
+      "hpage": "觜",
+      "qwen": "觜"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 0,
+   "orig": "觜語錄及後錄。大香海印詩集。僧伽",
+   "page": 28,
+   "text": "觜語錄。及後錄。大香海印詩集。僧伽"
+  },
+  "29:0": {
+   "applied": true,
+   "at": "2026-11-26T17:20:18",
+   "base": "竹林第二代祖師。特封普慧明覺淨智",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "竹林第二代祖師特封普慧明覺淨智",
+   "page": 29,
+   "text": "竹林第二代祖師。特封普慧明覺淨智"
+  },
+  "29:1": {
+   "applied": true,
+   "at": "2026-11-26T17:20:32",
+   "base": "大尊者。年譜依斷索錄。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 1,
+   "orig": "大尊者年譜依斷索錄。",
+   "page": 29,
+   "text": "大尊者。年譜依斷索錄。"
+  },
+  "29:2": {
+   "applied": true,
+   "at": "2026-11-26T17:20:44",
+   "base": "侍者中明集入。宗",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "不",
+     "kind": "disagree",
+     "pos": 6,
+     "text": "不",
+     "votes": {
+      "hpage": "三"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "侍者中明集入不",
+   "page": 29,
+   "text": "侍者中明集入。宗"
+  },
+  "29:3": {
+   "applied": true,
+   "at": "2026-11-26T17:20:49",
+   "base": "傳法眞子玄光考訂。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 3,
+   "orig": "傳法真子玄光考訂。",
+   "page": 29,
+   "text": "傳法眞子玄光考訂。"
+  },
+  "29:4": {
+   "applied": true,
+   "at": "2026-11-26T17:21:00",
+   "base": "紹寶六年甲申。五月初七日卯時。師生",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "單",
+     "kind": "voted",
+     "pos": 4,
+     "text": "甲",
+     "votes": {
+      "hpage": "甲",
+      "qwen": "甲"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 4,
+   "orig": "紹寶六年甲申。五月初七日卯時。師生",
+   "page": 29,
+   "text": "紹寶六年甲申。五月初七日卯時。師生"
+  },
+  "29:5": {
+   "applied": true,
+   "at": "2026-11-26T17:21:07",
+   "base": "於南柵江。九羅鄉。同和村舍。先是癸未",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "北",
+     "kind": "disagree",
+     "pos": 5,
+     "text": "北",
+     "votes": {
+      "hpage": "九",
+      "qwen": "光"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 5,
+   "orig": "於南柵江。北羅鄉。同和村舍。先是癸未",
+   "page": 29,
+   "text": "於南柵江。九羅鄉。同和村舍。先是癸未"
+  },
+  "29:6": {
+   "applied": true,
+   "at": "2026-11-26T17:21:22",
+   "base": "年八月。師母武氏。夜夢異人。授以神劍。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 6,
+   "orig": "年八月師母武氏夜夢異人授以神劍",
+   "page": 29,
+   "text": "年八月。師母武氏。夜夢異人。授以神劍。"
+  },
+  "29:7": {
+   "applied": true,
+   "at": "2026-11-26T17:21:39",
+   "base": "喜而懷之。覺乃娠。生時異香滿室。移時",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 7,
+   "orig": "喜而懷之覺乃娠。生時異香滿室移時",
+   "page": 29,
+   "text": "喜而懷之。覺乃娠。生時異香滿室。移時"
+  },
+  "2:0": {
+   "applied": true,
+   "at": "2026-11-26T16:53:42",
+   "base": "安子山第一祖。竹林大士實錄",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "安子山第一祖竹林大士實錄",
+   "page": 2,
+   "text": "安子山第一祖。竹林大士實錄"
+  },
+  "2:1": {
+   "applied": true,
+   "at": "2026-11-26T16:53:50",
+   "base": "按聖燈實錄。大士得竹林慧忠上士旨。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "寶",
+     "kind": "voted",
+     "pos": 3,
+     "text": "實",
+     "votes": {
+      "hpage": "實",
+      "qwen": "實"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 1,
+   "orig": "按聖燈實錄。大士得竹林慧忠上士旨。",
+   "page": 2,
+   "text": "按聖燈實錄。大士得竹林慧忠上士旨。"
+  },
+  "2:3": {
+   "applied": true,
+   "at": "2026-11-26T16:54:00",
+   "base": "戊寅年。二月。十二日。即位。改元紹寶。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "寳",
+     "kind": "voted",
+     "pos": 14,
+     "text": "寶",
+     "votes": {
+      "hpage": "寶",
+      "qwen": "寶"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "戊寅年二月十二日即位。改元紹寶。",
+   "page": 2,
+   "text": "戊寅年。二月。十二日。即位。改元紹寶。"
+  },
+  "2:4": {
+   "applied": true,
+   "at": "2026-11-26T16:54:08",
+   "base": "初元聖皇太后。常夢神人授兩釧。曰。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "雨",
+     "kind": "voted",
+     "pos": 11,
+     "text": "兩",
+     "votes": {
+      "hpage": "兩",
+      "qwen": "兩"
+     }
+    },
+    {
+     "a": "釧",
+     "kind": "disagree",
+     "pos": 12,
+     "text": "釧",
+     "votes": {
+      "hpage": "劔",
+      "qwen": "鈔"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "初元聖皇太后常夢神人授兩釧曰。",
+   "page": 2,
+   "text": "初元聖皇太后。常夢神人授兩釧。曰。"
+  },
+  "30:0": {
+   "applied": true,
+   "at": "2026-11-26T17:21:45",
+   "base": "方絶。父淨行種姓同氏。諱杲釋號純茂。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "則",
+     "kind": "disagree",
+     "pos": 12,
+     "text": "則",
+     "votes": {
+      "hpage": "鼎",
+      "qwen": "某"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 0,
+   "orig": "方絶。父淨行種姓同氏。諱則。釋號純茂。",
+   "page": 30,
+   "text": "方絶。父淨行種姓同氏。諱杲釋號純茂。"
+  },
+  "30:7": {
+   "applied": true,
+   "at": "2026-11-26T17:21:51",
+   "base": "御頭陀。徧遊諸道。除淫祠。施法藥。治諸",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "嗣",
+     "kind": "voted",
+     "pos": 11,
+     "text": "祠",
+     "votes": {
+      "hpage": "祠",
+      "qwen": "祠"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 7,
+   "orig": "御頭陀。徧遊諸道。除淫祠。施法藥。治諸",
+   "page": 30,
+   "text": "御頭陀。徧遊諸道。除淫祠。施法藥。治諸"
+  },
+  "31:4": {
+   "applied": true,
+   "at": "2026-11-26T17:21:57",
+   "base": "遂賜名善來。及歸靈山麒麟寮。剃髮授",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "髪",
+     "kind": "voted",
+     "pos": 15,
+     "text": "髮",
+     "votes": {
+      "hpage": "髮",
+      "qwen": "髮"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "遂賜名善來。及歸靈山麒麟寮。剃髮授",
+   "page": 31,
+   "text": "遂賜名善來。及歸靈山麒麟寮。剃髮授"
+  },
+  "31:7": {
+   "applied": true,
+   "at": "2026-11-26T17:22:01",
+   "base": "到七處徵心。後客塵喻。反覆久之。忽有",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "喻",
+     "kind": "disagree",
+     "pos": 9,
+     "text": "喻",
+     "votes": {
+      "hpage": "喩",
+      "qwen": "歇"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 7,
+   "orig": "到七處徵心。後客塵喻。反覆久之。忽有",
+   "page": 31,
+   "text": "到七處徵心。後客塵喻。反覆久之。忽有"
+  },
+  "32:1": {
+   "applied": true,
+   "at": "2026-11-26T17:22:06",
+   "base": "御上堂。次舉太陽烏鷄頌。師有省。調",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "",
+     "kind": "inserted",
+     "pos": 16,
+     "text": "調",
+     "votes": {
+      "hpage": "調",
+      "qwen": "調"
+     }
+    }
+   ],
+   "flags": [
+    "char_inserted",
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "御上堂。次舉太陽烏鷄頌。師有省。調",
+   "page": 32,
+   "text": "御上堂。次舉太陽烏鷄頌。師有省。調"
+  },
+  "32:3": {
+   "applied": true,
+   "at": "2026-11-26T17:24:39",
+   "base": "被調御一筆勾下。數四請益。調御",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "肅",
+     "kind": "voted",
+     "pos": 1,
+     "text": "調",
+     "votes": {
+      "hpage": "調",
+      "qwen": "調"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "被調御一筆勾下。數四請益。調御",
+   "page": 32,
+   "text": "被調御一筆勾下。數四請益。調御"
+  },
+  "32:4": {
+   "applied": true,
+   "at": "2026-11-26T17:24:44",
+   "base": "秖敎自參。入房中心頭七上八下。子夜",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "秖敎自參。入房中心頭七上八下。子夜",
+   "page": 32,
+   "text": "秖敎自參。入房中心頭七上八下。子夜"
+  },
+  "32:5": {
+   "applied": true,
+   "at": "2026-11-26T17:24:49",
+   "base": "更深。因見燈華落。忽然大悟。遂舉所悟",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "更深。因見燈華落。忽然大悟。遂舉所悟",
+   "page": 32,
+   "text": "更深。因見燈華落。忽然大悟。遂舉所悟"
+  },
+  "32:6": {
+   "applied": true,
+   "at": "2026-11-26T17:25:04",
+   "base": "呈似。調御深肯之。師從此誓修十二",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "謁",
+     "kind": "extra",
+     "pos": 3,
+     "text": "謁",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "呈似二謁御深旨之。師從此誓修十二一",
+   "page": 32,
+   "text": "呈似。調御深肯之。師從此誓修十二"
+  },
+  "32:7": {
+   "applied": true,
+   "at": "2026-11-26T17:25:09",
+   "base": "頭陀行。興隆十三年乙巳。調御於廣",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "璜",
+     "kind": "disagree",
+     "pos": 15,
+     "text": "璜",
+     "votes": {
+      "hpage": "廩",
+      "qwen": "廬"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "頭陀行。興隆十三年乙巳。調御於璜",
+   "page": 32,
+   "text": "頭陀行。興隆十三年乙巳。調御於廣"
+  },
+  "33:1": {
+   "applied": true,
+   "at": "2026-11-26T17:25:17",
+   "base": "因賜號法螺焉。是年。玄光初出家。禮永",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "轟",
+     "kind": "voted",
+     "pos": 4,
+     "text": "螺",
+     "votes": {
+      "hpage": "螺",
+      "qwen": "螺"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 1,
+   "orig": "因賜號法螺焉。是年玄光初出家。禮永",
+   "page": 33,
+   "text": "因賜號法螺焉。是年。玄光初出家。禮永"
+  },
+  "33:6": {
+   "applied": true,
+   "at": "2026-11-26T17:25:32",
+   "base": "歲。四月調御於天寶觀住庵。侍者毛",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "寳",
+     "kind": "voted",
+     "pos": 8,
+     "text": "寶",
+     "votes": {
+      "hpage": "寶",
+      "qwen": "寶"
+     }
+    },
+    {
+     "a": "七",
+     "kind": "disagree",
+     "pos": 15,
+     "text": "七",
+     "votes": {
+      "hpage": "毛"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_voted"
+   ],
+   "idx": 6,
+   "orig": "歲。四月調御於天寶觀住庵。侍者七",
+   "page": 33,
+   "text": "歲。四月調御於天寶觀住庵。侍者毛"
+  },
+  "34:0": {
+   "applied": true,
+   "at": "2026-11-26T17:25:45",
+   "base": "錄。五月調御上臥雲峰頂住庵。十五",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "主",
+     "kind": "disagree",
+     "pos": 7,
+     "text": "主",
+     "votes": {
+      "hpage": "土",
+      "qwen": "上"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 0,
+   "orig": "錄。五月。調御主臥雲峰頂住庵十五",
+   "page": 34,
+   "text": "錄。五月調御上臥雲峰頂住庵。十五"
+  },
+  "34:1": {
+   "applied": true,
+   "at": "2026-11-26T17:25:51",
+   "base": "日布薩。屏左右。以衣鉢及書心偈付師。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "符",
+     "kind": "voted",
+     "pos": 15,
+     "text": "付",
+     "votes": {
+      "hpage": "付",
+      "qwen": "付"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 1,
+   "orig": "日布薩。屏左右。以衣鉢及書心偈付師。",
+   "page": 34,
+   "text": "日布薩。屏左右。以衣鉢及書心偈付師。"
+  },
+  "34:8": {
+   "applied": true,
+   "at": "2026-11-26T17:25:53",
+   "base": "以恐是",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "恐",
+     "kind": "disagree",
+     "pos": 1,
+     "text": "恐",
+     "votes": {
+      "hpage": "忠"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 8,
+   "orig": "以恐是",
+   "page": 34,
+   "text": "以恐是"
+  },
+  "35:0": {
+   "applied": true,
+   "at": "2026-11-26T17:26:11",
+   "base": "客位。在法堂。上宰執庶僚。立庭下。調",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "客位在法堂上宰執庶僚立庭下調",
+   "page": 35,
+   "text": "客位。在法堂。上宰執庶僚。立庭下。調"
+  },
+  "35:1": {
+   "applied": true,
+   "at": "2026-11-26T17:26:23",
+   "base": "御陞座說法。語畢。便下。擁師登其座。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "陸",
+     "kind": "disagree",
+     "pos": 1,
+     "text": "陸",
+     "votes": {
+      "hpage": "陛",
+      "qwen": "陞"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 1,
+   "orig": "御陸座說法。語畢便下。擁師登其座。",
+   "page": 35,
+   "text": "御陞座說法。語畢。便下。擁師登其座。"
+  },
+  "35:2": {
+   "applied": true,
+   "at": "2026-11-26T17:26:27",
+   "base": "調御對面合掌問訊。師答拜訖。受法衣",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "謫",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "謫",
+     "votes": {
+      "qwen": "調"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "謫御對面合掌問訊師答拜訖受法衣",
+   "page": 35,
+   "text": "調御對面合掌問訊。師答拜訖。受法衣"
+  },
+  "35:3": {
+   "applied": true,
+   "at": "2026-11-26T17:26:32",
+   "base": "披之。調御乃向偏位。坐曲录牀。聽師",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "肅",
+     "kind": "voted",
+     "pos": 3,
+     "text": "調",
+     "votes": {
+      "hpage": "調",
+      "qwen": "調"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 3,
+   "orig": "披之。調御乃向偏位坐曲录牀聽師",
+   "page": 35,
+   "text": "披之。調御乃向偏位。坐曲录牀。聽師"
+  },
+  "35:4": {
+   "applied": true,
+   "at": "2026-11-26T17:26:38",
+   "base": "說法。以安子山門。超類寺。命師繼世住",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 4,
+   "orig": "說法。以安子山門超類寺命師繼世住",
+   "page": 35,
+   "text": "說法。以安子山門。超類寺。命師繼世住"
+  },
+  "35:5": {
+   "applied": true,
+   "at": "2026-11-26T17:26:42",
+   "base": "持。爲竹林第二代。又以經史外書百函。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 5,
+   "orig": "持。爲竹林第二代。又以經史外書百函",
+   "page": 35,
+   "text": "持。爲竹林第二代。又以經史外書百函。"
+  },
+  "35:6": {
+   "applied": true,
+   "at": "2026-11-26T17:26:50",
+   "base": "及所刺血寫大藏。小夾。三十一函。付師以",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "二",
+     "kind": "voted",
+     "pos": 9,
+     "text": "三",
+     "votes": {
+      "hpage": "三",
+      "qwen": "三"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 6,
+   "orig": "及所剌血寫大藏小夾三十一函付師以",
+   "page": 35,
+   "text": "及所刺血寫大藏。小夾。三十一函。付師以"
+  },
+  "35:7": {
+   "applied": true,
+   "at": "2026-11-26T17:26:55",
+   "base": "廣內外學。先是統政大師。遺施檳榔庄。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 7,
+   "orig": "廣內外學。先是統政大師遺施檳榔庄",
+   "page": 35,
+   "text": "廣內外學。先是統政大師。遺施檳榔庄。"
+  },
+  "36:0": {
+   "applied": true,
+   "at": "2026-11-26T17:26:59",
+   "base": "以爲超類常住產。調御恐其不便。命",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "以爲超類常住產。調御恐其不便命",
+   "page": 36,
+   "text": "以爲超類常住產。調御恐其不便。命"
+  },
+  "36:1": {
+   "applied": true,
+   "at": "2026-11-26T17:27:03",
+   "base": "英宗除隊家鄉田一百畝。及耕夫換之。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "英宗除隊家鄉田一百畝。及耕夫換之。",
+   "page": 36,
+   "text": "英宗除隊家鄉田一百畝。及耕夫換之。"
+  },
+  "36:3": {
+   "applied": true,
+   "at": "2026-11-26T17:27:08",
+   "base": "鄕田二十五畝。及其寺。以添之。是年師",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "鄕田二十五畝及其寺以漆之。是年師",
+   "page": 36,
+   "text": "鄕田二十五畝。及其寺。以添之。是年師"
+  },
+  "36:5": {
+   "applied": true,
+   "at": "2026-11-26T17:31:23",
+   "base": "姬天貞長公主。出家菩薩戒。英宗命",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "姬天貞長公主出家菩薩戒。英宗命",
+   "page": 36,
+   "text": "姬天貞長公主。出家菩薩戒。英宗命"
+  },
+  "36:6": {
+   "applied": true,
+   "at": "2026-11-26T17:31:31",
+   "base": "中書侍郎王公著。給師度牒。常隨僧。不",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "儈",
+     "kind": "voted",
+     "pos": 15,
+     "text": "僧",
+     "votes": {
+      "hpage": "僧",
+      "qwen": "僧"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 6,
+   "orig": "中書侍郎王公著。給師度牒。常隨僧不",
+   "page": 36,
+   "text": "中書侍郎王公著。給師度牒。常隨僧。不"
+  },
+  "36:7": {
+   "applied": true,
+   "at": "2026-11-26T17:31:37",
+   "base": "拘常律。其略曰。選佛場。要須精選。求佛",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "拘常律。其略曰。選佛場要須精選。求佛",
+   "page": 36,
+   "text": "拘常律。其略曰。選佛場。要須精選。求佛"
+  },
+  "37:1": {
+   "applied": true,
+   "at": "2026-11-26T17:32:08",
+   "base": "者。夫何隊眾。猶或泥於常規。云云。十一",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "尧",
+     "kind": "voted",
+     "pos": 2,
+     "text": "夫",
+     "votes": {
+      "hpage": "夫",
+      "qwen": "夫"
+     }
+    },
+    {
+     "a": "群",
+     "kind": "disagree",
+     "pos": 5,
+     "text": "群",
+     "votes": {
+      "hpage": "眾",
+      "qwen": "嚴"
+     }
+    },
+    {
+     "a": "三",
+     "kind": "disagree",
+     "pos": 14,
+     "text": "三",
+     "votes": {
+      "qwen": "云"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_voted"
+   ],
+   "idx": 1,
+   "orig": "者。夫何隊群猶或況於常規。云三。十一",
+   "page": 37,
+   "text": "者。夫何隊眾。猶或泥於常規。云云。十一"
+  },
+  "37:2": {
+   "applied": true,
+   "at": "2026-11-26T17:32:13",
+   "base": "月調御於臥雲庵入滅。師扈送舍利",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "謝",
+     "kind": "voted",
+     "pos": 1,
+     "text": "調",
+     "votes": {
+      "hpage": "調",
+      "qwen": "調"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 2,
+   "orig": "月調御於臥雲庵入滅。師扈送舍利",
+   "page": 37,
+   "text": "月調御於臥雲庵入滅。師扈送舍利"
+  },
+  "37:4": {
+   "applied": true,
+   "at": "2026-11-26T17:32:17",
+   "base": "石室寐語。乃調御退院住山時所作",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "左右",
+     "kind": "extra",
+     "pos": 6,
+     "text": "左右",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 4,
+   "orig": "石室寐語。乃左右調御退院住山時所作",
+   "page": 37,
+   "text": "石室寐語。乃調御退院住山時所作"
+  },
+  "37:5": {
+   "applied": true,
+   "at": "2026-11-26T17:32:21",
+   "base": "也。興隆十七年己酉。七月十四日。奉",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "已",
+     "kind": "voted",
+     "pos": 7,
+     "text": "己",
+     "votes": {
+      "hpage": "己",
+      "qwen": "己"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 5,
+   "orig": "也。興隆十七年己酉。七月十四日。奉",
+   "page": 37,
+   "text": "也。興隆十七年己酉。七月十四日。奉"
+  },
+  "38:0": {
+   "applied": true,
+   "at": "2026-11-26T17:32:28",
+   "base": "忘乎。玄光從此相隨參學。不離左右。九",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "北",
+     "kind": "voted",
+     "pos": 17,
+     "text": "九",
+     "votes": {
+      "hpage": "九",
+      "qwen": "九"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 0,
+   "orig": "忘乎。玄光從此相隨參學。不離左右。九",
+   "page": 38,
+   "text": "忘乎。玄光從此相隨參學。不離左右。九"
+  },
+  "38:3": {
+   "applied": true,
+   "at": "2026-11-26T17:32:44",
+   "base": "師皆有法語。至興隆十八年庚戌。三月。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "會",
+     "kind": "disagree",
+     "pos": 6,
+     "text": "會",
+     "votes": {
+      "hpage": "奎",
+      "qwen": "至"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 3,
+   "orig": "師皆有法語。會興隆十八年庚戌三月。",
+   "page": 38,
+   "text": "師皆有法語。至興隆十八年庚戌。三月。"
+  },
+  "38:4": {
+   "applied": true,
+   "at": "2026-11-26T17:33:13",
+   "base": "英宗勑賜每。度常隨僧三年。又賜安子",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "示",
+     "kind": "disagree",
+     "pos": 16,
+     "text": "示",
+     "votes": {
+      "hpage": "于",
+      "qwen": "葬"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 4,
+   "orig": "英宗勑賜。每度常隨僧三年。又賜安示",
+   "page": 38,
+   "text": "英宗勑賜每。度常隨僧三年。又賜安子"
+  },
+  "38:6": {
+   "applied": true,
+   "at": "2026-11-26T17:33:28",
+   "base": "年後。返乏。師常晝夜持呪。禮佛不闕。有。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "之",
+     "kind": "voted",
+     "pos": 4,
+     "text": "乏",
+     "votes": {
+      "hpage": "乏",
+      "qwen": "乏"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 6,
+   "orig": "年後。返乏。師常晝夜持呪。禮佛不闕。有",
+   "page": 38,
+   "text": "年後。返乏。師常晝夜持呪。禮佛不闕。有。"
+  },
+  "39:0": {
+   "applied": true,
+   "at": "2026-11-26T17:33:42",
+   "base": "薩所有行願。皆願學之。一切眾生。或讚",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "蓝",
+     "kind": "voted",
+     "pos": 0,
+     "text": "薩",
+     "votes": {
+      "hpage": "薩",
+      "qwen": "薩"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 0,
+   "orig": "薩所有行愿皆愿学之。一切众生或赞",
+   "page": 39,
+   "text": "薩所有行願。皆願學之。一切眾生。或讚"
+  },
+  "39:2": {
+   "applied": true,
+   "at": "2026-11-26T17:33:52",
+   "base": "度之。命登菩提。七月奉詔赴仁宗盂",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "度之。命登菩提。七月奉詔赴仁宗盂",
+   "page": 39,
+   "text": "度之。命登菩提。七月奉詔赴仁宗盂"
+  },
+  "39:3": {
+   "applied": true,
+   "at": "2026-11-26T17:33:56",
+   "base": "蘭大齋。陞堂講華嚴大旨。又就大內資",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "夫",
+     "kind": "voted",
+     "pos": 9,
+     "text": "大",
+     "votes": {
+      "hpage": "大",
+      "qwen": "大"
+     }
+    },
+    {
+     "a": "丙",
+     "kind": "voted",
+     "pos": 15,
+     "text": "內",
+     "votes": {
+      "hpage": "內",
+      "qwen": "內"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "蘭大齋。陞堂講華嚴大旨。又就大內資",
+   "page": 39,
+   "text": "蘭大齋。陞堂講華嚴大旨。又就大內資"
+  },
+  "39:4": {
+   "applied": true,
+   "at": "2026-11-26T17:34:03",
+   "base": "福寺。發調御舍利。及聖僧。下隆興府。入",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "福寺。發調御舍利。及聖僧下隆興府。入",
+   "page": 39,
+   "text": "福寺。發調御舍利。及聖僧。下隆興府。入"
+  },
+  "39:5": {
+   "applied": true,
+   "at": "2026-11-26T17:34:07",
+   "base": "普慈寺安置。是年度景徽出家授戒。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "普慈寺安置。是年度景徽出家授戒。",
+   "page": 39,
+   "text": "普慈寺安置。是年度景徽出家授戒。"
+  },
+  "39:7": {
+   "applied": true,
+   "at": "2026-11-26T17:34:11",
+   "base": "師命寶剎主其事。四月於超類寺住持。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "師命寶剎主其事。四月於超類寺住持。",
+   "page": 39,
+   "text": "師命寶剎主其事。四月於超類寺住持。"
+  },
+  "3:0": {
+   "applied": true,
+   "at": "2026-11-26T16:54:14",
+   "base": "所祐然也。及出世。色如黃金。聖宗以",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "所祐然也。及出世。色如黃金。聖宗以",
+   "page": 3,
+   "text": "所祐然也。及出世。色如黃金。聖宗以"
+  },
+  "3:1": {
+   "applied": true,
+   "at": "2026-11-26T16:54:26",
+   "base": "金佛命名焉。右肩有黑痣。如大豆。識",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "金佛命名焉。右肩有黑痣。如大豆。識",
+   "page": 3,
+   "text": "金佛命名焉。右肩有黑痣。如大豆。識"
+  },
+  "3:2": {
+   "applied": true,
+   "at": "2026-11-26T16:54:33",
+   "base": "者曰。異日必能荷擔大事。年甫十六。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "上公",
+     "kind": "extra",
+     "pos": 15,
+     "text": "上公",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 2,
+   "orig": "者曰。異日必能荷擔大事。年甫十上公",
+   "page": 3,
+   "text": "者曰。異日必能荷擔大事。年甫十六。"
+  },
+  "3:3": {
+   "applied": true,
+   "at": "2026-11-26T16:54:45",
+   "base": "立爲皇太子。調御固辭再三。請以弟",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "立爲皇太子。調御固辭。再三請以弟",
+   "page": 3,
+   "text": "立爲皇太子。調御固辭再三。請以弟"
+  },
+  "3:4": {
+   "applied": true,
+   "at": "2026-11-26T16:54:53",
+   "base": "自代。皆不久。元慈國母。長女配之。即",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "自代。皆不久。元慈國母。長女配之。節",
+   "page": 3,
+   "text": "自代。皆不久。元慈國母。長女配之。即"
+  },
+  "3:5": {
+   "applied": true,
+   "at": "2026-11-26T16:55:01",
+   "base": "欽慈太后也。琴瑟雖諧。而黃屋之心",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "觜",
+     "kind": "voted",
+     "pos": 9,
+     "text": "諧",
+     "votes": {
+      "hpage": "諧",
+      "qwen": "諧"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "欽慈太后也。琴瑟雖諧。而黃屋之心",
+   "page": 3,
+   "text": "欽慈太后也。琴瑟雖諧。而黃屋之心"
+  },
+  "3:7": {
+   "applied": true,
+   "at": "2026-11-26T16:55:10",
+   "base": "安子山。至東究山塔寺。天明。困甚。入",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "安子山。至東究山。塔寺天明。困甚入",
+   "page": 3,
+   "text": "安子山。至東究山塔寺。天明。困甚。入"
+  },
+  "40:0": {
+   "applied": true,
+   "at": "2026-11-26T17:34:16",
+   "base": "講傳燈錄。王堂入宅。玄光呈見解。師皆",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "上",
+     "kind": "voted",
+     "pos": 5,
+     "text": "王",
+     "votes": {
+      "hpage": "王",
+      "qwen": "王"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "講傳燈錄。王堂入宅。玄光呈見解。師皆",
+   "page": 40,
+   "text": "講傳燈錄。王堂入宅。玄光呈見解。師皆"
+  },
+  "40:1": {
+   "applied": true,
+   "at": "2026-11-26T17:34:21",
+   "base": "肯之。興隆二十年。壬子。十一月。英",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "才",
+     "kind": "voted",
+     "pos": 10,
+     "text": "十",
+     "votes": {
+      "hpage": "十",
+      "qwen": "十"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 1,
+   "orig": "肯之。興隆三十年壬子十一月。三英",
+   "page": 40,
+   "text": "肯之。興隆二十年。壬子。十一月。英"
+  },
+  "40:2": {
+   "applied": true,
+   "at": "2026-11-26T17:34:25",
+   "base": "宗詔入內資福寺。講大慧語錄。仍發內",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "宗詔入內資福寺。講大慧語錄。仍發內",
+   "page": 40,
+   "text": "宗詔入內資福寺。講大慧語錄。仍發內"
+  },
+  "40:4": {
+   "applied": true,
+   "at": "2026-11-26T17:34:33",
+   "base": "官舡。及棹夫。以給常時往來。師辭不受。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "官舡及掉夫。以給常時往來。師辭不受。",
+   "page": 40,
+   "text": "官舡。及棹夫。以給常時往來。師辭不受。"
+  },
+  "40:5": {
+   "applied": true,
+   "at": "2026-11-26T17:34:38",
+   "base": "英宗命捨念茹庄田。一所五百畝。遺師",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "畒",
+     "kind": "voted",
+     "pos": 13,
+     "text": "畝",
+     "votes": {
+      "hpage": "畝",
+      "qwen": "畝"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "英宗命捨念茹庄田。一所五百畝。遺師",
+   "page": 40,
+   "text": "英宗命捨念茹庄田。一所五百畝。遺師"
+  },
+  "41:0": {
+   "applied": true,
+   "at": "2026-11-26T17:34:43",
+   "base": "其寺。講禪林鐵觜語錄。及慧忠上士語",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "禪",
+     "kind": "voted",
+     "pos": 2,
+     "text": "講",
+     "votes": {
+      "hpage": "講",
+      "qwen": "講"
+     }
+    },
+    {
+     "a": "上",
+     "kind": "disagree",
+     "pos": 13,
+     "text": "上",
+     "votes": {
+      "hpage": "土"
+     }
+    },
+    {
+     "a": "書",
+     "kind": "disagree",
+     "pos": 14,
+     "text": "書",
+     "votes": {
+      "hpage": "語"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "其寺講禪林鐵觜語錄及慧忠士上書",
+   "page": 41,
+   "text": "其寺。講禪林鐵觜語錄。及慧忠上士語"
+  },
+  "41:2": {
+   "applied": true,
+   "at": "2026-11-26T17:34:47",
+   "base": "調御遺詔取聖慈宮。三寶物。重構超類",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "二",
+     "kind": "voted",
+     "pos": 8,
+     "text": "三",
+     "votes": {
+      "hpage": "三",
+      "qwen": "三"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 2,
+   "orig": "調御遺詔取聖慈宮三寶物。重構超類",
+   "page": 41,
+   "text": "調御遺詔取聖慈宮。三寶物。重構超類"
+  },
+  "41:5": {
+   "applied": true,
+   "at": "2026-11-26T17:34:57",
+   "base": "月。奉詔就諒江永嚴寺。定天下僧職。及",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "讓",
+     "kind": "voted",
+     "pos": 4,
+     "text": "諒",
+     "votes": {
+      "hpage": "諒",
+      "qwen": "諒"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 5,
+   "orig": "月奉詔就諒江永嚴寺。定天下僧職。及",
+   "page": 41,
+   "text": "月。奉詔就諒江永嚴寺。定天下僧職。及"
+  },
+  "42:0": {
+   "applied": true,
+   "at": "2026-11-26T17:35:01",
+   "base": "度僧。皆減千數。寶慈皇太后。施校家田",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "手",
+     "kind": "voted",
+     "pos": 5,
+     "text": "千",
+     "votes": {
+      "hpage": "千",
+      "qwen": "千"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "度僧。皆減千數。寳慈皇太后。施校家田",
+   "page": 42,
+   "text": "度僧。皆減千數。寶慈皇太后。施校家田"
+  },
+  "42:2": {
+   "applied": true,
+   "at": "2026-11-26T17:35:06",
+   "base": "於其寺受戒。因以爲外財焉。大慶元",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "於其寺受戒。因以爲外財焉。大慶元",
+   "page": 42,
+   "text": "於其寺受戒。因以爲外財焉。大慶元"
+  },
+  "42:3": {
+   "applied": true,
+   "at": "2026-11-26T17:35:11",
+   "base": "年。甲寅。太上皇即位。於超類鑄佛像三",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "生",
+     "kind": "disagree",
+     "pos": 6,
+     "text": "生",
+     "votes": {
+      "hpage": "正",
+      "qwen": "上"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "年。甲寅。太生皇即位。於超類鑄佛像三",
+   "page": 42,
+   "text": "年。甲寅。太上皇即位。於超類鑄佛像三"
+  },
+  "42:4": {
+   "applied": true,
+   "at": "2026-11-26T17:35:23",
+   "base": "尊。皆高十七尺。及建佛殿。閣藏。僧堂。凡",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "者",
+     "kind": "voted",
+     "pos": 2,
+     "text": "皆",
+     "votes": {
+      "hpage": "皆",
+      "qwen": "皆"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "尊。皆高十七尺。及建佛殿。阁藏僧堂。凡",
+   "page": 42,
+   "text": "尊。皆高十七尺。及建佛殿。閣藏。僧堂。凡"
+  },
+  "42:6": {
+   "applied": true,
+   "at": "2026-11-26T17:35:28",
+   "base": "太上皇親洒宸翰。以賜之。英宗賜大",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "酒",
+     "kind": "voted",
+     "pos": 4,
+     "text": "洒",
+     "votes": {
+      "hpage": "洒",
+      "qwen": "洒"
+     }
+    },
+    {
+     "a": "天",
+     "kind": "voted",
+     "pos": 16,
+     "text": "大",
+     "votes": {
+      "hpage": "大",
+      "qwen": "大"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "太上皇親洒宸翰。以賜之。三英宗賜大",
+   "page": 42,
+   "text": "太上皇親洒宸翰。以賜之。英宗賜大"
+  },
+  "42:7": {
+   "applied": true,
+   "at": "2026-11-26T17:35:33",
+   "base": "藏經五百函。以爲其寺常住。大慶二",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "藏經五百函。以爲其寺常住。大慶二",
+   "page": 42,
+   "text": "藏經五百函。以爲其寺常住。大慶二"
+  },
+  "43:5": {
+   "applied": true,
+   "at": "2026-11-26T17:35:37",
+   "base": "拂子付景徽。竹笓付慧觀。法書及行法",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "笐",
+     "kind": "disagree",
+     "pos": 7,
+     "text": "笐",
+     "votes": {
+      "hpage": "笓",
+      "qwen": "篦"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 5,
+   "orig": "拂子付景徽。竹笐付慧觀。法書及行法",
+   "page": 43,
+   "text": "拂子付景徽。竹笓付慧觀。法書及行法"
+  },
+  "43:7": {
+   "applied": true,
+   "at": "2026-11-26T17:35:43",
+   "base": "愈。玄光辭之。是年創古城寶山王寺。潮",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "寳",
+     "kind": "voted",
+     "pos": 12,
+     "text": "寶",
+     "votes": {
+      "hpage": "寶",
+      "qwen": "寶"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 7,
+   "orig": "愈。玄光辭之。是年創古城寶山王寺潮",
+   "page": 43,
+   "text": "愈。玄光辭之。是年創古城寶山王寺。潮"
+  },
+  "44:0": {
+   "applied": true,
+   "at": "2026-11-26T17:35:53",
+   "base": "川畫工許則誠。奉詔寫師立影。十二",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "誡",
+     "kind": "voted",
+     "pos": 5,
+     "text": "誠",
+     "votes": {
+      "hpage": "誠",
+      "qwen": "誠"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "川畫工許則誠奉詔寫師立影十二",
+   "page": 44,
+   "text": "川畫工許則誠。奉詔寫師立影。十二"
+  },
+  "44:1": {
+   "applied": true,
+   "at": "2026-11-26T20:12:04",
+   "base": "月。剏瓊林院司徒文惠王爲施主。姑施",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "翔",
+     "kind": "disagree",
+     "pos": 2,
+     "text": "翔",
+     "votes": {
+      "hpage": "舁",
+      "qwen": "舟"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 1,
+   "orig": "月。翔瓊林院司徒文惠王爲施主。姑施",
+   "page": 44,
+   "text": "月。剏瓊林院司徒文惠王爲施主。姑施"
+  },
+  "44:3": {
+   "applied": true,
+   "at": "2026-11-26T20:12:17",
+   "base": "七十五畝。爲瓊林三寶常住產。三畨慶",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "三",
+     "kind": "disagree",
+     "pos": 13,
+     "text": "三",
+     "votes": {
+      "hpage": "同"
+     }
+    },
+    {
+     "a": "畨",
+     "kind": "disagree",
+     "pos": 14,
+     "text": "畨",
+     "votes": {
+      "hpage": "米"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 3,
+   "orig": "七十五畝。爲瓊林三寶常住產三畨慶",
+   "page": 44,
+   "text": "七十五畝。爲瓊林三寶常住產。三畨慶"
+  },
+  "44:6": {
+   "applied": true,
+   "at": "2026-11-26T20:12:25",
+   "base": "二十畝。爲瓊林常住。十二月。奉詔講",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "令",
+     "kind": "extra",
+     "pos": 14,
+     "text": "令",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 6,
+   "orig": "二十畝。爲瓊林常住。十二月奉令詔講",
+   "page": 44,
+   "text": "二十畝。爲瓊林常住。十二月。奉詔講"
+  },
+  "45:0": {
+   "applied": true,
+   "at": "2026-11-26T20:12:51",
+   "base": "英宗有書抵師。自稱弟子。續有書",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "畢",
+     "kind": "disagree",
+     "pos": 7,
+     "text": "畢",
+     "votes": {
+      "hpage": "半",
+      "qwen": "師"
+     }
+    },
+    {
+     "a": "耕",
+     "kind": "disagree",
+     "pos": 8,
+     "text": "耕",
+     "votes": {
+      "hpage": "私",
+      "qwen": "和"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 0,
+   "orig": "英宗有書抵師。畢耕弟子。續有書",
+   "page": 45,
+   "text": "英宗有書抵師。自稱弟子。續有書"
+  },
+  "45:2": {
+   "applied": true,
+   "at": "2026-11-26T20:12:56",
+   "base": "多烏吒室利。出白傘蓋神呪經。是年胡",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "鳥",
+     "kind": "voted",
+     "pos": 1,
+     "text": "烏",
+     "votes": {
+      "hpage": "烏",
+      "qwen": "烏"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 2,
+   "orig": "多烏吒室利。出白傘蓋神呪經。是年胡",
+   "page": 45,
+   "text": "多烏吒室利。出白傘蓋神呪經。是年胡"
+  },
+  "45:4": {
+   "applied": true,
+   "at": "2026-11-26T20:13:01",
+   "base": "六年已未。十月。諸路饑馑。上發內帑金",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "丙",
+     "kind": "voted",
+     "pos": 14,
+     "text": "內",
+     "votes": {
+      "hpage": "內",
+      "qwen": "內"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "六年已未十月。諸路饑馑。上發內帑金",
+   "page": 45,
+   "text": "六年已未。十月。諸路饑馑。上發內帑金"
+  },
+  "45:5": {
+   "applied": true,
+   "at": "2026-11-26T20:13:07",
+   "base": "百兩。銀五百兩。詔師普施貧饑。十二月。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "儀",
+     "kind": "voted",
+     "pos": 13,
+     "text": "饑",
+     "votes": {
+      "hpage": "饑",
+      "qwen": "饑"
+     }
+    },
+    {
+     "a": "三",
+     "kind": "voted",
+     "pos": 16,
+     "text": "二",
+     "votes": {
+      "hpage": "二",
+      "qwen": "二"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 5,
+   "orig": "百兩。銀五百兩。詔師普施貧饑。十二月",
+   "page": 45,
+   "text": "百兩。銀五百兩。詔師普施貧饑。十二月。"
+  },
+  "45:7": {
+   "applied": true,
+   "at": "2026-11-26T20:13:11",
+   "base": "瓊林院。英宗親刺玉血寫大藏小夾。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "爽",
+     "kind": "voted",
+     "pos": 14,
+     "text": "夾",
+     "votes": {
+      "hpage": "夾",
+      "qwen": "夾"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "瓊林院。英宗親剌玉血寫大藏小夾。",
+   "page": 45,
+   "text": "瓊林院。英宗親刺玉血寫大藏小夾。"
+  },
+  "46:0": {
+   "applied": true,
+   "at": "2026-11-26T20:13:19",
+   "base": "二十函賜師。是年旱。詔師祈雨。師命沙",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "二十函賜師。是年旱。詔師祈雨。師命沙",
+   "page": 46,
+   "text": "二十函賜師。是年旱。詔師祈雨。師命沙"
+  },
+  "46:1": {
+   "applied": true,
+   "at": "2026-11-26T20:13:25",
+   "base": "門鶖子禱得驗。國父上宰。請住安華府。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "門鶖子禱得驗。國父上宰請住安華府。",
+   "page": 46,
+   "text": "門鶖子禱得驗。國父上宰。請住安華府。"
+  },
+  "46:3": {
+   "applied": true,
+   "at": "2026-11-26T20:13:29",
+   "base": "仍授華陽公主等。在家戒。華陽太宗第",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "仍授華陽公主等在家戒。華陽太宗第",
+   "page": 46,
+   "text": "仍授華陽公主等。在家戒。華陽太宗第"
+  },
+  "46:4": {
+   "applied": true,
+   "at": "2026-11-26T20:13:34",
+   "base": "六公主。降嫁貝智王。大慶七年庚申。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "六公主。降嫁貝智王。大慶七年庚申。",
+   "page": 46,
+   "text": "六公主。降嫁貝智王。大慶七年庚申。"
+  },
+  "46:5": {
+   "applied": true,
+   "at": "2026-11-26T20:13:39",
+   "base": "三月十六日。英宗登棺。入金棺。散責",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "三",
+     "kind": "disagree",
+     "pos": 7,
+     "text": "三",
+     "votes": {
+      "hpage": "二"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 5,
+   "orig": "一三月十六日。三英宗登棺。入金棺。散責",
+   "page": 46,
+   "text": "三月十六日。英宗登棺。入金棺。散責"
+  },
+  "46:6": {
+   "applied": true,
+   "at": "2026-11-26T20:13:46",
+   "base": "土。師皆有法語。慧仁大王。請師就武丁",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "土師皆有法語。慧仁大王。請師就武丁",
+   "page": 46,
+   "text": "土。師皆有法語。慧仁大王。請師就武丁"
+  },
+  "46:7": {
+   "applied": true,
+   "at": "2026-11-26T20:13:54",
+   "base": "之寺。授菩提心戒。大慶八年。辛酉。主",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "之寺。授菩提心戒。大慶八年辛酉。主",
+   "page": 46,
+   "text": "之寺。授菩提心戒。大慶八年。辛酉。主"
+  },
+  "47:0": {
+   "applied": true,
+   "at": "2026-11-26T20:14:19",
+   "base": "品懷寧侯。鑄千手大悲一像。及求受菩",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "手",
+     "kind": "voted",
+     "pos": 6,
+     "text": "千",
+     "votes": {
+      "hpage": "千",
+      "qwen": "千"
+     }
+    },
+    {
+     "a": "求",
+     "kind": "disagree",
+     "pos": 14,
+     "text": "求",
+     "votes": {
+      "hpage": "本",
+      "qwen": "奉"
+     }
+    },
+    {
+     "a": "苦",
+     "kind": "voted",
+     "pos": 16,
+     "text": "菩",
+     "votes": {
+      "hpage": "菩",
+      "qwen": "菩"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_voted"
+   ],
+   "idx": 0,
+   "orig": "品懷寧侯。鑄千手大悲一像。及求受菩",
+   "page": 47,
+   "text": "品懷寧侯。鑄千手大悲一像。及求受菩"
+  },
+  "47:5": {
+   "applied": true,
+   "at": "2026-11-26T20:14:24",
+   "base": "太上皇詔師後其跋。國父上宰。請就靈",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "召",
+     "kind": "voted",
+     "pos": 3,
+     "text": "詔",
+     "votes": {
+      "hpage": "詔",
+      "qwen": "詔"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 5,
+   "orig": "太上皇詔師後其跋。國父上宰請就靈",
+   "page": 47,
+   "text": "太上皇詔師後其跋。國父上宰。請就靈"
+  },
+  "47:7": {
+   "applied": true,
+   "at": "2026-11-26T20:14:31",
+   "base": "住持。鶖子請就其寺。講華嚴經。十地品。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "于",
+     "kind": "voted",
+     "pos": 15,
+     "text": "十",
+     "votes": {
+      "hpage": "十",
+      "qwen": "十"
+     }
+    },
+    {
+     "a": "器",
+     "kind": "voted",
+     "pos": 17,
+     "text": "品",
+     "votes": {
+      "hpage": "品",
+      "qwen": "品"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 7,
+   "orig": "住持。鶖子請就其寺。講華嚴經。十地品。",
+   "page": 47,
+   "text": "住持。鶖子請就其寺。講華嚴經。十地品。"
+  },
+  "48:0": {
+   "applied": true,
+   "at": "2026-11-26T20:14:41",
+   "base": "子。欲請師盡講華嚴經九會。至是懷寧。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "子欲請師盡講華嚴經九會。至是懷寧",
+   "page": 48,
+   "text": "子。欲請師盡講華嚴經九會。至是懷寧。"
+  },
+  "48:1": {
+   "applied": true,
+   "at": "2026-11-26T20:14:45",
+   "base": "侯。及主事僧玄光。抵疏請超類報恩寺。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "儈",
+     "kind": "voted",
+     "pos": 4,
+     "text": "僧",
+     "votes": {
+      "hpage": "僧",
+      "qwen": "僧"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 1,
+   "orig": "侯及主事僧玄光。抵疏請超類報恩寺",
+   "page": 48,
+   "text": "侯。及主事僧玄光。抵疏請超類報恩寺。"
+  },
+  "48:2": {
+   "applied": true,
+   "at": "2026-11-26T20:14:57",
+   "base": "講華嚴第三會。是後九會聽講者。多。至",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "講華嚴第三會。是後九會聽講者。多一至",
+   "page": 48,
+   "text": "講華嚴第三會。是後九會聽講者。多。至"
+  },
+  "48:3": {
+   "applied": true,
+   "at": "2026-11-26T20:15:14",
+   "base": "千餘人。少。亦忘慮。五六百餘人。三月惠",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "二",
+     "kind": "voted",
+     "pos": 14,
+     "text": "三",
+     "votes": {
+      "hpage": "三",
+      "qwen": "三"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 3,
+   "orig": "千餘人。少亦忘慮五六百餘人。三月惠",
+   "page": 48,
+   "text": "千餘人。少。亦忘慮。五六百餘人。三月惠"
+  },
+  "48:4": {
+   "applied": true,
+   "at": "2026-11-26T20:15:21",
+   "base": "仁大王請就熾盛光寺。講華嚴第三會。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "烕",
+     "kind": "voted",
+     "pos": 5,
+     "text": "熾",
+     "votes": {
+      "hpage": "熾",
+      "qwen": "熾"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 4,
+   "orig": "仁大王請就熾盛光寺講華嚴第三會。",
+   "page": 48,
+   "text": "仁大王請就熾盛光寺。講華嚴第三會。"
+  },
+  "48:5": {
+   "applied": true,
+   "at": "2026-11-26T20:15:27",
+   "base": "六月十三日。太上皇詔撰參禪旨要。仍",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 5,
+   "orig": "六月十三日。太上皇詔撰參禪旨要仍",
+   "page": 48,
+   "text": "六月十三日。太上皇詔撰參禪旨要。仍"
+  },
+  "48:6": {
+   "applied": true,
+   "at": "2026-11-26T20:15:41",
+   "base": "加賜號明覺剏壺天真樂等庵。是年。欲",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "册",
+     "kind": "disagree",
+     "pos": 5,
+     "text": "册",
+     "votes": {
+      "hpage": "舸",
+      "qwen": "勅"
+     }
+    },
+    {
+     "a": "壼",
+     "kind": "voted",
+     "pos": 6,
+     "text": "壺",
+     "votes": {
+      "hpage": "壺",
+      "qwen": "壺"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_voted",
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 6,
+   "orig": "加賜號明覺册壺天真樂等庵。是年欲",
+   "page": 48,
+   "text": "加賜號明覺剏壺天真樂等庵。是年。欲"
+  },
+  "48:7": {
+   "applied": true,
+   "at": "2026-11-26T20:15:51",
+   "base": "鑄佛像二千軀。保慈皇太后。及寶惠國",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "寳",
+     "kind": "voted",
+     "pos": 13,
+     "text": "寶",
+     "votes": {
+      "hpage": "寶",
+      "qwen": "寶"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 7,
+   "orig": "鑄佛像二千軀。保慈皇太后及寶惠國",
+   "page": 48,
+   "text": "鑄佛像二千軀。保慈皇太后。及寶惠國"
+  },
+  "49:0": {
+   "applied": true,
+   "at": "2026-11-26T20:15:57",
+   "base": "母。賈雲公主。司徒文惠王。威惠王。戴三",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "代",
+     "kind": "disagree",
+     "pos": 13,
+     "text": "代",
+     "votes": {
+      "hpage": "范",
+      "qwen": "所"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 0,
+   "orig": "母。賈雲公主。司徒文惠王。代惠王。戴三",
+   "page": 49,
+   "text": "母。賈雲公主。司徒文惠王。威惠王。戴三"
+  },
+  "49:1": {
+   "applied": true,
+   "at": "2026-11-26T20:16:12",
+   "base": "冠。上位興威侯。上品懷寧子。鄭中子。右",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "",
+     "kind": "inserted",
+     "pos": 2,
+     "text": "上",
+     "votes": {
+      "hpage": "上",
+      "qwen": "上"
+     }
+    },
+    {
+     "a": "典",
+     "kind": "disagree",
+     "pos": 4,
+     "text": "典",
+     "votes": {
+      "hpage": "興",
+      "qwen": "與"
+     }
+    },
+    {
+     "a": "",
+     "kind": "inserted",
+     "pos": 8,
+     "text": "上",
+     "votes": {
+      "hpage": "上",
+      "qwen": "上"
+     }
+    },
+    {
+     "a": "申",
+     "kind": "disagree",
+     "pos": 14,
+     "text": "申",
+     "votes": {
+      "hpage": "中"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_inserted"
+   ],
+   "idx": 1,
+   "orig": "冠。上位典威侯。上品懷寧子郑申子右",
+   "page": 49,
+   "text": "冠。上位興威侯。上品懷寧子。鄭中子。右"
+  },
+  "49:2": {
+   "applied": true,
+   "at": "2026-11-26T20:16:19",
+   "base": "弼段公。汝諧。上品大僚班鄭成等。皆隨",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "殷",
+     "kind": "voted",
+     "pos": 1,
+     "text": "段",
+     "votes": {
+      "hpage": "段",
+      "qwen": "段"
+     }
+    },
+    {
+     "a": "奠",
+     "kind": "voted",
+     "pos": 12,
+     "text": "鄭",
+     "votes": {
+      "hpage": "鄭",
+      "qwen": "鄭"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 2,
+   "orig": "弼段公。汝請。上品大僚班鄭成等。者隨",
+   "page": 49,
+   "text": "弼段公。汝諧。上品大僚班鄭成等。皆隨"
+  },
+  "4:0": {
+   "applied": true,
+   "at": "2026-11-26T16:55:22",
+   "base": "憩塔中。寺僧見狀貌異常。爲之獻食",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "懋",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "懋",
+     "votes": {
+      "hpage": "憇",
+      "qwen": "慈"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "懋塔中寺僧見狀貌異常為之獻食",
+   "page": 4,
+   "text": "憩塔中。寺僧見狀貌異常。爲之獻食"
+  },
+  "4:1": {
+   "applied": true,
+   "at": "2026-11-26T16:55:25",
+   "base": "首本作天明",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "首",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "首",
+     "votes": {
+      "hpage": "詔"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 1,
+   "orig": "首本作天明",
+   "page": 4,
+   "text": "首本作天明"
+  },
+  "4:2": {
+   "applied": true,
+   "at": "2026-11-26T16:55:30",
+   "base": "是日太后具以聞聖宗。勑羣臣四散",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "是日太后具以聞聖宗勑羣臣四散",
+   "page": 4,
+   "text": "是日太后具以聞聖宗。勑羣臣四散"
+  },
+  "4:6": {
+   "applied": true,
+   "at": "2026-11-26T16:55:41",
+   "base": "華。大如車輪。華上有金佛。旁有人。指",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "入",
+     "kind": "voted",
+     "pos": 14,
+     "text": "人",
+     "votes": {
+      "hpage": "人",
+      "qwen": "人"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 6,
+   "orig": "華大如車輪。華上有金佛。旁有人指",
+   "page": 4,
+   "text": "華。大如車輪。華上有金佛。旁有人。指"
+  },
+  "50:1": {
+   "applied": true,
+   "at": "2026-11-26T20:16:25",
+   "base": "十歲。九月。司徒文惠王。威惠王。請就超",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "十歲。九月。司徒文惠王。威惠王。請就超",
+   "page": 50,
+   "text": "十歲。九月。司徒文惠王。威惠王。請就超"
+  },
+  "50:2": {
+   "applied": true,
+   "at": "2026-11-26T20:16:31",
+   "base": "類報恩寺授菩提戒。及灌頂受法。寶雲",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "寶",
+     "kind": "disagree",
+     "pos": 15,
+     "text": "寶",
+     "votes": {
+      "hpage": "寳",
+      "qwen": "實"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 2,
+   "orig": "類報恩寺授菩提戒。及灌頂受法。寶雲",
+   "page": 50,
+   "text": "類報恩寺授菩提戒。及灌頂受法。寶雲"
+  },
+  "50:3": {
+   "applied": true,
+   "at": "2026-11-26T20:16:38",
+   "base": "公主請就超類寺。講華嚴經第三第四",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "公主請就超類寺。講華嚴經第三第四",
+   "page": 50,
+   "text": "公主請就超類寺。講華嚴經第三第四"
+  },
+  "50:4": {
+   "applied": true,
+   "at": "2026-11-26T20:16:44",
+   "base": "二會。保慈皇太后。司徒文惠王。請於瓊",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "二會。保慈皇太后。司徒文惠王請於瓊",
+   "page": 50,
+   "text": "二會。保慈皇太后。司徒文惠王。請於瓊"
+  },
+  "50:5": {
+   "applied": true,
+   "at": "2026-11-26T20:16:54",
+   "base": "林院。講華嚴第五會。撰金剛場陀羅經。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "林院講華嚴第五會。撰金剛場陀羅經",
+   "page": 50,
+   "text": "林院。講華嚴第五會。撰金剛場陀羅經。"
+  },
+  "50:6": {
+   "applied": true,
+   "at": "2026-11-26T20:17:00",
+   "base": "科註。看板印行。定涅槃大經科疏。法華",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "自",
+     "kind": "voted",
+     "pos": 5,
+     "text": "印",
+     "votes": {
+      "hpage": "印",
+      "qwen": "印"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "科註。看板印行。定涅槃大經科疏。法華",
+   "page": 50,
+   "text": "科註。看板印行。定涅槃大經科疏。法華"
+  },
+  "51:0": {
+   "applied": true,
+   "at": "2026-11-26T20:17:05",
+   "base": "般若心經科疏。及撰定法事科文。及度",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "般若心經科疏。及撰定法事科文。及度",
+   "page": 51,
+   "text": "般若心經科疏。及撰定法事科文。及度"
+  },
+  "51:2": {
+   "applied": true,
+   "at": "2026-11-26T20:17:11",
+   "base": "皇太妃內旨。就建昌府。講華嚴第五會。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "皇太妃內旨。就建昌府。講華嚴第五會。",
+   "page": 51,
+   "text": "皇太妃內旨。就建昌府。講華嚴第五會。"
+  },
+  "51:3": {
+   "applied": true,
+   "at": "2026-11-26T20:17:15",
+   "base": "三月十五日。奉詔授昭慈皇太妃出家",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "一",
+     "kind": "voted",
+     "pos": 0,
+     "text": "三",
+     "votes": {
+      "hpage": "三",
+      "qwen": "三"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "三月十五日。奉詔授昭慈皇太妃出家",
+   "page": 51,
+   "text": "三月十五日。奉詔授昭慈皇太妃出家"
+  },
+  "51:4": {
+   "applied": true,
+   "at": "2026-11-26T20:17:21",
+   "base": "菩薩戒。又赴義住普光寺。入慶讚點眼",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "菩薩戒。又赴義住普光寺。入慶讚點眼",
+   "page": 51,
+   "text": "菩薩戒。又赴義住普光寺。入慶讚點眼"
+  },
+  "51:6": {
+   "applied": true,
+   "at": "2026-11-26T20:17:25",
+   "base": "彌陀功德二部。各三尊。十二月寶惠國",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "彌陀功德二部。各三尊。十二月寶惠國",
+   "page": 51,
+   "text": "彌陀功德二部。各三尊。十二月寶惠國"
+  },
+  "51:7": {
+   "applied": true,
+   "at": "2026-11-26T20:17:30",
+   "base": "第恐是寺",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "弟恐是妄",
+     "kind": "extra",
+     "pos": 0,
+     "text": "弟恐是妄",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 7,
+   "orig": "弟恐是妄",
+   "page": 51,
+   "text": "第恐是寺"
+  },
+  "51:8": {
+   "applied": true,
+   "at": "2026-11-26T20:17:47",
+   "base": "母。請就養福第。講華嚴第七會。是起造",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 8,
+   "orig": "母。請就養福第講華嚴第七會。是起造",
+   "page": 51,
+   "text": "母。請就養福第。講華嚴第七會。是起造"
+  },
+  "52:0": {
+   "applied": true,
+   "at": "2026-11-26T20:17:52",
+   "base": "彌勒丈六大像模。先是司徒文惠王。及",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "彌勒丈六大像模。先是司徒文惠王及",
+   "page": 52,
+   "text": "彌勒丈六大像模。先是司徒文惠王。及"
+  },
+  "52:1": {
+   "applied": true,
+   "at": "2026-11-26T20:17:59",
+   "base": "帝姬。上珍公主。共施金九百兩。請師鑄。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "帝姬。上珍公主。共施金九百兩。請師鑄。",
+   "page": 52,
+   "text": "帝姬。上珍公主。共施金九百兩。請師鑄。"
+  },
+  "52:2": {
+   "applied": true,
+   "at": "2026-11-26T20:18:04",
+   "base": "日瑣公主子。匱灣居士。施清華府田三",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "曰",
+     "kind": "voted",
+     "pos": 0,
+     "text": "日",
+     "votes": {
+      "hpage": "日",
+      "qwen": "日"
+     }
+    },
+    {
+     "a": "匱",
+     "kind": "disagree",
+     "pos": 6,
+     "text": "匱",
+     "votes": {
+      "hpage": "賾",
+      "qwen": "隕"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_voted"
+   ],
+   "idx": 2,
+   "orig": "日瑣公主子。匱灣居士。施清華府田三",
+   "page": 52,
+   "text": "日瑣公主子。匱灣居士。施清華府田三"
+  },
+  "52:3": {
+   "applied": true,
+   "at": "2026-11-26T20:18:09",
+   "base": "百畝。及畱田一所。保慈皇太后施安華",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "百畝。及畱田一所。保慈皇太后施安華",
+   "page": 52,
+   "text": "百畝。及畱田一所。保慈皇太后施安華"
+  },
+  "52:4": {
+   "applied": true,
+   "at": "2026-11-26T20:18:14",
+   "base": "府地二十二畝。助成之。司徒又施嘉林",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "府地二十二畝。助成之。司徒又施嘉林",
+   "page": 52,
+   "text": "府地二十二畝。助成之。司徒又施嘉林"
+  },
+  "52:5": {
+   "applied": true,
+   "at": "2026-11-26T20:18:20",
+   "base": "田三百畝。洞家庄。安畱庄田地共一千",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "雷",
+     "kind": "disagree",
+     "pos": 9,
+     "text": "雷",
+     "votes": {
+      "hpage": "畱",
+      "qwen": "留"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 5,
+   "orig": "田三百畝。洞家庄安雷庄田地共一千",
+   "page": 52,
+   "text": "田三百畝。洞家庄。安畱庄田地共一千"
+  },
+  "52:7": {
+   "applied": true,
+   "at": "2026-11-26T20:19:58",
+   "base": "泰二年。乙丑。正月。初一日。寶惠國母。請",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "一",
+     "kind": "voted",
+     "pos": 1,
+     "text": "二",
+     "votes": {
+      "hpage": "二",
+      "qwen": "二"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "泰二年乙丑正月初一日。寶惠國母請",
+   "page": 52,
+   "text": "泰二年。乙丑。正月。初一日。寶惠國母。請"
+  },
+  "53:0": {
+   "applied": true,
+   "at": "2026-11-26T20:20:09",
+   "base": "就養福第。講金剛經拈頌。奉詔於大內",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "丙",
+     "kind": "voted",
+     "pos": 19,
+     "text": "內",
+     "votes": {
+      "hpage": "內",
+      "qwen": "內"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 0,
+   "orig": "第恐是寺就養福第講金剛經拈頌。奉詔於大內",
+   "page": 53,
+   "text": "就養福第。講金剛經拈頌。奉詔於大內"
+  },
+  "54:0": {
+   "applied": true,
+   "at": "2026-11-26T20:20:16",
+   "base": "二十二日。奉詔就安子山華雲寺。封調",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "三",
+     "kind": "voted",
+     "pos": 2,
+     "text": "二",
+     "votes": {
+      "hpage": "二",
+      "qwen": "二"
+     }
+    },
+    {
+     "a": "謝",
+     "kind": "voted",
+     "pos": 16,
+     "text": "調",
+     "votes": {
+      "hpage": "調",
+      "qwen": "調"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 0,
+   "orig": "二十二日。奉詔就安子山華雲寺。封調",
+   "page": 54,
+   "text": "二十二日。奉詔就安子山華雲寺。封調"
+  },
+  "54:2": {
+   "applied": true,
+   "at": "2026-11-26T20:20:21",
+   "base": "田三十畝。爲瓊林院常住。十八日。王位",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "土",
+     "kind": "disagree",
+     "pos": 16,
+     "text": "土",
+     "votes": {
+      "hpage": "王",
+      "qwen": "主"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 2,
+   "orig": "田三十畝。爲瓊林院常住。十八日。土位",
+   "page": 54,
+   "text": "田三十畝。爲瓊林院常住。十八日。王位"
+  },
+  "54:4": {
+   "applied": true,
+   "at": "2026-11-26T20:20:33",
+   "base": "詔於洞天殿。授昭慈皇太妃菩薩戒。及",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "投",
+     "kind": "voted",
+     "pos": 6,
+     "text": "授",
+     "votes": {
+      "hpage": "授",
+      "qwen": "授"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "詔於洞天殿。授昭慈皇太妃菩薩戒。及",
+   "page": 54,
+   "text": "詔於洞天殿。授昭慈皇太妃菩薩戒。及"
+  },
+  "54:6": {
+   "applied": true,
+   "at": "2026-11-26T20:20:39",
+   "base": "恐是鶖",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "鴦鳥",
+     "kind": "extra",
+     "pos": 2,
+     "text": "鴦鳥",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 6,
+   "orig": "恐是鴦鳥",
+   "page": 54,
+   "text": "恐是鶖"
+  },
+  "54:7": {
+   "applied": true,
+   "at": "2026-11-26T20:20:50",
+   "base": "師命鶖子禱之立驗。五月初一日。太上",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "恐是薦",
+     "kind": "extra",
+     "pos": 0,
+     "text": "恐是薦",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 7,
+   "orig": "恐是薦師命鷲子禱之。立驗。五月初一日。太上",
+   "page": 54,
+   "text": "師命鶖子禱之立驗。五月初一日。太上"
+  },
+  "55:0": {
+   "applied": true,
+   "at": "2026-11-26T20:20:56",
+   "base": "四年。丁卯。三月。初七日。於瓊林院鑄彌",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "四年丁卯三月初七日。於瓊林院鑄彌",
+   "page": 55,
+   "text": "四年。丁卯。三月。初七日。於瓊林院鑄彌"
+  },
+  "55:1": {
+   "applied": true,
+   "at": "2026-11-26T20:21:11",
+   "base": "勒大像。及聖僧。十月創安馬示溪鶴來",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "像",
+     "kind": "voted",
+     "pos": 5,
+     "text": "僧",
+     "votes": {
+      "hpage": "僧",
+      "qwen": "僧"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "勒大像及聖僧。十月創安馬示溪鶴來",
+   "page": 55,
+   "text": "勒大像。及聖僧。十月創安馬示溪鶴來"
+  },
+  "55:2": {
+   "applied": true,
+   "at": "2026-11-26T20:21:28",
+   "base": "等庵。開泰五年。戊辰。三月。保慈皇太后",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "等庵。開泰五年戊辰三月。保慈皇太后",
+   "page": 55,
+   "text": "等庵。開泰五年。戊辰。三月。保慈皇太后"
+  },
+  "55:3": {
+   "applied": true,
+   "at": "2026-11-26T20:21:35",
+   "base": "寶惠國母。請師於瓊林院。集十方僧設",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "賽",
+     "kind": "voted",
+     "pos": 0,
+     "text": "寶",
+     "votes": {
+      "hpage": "寶",
+      "qwen": "寶"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "寶惠國母。請師於瓊林院。集十方僧設",
+   "page": 55,
+   "text": "寶惠國母。請師於瓊林院。集十方僧設"
+  },
+  "55:4": {
+   "applied": true,
+   "at": "2026-11-26T20:21:41",
+   "base": "轉藏。大齋十日夜。奉薦英宗皇帝。及國",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "轉藏大齋。十日夜。奉薦英宗皇帝及國",
+   "page": 55,
+   "text": "轉藏。大齋十日夜。奉薦英宗皇帝。及國"
+  },
+  "55:6": {
+   "applied": true,
+   "at": "2026-11-26T20:21:48",
+   "base": "禁軍拽彌勒大像就殿基。尋上寶座裝。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "禁軍拽彌勒大像就殿基。尋上寶座裝",
+   "page": 55,
+   "text": "禁軍拽彌勒大像就殿基。尋上寶座裝。"
+  },
+  "55:7": {
+   "applied": true,
+   "at": "2026-11-26T20:21:54",
+   "base": "金。九月。太上皇。詔師編仁王護國儀軌。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "金。九月。太上皇。詔師編仁王護國儀軌。",
+   "page": 55,
+   "text": "金。九月。太上皇。詔師編仁王護國儀軌。"
+  },
+  "56:3": {
+   "applied": true,
+   "at": "2026-11-26T20:22:05",
+   "base": "主出家戒。十一月。於瓊林院建壇。點彌",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "主出家戒。十一月。於瓊林院建壇點彌",
+   "page": 56,
+   "text": "主出家戒。十一月。於瓊林院建壇。點彌"
+  },
+  "56:4": {
+   "applied": true,
+   "at": "2026-11-26T20:22:11",
+   "base": "勒像眼。升調御所分取勝資天塔舍利",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "勒佛眼。升調御所分取勝資天塔舎利",
+   "page": 56,
+   "text": "勒像眼。升調御所分取勝資天塔舍利"
+  },
+  "56:5": {
+   "applied": true,
+   "at": "2026-11-26T20:22:17",
+   "base": "封於瓊林院石塔。師鑄佛像大小。凡一",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "封於瓊林院石塔。師鑄佛像大小。凡一一",
+   "page": 56,
+   "text": "封於瓊林院石塔。師鑄佛像大小。凡一"
+  },
+  "56:6": {
+   "applied": true,
+   "at": "2026-11-26T20:22:36",
+   "base": "千三百餘尊。漆布二部。泥塑百餘尊。建",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "千三百餘尊。漆布二一部。泥塑百餘尊。建",
+   "page": 56,
+   "text": "千三百餘尊。漆布二部。泥塑百餘尊。建"
+  },
+  "56:7": {
+   "applied": true,
+   "at": "2026-11-26T20:22:38",
+   "base": "惡遺堂字",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "君遺堂字",
+     "kind": "extra",
+     "pos": 0,
+     "text": "君遺堂字",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 7,
+   "orig": "君遺堂字",
+   "page": 56,
+   "text": "惡遺堂字"
+  },
+  "56:8": {
+   "applied": true,
+   "at": "2026-11-26T20:22:47",
+   "base": "大刹二所。塔五座。立僧二百餘所。各慶",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "庻",
+     "kind": "disagree",
+     "pos": 17,
+     "text": "庻",
+     "votes": {
+      "qwen": "慶"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 8,
+   "orig": "大刹二所。塔五座。立僧二百餘所。各庻",
+   "page": 56,
+   "text": "大刹二所。塔五座。立僧二百餘所。各慶"
+  },
+  "57:0": {
+   "applied": true,
+   "at": "2026-11-26T20:22:53",
+   "base": "僧尼一萬五千餘人。印大藏一部。所得",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "夫",
+     "kind": "voted",
+     "pos": 10,
+     "text": "大",
+     "votes": {
+      "hpage": "大",
+      "qwen": "大"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "僧尼一萬五千餘人。印大藏一部。所得",
+   "page": 57,
+   "text": "僧尼一萬五千餘人。印大藏一部。所得"
+  },
+  "57:1": {
+   "applied": true,
+   "at": "2026-11-26T20:23:06",
+   "base": "法弟子三千餘人。以列于圖。法師六人。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "大",
+     "kind": "voted",
+     "pos": 16,
+     "text": "人",
+     "votes": {
+      "hpage": "人",
+      "qwen": "人"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 1,
+   "orig": "法弟子三千餘人。以列于圖。法師六人。",
+   "page": 57,
+   "text": "法弟子三千餘人。以列于圖。法師六人。"
+  },
+  "57:2": {
+   "applied": true,
+   "at": "2026-11-26T20:23:17",
+   "base": "如慧然。慧燭。海印。皆行法有驗。弘濟。玄",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "如慧然慧燭海印。皆行法有驗。弘濟玄",
+   "page": 57,
+   "text": "如慧然。慧燭。海印。皆行法有驗。弘濟。玄"
+  },
+  "57:4": {
+   "applied": true,
+   "at": "2026-11-26T20:23:26",
+   "base": "十七歲。正月十五日。安樂堅德大師。及",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "十七歲。正月十五日安樂堅德大師及",
+   "page": 57,
+   "text": "十七歲。正月十五日。安樂堅德大師。及"
+  },
+  "57:5": {
+   "applied": true,
+   "at": "2026-11-26T20:23:31",
+   "base": "施主麗寶公主。請就安樂藏院重講第",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "施主麗寶公主。請就安樂藏院重講第",
+   "page": 57,
+   "text": "施主麗寶公主。請就安樂藏院重講第"
+  },
+  "57:6": {
+   "applied": true,
+   "at": "2026-11-26T20:23:49",
+   "base": "一第二會。二十六日。上京。賀太上皇。自",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "一第二會。二十六日。上京賀太上皇。自",
+   "page": 57,
+   "text": "一第二會。二十六日。上京。賀太上皇。自"
+  },
+  "57:7": {
+   "applied": true,
+   "at": "2026-11-26T20:23:55",
+   "base": "伐泥江蠻歸。二月初三日。再赴安樂會。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "汪",
+     "kind": "voted",
+     "pos": 2,
+     "text": "江",
+     "votes": {
+      "hpage": "江",
+      "qwen": "江"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 7,
+   "orig": "伐泥江蠻歸。二月初三日。再赴安樂會。",
+   "page": 57,
+   "text": "伐泥江蠻歸。二月初三日。再赴安樂會。"
+  },
+  "58:1": {
+   "applied": true,
+   "at": "2026-11-26T20:24:17",
+   "base": "日。凡疾甚亟。至十一日夜閒玄光省病。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "曰",
+     "kind": "voted",
+     "pos": 0,
+     "text": "日",
+     "votes": {
+      "hpage": "日",
+      "qwen": "日"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 1,
+   "orig": "日。凡疾甚亟。至十一日夜閒。玄光省病。",
+   "page": 58,
+   "text": "日。凡疾甚亟。至十一日夜閒玄光省病。"
+  },
+  "58:3": {
+   "applied": true,
+   "at": "2026-11-26T20:24:24",
+   "base": "覺一。師曰。睡與覺一。還他不病時。玄光",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 4,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "覺一。師曰。睡與覺一。還他不病時。玄光",
+   "page": 58,
+   "text": "覺一。師曰。睡與覺一。還他不病時。玄光"
+  },
+  "59:0": {
+   "applied": true,
+   "at": "2026-11-26T20:24:51",
+   "base": "癡人亦有惑於樹聲者。玄光曰。秖此一",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "秖",
+     "kind": "disagree",
+     "pos": 14,
+     "text": "秖",
+     "votes": {
+      "hpage": "秬",
+      "qwen": "祇"
+     }
+    },
+    {
+     "a": "三",
+     "kind": "disagree",
+     "pos": 16,
+     "text": "三",
+     "votes": {
+      "hpage": "二",
+      "qwen": "一"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "癡人亦有惑於樹聲者。玄光曰。秖此三。",
+   "page": 59,
+   "text": "癡人亦有惑於樹聲者。玄光曰。秖此一"
+  },
+  "59:2": {
+   "applied": true,
+   "at": "2026-11-26T11:04:49",
+   "base": "是病相間。至十三日。歸瓊林院舊方丈",
+   "by": "BackiWa",
+   "done": true,
+   "edits": [
+    {
+     "a": "閒",
+     "kind": "voted",
+     "pos": 3,
+     "text": "間",
+     "votes": {
+      "hpage": "間",
+      "qwen": "間"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 2,
+   "orig": "是病相間。至十三日。歸瓊林院舊方丈",
+   "page": 59,
+   "text": "是病相間。至十三日。歸瓊林院舊方丈"
+  },
+  "59:3": {
+   "applied": true,
+   "at": "2026-11-26T20:25:20",
+   "base": "臥。十九日夜間病復亟。乃以調御所傳",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "閒",
+     "kind": "voted",
+     "pos": 6,
+     "text": "間",
+     "votes": {
+      "hpage": "間",
+      "qwen": "間"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "臥。十九日夜間病復亟。乃以調御所傳",
+   "page": 59,
+   "text": "臥。十九日夜間病復亟。乃以調御所傳"
+  },
+  "59:6": {
+   "applied": true,
+   "at": "2026-11-26T20:25:27",
+   "base": "後門人。日日入請示偈。師一一寫付之。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "偊",
+     "kind": "voted",
+     "pos": 8,
+     "text": "偈",
+     "votes": {
+      "hpage": "偈",
+      "qwen": "偈"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 6,
+   "orig": "後門人日日入請示偈。師一一寫付之。",
+   "page": 59,
+   "text": "後門人。日日入請示偈。師一一寫付之。"
+  },
+  "5:0": {
+   "applied": true,
+   "at": "2026-11-26T16:55:48",
+   "base": "常甘蔬素不御葷膳。龍顏羸瘦。聖宗",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "常甘蔬素不御葷膳龍顏羸瘦聖宗",
+   "page": 5,
+   "text": "常甘蔬素不御葷膳。龍顏羸瘦。聖宗"
+  },
+  "5:1": {
+   "applied": true,
+   "at": "2026-11-26T16:55:53",
+   "base": "怪而問之。調御道其故。聖宗泣謂曰。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 1,
+   "orig": "怪而問之調御道其故聖宗泣謂曰",
+   "page": 5,
+   "text": "怪而問之。調御道其故。聖宗泣謂曰。"
+  },
+  "5:2": {
+   "applied": true,
+   "at": "2026-11-26T16:56:02",
+   "base": "我今老矣。賴汝一人。汝苟如是。柰祖",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "我今老矣賴汝一人汝苟如是柰祖",
+   "page": 5,
+   "text": "我今老矣。賴汝一人。汝苟如是。柰祖"
+  },
+  "5:3": {
+   "applied": true,
+   "at": "2026-11-26T16:56:07",
+   "base": "宗盛業何。調御亦泣下。調御聖性聰",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 3,
+   "orig": "宗盛業何。調御亦泣下。調御聖性聰",
+   "page": 5,
+   "text": "宗盛業何。調御亦泣下。調御聖性聰"
+  },
+  "5:4": {
+   "applied": true,
+   "at": "2026-11-26T16:56:14",
+   "base": "明。多能好學。涉歷羣書。通內外典。萬",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 4,
+   "orig": "明。多能好學涉歷羣書通內外典萬",
+   "page": 5,
+   "text": "明。多能好學。涉歷羣書。通內外典。萬"
+  },
+  "5:5": {
+   "applied": true,
+   "at": "2026-11-26T16:56:24",
+   "base": "幾之暇。旁招禪客。講究心宗。尋參慧",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "char_missing",
+    "punct_sparse"
+   ],
+   "idx": 5,
+   "orig": "旁招禪客講究心宗尋參慧",
+   "page": 5,
+   "text": "幾之暇。旁招禪客。講究心宗。尋參慧"
+  },
+  "5:6": {
+   "applied": true,
+   "at": "2026-11-26T16:56:33",
+   "base": "忠上士。深得禪髓。常以師禮事之。未",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 6,
+   "orig": "忠上士深得禪髓常以師禮事之未",
+   "page": 5,
+   "text": "忠上士。深得禪髓。常以師禮事之。未"
+  },
+  "5:7": {
+   "applied": true,
+   "at": "2026-11-26T16:56:38",
+   "base": "幾禪位于英宗。興隆己亥七年十月。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "蔑",
+     "kind": "voted",
+     "pos": 0,
+     "text": "幾",
+     "votes": {
+      "hpage": "幾",
+      "qwen": "幾"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 7,
+   "orig": "幾禪位于英宗。興隆已亥七年十月。",
+   "page": 5,
+   "text": "幾禪位于英宗。興隆己亥七年十月。"
+  },
+  "60:2": {
+   "applied": true,
+   "at": "2026-11-26T20:25:40",
+   "base": "所知。若察及語言。則未見死症。因詔太",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "歸",
+     "kind": "voted",
+     "pos": 16,
+     "text": "詔",
+     "votes": {
+      "hpage": "詔",
+      "qwen": "詔"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "所知。若察及語言。則未見死症。因詔太",
+   "page": 60,
+   "text": "所知。若察及語言。則未見死症。因詔太"
+  },
+  "60:5": {
+   "applied": true,
+   "at": "2026-11-26T20:25:46",
+   "base": "二日。師命賜紫沙門鶖子。就御舟。及呈",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "二日。師命賜紫沙門鶖子。就御舟。及呈",
+   "page": 60,
+   "text": "二日。師命賜紫沙門鶖子。就御舟。及呈"
+  },
+  "60:7": {
+   "applied": true,
+   "at": "2026-11-26T20:25:55",
+   "base": "御覃檜入診脉。亦曰未見急死症。至夜",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "御覃檜入胗脉。亦曰未見急死症。至夜",
+   "page": 60,
+   "text": "御覃檜入診脉。亦曰未見急死症。至夜"
+  },
+  "60:8": {
+   "applied": true,
+   "at": "2026-11-26T20:26:04",
+   "base": "閒亥時加亟。玄光曰。古今別言哀。放行",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 8,
+   "orig": "閒亥時加亟。玄光曰。古今到言哀。放行",
+   "page": 60,
+   "text": "閒亥時加亟。玄光曰。古今別言哀。放行"
+  },
+  "61:0": {
+   "applied": true,
+   "at": "2026-11-26T20:26:19",
+   "base": "好。把住好。師曰。總不干。進云云。總不干",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 7,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 0,
+   "orig": "好。把住好。師曰。總不干。進云云總不干",
+   "page": 61,
+   "text": "好。把住好。師曰。總不干。進云云。總不干"
+  },
+  "61:1": {
+   "applied": true,
+   "at": "2026-11-26T20:26:25",
+   "base": "時如何。師曰。隨處薩婆訶。門人就請曰。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 5,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    },
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 17,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 1,
+   "orig": "時如何。師曰。隨處薩婆訶。門人就請曰。",
+   "page": 61,
+   "text": "時如何。師曰。隨處薩婆訶。門人就請曰。"
+  },
+  "62:1": {
+   "applied": true,
+   "at": "2026-11-26T20:26:36",
+   "base": "門人以示寂偈。及問答因緣呈上。四眾",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "門人以示寂偈。及問答因緣。呈上。四眾",
+   "page": 62,
+   "text": "門人以示寂偈。及問答因緣呈上。四眾"
+  },
+  "62:2": {
+   "applied": true,
+   "at": "2026-11-26T20:26:44",
+   "base": "禮四拜謝而歸。三月十一日。太上皇御",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "門",
+     "kind": "extra",
+     "pos": 0,
+     "text": "門",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 2,
+   "orig": "門禮四拜謝而歸。三月十一日。太上皇御",
+   "page": 62,
+   "text": "禮四拜謝而歸。三月十一日。太上皇御"
+  },
+  "62:3": {
+   "applied": true,
+   "at": "2026-11-26T20:26:57",
+   "base": "筆。加師號澤智尊者三字。塔曰圓通。仍",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "元",
+     "kind": "extra",
+     "pos": 0,
+     "text": "元",
+     "votes": {}
+    },
+    {
+     "a": "弄言下上",
+     "kind": "extra",
+     "pos": 2,
+     "text": "弄言下上",
+     "votes": {}
+    },
+    {
+     "a": "古",
+     "kind": "disagree",
+     "pos": 8,
+     "text": "古",
+     "votes": {
+      "hpage": "西"
+     }
+    },
+    {
+     "a": "避",
+     "kind": "disagree",
+     "pos": 14,
+     "text": "避",
+     "votes": {
+      "hpage": "澤",
+      "qwen": "懸"
+     }
+    },
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 22,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_extra",
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "元四弄言下上悉是古筆加師號。避智尊者三字。塔曰圓通。仍",
+   "page": 62,
+   "text": "筆。加師號澤智尊者三字。塔曰圓通。仍"
+  },
+  "62:4": {
+   "applied": true,
+   "at": "2026-11-26T20:27:03",
+   "base": "賜金十兩造其塔。并御輓詩云。垂手塵",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "萬",
+     "kind": "voted",
+     "pos": 3,
+     "text": "兩",
+     "votes": {
+      "hpage": "兩",
+      "qwen": "兩"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "賜金十兩造其塔。并御輓詩云。垂手塵",
+   "page": 62,
+   "text": "賜金十兩造其塔。并御輓詩云。垂手塵"
+  },
+  "62:5": {
+   "applied": true,
+   "at": "2026-11-26T20:27:09",
+   "base": "寰已了緣。覺皇金縷得人傳。青山蒙草",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "買金百兩漿",
+     "kind": "extra",
+     "pos": 0,
+     "text": "買金百兩漿",
+     "votes": {}
+    },
+    {
+     "a": "丁無",
+     "kind": "extra",
+     "pos": 7,
+     "text": "丁無",
+     "votes": {}
+    },
+    {
+     "a": "冀",
+     "kind": "disagree",
+     "pos": 19,
+     "text": "冀",
+     "votes": {
+      "hpage": "蒙",
+      "qwen": "覽"
+     }
+    },
+    {
+     "a": "享",
+     "kind": "voted",
+     "pos": 20,
+     "text": "草",
+     "votes": {
+      "hpage": "草",
+      "qwen": "草"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_extra",
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "買金百兩漿口一丁無覺皇金縷得人傳。青山冀草",
+   "page": 62,
+   "text": "寰已了緣。覺皇金縷得人傳。青山蒙草"
+  },
+  "62:6": {
+   "applied": true,
+   "at": "2026-11-26T20:27:13",
+   "base": "棺藏履。璧樹深霜殻蛻蟬。夜掩講堂今",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "棺藏履。璧樹深霜殻蛻蟬。夜掩講堂今",
+   "page": 62,
+   "text": "棺藏履。璧樹深霜殻蛻蟬。夜掩講堂今"
+  },
+  "62:7": {
+   "applied": true,
+   "at": "2026-11-26T20:27:17",
+   "base": "古月曉迷丈室有無煙。相投針芥嗟非",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "古月曉迷丈室有無煙。相投針芥嗟非",
+   "page": 62,
+   "text": "古月曉迷丈室有無煙。相投針芥嗟非"
+  },
+  "63:0": {
+   "applied": true,
+   "at": "2026-11-26T20:27:34",
+   "base": "昔。琢就哀章涕淚泫。然崑山光。桂堂顒。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "",
+     "kind": "inserted",
+     "pos": 2,
+     "text": "琢",
+     "votes": {
+      "hpage": "琢",
+      "qwen": "琢"
+     }
+    }
+   ],
+   "flags": [
+    "char_inserted"
+   ],
+   "idx": 0,
+   "orig": "昔。琢就哀章涕淚絃。然崑山光桂堂顒。",
+   "page": 63,
+   "text": "昔。琢就哀章涕淚泫。然崑山光。桂堂顒。"
+  },
+  "64:4": {
+   "applied": true,
+   "at": "2026-11-26T20:27:39",
+   "base": "施田一所八畒。一條章具在其內文。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "畒",
+     "kind": "extra",
+     "pos": 5,
+     "text": "畒",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 4,
+   "orig": "施田一所八畒。一條章具在其內文。",
+   "page": 64,
+   "text": "施田一所八畒。一條章具在其內文。"
+  },
+  "65:2": {
+   "applied": true,
+   "at": "2026-11-26T20:27:46",
+   "base": "宅居廊庵處。玉皇寺",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "宅居廊庵處。玉皇寺",
+   "page": 65,
+   "text": "宅居廊庵處。玉皇寺"
+  },
+  "65:3": {
+   "applied": true,
+   "at": "2026-11-26T20:27:54",
+   "base": "之東南角。始祖李溫和。李神宗朝。爲行",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "之東南角。始祖李溫和。李神宗朝。爲行",
+   "page": 65,
+   "text": "之東南角。始祖李溫和。李神宗朝。爲行"
+  },
+  "65:4": {
+   "applied": true,
+   "at": "2026-11-26T20:28:18",
+   "base": "譴官。温和生良。良生讓。讓生明凡。明凡",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "允",
+     "kind": "disagree",
+     "pos": 15,
+     "text": "允",
+     "votes": {
+      "hpage": "凡"
+     }
+    },
+    {
+     "a": "允",
+     "kind": "disagree",
+     "pos": 18,
+     "text": "允",
+     "votes": {
+      "hpage": "凡"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 4,
+   "orig": "譴官。温和生良。良生讓。讓生明允。明允",
+   "page": 65,
+   "text": "譴官。温和生良。良生讓。讓生明凡。明凡"
+  },
+  "65:6": {
+   "applied": true,
+   "at": "2026-11-26T20:28:28",
+   "base": "四男。長曰壯。次曰將。中曰誠。季曰慧祖。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 8,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "四男。長曰壯。次曰將。中曰誠。季曰慧祖。",
+   "page": 65,
+   "text": "四男。長曰壯。次曰將。中曰誠。季曰慧祖。"
+  },
+  "65:7": {
+   "applied": true,
+   "at": "2026-11-26T20:28:34",
+   "base": "慧祖祖父也。爲學生時。占城入寇。從軍",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "慧祖祖父也爲學生時。占城入寇從軍",
+   "page": 65,
+   "text": "慧祖祖父也。爲學生時。占城入寇。從軍"
+  },
+  "66:2": {
+   "applied": true,
+   "at": "2026-11-26T20:28:40",
+   "base": "子。敬事公姑。年三十。未有男息。常禱于",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "子。敬事公姑。年三十。未有男息。常禱于",
+   "page": 66,
+   "text": "子。敬事公姑。年三十。未有男息。常禱于"
+  },
+  "66:3": {
+   "applied": true,
+   "at": "2026-11-26T20:28:53",
+   "base": "玉皇寺。其寺所求稔有靈應。聖宗年閒。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "閏",
+     "kind": "extra",
+     "pos": 16,
+     "text": "閏",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 3,
+   "orig": "玉皇寺。其寺所求稔有靈應。聖宗年閏",
+   "page": 66,
+   "text": "玉皇寺。其寺所求稔有靈應。聖宗年閒。"
+  },
+  "66:4": {
+   "applied": true,
+   "at": "2026-11-26T20:29:00",
+   "base": "天下饑馑。人民疾疫黎賢婦。一日往邾",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "王皇",
+     "kind": "extra",
+     "pos": 0,
+     "text": "王皇",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 4,
+   "orig": "王皇三三三三三三三三三三三三三三天下饑馑。人民疾疫。黎賢婦一日往邾",
+   "page": 66,
+   "text": "天下饑馑。人民疾疫黎賢婦。一日往邾"
+  },
+  "66:6": {
+   "applied": true,
+   "at": "2026-11-26T20:29:06",
+   "base": "就堂寺影憩息。風來巽角。日掛兌山。忽",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "char_filled"
+   ],
+   "idx": 6,
+   "orig": "就堂寺影憩息。風來巽角。日掛兌山忽",
+   "page": 66,
+   "text": "就堂寺影憩息。風來巽角。日掛兌山。忽"
+  },
+  "67:3": {
+   "applied": true,
+   "at": "2026-11-26T20:29:15",
+   "base": "應也。不可怪。因評曰。投日入懷。黎氏必",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "目",
+     "kind": "voted",
+     "pos": 11,
+     "text": "日",
+     "votes": {
+      "hpage": "日",
+      "qwen": "日"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "應也不可怪。因評曰。投日入懷。黎氏必",
+   "page": 67,
+   "text": "應也。不可怪。因評曰。投日入懷。黎氏必"
+  },
+  "67:7": {
+   "applied": true,
+   "at": "2026-11-26T20:29:26",
+   "base": "燦爛。諸佛森嚴。金剛龍神羅列甚眾。佛",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "匹",
+     "kind": "extra",
+     "pos": 16,
+     "text": "匹",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 7,
+   "orig": "燦爛。諸佛森嚴。金剛龍神羅列。甚匹眾佛",
+   "page": 67,
+   "text": "燦爛。諸佛森嚴。金剛龍神羅列甚眾。佛"
+  },
+  "68:1": {
+   "applied": true,
+   "at": "2026-11-26T20:29:39",
+   "base": "覺前緣。忽小童從外來扣門。便覺。即吟",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "郎",
+     "kind": "voted",
+     "pos": 13,
+     "text": "即",
+     "votes": {
+      "hpage": "即",
+      "qwen": "即"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 1,
+   "orig": "覺前緣忽小童從外來扣門便覺即吟",
+   "page": 68,
+   "text": "覺前緣。忽小童從外來扣門。便覺。即吟"
+  },
+  "68:2": {
+   "applied": true,
+   "at": "2026-11-26T20:29:47",
+   "base": "偈云。人之爲道豈他尋。心即佛兮佛即",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "彼",
+     "kind": "extra",
+     "pos": 0,
+     "text": "彼",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "彼二云。人之爲道豈他尋。心即佛即佛",
+   "page": 68,
+   "text": "偈云。人之爲道豈他尋。心即佛兮佛即"
+  },
+  "68:3": {
+   "applied": true,
+   "at": "2026-11-26T20:29:56",
+   "base": "心。慧迪吉祥爲影響。此生必見好知音。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "心。慧迪吉祥爲影響。此生必見好知音。",
+   "page": 68,
+   "text": "心。慧迪吉祥爲影響。此生必見好知音。"
+  },
+  "68:4": {
+   "applied": true,
+   "at": "2026-11-26T20:33:33",
+   "base": "因題壁閒。是歲祖應生。其生辰。夢見光",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "惡",
+     "kind": "voted",
+     "pos": 1,
+     "text": "題",
+     "votes": {
+      "hpage": "題",
+      "qwen": "題"
+     }
+    },
+    {
+     "a": "間",
+     "kind": "voted",
+     "pos": 3,
+     "text": "閒",
+     "votes": {
+      "hpage": "閒",
+      "qwen": "閒"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "因題壁閒。是歲祖應生。其生辰夢見光",
+   "page": 68,
+   "text": "因題壁閒。是歲祖應生。其生辰。夢見光"
+  },
+  "68:5": {
+   "applied": true,
+   "at": "2026-11-26T20:33:37",
+   "base": "芒。香味馥郁。人呼謂清淨香孩童。祖胎",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "芒。香味馥郁。人呼謂清淨香孩童祖胎。",
+   "page": 68,
+   "text": "芒。香味馥郁。人呼謂清淨香孩童。祖胎"
+  },
+  "68:7": {
+   "applied": true,
+   "at": "2026-11-26T20:33:44",
+   "base": "不墮。乃生日爲堅剛男。至角丱成童。體",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "曰",
+     "kind": "voted",
+     "pos": 5,
+     "text": "日",
+     "votes": {
+      "hpage": "日",
+      "qwen": "日"
+     }
+    },
+    {
+     "a": "犂",
+     "kind": "disagree",
+     "pos": 13,
+     "text": "犂",
+     "votes": {
+      "hpage": "刍",
+      "qwen": "翀"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "不墮。乃生日為堅剛男。至角犂成童體。",
+   "page": 68,
+   "text": "不墮。乃生日爲堅剛男。至角丱成童。體"
+  },
+  "69:2": {
+   "applied": true,
+   "at": "2026-11-26T20:33:49",
+   "base": "才。命名曰載道。年二十。應鄉舉科名畱",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "方",
+     "kind": "voted",
+     "pos": 0,
+     "text": "才",
+     "votes": {
+      "hpage": "才",
+      "qwen": "才"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 2,
+   "orig": "才。命名曰載道。年二十應鄉舉。科名畱",
+   "page": 69,
+   "text": "才。命名曰載道。年二十。應鄉舉科名畱"
+  },
+  "69:3": {
+   "applied": true,
+   "at": "2026-11-26T20:33:52",
+   "base": "在。選人。皆以大科目。自期來年大比。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "在。選人。皆以大科目。自期來年大此。",
+   "page": 69,
+   "text": "在。選人。皆以大科目。自期來年大比。"
+  },
+  "69:4": {
+   "applied": true,
+   "at": "2026-11-26T20:33:53",
+   "base": "曰鄉科",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "齊",
+     "kind": "disagree",
+     "pos": 1,
+     "text": "齊",
+     "votes": {
+      "hpage": "鄉"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_missing"
+   ],
+   "idx": 4,
+   "orig": "白齊科女",
+   "page": 69,
+   "text": "曰鄉科"
+  },
+  "69:5": {
+   "applied": true,
+   "at": "2026-11-26T20:33:53",
+   "base": "果中魁首。郤說。祖少時。父母",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "果中魁首。郤說。祖少時。父母",
+   "page": 69,
+   "text": "果中魁首。郤說。祖少時。父母"
+  },
+  "69:6": {
+   "applied": true,
+   "at": "2026-11-26T20:33:54",
+   "base": "比曰會科。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "比曰會科",
+     "kind": "extra",
+     "pos": 0,
+     "text": "比曰會科",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 6,
+   "orig": "比曰會科",
+   "page": 69,
+   "text": "比曰會科。"
+  },
+  "6:0": {
+   "applied": true,
+   "at": "2026-11-26T16:57:17",
+   "base": "徑入安子山。精勤修道。十二頭陀行。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "徑入安子山精勤修道十二頭陀行",
+   "page": 6,
+   "text": "徑入安子山。精勤修道。十二頭陀行。"
+  },
+  "6:2": {
+   "applied": true,
+   "at": "2026-11-26T16:57:19",
+   "base": "度僧。學侶雲湊。後於天長府。普明寺。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "度僧學侶雲湊後於天長府普明寺",
+   "page": 6,
+   "text": "度僧。學侶雲湊。後於天長府。普明寺。"
+  },
+  "6:3": {
+   "applied": true,
+   "at": "2026-11-26T16:57:37",
+   "base": "延致名僧敷設講肆。經數年。乃雲遊",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 3,
+   "orig": "延致名僧敷設講肆經數年乃雲遊",
+   "page": 6,
+   "text": "延致名僧敷設講肆。經數年。乃雲遊"
+  },
+  "6:7": {
+   "applied": true,
+   "at": "2026-11-26T16:57:44",
+   "base": "受在家菩薩心戒。入城之日。王公百",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "白",
+     "kind": "voted",
+     "pos": 15,
+     "text": "百",
+     "votes": {
+      "hpage": "百",
+      "qwen": "百"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 7,
+   "orig": "受在家菩薩心戒。入城之日。王公百",
+   "page": 6,
+   "text": "受在家菩薩心戒。入城之日。王公百"
+  },
+  "70:0": {
+   "applied": true,
+   "at": "2026-11-26T20:33:55",
+   "base": "章言語。拔於上國。及四鄰之邦。師時根",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "淤",
+     "kind": "voted",
+     "pos": 5,
+     "text": "於",
+     "votes": {
+      "hpage": "於",
+      "qwen": "於"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "章言語。拔於上國。及四鄰之邦。師時根",
+   "page": 70,
+   "text": "章言語。拔於上國。及四鄰之邦。師時根"
+  },
+  "70:4": {
+   "applied": true,
+   "at": "2026-11-26T20:33:55",
+   "base": "佛也。富貴榮適。殆若秋天紅葉。夏日白",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "自",
+     "kind": "voted",
+     "pos": 17,
+     "text": "白",
+     "votes": {
+      "hpage": "白",
+      "qwen": "白"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "佛也。富貴榮適。殆若秋天紅葉。夏日白",
+   "page": 70,
+   "text": "佛也。富貴榮適。殆若秋天紅葉。夏日白"
+  },
+  "70:5": {
+   "applied": true,
+   "at": "2026-11-26T20:33:55",
+   "base": "雲。安得久慕戀耶。因累再三上表辭職。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "要不",
+     "kind": "extra",
+     "pos": 10,
+     "text": "要不",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 5,
+   "orig": "雲。安得久慕戀耶。因要不再三上表辭職。",
+   "page": 70,
+   "text": "雲。安得久慕戀耶。因累再三上表辭職。"
+  },
+  "70:6": {
+   "applied": true,
+   "at": "2026-11-26T20:33:56",
+   "base": "求出家修行學道。時上。方崇佛教。竟得",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "意",
+     "kind": "voted",
+     "pos": 15,
+     "text": "竟",
+     "votes": {
+      "hpage": "竟",
+      "qwen": "竟"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 6,
+   "orig": "求出家修行學道時。上方崇佛教。竟得",
+   "page": 70,
+   "text": "求出家修行學道。時上。方崇佛教。竟得"
+  },
+  "70:7": {
+   "applied": true,
+   "at": "2026-11-26T20:33:56",
+   "base": "久旨。乃受敎于法螺禪師。法號玄光。帝",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "允",
+     "kind": "voted",
+     "pos": 0,
+     "text": "久",
+     "votes": {
+      "hpage": "久",
+      "qwen": "久"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "久旨。乃受敎于法螺禪師。法號玄光。帝。",
+   "page": 70,
+   "text": "久旨。乃受敎于法螺禪師。法號玄光。帝"
+  },
+  "71:1": {
+   "applied": true,
+   "at": "2026-11-26T20:33:57",
+   "base": "僧也。上奉住持安子山。雲煙寺。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "僧也。上奉住持安子山雲煙寺。",
+   "page": 71,
+   "text": "僧也。上奉住持安子山。雲煙寺。"
+  },
+  "71:2": {
+   "applied": true,
+   "at": "2026-11-26T20:33:59",
+   "base": "博學廣覽。甚",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "博學廣覽。甚",
+   "page": 71,
+   "text": "博學廣覽。甚"
+  },
+  "71:4": {
+   "applied": true,
+   "at": "2026-11-26T20:34:03",
+   "base": "御皇帝。同法螺。玄光。三禪師。徧遊國中。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "御皇帝同法螺玄光三禪師。徧遊國中。",
+   "page": 71,
+   "text": "御皇帝。同法螺。玄光。三禪師。徧遊國中。"
+  },
+  "71:5": {
+   "applied": true,
+   "at": "2026-11-26T20:34:05",
+   "base": "各寺名藍。賜師沈香法座講經。以授其",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "各寺名藍。賜師沈香法座。講經以授其",
+   "page": 71,
+   "text": "各寺名藍。賜師沈香法座講經。以授其"
+  },
+  "71:6": {
+   "applied": true,
+   "at": "2026-11-26T20:34:10",
+   "base": "徒。勑旨特傳師修撰諸品經。及攻文等。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "徒。勑旨特傳師修撰諸品經及攻文等。",
+   "page": 71,
+   "text": "徒。勑旨特傳師修撰諸品經。及攻文等。"
+  },
+  "71:7": {
+   "applied": true,
+   "at": "2026-11-26T20:34:13",
+   "base": "御筆批釋科敎。曾經玄光手。一字不可",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "御筆批釋科敎。曾經玄光手。一字不可",
+   "page": 71,
+   "text": "御筆批釋科敎。曾經玄光手。一字不可"
+  },
+  "72:0": {
+   "applied": true,
+   "at": "2026-11-26T20:34:17",
+   "base": "增。一字不可減。乃命印本以傳來世。賞",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "增一字不可減乃命印本以傳來世賞",
+   "page": 72,
+   "text": "增。一字不可減。乃命印本以傳來世。賞"
+  },
+  "72:2": {
+   "applied": true,
+   "at": "2026-11-26T20:34:21",
+   "base": "師赴京朝賀。就報恩寺。講首楞經。晚回",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "師赴京朝賀就報恩寺講首楞經晚回",
+   "page": 72,
+   "text": "師赴京朝賀。就報恩寺。講首楞經。晚回"
+  },
+  "72:3": {
+   "applied": true,
+   "at": "2026-11-26T20:34:25",
+   "base": "僧房禪定。偶見一雙白鵲。從何來止庭",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 3,
+   "orig": "僧房禪定偶見一雙白鵲從何來止庭",
+   "page": 72,
+   "text": "僧房禪定。偶見一雙白鵲。從何來止庭"
+  },
+  "73:0": {
+   "applied": true,
+   "at": "2026-11-26T20:34:29",
+   "base": "而見有此瑞。應玄黃影響之讖。信不誣",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "譖",
+     "kind": "voted",
+     "pos": 11,
+     "text": "讖",
+     "votes": {
+      "hpage": "讖",
+      "qwen": "讖"
+     }
+    },
+    {
+     "a": "譯",
+     "kind": "disagree",
+     "pos": 14,
+     "text": "譯",
+     "votes": {
+      "hpage": "誣",
+      "qwen": "謬"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "而見有此瑞應玄黃影響之讖信不譯",
+   "page": 73,
+   "text": "而見有此瑞。應玄黃影響之讖。信不誣"
+  },
+  "73:1": {
+   "applied": true,
+   "at": "2026-11-26T20:34:34",
+   "base": "矣。父母爺娘之佛。止重在念。即促治裝",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 1,
+   "orig": "矣。父母爺娘之佛。止重在念。即促治裝",
+   "page": 73,
+   "text": "矣。父母爺娘之佛。止重在念。即促治裝"
+  },
+  "73:2": {
+   "applied": true,
+   "at": "2026-11-26T20:34:36",
+   "base": "上表回鄉看省。因立寺于家之西。玉皇",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "上表回鄉看省。因立寺于家之西。玉皇",
+   "page": 73,
+   "text": "上表回鄉看省。因立寺于家之西。玉皇"
+  },
+  "73:3": {
+   "applied": true,
+   "at": "2026-11-26T20:34:41",
+   "base": "之東。名曰大悲寺。其義取大慈大悲觀",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 3,
+   "orig": "之東名曰大悲寺其義取大慈大悲觀",
+   "page": 73,
+   "text": "之東。名曰大悲寺。其義取大慈大悲觀"
+  },
+  "73:4": {
+   "applied": true,
+   "at": "2026-11-26T20:34:47",
+   "base": "世音菩薩。救得父母。歸于佛道。而師寺",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 4,
+   "orig": "世音菩薩救得父母歸于佛道而師寺",
+   "page": 73,
+   "text": "世音菩薩。救得父母。歸于佛道。而師寺"
+  },
+  "73:5": {
+   "applied": true,
+   "at": "2026-11-26T20:34:56",
+   "base": "名。卻說。師開創。是自天子。至庶人。資其",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 5,
+   "orig": "名卻說師開創是自天子至庶人資其",
+   "page": 73,
+   "text": "名。卻說。師開創。是自天子。至庶人。資其"
+  },
+  "73:6": {
+   "applied": true,
+   "at": "2026-11-26T20:35:12",
+   "base": "功德。金銀錢財。不計勝數。經卷告成。大",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 6,
+   "orig": "功德金銀錢財不計勝數經卷告成大",
+   "page": 73,
+   "text": "功德。金銀錢財。不計勝數。經卷告成。大"
+  },
+  "73:7": {
+   "applied": true,
+   "at": "2026-11-26T20:35:18",
+   "base": "開法會。四方雲集。觀遊殆千萬人。七日",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 7,
+   "orig": "開法會。四方雲集。觀遊殆千萬人。七日",
+   "page": 73,
+   "text": "開法會。四方雲集。觀遊殆千萬人。七日"
+  },
+  "74:0": {
+   "applied": true,
+   "at": "2026-11-26T20:35:22",
+   "base": "夜滿散。又以所羨餘錢財功德各道場",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "叢",
+     "kind": "voted",
+     "pos": 2,
+     "text": "散",
+     "votes": {
+      "hpage": "散",
+      "qwen": "散"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 0,
+   "orig": "夜滿散。又以所羨餘錢財功德各道場",
+   "page": 74,
+   "text": "夜滿散。又以所羨餘錢財功德各道場"
+  },
+  "74:1": {
+   "applied": true,
+   "at": "2026-11-26T20:35:27",
+   "base": "僧尼。及貧賤苦乏之人。又開一筵小宴。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "僧尼及貧賤苦乏之人。又開一筵小宴",
+   "page": 74,
+   "text": "僧尼。及貧賤苦乏之人。又開一筵小宴。"
+  },
+  "74:2": {
+   "applied": true,
+   "at": "2026-11-26T20:35:31",
+   "base": "召親戚鄉里賓朋故舊。會賀分金散帛。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "召親戚鄉里賓朋故舊。會賀分金散帛",
+   "page": 74,
+   "text": "召親戚鄉里賓朋故舊。會賀分金散帛。"
+  },
+  "74:3": {
+   "applied": true,
+   "at": "2026-11-26T20:35:37",
+   "base": "以表其情。即日起程。往往住持所。良朋勝",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "以表其情。即日起程。往往住持所。良朋勝",
+   "page": 74,
+   "text": "以表其情。即日起程。往往住持所。良朋勝"
+  },
+  "74:4": {
+   "applied": true,
+   "at": "2026-11-26T20:35:45",
+   "base": "友以詩餞送者。三十餘首。郤說。師至雲",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "友以詩餞送者。三十餘首。郤說師至雲",
+   "page": 74,
+   "text": "友以詩餞送者。三十餘首。郤說。師至雲"
+  },
+  "74:6": {
+   "applied": true,
+   "at": "2026-11-26T20:35:50",
+   "base": "臣。及僧道曰。人生天地閒。負陰而抱陽。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "臣。及僧道曰。人生天地閒。負陰而抱陽。",
+   "page": 74,
+   "text": "臣。及僧道曰。人生天地閒。負陰而抱陽。"
+  },
+  "74:7": {
+   "applied": true,
+   "at": "2026-11-26T20:35:55",
+   "base": "食味而被色。有此情慾。原來吾等。所以",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "食味而被色。有此情慾。原來吾等所以",
+   "page": 74,
+   "text": "食味而被色。有此情慾。原來吾等。所以"
+  },
+  "75:0": {
+   "applied": true,
+   "at": "2026-11-26T20:36:02",
+   "base": "空遏一邊欲者。以其奉道之篤。一面然",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "雲",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "雲",
+     "votes": {
+      "hpage": "窒",
+      "qwen": "空"
+     }
+    },
+    {
+     "a": "邊",
+     "kind": "voted",
+     "pos": 1,
+     "text": "遏",
+     "votes": {
+      "hpage": "遏",
+      "qwen": "遏"
+     }
+    },
+    {
+     "a": "398",
+     "kind": "extra",
+     "pos": 17,
+     "text": "398",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_extra",
+    "char_voted"
+   ],
+   "idx": 0,
+   "orig": "雲遏一邊欲者。以其奉道之篤。一面然398",
+   "page": 75,
+   "text": "空遏一邊欲者。以其奉道之篤。一面然"
+  },
+  "75:3": {
+   "applied": true,
+   "at": "2026-11-26T20:36:09",
+   "base": "文官。從傍應曰。畫虎畫皮難畫骨。知人",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 5,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "文官從傍應曰。畫虎畫皮難畫骨。知人",
+   "page": 75,
+   "text": "文官。從傍應曰。畫虎畫皮難畫骨。知人"
+  },
+  "76:0": {
+   "applied": true,
+   "at": "2026-11-26T20:36:14",
+   "base": "巧好富貂蟬之態。有一宮人。名氏點碧。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "首禪",
+     "kind": "extra",
+     "pos": 0,
+     "text": "首禪",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 0,
+   "orig": "首禪巧好富貂蟬之態。有一宮人名氏點碧。",
+   "page": 76,
+   "text": "巧好富貂蟬之態。有一宮人。名氏點碧。"
+  },
+  "77:6": {
+   "applied": true,
+   "at": "2026-11-26T20:36:22",
+   "base": "通經史。汝合往試此僧。如眷戀情慾有",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "往",
+     "kind": "extra",
+     "pos": 7,
+     "text": "往",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "通經史。汝合往往試。此僧。如眷戀情慾有",
+   "page": 77,
+   "text": "通經史。汝合往試此僧。如眷戀情慾有"
+  },
+  "78:5": {
+   "applied": true,
+   "at": "2026-11-26T20:36:28",
+   "base": "之人。即令眾僧尼等。責老比丘尼。使氏",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "之人。即令眾僧尼等責老比丘尼。使氏",
+   "page": 78,
+   "text": "之人。即令眾僧尼等。責老比丘尼。使氏"
+  },
+  "79:0": {
+   "applied": true,
+   "at": "2026-11-26T20:36:36",
+   "base": "以色誘。偶生一計。夜泣於老比丘尼曰。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 15,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 0,
+   "orig": "以色誘偶生一計。夜泣於老比丘尼曰。",
+   "page": 79,
+   "text": "以色誘。偶生一計。夜泣於老比丘尼曰。"
+  },
+  "79:2": {
+   "applied": true,
+   "at": "2026-11-26T20:36:42",
+   "base": "將之科。妾父蔭職。敍用爲寧朔道感化",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "爻",
+     "kind": "voted",
+     "pos": 5,
+     "text": "父",
+     "votes": {
+      "hpage": "父",
+      "qwen": "父"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 2,
+   "orig": "將之科。妾父蔭職。敍用爲寧朔道感化",
+   "page": 79,
+   "text": "將之科。妾父蔭職。敍用爲寧朔道感化"
+  },
+  "7:0": {
+   "applied": true,
+   "at": "2026-11-26T16:57:52",
+   "base": "官。備禮迎駕。王公百官。同受戒法。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "官。備禮迎駕。王公百官。同受戒法。",
+   "page": 7,
+   "text": "官。備禮迎駕。王公百官。同受戒法。"
+  },
+  "7:2": {
+   "applied": true,
+   "at": "2026-11-26T16:57:58",
+   "base": "開堂陞座。拈香報恩罷。乃就座上首",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "開堂陞座。拈香報恩罷。乃就座上首",
+   "page": 7,
+   "text": "開堂陞座。拈香報恩罷。乃就座上首"
+  },
+  "7:3": {
+   "applied": true,
+   "at": "2026-11-26T16:58:38",
+   "base": "白槌云。云。如彼調御。乃云釋迦文佛。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "自",
+     "kind": "disagree",
+     "pos": 4,
+     "text": "自",
+     "votes": {
+      "hpage": "台"
+     }
+    },
+    {
+     "a": "自",
+     "kind": "disagree",
+     "pos": 6,
+     "text": "自",
+     "votes": {
+      "hpage": "白"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "聖灯本無自字自槌云。云。如彼調御。乃云釋迦文佛。",
+   "page": 7,
+   "text": "白槌云。云。如彼調御。乃云釋迦文佛。"
+  },
+  "7:4": {
+   "applied": true,
+   "at": "2026-11-26T16:59:05",
+   "base": "爲一大事。出現于世。四十九年。動著",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "着",
+     "kind": "voted",
+     "pos": 16,
+     "text": "著",
+     "votes": {
+      "hpage": "著",
+      "qwen": "著"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "爲一大事。出現于世。四十九年。動著",
+   "page": 7,
+   "text": "爲一大事。出現于世。四十九年。動著"
+  },
+  "7:5": {
+   "applied": true,
+   "at": "2026-11-26T16:59:12",
+   "base": "兩片皮。未曾說一箇字。我今爲諸人。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "兩片皮。未曾說一箇字。我今爲諸人。",
+   "page": 7,
+   "text": "兩片皮。未曾說一箇字。我今爲諸人。"
+  },
+  "7:6": {
+   "applied": true,
+   "at": "2026-11-26T16:59:24",
+   "base": "陞于此座。說箇什麽。乃坐禪牀。一下",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "陞于此座。說箇什麽。乃坐禪牀。一下",
+   "page": 7,
+   "text": "陞于此座。說箇什麽。乃坐禪牀。一下"
+  },
+  "80:0": {
+   "applied": true,
+   "at": "2026-11-26T20:36:48",
+   "base": "數進納。若過期。具本舉奏。妻子田產竝",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "數進納若過期具本舉奏妻子田產竝",
+   "page": 80,
+   "text": "數進納。若過期。具本舉奏。妻子田產竝"
+  },
+  "80:1": {
+   "applied": true,
+   "at": "2026-11-26T20:36:56",
+   "base": "沒入官。因此。便普勸十方。路州府縣。朱",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 1,
+   "orig": "沒入官。因此便普勸十方。路州府縣。朱",
+   "page": 80,
+   "text": "沒入官。因此。便普勸十方。路州府縣。朱"
+  },
+  "80:2": {
+   "applied": true,
+   "at": "2026-11-26T20:37:02",
+   "base": "門白屋。資其功德。并賣家財田產。金猶",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "門白屋。資其功德。并賣家財田產。金猶",
+   "page": 80,
+   "text": "門白屋。資其功德。并賣家財田產。金猶"
+  },
+  "80:3": {
+   "applied": true,
+   "at": "2026-11-26T20:37:08",
+   "base": "拖欠。聞尊師德重道高。慈悲在念。故妾",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 3,
+   "orig": "拖欠聞尊師德重道高慈悲在念。故妾",
+   "page": 80,
+   "text": "拖欠。聞尊師德重道高。慈悲在念。故妾"
+  },
+  "80:4": {
+   "applied": true,
+   "at": "2026-11-26T20:37:22",
+   "base": "間關至此。待從容閑暇。敍其情由。出呈",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "敍",
+     "kind": "disagree",
+     "pos": 9,
+     "text": "敍",
+     "votes": {
+      "hpage": "殺",
+      "qwen": "敘"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 4,
+   "orig": "問關至此待從容閑暇敍其情由。出呈",
+   "page": 80,
+   "text": "間關至此。待從容閑暇。敍其情由。出呈"
+  },
+  "80:5": {
+   "applied": true,
+   "at": "2026-11-26T20:37:34",
+   "base": "普勸文。望其功德萬一。是幸。非特妾之",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 5,
+   "orig": "普勸文望其功德萬一是幸。非特妾之",
+   "page": 80,
+   "text": "普勸文。望其功德萬一。是幸。非特妾之"
+  },
+  "80:6": {
+   "applied": true,
+   "at": "2026-11-26T20:37:45",
+   "base": "親父罪累獲免。而妾全家男女亦受解",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 6,
+   "orig": "親父罪累獲免而妾全家男女亦受解",
+   "page": 80,
+   "text": "親父罪累獲免。而妾全家男女亦受解"
+  },
+  "80:7": {
+   "applied": true,
+   "at": "2026-11-26T20:37:55",
+   "base": "脫也。此古人所謂生死。而骨肉也。諸僧",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 7,
+   "orig": "脫也。此古人所謂生死而骨肉也。諸僧",
+   "page": 80,
+   "text": "脫也。此古人所謂生死。而骨肉也。諸僧"
+  },
+  "81:0": {
+   "applied": true,
+   "at": "2026-11-26T11:04:47",
+   "base": "尼等徒眾見聞其言。憐愍其情。無不涕",
+   "by": "BackiWa",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "尼等徒眾見聞其言。憐愍其情。無不涕",
+   "page": 81,
+   "text": "尼等徒眾見聞其言。憐愍其情。無不涕"
+  },
+  "81:1": {
+   "applied": true,
+   "at": "2026-11-26T20:38:13",
+   "base": "淚。皆白師乞黃金功德。以救一門之命。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "自",
+     "kind": "voted",
+     "pos": 3,
+     "text": "白",
+     "votes": {
+      "hpage": "白",
+      "qwen": "白"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "淚。皆白師乞黃金功德。以救一門之命。",
+   "page": 81,
+   "text": "淚。皆白師乞黃金功德。以救一門之命。"
+  },
+  "81:4": {
+   "applied": true,
+   "at": "2026-11-26T20:38:19",
+   "base": "之。二君者皆能體上帝好生之德。故其",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "一",
+     "kind": "voted",
+     "pos": 2,
+     "text": "二",
+     "votes": {
+      "hpage": "二",
+      "qwen": "二"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "之。二君者皆能體上帝好生之德。故其",
+   "page": 81,
+   "text": "之。二君者皆能體上帝好生之德。故其"
+  },
+  "81:5": {
+   "applied": true,
+   "at": "2026-11-26T20:38:27",
+   "base": "子孫享天祿三四百年之久。非有陰騭。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "子孫享天祿三四百年之久。非有陰騭",
+   "page": 81,
+   "text": "子孫享天祿三四百年之久。非有陰騭。"
+  },
+  "81:6": {
+   "applied": true,
+   "at": "2026-11-26T20:38:34",
+   "base": "而能如是乎。吾當爲汝赴京。陳奏其事。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "而能如是乎。吾當爲汝赴京。陳奏其事。",
+   "page": 81,
+   "text": "而能如是乎。吾當爲汝赴京。陳奏其事。"
+  },
+  "82:4": {
+   "applied": true,
+   "at": "2026-11-26T20:38:41",
+   "base": "乃以黃金一鎰信施氏碧。回贖父罪。諸",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "鋻",
+     "kind": "disagree",
+     "pos": 5,
+     "text": "鋻",
+     "votes": {
+      "hpage": "鎰",
+      "qwen": "鑑"
+     }
+    },
+    {
+     "a": "否",
+     "kind": "extra",
+     "pos": 11,
+     "text": "否",
+     "votes": {}
+    },
+    {
+     "a": "廖",
+     "kind": "extra",
+     "pos": 14,
+     "text": "廖",
+     "votes": {}
+    },
+    {
+     "a": "書",
+     "kind": "voted",
+     "pos": 19,
+     "text": "諸",
+     "votes": {
+      "hpage": "諸",
+      "qwen": "諸"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_extra",
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "乃以黃金一鋻。信施氏碧否回贖廖九父罪。諸",
+   "page": 82,
+   "text": "乃以黃金一鎰信施氏碧。回贖父罪。諸"
+  },
+  "82:5": {
+   "applied": true,
+   "at": "2026-11-26T20:38:52",
+   "base": "僧尼。亦以錢財布施。卻說。氏碧得金子",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "石",
+     "kind": "extra",
+     "pos": 14,
+     "text": "石",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 5,
+   "orig": "僧尼。亦以錢財布施。卻說氏碧石得金子。",
+   "page": 82,
+   "text": "僧尼。亦以錢財布施。卻說。氏碧得金子"
+  },
+  "83:0": {
+   "applied": true,
+   "at": "2026-11-26T20:38:57",
+   "base": "丘尼。投稱民家民女子。乞授記學道于",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "丘尼。投稱民家民女子。乞授記學道于",
+   "page": 83,
+   "text": "丘尼。投稱民家民女子。乞授記學道于"
+  },
+  "83:3": {
+   "applied": true,
+   "at": "2026-11-26T20:39:04",
+   "base": "師上堂誦經。至更三時刻。師及僧尼等。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "二",
+     "kind": "voted",
+     "pos": 8,
+     "text": "三",
+     "votes": {
+      "hpage": "三",
+      "qwen": "三"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "師上堂誦經。至更三時刻。師及僧尼等。",
+   "page": 83,
+   "text": "師上堂誦經。至更三時刻。師及僧尼等。"
+  },
+  "83:5": {
+   "applied": true,
+   "at": "2026-11-26T20:39:09",
+   "base": "動靜。見師吟一偈云。域域陵梅映渃。囂",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "暎",
+     "kind": "voted",
+     "pos": 15,
+     "text": "映",
+     "votes": {
+      "hpage": "映",
+      "qwen": "映"
+     }
+    },
+    {
+     "a": "命",
+     "kind": "extra",
+     "pos": 19,
+     "text": "命",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "char_voted"
+   ],
+   "idx": 5,
+   "orig": "動靜。見師吟一偈二云。域域陵梅映渃。嚣命",
+   "page": 83,
+   "text": "動靜。見師吟一偈云。域域陵梅映渃。囂"
+  },
+  "84:0": {
+   "applied": true,
+   "at": "2026-11-26T20:39:39",
+   "base": "乞回家。看省父母。待來年再到求道。師",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "乞回家看省父母。待來年再到求道師",
+   "page": 84,
+   "text": "乞回家。看省父母。待來年再到求道。師"
+  },
+  "84:1": {
+   "applied": true,
+   "at": "2026-11-26T20:39:51",
+   "base": "乃畱宿一夜。與妾金子一鑒。帝聞言。鬱",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 1,
+   "orig": "乃酉宿一夜與妾金子一鑒。帝聞言鬱",
+   "page": 84,
+   "text": "乃畱宿一夜。與妾金子一鑒。帝聞言。鬱"
+  },
+  "84:2": {
+   "applied": true,
+   "at": "2026-11-26T20:40:00",
+   "base": "鬱不樂。曰。此事若有。是吾過門爲設網",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 2,
+   "orig": "鬱不樂曰。此事若有是吾過門爲設網",
+   "page": 84,
+   "text": "鬱不樂。曰。此事若有。是吾過門爲設網"
+  },
+  "84:3": {
+   "applied": true,
+   "at": "2026-11-26T20:40:06",
+   "base": "捕禽之計。其事若無。在彼難免瓜田納",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 3,
+   "orig": "捕禽之計。其事若無在彼難免瓜田納",
+   "page": 84,
+   "text": "捕禽之計。其事若無。在彼難免瓜田納"
+  },
+  "84:4": {
+   "applied": true,
+   "at": "2026-11-26T20:40:13",
+   "base": "履之疑。乃作無遮大會。于西城都。遣使",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 4,
+   "orig": "履之疑。乃作無遮大會于西城都遣使",
+   "page": 84,
+   "text": "履之疑。乃作無遮大會。于西城都。遣使"
+  },
+  "84:5": {
+   "applied": true,
+   "at": "2026-11-26T20:40:19",
+   "base": "召師。爲密授法職。袈裟衣鉢法器竝用。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 5,
+   "orig": "召師。爲密按法職。袈裟衣鉢法器竝用。",
+   "page": 84,
+   "text": "召師。爲密授法職。袈裟衣鉢法器竝用。"
+  },
+  "84:6": {
+   "applied": true,
+   "at": "2026-11-26T20:40:27",
+   "base": "玳瑁金銀珠玉爲飾。師見召。即赴京謁",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single",
+    "punct_sparse"
+   ],
+   "idx": 6,
+   "orig": "玳瑁金銀珠玉爲飾。師見召即赴京謁",
+   "page": 84,
+   "text": "玳瑁金銀珠玉爲飾。師見召。即赴京謁"
+  },
+  "84:7": {
+   "applied": true,
+   "at": "2026-11-26T20:40:31",
+   "base": "見。至明日平旦就會壇內。四圍竝以黄",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 5,
+     "text": "旦",
+     "votes": {
+      "hpage": "旦",
+      "qwen": "旦"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_sparse"
+   ],
+   "idx": 7,
+   "orig": "見至明日平旦就會壇內四圍竝以黄",
+   "page": 84,
+   "text": "見。至明日平旦就會壇內。四圍竝以黄"
+  },
+  "85:2": {
+   "applied": true,
+   "at": "2026-11-26T20:40:37",
+   "base": "息。上壇三次。下壇三次。立露壇中。望拜",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "息。上壇三次。下壇三次。立露壇中。望拜。",
+   "page": 85,
+   "text": "息。上壇三次。下壇三次。立露壇中。望拜"
+  },
+  "85:4": {
+   "applied": true,
+   "at": "2026-11-26T20:40:45",
+   "base": "枝。密念洒洗上下內外會壇。見一朶黑",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "酒",
+     "kind": "voted",
+     "pos": 4,
+     "text": "洒",
+     "votes": {
+      "hpage": "洒",
+      "qwen": "洒"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "枝。密念洒洗。上下內外會壇。見一朶黑",
+   "page": 85,
+   "text": "枝。密念洒洗上下內外會壇。見一朶黑"
+  },
+  "85:7": {
+   "applied": true,
+   "at": "2026-11-26T20:40:52",
+   "base": "道場。及觀遊會。人人驚慄失色。帝見行",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "僲",
+     "kind": "voted",
+     "pos": 10,
+     "text": "慄",
+     "votes": {
+      "hpage": "慄",
+      "qwen": "慄"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 7,
+   "orig": "道場及觀遊會。人人驚慄失色。帝見行",
+   "page": 85,
+   "text": "道場。及觀遊會。人人驚慄失色。帝見行"
+  },
+  "86:0": {
+   "applied": true,
+   "at": "2026-11-26T20:41:15",
+   "base": "法通透天地。即離法席。下拜謝過。謫天",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "法通透天地即離法席。下拜謝過謫天",
+   "page": 86,
+   "text": "法通透天地。即離法席。下拜謝過。謫天"
+  },
+  "86:1": {
+   "applied": true,
+   "at": "2026-11-26T20:41:19",
+   "base": "碧爲內殿",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "extra",
+     "pos": 4,
+     "text": "日",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "char_missing"
+   ],
+   "idx": 1,
+   "orig": "碧爲内殿日",
+   "page": 86,
+   "text": "碧爲內殿"
+  },
+  "86:10": {
+   "applied": true,
+   "at": "2026-11-26T20:41:50",
+   "base": "明宗皇帝以金十兩。命門徒僧尼建堵",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 10,
+   "orig": "明宗皇帝以金十兩。命門徒僧尼建堵",
+   "page": 86,
+   "text": "明宗皇帝以金十兩。命門徒僧尼建堵"
+  },
+  "86:5": {
+   "applied": true,
+   "at": "2026-11-26T20:41:26",
+   "base": "其師。稱爲嗣法。其後師住青梅六年。又",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "其師稱爲嗣法。其後師住青梅六年。又",
+   "page": 86,
+   "text": "其師。稱爲嗣法。其後師住青梅六年。又"
+  },
+  "86:6": {
+   "applied": true,
+   "at": "2026-11-26T20:41:34",
+   "base": "住持崑山立九品蓮華。誦讀品經。以授",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "住持崑山立九品蓮華。誦讀品經。以授",
+   "page": 86,
+   "text": "住持崑山立九品蓮華。誦讀品經。以授"
+  },
+  "86:7": {
+   "applied": true,
+   "at": "2026-11-26T20:41:39",
+   "base": "後學。至甲戌年正月二十三日師圓寂。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "後學。至甲戌年正月二十三日師圓寂。",
+   "page": 86,
+   "text": "後學。至甲戌年正月二十三日師圓寂。"
+  },
+  "86:8": {
+   "applied": true,
+   "at": "2026-11-26T20:41:45",
+   "base": "于崑山寺。二十四日。信回本鄉。鄉人以",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 8,
+   "orig": "于崑山寺。二十四日。信回本鄉。鄉人以",
+   "page": 86,
+   "text": "于崑山寺。二十四日。信回本鄉。鄉人以"
+  },
+  "87:3": {
+   "applied": true,
+   "at": "2026-11-26T11:04:47",
+   "base": "竹林禪師第三代。特封嗣法玄光尊者。",
+   "by": "BackiWa",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "竹林禪師第三代。特封嗣法玄光尊者。",
+   "page": 87,
+   "text": "竹林禪師第三代。特封嗣法玄光尊者。"
+  },
+  "8:0": {
+   "applied": true,
+   "at": "2026-11-26T16:59:35",
+   "base": "春。復擊一下云。莫有底麼。出來出來",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_sparse"
+   ],
+   "idx": 0,
+   "orig": "春復擊一下云莫有底麼出來出來",
+   "page": 8,
+   "text": "春。復擊一下云。莫有底麼。出來出來"
+  },
+  "8:1": {
+   "applied": true,
+   "at": "2026-11-26T16:59:41",
+   "base": "僧問如何是佛。曰。認著依前還不是。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "﻿儈間",
+     "kind": "extra",
+     "pos": 0,
+     "text": "﻿儈間",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "﻿儈間如何是佛。曰。認著依前還不是。",
+   "page": 8,
+   "text": "僧問如何是佛。曰。認著依前還不是。"
+  },
+  "8:2": {
+   "applied": true,
+   "at": "2026-11-26T16:59:48",
+   "base": "進云。如何是法。曰。認著依前還不是。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 2,
+   "orig": "進云如何是法。曰認著依前還不是。",
+   "page": 8,
+   "text": "進云。如何是法。曰。認著依前還不是。"
+  },
+  "8:3": {
+   "applied": true,
+   "at": "2026-11-26T16:59:54",
+   "base": "進云。畢竟如何。曰。八字打開分付了。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 3,
+   "orig": "進云。畢竟如何。曰。八字打開分付了。",
+   "page": 8,
+   "text": "進云。畢竟如何。曰。八字打開分付了。"
+  },
+  "8:4": {
+   "applied": true,
+   "at": "2026-11-26T17:00:02",
+   "base": "更無餘事可呈君。進云。如何是僧。曰。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "曰僧是如何",
+     "kind": "extra",
+     "pos": 0,
+     "text": "曰僧是如何",
+     "votes": {}
+    },
+    {
+     "a": "",
+     "kind": "inserted",
+     "pos": 15,
+     "text": "如何是僧曰",
+     "votes": {
+      "hpage": "如何是僧曰",
+      "qwen": "如何是僧曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "char_inserted",
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "曰僧是如何更無餘事可呈君。進云如何是僧。曰",
+   "page": 8,
+   "text": "更無餘事可呈君。進云。如何是僧。曰。"
+  },
+  "8:5": {
+   "applied": true,
+   "at": "2026-11-26T17:00:12",
+   "base": "認著依前還不是。進云。畢竟如何。曰。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 5,
+   "orig": "認著依前還不是。進二云。畢竟如何。曰。",
+   "page": 8,
+   "text": "認著依前還不是。進云。畢竟如何。曰。"
+  },
+  "8:7": {
+   "applied": true,
+   "at": "2026-11-26T17:00:18",
+   "base": "進云。如何是向上一事。曰。拄杖頭挑",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "進云如何是向上一事。曰。拄杖頭挑",
+   "page": 8,
+   "text": "進云。如何是向上一事。曰。拄杖頭挑"
+  },
+  "9:0": {
+   "applied": true,
+   "at": "2026-11-26T17:00:32",
+   "base": "日月。進云。用舊公案作麼。曰。一回拈",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "不去",
+     "kind": "extra",
+     "pos": 4,
+     "text": "不去",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "punct_single"
+   ],
+   "idx": 0,
+   "orig": "日月。進不去用舊公案作麼。曰。一回拈",
+   "page": 9,
+   "text": "日月。進云。用舊公案作麼。曰。一回拈"
+  },
+  "9:1": {
+   "applied": true,
+   "at": "2026-11-26T17:00:40",
+   "base": "出一回新。進云。如何是敎外別傳。曰。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 1,
+   "orig": "出一回新。進云。如何是敎外別傳。曰。",
+   "page": 9,
+   "text": "出一回新。進云。如何是敎外別傳。曰。"
+  },
+  "9:4": {
+   "applied": true,
+   "at": "2026-11-26T17:00:46",
+   "base": "御乃抗聲曰。瞎漢見箇什麽。進云。大",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 4,
+   "orig": "御乃抗聲曰。瞎漢見箇什麽。進三云。大",
+   "page": 9,
+   "text": "御乃抗聲曰。瞎漢見箇什麽。進云。大"
+  },
+  "9:6": {
+   "applied": true,
+   "at": "2026-11-26T17:00:53",
+   "base": "尊德嚇人作麼。調御乃噓噓。僧擬議。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "瞞",
+     "kind": "disagree",
+     "pos": 2,
+     "text": "瞞",
+     "votes": {
+      "hpage": "嚇",
+      "qwen": "講"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_single"
+   ],
+   "idx": 6,
+   "orig": "尊德瞞人作麽。調御乃嘘嘘僧擬議。",
+   "page": 9,
+   "text": "尊德嚇人作麼。調御乃噓噓。僧擬議。"
+  },
+  "9:7": {
+   "applied": true,
+   "at": "2026-11-26T17:00:59",
+   "base": "調御便打。僧又擬出問。調御便喝。僧",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_single"
+   ],
+   "idx": 7,
+   "orig": "調御便打。僧又擬出問。調御便喝。僧",
+   "page": 9,
+   "text": "調御便打。僧又擬出問。調御便喝。僧"
+  },
+  "9:8": {
+   "applied": true,
+   "at": "2026-11-26T17:01:19",
+   "base": "亦喝。調御曰。老僧被汝一喝。兩喝。畢",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "咀",
+     "kind": "disagree",
+     "pos": 15,
+     "text": "咀",
+     "votes": {
+      "hpage": "喝"
+     }
+    },
+    {
+     "a": "嚼",
+     "kind": "disagree",
+     "pos": 16,
+     "text": "嚼",
+     "votes": {
+      "hpage": "畢"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 8,
+   "orig": "亦喝。調御曰。老僧被汝一喝。兩咀嚼",
+   "page": 9,
+   "text": "亦喝。調御曰。老僧被汝一喝。兩喝。畢"
+  }
+ }
+}

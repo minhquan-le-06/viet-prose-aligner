@@ -1,0 +1,2107 @@
+{
+ "items": {
+  "912:2": {
+   "applied": true,
+   "at": "2026-11-26T23:28:47",
+   "base": "竹林香壇嗣法弟子小頭陀法螺普慧。編。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_added"
+   ],
+   "idx": 2,
+   "orig": "竹林香壇嗣法弟子小頭陀法螺普慧編。",
+   "page": 912,
+   "text": "竹林香壇嗣法弟子小頭陀法螺普慧。編。"
+  },
+  "912:4": {
+   "applied": true,
+   "at": "2026-11-26T23:30:00",
+   "base": "一日師燕居。次門僧侍立。時有僧問。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "大",
+     "kind": "voted",
+     "pos": 5,
+     "text": "次",
+     "votes": {
+      "hpage": "次",
+      "qwen": "次"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted",
+    "punct_voted"
+   ],
+   "idx": 4,
+   "orig": "一日師燕居次門僧侍立時有僧問。",
+   "page": 912,
+   "text": "一日師燕居。次門僧侍立。時有僧問。"
+  },
+  "912:5": {
+   "applied": true,
+   "at": "2026-11-26T23:33:23",
+   "base": "唘杏上士。某。為生死事大。無常迅速。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "啐",
+     "kind": "disagree",
+     "pos": 1,
+     "text": "啐",
+     "votes": {
+      "hpage": "咨",
+      "qwen": "谷"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_added"
+   ],
+   "idx": 5,
+   "orig": "唘啐上士某為生死事太無常迅速。",
+   "page": 912,
+   "text": "唘杏上士。某。為生死事大。無常迅速。"
+  },
+  "912:6": {
+   "applied": true,
+   "at": "2026-11-26T23:33:41",
+   "base": "未審此身。生從何來。死從何去。師云。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_added"
+   ],
+   "idx": 6,
+   "orig": "未審此身生從何來死從何去師云。",
+   "page": 912,
+   "text": "未審此身。生從何來。死從何去。師云。"
+  },
+  "912:7": {
+   "applied": true,
+   "at": "2026-11-26T23:33:52",
+   "base": "長空縱使雙飛轂。巨海何妨一點漚。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_voted"
+   ],
+   "idx": 7,
+   "orig": "長空縱使雙飛轂巨海何妨一點漚。",
+   "page": 912,
+   "text": "長空縱使雙飛轂。巨海何妨一點漚。"
+  },
+  "912:8": {
+   "applied": true,
+   "at": "2026-11-26T23:34:01",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "エコーキング",
+     "kind": "extra",
+     "pos": 2,
+     "text": "エコーキング",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "marker_removed"
+   ],
+   "idx": 8,
+   "orig": "一一エコーキング",
+   "page": 912,
+   "text": ""
+  },
+  "912:9": {
+   "applied": true,
+   "at": "2026-11-26T23:34:09",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "士子",
+     "kind": "extra",
+     "pos": 1,
+     "text": "士子",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "punct_added"
+   ],
+   "idx": 9,
+   "orig": "□士子。",
+   "page": 912,
+   "text": ""
+  },
+  "913:0": {
+   "applied": true,
+   "at": "2026-11-26T23:34:17",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "月右",
+     "kind": "extra",
+     "pos": 2,
+     "text": "月右",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 0,
+   "orig": "十三月右",
+   "page": 913,
+   "text": ""
+  },
+  "913:10": {
+   "applied": true,
+   "at": "2026-11-26T23:34:25",
+   "base": "何處更追尋。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_added"
+   ],
+   "idx": 10,
+   "orig": "何處更追尋。",
+   "page": 913,
+   "text": "何處更追尋。"
+  },
+  "913:12": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [],
+   "idx": 12,
+   "orig": "？",
+   "page": 913,
+   "text": ""
+  },
+  "913:13": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [],
+   "idx": 13,
+   "orig": "图片中没有文字。",
+   "page": 913,
+   "text": ""
+  },
+  "914:0": {
+   "applied": true,
+   "at": "2026-11-26T23:34:27",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "吉",
+     "kind": "extra",
+     "pos": 1,
+     "text": "吉",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 0,
+   "orig": "□吉□□",
+   "page": 914,
+   "text": ""
+  },
+  "914:11": {
+   "applied": true,
+   "at": "2026-11-26T23:58:59",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "low_conf"
+   ],
+   "idx": 11,
+   "orig": "c。 cuviculum asimucum acuminatum， dulcis， ciliare， dulcis， etc。， in situ， ex situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in situ， in",
+   "page": 914,
+   "text": ""
+  },
+  "914:6": {
+   "applied": true,
+   "at": "2026-11-26T23:34:50",
+   "base": "身。師日。出入牛洩內。鑽研馬糞中。進",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 2,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 6,
+   "orig": "身師曰出入牛洩內鑽研馬糞中進",
+   "page": 914,
+   "text": "身。師日。出入牛洩內。鑽研馬糞中。進"
+  },
+  "914:8": {
+   "applied": true,
+   "at": "2026-11-26T23:35:02",
+   "base": "是清淨身。聽吾偈曰。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "曰",
+     "kind": "extra",
+     "pos": 0,
+     "text": "曰",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 8,
+   "orig": "曰是清淨身聽吾偈曰",
+   "page": 914,
+   "text": "是清淨身。聽吾偈曰。"
+  },
+  "914:9": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "duplicate"
+   ],
+   "idx": 9,
+   "orig": "□千□",
+   "page": 914,
+   "text": ""
+  },
+  "915:0": {
+   "applied": true,
+   "at": "2026-11-26T23:35:13",
+   "base": "法身無𦊱礙。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "塵",
+     "kind": "disagree",
+     "pos": 3,
+     "text": "塵",
+     "votes": {
+      "hpage": "𦊱",
+      "qwen": "罣"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 0,
+   "orig": "法身無塵礙",
+   "page": 915,
+   "text": "法身無𦊱礙。"
+  },
+  "915:10": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "垢淨總虛名。",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [],
+   "idx": 10,
+   "orig": "图片中的文本是\n\n垢淨總虛名。",
+   "page": 915,
+   "text": "垢淨總虛名。"
+  },
+  "916:0": {
+   "applied": true,
+   "at": "2026-11-26T23:35:34",
+   "base": "命。意旨如何。僧無語。師喝出。問水潦",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_voted"
+   ],
+   "idx": 0,
+   "orig": "命意旨如何。僧無語。師喝出問水潦",
+   "page": 916,
+   "text": "命。意旨如何。僧無語。師喝出。問水潦"
+  },
+  "916:1": {
+   "applied": true,
+   "at": "2026-11-26T23:37:57",
+   "base": "和尙。初參馬祖。問西來意。祖一蹬蹋",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "蹕",
+     "kind": "disagree",
+     "pos": 12,
+     "text": "蹕",
+     "votes": {
+      "hpage": "蹬",
+      "qwen": "蹍"
+     }
+    },
+    {
+     "a": "躚",
+     "kind": "voted",
+     "pos": 13,
+     "text": "蹋",
+     "votes": {
+      "hpage": "蹋",
+      "qwen": "蹋"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_voted"
+   ],
+   "idx": 1,
+   "orig": "和尙初參馬祖問西來意祖一蹕蹋",
+   "page": 916,
+   "text": "和尙。初參馬祖。問西來意。祖一蹬蹋"
+  },
+  "916:3": {
+   "applied": true,
+   "at": "2026-11-26T23:38:38",
+   "base": "麽生。師云。龍象蹴蹬。非驢所堪。進云。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "蹐",
+     "kind": "disagree",
+     "pos": 7,
+     "text": "蹐",
+     "votes": {
+      "hpage": "蹬",
+      "qwen": "踏"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 3,
+   "orig": "麽生師云龍象蹴蹐非驢所堪進云",
+   "page": 916,
+   "text": "麽生。師云。龍象蹴蹬。非驢所堪。進云。"
+  },
+  "916:7": {
+   "applied": true,
+   "at": "2026-11-26T23:38:43",
+   "base": "師以偈示之。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_added"
+   ],
+   "idx": 7,
+   "orig": "師以偈示之。",
+   "page": 916,
+   "text": "師以偈示之。"
+  },
+  "916:9": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [],
+   "idx": 9,
+   "orig": "二十家义",
+   "page": 916,
+   "text": ""
+  },
+  "917:1": {
+   "applied": true,
+   "at": "2026-11-26T23:38:51",
+   "base": "問啓咨上士。靑靑翠竹總是法身。是",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_voted"
+   ],
+   "idx": 1,
+   "orig": "問啓咨上士。靑靑翠竹總是法身是",
+   "page": 917,
+   "text": "問啓咨上士。靑靑翠竹總是法身。是"
+  },
+  "917:4": {
+   "applied": true,
+   "at": "2026-11-26T23:39:09",
+   "base": "作麽生。師云。桃花不是菩提樹。何事",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "我",
+     "kind": "voted",
+     "pos": 0,
+     "text": "作",
+     "votes": {
+      "hpage": "作",
+      "qwen": "作"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "作麽生師云桃花不是菩提樹何事",
+   "page": 917,
+   "text": "作麽生。師云。桃花不是菩提樹。何事"
+  },
+  "917:6": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [],
+   "idx": 6,
+   "orig": "諱鍾",
+   "page": 917,
+   "text": ""
+  },
+  "918:2": {
+   "applied": true,
+   "at": "2026-11-26T23:39:38",
+   "base": "深。進云。歸宗道大似猫兒。意作麽生。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "覓",
+     "kind": "voted",
+     "pos": 9,
+     "text": "兒",
+     "votes": {
+      "hpage": "兒",
+      "qwen": "兒"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 2,
+   "orig": "深進云歸宗道大似猫兒意作麽生",
+   "page": 918,
+   "text": "深。進云。歸宗道大似猫兒。意作麽生。"
+  },
+  "918:3": {
+   "applied": true,
+   "at": "2026-11-26T23:40:30",
+   "base": "師云。口說不是身逢。進云。智堅道。大",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "蓬",
+     "kind": "voted",
+     "pos": 7,
+     "text": "逢",
+     "votes": {
+      "hpage": "逢",
+      "qwen": "逢"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "師云口說不是身逢進云智堅道大",
+   "page": 918,
+   "text": "師云。口說不是身逢。進云。智堅道。大"
+  },
+  "918:6": {
+   "applied": true,
+   "at": "2026-11-26T23:41:00",
+   "base": "麽生。師云。狗子。進云。南泉道。是箇大",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "麥",
+     "kind": "voted",
+     "pos": 0,
+     "text": "麽",
+     "votes": {
+      "hpage": "麽",
+      "qwen": "麼"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 6,
+   "orig": "麽生師云狗子進云南泉道是箇大",
+   "page": 918,
+   "text": "麽生。師云。狗子。進云。南泉道。是箇大"
+  },
+  "919:0": {
+   "applied": true,
+   "at": "2026-11-26T23:41:06",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "金",
+     "kind": "extra",
+     "pos": 3,
+     "text": "金",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 0,
+   "orig": "二二二金",
+   "page": 919,
+   "text": ""
+  },
+  "919:10": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "low_conf"
+   ],
+   "idx": 10,
+   "orig": "亞□",
+   "page": 919,
+   "text": ""
+  },
+  "919:11": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "low_conf"
+   ],
+   "idx": 11,
+   "orig": "父乙",
+   "page": 919,
+   "text": ""
+  },
+  "919:3": {
+   "applied": true,
+   "at": "2026-11-26T23:41:42",
+   "base": "麽生。師云。漁父失金梭進云。如何是",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "災",
+     "kind": "voted",
+     "pos": 6,
+     "text": "父",
+     "votes": {
+      "hpage": "父",
+      "qwen": "父"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "麽生。師云漁父失金梭進云。如何是",
+   "page": 919,
+   "text": "麽生。師云。漁父失金梭進云。如何是"
+  },
+  "919:5": {
+   "applied": true,
+   "at": "2026-11-26T23:42:06",
+   "base": "進云。法身與色身。是同是別。師云。劒",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "劒",
+     "kind": "disagree",
+     "pos": 17,
+     "text": "劒",
+     "votes": {
+      "hpage": "釧",
+      "qwen": "釣"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 5,
+   "orig": "進云。法身與色身。是同是別。師云。劒",
+   "page": 919,
+   "text": "進云。法身與色身。是同是別。師云。劒"
+  },
+  "919:6": {
+   "applied": true,
+   "at": "2026-11-26T23:42:21",
+   "base": "著龍泉號。珠稱琥珀天。問。世尊道。四",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_voted"
+   ],
+   "idx": 6,
+   "orig": "著龍泉號。珠稱琥珀天問世尊道。四",
+   "page": 919,
+   "text": "著龍泉號。珠稱琥珀天。問。世尊道。四"
+  },
+  "920:1": {
+   "applied": true,
+   "at": "2026-11-26T23:42:36",
+   "base": "不向蒲萄酒。稀逢破甕人。進云。如何",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "壞",
+     "kind": "voted",
+     "pos": 9,
+     "text": "甕",
+     "votes": {
+      "hpage": "甕",
+      "qwen": "甕"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 1,
+   "orig": "不向蒲萄酒。稀逢破甕人。進云如何",
+   "page": 920,
+   "text": "不向蒲萄酒。稀逢破甕人。進云。如何"
+  },
+  "920:2": {
+   "applied": true,
+   "at": "2026-11-26T23:42:53",
+   "base": "理會。師云。大廈一夜眠。長江同渡船。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_disagree"
+   ],
+   "idx": 2,
+   "orig": "理會師云：大廈一夜眠，長江同渡船。",
+   "page": 920,
+   "text": "理會。師云。大廈一夜眠。長江同渡船。"
+  },
+  "921:0": {
+   "applied": true,
+   "at": "2026-11-26T23:43:08",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "眔",
+     "kind": "extra",
+     "pos": 0,
+     "text": "眔",
+     "votes": {}
+    },
+    {
+     "a": "指錘主人",
+     "kind": "extra",
+     "pos": 2,
+     "text": "指錘主人",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 0,
+   "orig": "眔三指錘主人",
+   "page": 921,
+   "text": ""
+  },
+  "921:12": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "low_conf"
+   ],
+   "idx": 12,
+   "orig": "□父",
+   "page": 921,
+   "text": ""
+  },
+  "921:2": {
+   "applied": true,
+   "at": "2026-11-26T23:43:41",
+   "base": "篳篥吹。進云。恁麼則無識亦無知。師",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "篳",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "篳",
+     "votes": {
+      "hpage": "箪",
+      "qwen": "箠"
+     }
+    },
+    {
+     "a": "",
+     "kind": "inserted",
+     "pos": 15,
+     "text": "師",
+     "votes": {
+      "hpage": "師",
+      "qwen": "師"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_inserted"
+   ],
+   "idx": 2,
+   "orig": "篳篥吹進云。恁麼則無識亦無知。師",
+   "page": 921,
+   "text": "篳篥吹。進云。恁麼則無識亦無知。師"
+  },
+  "921:3": {
+   "applied": true,
+   "at": "2026-11-26T23:44:13",
+   "base": "云。孔諲未進追風識。薛燭非資截羽",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "羽",
+     "kind": "disagree",
+     "pos": 13,
+     "text": "羽",
+     "votes": {
+      "hpage": "豺",
+      "qwen": "召"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 3,
+   "orig": "云孔諲未進追風識薛燭非資截羽",
+   "page": 921,
+   "text": "云。孔諲未進追風識。薛燭非資截羽"
+  },
+  "921:5": {
+   "applied": true,
+   "at": "2026-11-26T23:44:21",
+   "base": "(抱裸)",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "抱",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "抱",
+     "votes": {
+      "hpage": "兔"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 5,
+   "orig": "抱裸",
+   "page": 921,
+   "text": "(抱裸)"
+  },
+  "921:8": {
+   "applied": true,
+   "at": "2026-11-26T23:44:44",
+   "base": "啓問。如何上士家風。師云。閑拋巖果",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "唘",
+     "kind": "voted",
+     "pos": 0,
+     "text": "啓",
+     "votes": {
+      "hpage": "啓",
+      "qwen": "啟"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 8,
+   "orig": "啓問如何上士家風師云閑拋巖果",
+   "page": 921,
+   "text": "啓問。如何上士家風。師云。閑拋巖果"
+  },
+  "922:1": {
+   "applied": true,
+   "at": "2026-11-26T23:45:46",
+   "base": "何。師云。水中葚味。色裏膠清。進云。如",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "葚",
+     "kind": "disagree",
+     "pos": 5,
+     "text": "葚",
+     "votes": {
+      "hpage": "髭",
+      "qwen": "揀"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 1,
+   "orig": "何師云水中葚味色裏膠清進云如",
+   "page": 922,
+   "text": "何。師云。水中葚味。色裏膠清。進云。如"
+  },
+  "922:10": {
+   "applied": true,
+   "at": "2026-11-26T23:46:17",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "父丁",
+     "kind": "extra",
+     "pos": 2,
+     "text": "父丁",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 10,
+   "orig": "□□父丁",
+   "page": 922,
+   "text": ""
+  },
+  "922:2": {
+   "applied": true,
+   "at": "2026-11-26T23:45:49",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "23",
+     "kind": "extra",
+     "pos": 0,
+     "text": "23",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 2,
+   "orig": "23",
+   "page": 922,
+   "text": ""
+  },
+  "922:7": {
+   "applied": true,
+   "at": "2026-11-26T23:46:07",
+   "base": "習定時如何。師云。君王下軾鬬蛙池。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "玉",
+     "kind": "voted",
+     "pos": 8,
+     "text": "王",
+     "votes": {
+      "hpage": "王",
+      "qwen": "王"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 7,
+   "orig": "習定時如何師云君王下軾鬬蛙池",
+   "page": 922,
+   "text": "習定時如何。師云。君王下軾鬬蛙池。"
+  },
+  "922:9": {
+   "applied": true,
+   "at": "2026-11-26T23:46:15",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "王子去專",
+     "kind": "extra",
+     "pos": 3,
+     "text": "王子去專",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "marker_removed"
+   ],
+   "idx": 9,
+   "orig": "一二十王子去專",
+   "page": 922,
+   "text": ""
+  },
+  "923:3": {
+   "applied": true,
+   "at": "2026-11-26T23:46:41",
+   "base": "即是空。意旨如何。師良久。云會麽。進",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "人",
+     "kind": "voted",
+     "pos": 9,
+     "text": "久",
+     "votes": {
+      "hpage": "久",
+      "qwen": "久"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "即是空意旨如何師良久云會麽進",
+   "page": 923,
+   "text": "即是空。意旨如何。師良久。云會麽。進"
+  },
+  "923:6": {
+   "applied": true,
+   "at": "2026-11-26T23:46:56",
+   "base": "貌麽。進云。無。師云。何謂空卽是色。進",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_voted"
+   ],
+   "idx": 6,
+   "orig": "貌麽。進云無。師云何謂空卽是色。進",
+   "page": 923,
+   "text": "貌麽。進云。無。師云。何謂空卽是色。進"
+  },
+  "923:7": {
+   "applied": true,
+   "at": "2026-11-26T23:47:15",
+   "base": "云。畢竟如何。師云。色本無空。空本無",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_added"
+   ],
+   "idx": 7,
+   "orig": "云畢竟如何師云色本無空空本無。",
+   "page": 923,
+   "text": "云。畢竟如何。師云。色本無空。空本無"
+  },
+  "923:8": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "low_conf"
+   ],
+   "idx": 8,
+   "orig": "乙一",
+   "page": 923,
+   "text": ""
+  },
+  "923:9": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "low_conf"
+   ],
+   "idx": 9,
+   "orig": "曶",
+   "page": 923,
+   "text": ""
+  },
+  "924:3": {
+   "applied": true,
+   "at": "2026-11-26T23:47:51",
+   "base": "頌古。舉涅槃經云。諸行無常。是生",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "正",
+     "kind": "extra",
+     "pos": 0,
+     "text": "正",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "punct_added"
+   ],
+   "idx": 3,
+   "orig": "正頌古舉涅槃經云諸行無常是生。",
+   "page": 924,
+   "text": "頌古。舉涅槃經云。諸行無常。是生"
+  },
+  "924:4": {
+   "applied": true,
+   "at": "2026-11-26T23:48:03",
+   "base": "滅法。師云。谁生滅。頌曰。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_added"
+   ],
+   "idx": 4,
+   "orig": "滅法師云谁生滅頌曰。",
+   "page": 924,
+   "text": "滅法。師云。谁生滅。頌曰。"
+  },
+  "924:5": {
+   "applied": true,
+   "at": "2026-11-26T23:48:17",
+   "base": "諸行無常。是生滅法。三界雨蒙蒙。十",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_added"
+   ],
+   "idx": 5,
+   "orig": "諸行無常。是生滅法。三界雨蒙蒙十。",
+   "page": 924,
+   "text": "諸行無常。是生滅法。三界雨蒙蒙。十"
+  },
+  "924:6": {
+   "applied": true,
+   "at": "2026-11-26T23:48:28",
+   "base": "方風颯颯。凡聖不同居。龍蛇非混雜。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_added"
+   ],
+   "idx": 6,
+   "orig": "方風颯颯凡聖不同居龍蛇非混雜。",
+   "page": 924,
+   "text": "方風颯颯。凡聖不同居。龍蛇非混雜。"
+  },
+  "924:7": {
+   "applied": true,
+   "at": "2026-11-26T23:48:46",
+   "base": "諸行無常一切空。生滅之心誰問答。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "崟",
+     "kind": "voted",
+     "pos": 6,
+     "text": "空",
+     "votes": {
+      "hpage": "空",
+      "qwen": "空"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 7,
+   "orig": "諸行無常一切空生滅之心誰問答",
+   "page": 924,
+   "text": "諸行無常一切空。生滅之心誰問答。"
+  },
+  "925:0": {
+   "applied": true,
+   "at": "2026-11-26T23:48:49",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "言鍾",
+     "kind": "extra",
+     "pos": 1,
+     "text": "言鍾",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 0,
+   "orig": "一言鍾",
+   "page": 925,
+   "text": ""
+  },
+  "925:1": {
+   "applied": true,
+   "at": "2026-11-26T23:50:46",
+   "base": "若逢凍𮜻老瞿曇。未免欄胷踏。喘。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "驄",
+     "kind": "disagree",
+     "pos": 3,
+     "text": "驄",
+     "votes": {
+      "hpage": "軃",
+      "qwen": "驢"
+     }
+    },
+    {
+     "a": "雲",
+     "kind": "extra",
+     "pos": 7,
+     "text": "雲",
+     "votes": {}
+    },
+    {
+     "a": "咻",
+     "kind": "disagree",
+     "pos": 13,
+     "text": "咻",
+     "votes": {
+      "hpage": "喘"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "char_extra"
+   ],
+   "idx": 1,
+   "orig": "若逢凍驄老瞿曇雲未免欄胷踏咻",
+   "page": 925,
+   "text": "若逢凍𮜻老瞿曇。未免欄胷踏。喘。"
+  },
+  "925:3": {
+   "applied": true,
+   "at": "2026-11-26T23:50:57",
+   "base": "舉生滅滅已。寂滅爲樂。師云。淵明攬",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "攢",
+     "kind": "voted",
+     "pos": 16,
+     "text": "攬",
+     "votes": {
+      "hpage": "攬",
+      "qwen": "攬"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "舉生滅滅已。寂滅爲樂。師云。淵明攬",
+   "page": 925,
+   "text": "舉生滅滅已。寂滅爲樂。師云。淵明攬"
+  },
+  "925:6": {
+   "applied": true,
+   "at": "2026-11-26T23:51:09",
+   "base": "(舊僣)",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "僣",
+     "kind": "disagree",
+     "pos": 1,
+     "text": "僣",
+     "votes": {
+      "hpage": "楷"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 6,
+   "orig": "舊僣",
+   "page": 925,
+   "text": "(舊僣)"
+  },
+  "926:0": {
+   "applied": true,
+   "at": "2026-11-26T23:51:12",
+   "base": "謀略。咦。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_disagree"
+   ],
+   "idx": 0,
+   "orig": "謀略。咦。",
+   "page": 926,
+   "text": "謀略。咦。"
+  },
+  "926:1": {
+   "applied": true,
+   "at": "2026-11-26T23:51:31",
+   "base": "(楚荻)",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "楚",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "楚",
+     "votes": {
+      "hpage": "恐"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 1,
+   "orig": "楚荻",
+   "page": 926,
+   "text": "(楚荻)"
+  },
+  "926:10": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [],
+   "idx": 10,
+   "orig": "十三□",
+   "page": 926,
+   "text": ""
+  },
+  "926:2": {
+   "applied": true,
+   "at": "2026-11-26T23:51:48",
+   "base": "若也不因迷萩岸。胡爲得到武陵溪。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "萩",
+     "kind": "disagree",
+     "pos": 5,
+     "text": "萩",
+     "votes": {
+      "hpage": "菽",
+      "qwen": "薪"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 2,
+   "orig": "若也不因迷萩岸。胡爲得到武陵溪",
+   "page": 926,
+   "text": "若也不因迷萩岸。胡爲得到武陵溪。"
+  },
+  "926:4": {
+   "applied": true,
+   "at": "2026-11-26T23:51:57",
+   "base": "一笑。頌日。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "disagree",
+     "pos": 3,
+     "text": "日",
+     "votes": {
+      "hpage": "目",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 4,
+   "orig": "一笑頌日。",
+   "page": 926,
+   "text": "一笑。頌日。"
+  },
+  "926:9": {
+   "applied": true,
+   "at": "2026-11-26T23:51:59",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "吾录",
+     "kind": "extra",
+     "pos": 1,
+     "text": "吾录",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "marker_removed"
+   ],
+   "idx": 9,
+   "orig": "二吾录",
+   "page": 926,
+   "text": ""
+  },
+  "928:0": {
+   "applied": true,
+   "at": "2026-11-26T23:52:30",
+   "base": "日。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "耳丁",
+     "kind": "extra",
+     "pos": 0,
+     "text": "耳丁",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 0,
+   "orig": "耳丁",
+   "page": 928,
+   "text": "日。"
+  },
+  "928:1": {
+   "applied": true,
+   "at": "2026-11-26T23:52:45",
+   "base": "出序品第一。上下無等匹。智者無實",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "",
+     "kind": "inserted",
+     "pos": 4,
+     "text": "一",
+     "votes": {
+      "hpage": "一",
+      "qwen": "一"
+     }
+    }
+   ],
+   "flags": [
+    "char_inserted",
+    "marker_removed",
+    "punct_voted"
+   ],
+   "idx": 1,
+   "orig": "出序品第一上下無等匹。智者無實",
+   "page": 928,
+   "text": "出序品第一。上下無等匹。智者無實"
+  },
+  "928:7": {
+   "applied": true,
+   "at": "2026-11-26T23:52:53",
+   "base": "日。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "貝",
+     "kind": "disagree",
+     "pos": 0,
+     "text": "貝",
+     "votes": {
+      "qwen": "目"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree",
+    "punct_disagree"
+   ],
+   "idx": 7,
+   "orig": "貝",
+   "page": 928,
+   "text": "日。"
+  },
+  "929:0": {
+   "applied": true,
+   "at": "2026-11-26T23:53:01",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "丁辰金武印",
+     "kind": "extra",
+     "pos": 1,
+     "text": "丁辰金武印",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 0,
+   "orig": "三丁辰金武印",
+   "page": 929,
+   "text": ""
+  },
+  "929:1": {
+   "applied": true,
+   "at": "2026-11-26T23:52:58",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "父丁",
+     "kind": "extra",
+     "pos": 0,
+     "text": "父丁",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 1,
+   "orig": "父丁一",
+   "page": 929,
+   "text": ""
+  },
+  "929:11": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "(舊魁)",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "low_conf"
+   ],
+   "idx": 11,
+   "orig": "曹魁",
+   "page": 929,
+   "text": "(舊魁)"
+  },
+  "929:7": {
+   "applied": true,
+   "at": "2026-11-26T23:53:09",
+   "base": "工夫。頌日。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "extra",
+     "pos": 3,
+     "text": "日",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 7,
+   "orig": "工夫頌日",
+   "page": 929,
+   "text": "工夫。頌日。"
+  },
+  "930:0": {
+   "applied": true,
+   "at": "2026-11-26T23:53:35",
+   "base": "舉潙山封一面鏡。寄仰山。山上堂提",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "",
+     "kind": "inserted",
+     "pos": 9,
+     "text": "山",
+     "votes": {
+      "hpage": "山",
+      "qwen": "山"
+     }
+    }
+   ],
+   "flags": [
+    "char_inserted"
+   ],
+   "idx": 0,
+   "orig": "舉潙山封一面鏡寄仰山山上堂提",
+   "page": 930,
+   "text": "舉潙山封一面鏡。寄仰山。山上堂提"
+  },
+  "930:4": {
+   "applied": true,
+   "at": "2026-11-26T23:53:44",
+   "base": "乘。頌日。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 2,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 4,
+   "orig": "乘頌曰",
+   "page": 930,
+   "text": "乘。頌日。"
+  },
+  "931:0": {
+   "applied": true,
+   "at": "2026-11-26T23:53:54",
+   "base": "千般物。心上緣生萬慮憂。頌曰。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_voted"
+   ],
+   "idx": 0,
+   "orig": "千般物。心上緣生萬慮憂頌曰。",
+   "page": 931,
+   "text": "千般物。心上緣生萬慮憂。頌曰。"
+  },
+  "931:11": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "duplicate"
+   ],
+   "idx": 11,
+   "orig": "□父癸",
+   "page": 931,
+   "text": ""
+  },
+  "931:4": {
+   "applied": true,
+   "at": "2026-11-26T23:54:17",
+   "base": "祖。師曰。祖佛俱不禮。塔主日。祖佛與",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_disagree"
+   ],
+   "idx": 4,
+   "orig": "祖師曰。祖佛俱不禮，塔主曰。祖佛與",
+   "page": 931,
+   "text": "祖。師曰。祖佛俱不禮。塔主日。祖佛與"
+  },
+  "931:6": {
+   "applied": true,
+   "at": "2026-11-26T23:54:30",
+   "base": "(舊加)",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "舊加",
+     "kind": "extra",
+     "pos": 0,
+     "text": "舊加",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 6,
+   "orig": "舊加",
+   "page": 931,
+   "text": "(舊加)"
+  },
+  "931:8": {
+   "applied": true,
+   "at": "2026-11-26T23:54:52",
+   "base": "一重拂袖等閑行。塔主購盱汗不生。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "師",
+     "kind": "disagree",
+     "pos": 10,
+     "text": "師",
+     "votes": {
+      "hpage": "盱"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 8,
+   "orig": "一重拂袖等閑行塔主購師汗不生",
+   "page": 931,
+   "text": "一重拂袖等閑行。塔主購盱汗不生。"
+  },
+  "931:9": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "low_conf"
+   ],
+   "idx": 9,
+   "orig": "今夕",
+   "page": 931,
+   "text": ""
+  },
+  "932:0": {
+   "applied": true,
+   "at": "2026-11-26T23:55:19",
+   "base": "佛祖到頭俱不禮。秋光曉澗玉環瑛。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "環",
+     "kind": "disagree",
+     "pos": 13,
+     "text": "環",
+     "votes": {
+      "hpage": "璅",
+      "qwen": "瑣"
+     }
+    },
+    {
+     "a": "珠",
+     "kind": "disagree",
+     "pos": 14,
+     "text": "珠",
+     "votes": {
+      "hpage": "瑛",
+      "qwen": "瑣"
+     }
+    }
+   ],
+   "flags": [
+    "char_disagree"
+   ],
+   "idx": 0,
+   "orig": "佛祖到頭俱不禮。秋光曉澗玉環珠。",
+   "page": 932,
+   "text": "佛祖到頭俱不禮。秋光曉澗玉環瑛。"
+  },
+  "932:10": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [],
+   "idx": 10,
+   "orig": "图片中没有文字。",
+   "page": 932,
+   "text": ""
+  },
+  "932:3": {
+   "applied": true,
+   "at": "2026-11-26T23:55:36",
+   "base": "無語。頌日。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 3,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "無語頌曰",
+   "page": 932,
+   "text": "無語。頌日。"
+  },
+  "932:8": {
+   "applied": true,
+   "at": "2026-11-26T23:55:39",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "marker_removed"
+   ],
+   "idx": 8,
+   "orig": "十一一十六",
+   "page": 932,
+   "text": ""
+  },
+  "932:9": {
+   "applied": true,
+   "at": "2026-11-26T23:55:41",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "亖年货",
+     "kind": "extra",
+     "pos": 1,
+     "text": "亖年货",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 9,
+   "orig": "十亖年货",
+   "page": 932,
+   "text": ""
+  },
+  "933:3": {
+   "applied": true,
+   "at": "2026-11-26T23:55:45",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "图片中没有文字",
+     "kind": "extra",
+     "pos": 0,
+     "text": "图片中没有文字",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 3,
+   "orig": "图片中没有文字。",
+   "page": 933,
+   "text": ""
+  },
+  "933:7": {
+   "applied": true,
+   "at": "2026-11-26T23:56:08",
+   "base": "師乃趨出。師云。一箇將以暴兵。當無",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_voted"
+   ],
+   "idx": 7,
+   "orig": "師乃趨出。師云。一箇將以暴兵當無",
+   "page": 933,
+   "text": "師乃趨出。師云。一箇將以暴兵。當無"
+  },
+  "933:9": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "low_conf"
+   ],
+   "idx": 9,
+   "orig": "小甲",
+   "page": 933,
+   "text": ""
+  },
+  "934:1": {
+   "applied": true,
+   "at": "2026-11-26T23:56:19",
+   "base": "纔了千槍酣戰解。又聞萬馬撼秋聲。",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "punct_voted"
+   ],
+   "idx": 1,
+   "orig": "纔了千槍酣戰解又聞萬馬撼秋聲。",
+   "page": 934,
+   "text": "纔了千槍酣戰解。又聞萬馬撼秋聲。"
+  },
+  "934:3": {
+   "applied": true,
+   "at": "2026-11-26T23:56:27",
+   "base": "尼女家不用開堂。尼日。龍女八歲成",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 9,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 3,
+   "orig": "尼女家不用開堂。尼曰。龍女八歲成",
+   "page": 934,
+   "text": "尼女家不用開堂。尼日。龍女八歲成"
+  },
+  "934:7": {
+   "applied": true,
+   "at": "2026-11-26T23:56:36",
+   "base": "道。頌日。",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "日",
+     "kind": "voted",
+     "pos": 2,
+     "text": "曰",
+     "votes": {
+      "hpage": "曰",
+      "qwen": "曰"
+     }
+    }
+   ],
+   "flags": [
+    "char_voted"
+   ],
+   "idx": 7,
+   "orig": "道頌曰",
+   "page": 934,
+   "text": "道。頌日。"
+  },
+  "934:9": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [],
+   "idx": 9,
+   "orig": "十一十五羌一",
+   "page": 934,
+   "text": ""
+  },
+  "935:1": {
+   "applied": true,
+   "at": "2026-11-26T23:56:40",
+   "base": "",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "父癸",
+     "kind": "extra",
+     "pos": 1,
+     "text": "父癸",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra",
+    "marker_removed"
+   ],
+   "idx": 1,
+   "orig": "□父癸",
+   "page": 935,
+   "text": ""
+  },
+  "935:2": {
+   "applied": true,
+   "at": "2026-11-26T23:58:06",
+   "base": "打趁野狐精意。旨前三三",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "marker_removed"
+   ],
+   "idx": 2,
+   "orig": "打趁野狐精意旨前三一",
+   "page": 935,
+   "text": "打趁野狐精意。旨前三三"
+  },
+  "935:3": {
+   "applied": true,
+   "at": "2026-11-26T23:58:22",
+   "base": "與後",
+   "by": "?",
+   "done": true,
+   "edits": [
+    {
+     "a": "興",
+     "kind": "extra",
+     "pos": 1,
+     "text": "興",
+     "votes": {}
+    }
+   ],
+   "flags": [
+    "char_extra"
+   ],
+   "idx": 3,
+   "orig": "一興後",
+   "page": 935,
+   "text": "與後"
+  },
+  "935:5": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "low_conf"
+   ],
+   "idx": 5,
+   "orig": "子壬",
+   "page": 935,
+   "text": ""
+  }
+ }
+}

@@ -1,0 +1,635 @@
+{
+ "pdf": "../ttvh2-ocr/tam-to-thuc-luc/vi/vi.pdf",
+ "items": {
+  "2:29": {
+   "page": 2,
+   "idx": 29,
+   "box": [
+    379.0,
+    4487.0,
+    2609.0,
+    4617.0
+   ],
+   "merged": "1. Nguyên văn: Yên Tử sơn đệ nhất Tổ Trúc Lâm n Đại sĩ thực lục.",
+   "text": "1. Nguyên văn: Yên Tử sơn đệ nhất Tổ Trúc Lâm Đại sĩ thực lục.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "2:30": {
+   "page": 2,
+   "idx": 30,
+   "box": [
+    379.0,
+    4576.0,
+    3180.0,
+    4712.0
+   ],
+   "merged": "2. Trúc Lâm Đại sĩ: Trần Nhân Tông, tên húy là Khâm, theo Đại Việt sử ký toàn",
+   "text": "2. Trúc Lâm Đại sĩ: Trần Nhân Tông, tên húy là Khâm, theo Đại Việt sử ký toàn",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "3:27": {
+   "page": 3,
+   "idx": 27,
+   "box": [
+    243.0,
+    3888.0,
+    3016.0,
+    4006.0
+   ],
+   "merged": "Biến Chiếu Tôn: Một trong những danh hiệu để gọi đức Giáo chủ của Mật giáo..",
+   "text": "1. Đức Biến Chiếu Tôn: Một trong những danh hiệu để gọi đức Giáo chủ của Mật giáo.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "3:31": {
+   "page": 3,
+   "idx": 31,
+   "box": [
+    68.0,
+    4280.0,
+    2195.0,
+    4392.0
+   ],
+   "merged": "Thầy dạy đạo cho mình. Xem thêm tiểu sử tác giả Trần Tung..",
+   "text": "Thầy dạy đạo cho mình. Xem thêm tiểu sử tác giả Trần Tung.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "3:33": {
+   "page": 3,
+   "idx": 33,
+   "box": [
+    73.0,
+    4465.0,
+    3061.0,
+    4583.0
+   ],
+   "merged": "trừ các phiền não cấu uế: 1. Ở nơi Alannhã; 2. Thường đi khất thực; 3. Khất thực tuần",
+   "text": "trừ các phiền não cấu uế: 1. Ở nơi Alannhã; 2. Thường đi khất thực; 3. Khất thực tuần",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "3:35": {
+   "page": 3,
+   "idx": 35,
+   "box": [
+    73.0,
+    4655.0,
+    3050.0,
+    4773.0
+   ],
+   "merged": "Sau buổi trưa không dùng các chất bố dưỡng; 7. Mặc y chắp vá; 8. Chỉ dùng có ba y; 9.",
+   "text": "Sau buổi trưa không dùng các chất bổ dưỡng; 7. Mặc y chắp vá; 8. Chỉ dùng có ba y; 9.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "3:36": {
+   "page": 3,
+   "idx": 36,
+   "box": [
+    73.0,
+    4750.0,
+    3061.0,
+    4868.0
+   ],
+   "merged": "Ở những nơi nghĩa trang; 10. Nghỉ ngơi bên gốc cây; 11. Ngôi chỗ khoảng đất trống;",
+   "text": "Ở những nơi nghĩa trang; 10. Nghỉ ngơi bên gốc cây; 11. Ngồi chỗ khoảng đất trống;",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "5:15": {
+   "page": 5,
+   "idx": 15,
+   "box": [
+    1556.0,
+    2420.0,
+    1618.0,
+    2482.0
+   ],
+   "merged": "X",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "5:16": {
+   "page": 5,
+   "idx": 16,
+   "box": [
+    1465.0,
+    2532.0,
+    1709.0,
+    2611.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "6:21": {
+   "page": 6,
+   "idx": 21,
+   "box": [
+    458.0,
+    3075.0,
+    1709.0,
+    3188.0
+   ],
+   "merged": "Gan dạ cùng mình chữ sao.",
+   "text": "Gan dạ cùng mình chứ sao.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "6:23": {
+   "page": 6,
+   "idx": 23,
+   "box": [
+    560.0,
+    3333.0,
+    2083.0,
+    3468.0
+   ],
+   "merged": "Miệng tọ huyết hồng phun Phật tổ,",
+   "text": "Miệng tợ huyết hồng phun Phật tổ,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "6:28": {
+   "page": 6,
+   "idx": 28,
+   "box": [
+    463.0,
+    4072.0,
+    3271.0,
+    4213.0
+   ],
+   "merged": "1. Lang Gia: Thiền sư đời Bắc Tống, hiệu Tuệ Giác, đắc pháp với Thiền sư Phần",
+   "text": "1. Lang Gia: Thiền sư đời Bắc Tống, hiệu Tuệ Giác, đắc pháp với Thiền sư Phần",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "6:29": {
+   "page": 6,
+   "idx": 29,
+   "box": [
+    282.0,
+    4173.0,
+    3271.0,
+    4314.0
+   ],
+   "merged": "Dương Thiện Chiêu, sau về ở núi Lang Gia, xiến dương Tông phái Lâm Tế. Người đời",
+   "text": "Dương Thiện Chiêu, sau về ở núi Lang Gia, xiển dương Tông phái Lâm Tế. Người đời",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "6:31": {
+   "page": 6,
+   "idx": 31,
+   "box": [
+    458.0,
+    4364.0,
+    3282.0,
+    4499.0
+   ],
+   "merged": "Linh Vân: Thiền sư đời Đường, hiệu là Chí Cần, nối dòng pháp của Thiền sư",
+   "text": "2. Linh Vân: Thiền sư đời Đường, hiệu là Chí Cần, nối dòng pháp của Thiền sư",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "6:32": {
+   "page": 6,
+   "idx": 32,
+   "box": [
+    288.0,
+    4464.0,
+    3282.0,
+    4594.0
+   ],
+   "merged": "Đại An ở Trường Khánh. Ban đầu Sư ở núi Quy Sơn, nhận thấy hoa đào nở mà giác",
+   "text": "Đại An ở Trường Khánh. Ban đầu Sư ở núi Quy Sơn, nhận thấy hoa đào nở mà giác",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "6:34": {
+   "page": 6,
+   "idx": 34,
+   "box": [
+    463.0,
+    4655.0,
+    3265.0,
+    4790.0
+   ],
+   "merged": "3. A tỳ ngục: Từ dịch âm của chữ Phạn Avìci, Hán dịch là Vô gián địa ngục.",
+   "text": "3. A tỳ ngục: Từ dịch âm của chữ Phạn Avìci, Hán dịch là Vô gián địa ngục.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "6:35": {
+   "page": 6,
+   "idx": 35,
+   "box": [
+    288.0,
+    4750.0,
+    3259.0,
+    4885.0
+   ],
+   "merged": "Nghĩa là tội nhân trong cõi này bị hành hạ đau khổ liên tục, không bao giờ gián đoạn.",
+   "text": "Nghĩa là tội nhân trong cõi này bị hành hạ đau khổ liên tục, không bao giờ gián đoạn.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "7:22": {
+   "page": 7,
+   "idx": 22,
+   "box": [
+    255.0,
+    3126.0,
+    1743.0,
+    3221.0
+   ],
+   "merged": "Dồn mây tụ tuyết bên trời thẳm,",
+   "text": "Dồn mây tụ tuyết bên trời thẳm,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "7:29": {
+   "page": 7,
+   "idx": 29,
+   "box": [
+    1533.0,
+    4084.0,
+    1590.0,
+    4146.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "7:30": {
+   "page": 7,
+   "idx": 30,
+   "box": [
+    1629.0,
+    4202.0,
+    1686.0,
+    4258.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "7:31": {
+   "page": 7,
+   "idx": 31,
+   "box": [
+    1437.0,
+    4207.0,
+    1494.0,
+    4263.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "8:8": {
+   "page": 8,
+   "idx": 8,
+   "box": [
+    543.0,
+    1356.0,
+    1324.0,
+    1457.0
+   ],
+   "merged": "Trăng vằng vặc.",
+   "text": "Trăng vằng vặc.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "8:10": {
+   "page": 8,
+   "idx": 10,
+   "box": [
+    549.0,
+    1641.0,
+    2801.0,
+    1737.0
+   ],
+   "merged": "Chờ có bám vào đó, bám vào đó sẽ ăn ba mươi gậy.",
+   "text": "Chớ có bám vào đó, bám vào đó sẽ ăn ba mươi gậy.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "8:15": {
+   "page": 8,
+   "idx": 15,
+   "box": [
+    1833.0,
+    2487.0,
+    1890.0,
+    2549.0
+   ],
+   "merged": "X",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "8:16": {
+   "page": 8,
+   "idx": 16,
+   "box": [
+    1884.0,
+    2611.0,
+    1952.0,
+    2661.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "8:17": {
+   "page": 8,
+   "idx": 17,
+   "box": [
+    1765.0,
+    2611.0,
+    1833.0,
+    2661.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "9:6": {
+   "page": 9,
+   "idx": 6,
+   "box": [
+    68.0,
+    1148.0,
+    3055.0,
+    1261.0
+   ],
+   "merged": "tàng; 10. Thân tròn, thẳng như cây ni câu lô đà; 11. Mỗi lỗ chân lông chỉ có một sợi",
+   "text": "tàng; 10. Thân tròn, thẳng như cây ni câu lô đà; 11. Mỗi lỗ chân lông chỉ có một sợi",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "9:9": {
+   "page": 9,
+   "idx": 9,
+   "box": [
+    62.0,
+    1428.0,
+    3050.0,
+    1535.0
+   ],
+   "merged": "17. Dưới hai nách bằng, đẹp; 18. Phần trên thân như sư tử; 19. Thân hình đẹp dẽ,",
+   "text": "17. Dưới hai nách bằng, đẹp; 18. Phần trên thân như sư tử; 19. Thân hình đẹp dẽ,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "10:26": {
+   "page": 10,
+   "idx": 26,
+   "box": [
+    1550.0,
+    3653.0,
+    1596.0,
+    3703.0
+   ],
+   "merged": "3",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "11:10": {
+   "page": 11,
+   "idx": 10,
+   "box": [
+    1805.0,
+    1541.0,
+    1850.0,
+    1602.0
+   ],
+   "merged": "5",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "11:20": {
+   "page": 11,
+   "idx": 20,
+   "box": [
+    854.0,
+    2604.0,
+    1523.0,
+    2735.0
+   ],
+   "merged": "Ồn ào lải nhải.",
+   "text": "Ồn ào lải nhải.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "12:6": {
+   "page": 12,
+   "idx": 6,
+   "box": [
+    1811.0,
+    1193.0,
+    1867.0,
+    1249.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "12:7": {
+   "page": 12,
+   "idx": 7,
+   "box": [
+    1743.0,
+    1305.0,
+    1941.0,
+    1373.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "12:28": {
+   "page": 12,
+   "idx": 28,
+   "box": [
+    815.0,
+    4028.0,
+    1732.0,
+    4135.0
+   ],
+   "merged": "“Số đời thực ám đạm",
+   "text": "“Sổ đời thực ảm đạm",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "16:4": {
+   "page": 16,
+   "idx": 4,
+   "box": [
+    419.0,
+    1064.0,
+    3067.0,
+    1160.0
+   ],
+   "merged": "sao chép lại, và đệ tử chân truyền là Huyền Quang khảo đính)",
+   "text": "sao chép lại, và đệ tử chân truyền là Huyền Quang khảo đính)",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "21:10": {
+   "page": 21,
+   "idx": 10,
+   "box": [
+    57.0,
+    1636.0,
+    3027.0,
+    1748.0
+   ],
+   "merged": "chùa Thiên Linh, phủ An Hoa, giảng Đại tuệ ngữ lục. Nhân lúc nghỉ",
+   "text": "chùa Thiên Linh, phủ An Hoa, giảng Đại tuệ ngữ lục. Nhân lúc nghỉ",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "25:33": {
+   "page": 25,
+   "idx": 33,
+   "box": [
+    113.0,
+    4823.0,
+    2914.0,
+    4941.0
+   ],
+   "merged": "(1329 – 1357). Minh Tông cũng là một nhà thơ có nhiều nét đặc sắc của đời Trần.",
+   "text": "(1329 – 1357). Minh Tông cũng là một nhà thơ có nhiều nét đặc sắc của đời Trần.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "26:26": {
+   "page": 26,
+   "idx": 26,
+   "box": [
+    266.0,
+    3770.0,
+    3231.0,
+    3865.0
+   ],
+   "merged": "Mai tôn trí vào chỗ đất mà trước đó Sư đã bảo họ làm săn. Thượng",
+   "text": "Mai tôn trí vào chỗ đất mà trước đó Sư đã bảo họ làm sẵn. Thượng",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "31:14": {
+   "page": 31,
+   "idx": 14,
+   "box": [
+    611.0,
+    2078.0,
+    1760.0,
+    2185.0
+   ],
+   "merged": "Tam túc chi điểu quán chỉ",
+   "text": "Tam túc chi điểu quán chỉ",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "32:28": {
+   "page": 32,
+   "idx": 28,
+   "box": [
+    430.0,
+    3938.0,
+    3231.0,
+    4067.0
+   ],
+   "merged": "Nhìn ra thì học sĩ lưỡng quốc Trạng nguyên Mạc Đĩnh Chi. Vua",
+   "text": "Nhìn ra thì học sĩ lưỡng quốc Trạng nguyên Mạc Đĩnh Chi. Vua",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "36:6": {
+   "page": 36,
+   "idx": 6,
+   "box": [
+    255.0,
+    1087.0,
+    3214.0,
+    1199.0
+   ],
+   "merged": "Sư ngẩng lên trời than thở, lên đàn ba lần, xuống đàn ba lần rồi",
+   "text": "Sư ngẩng lên trời than thở, lên đàn ba lần, xuống đàn ba lần rồi",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "36:25": {
+   "page": 36,
+   "idx": 25,
+   "box": [
+    1471.0,
+    3541.0,
+    3197.0,
+    3636.0
+   ],
+   "merged": "Đỗ Văn Hỷ – Trần Thị Bằng Thanh dịch, chú",
+   "text": "Đỗ Văn Hỷ – Trần Thị Bằng Thanh dịch, chú",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  }
+ }
+}

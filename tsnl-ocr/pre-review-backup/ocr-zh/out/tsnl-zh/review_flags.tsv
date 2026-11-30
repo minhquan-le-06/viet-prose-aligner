@@ -1,0 +1,80 @@
+page	idx	type	flags	edits	text
+912	2	punct	punct_added		竹林香壇嗣法弟子小頭陀法螺普慧編。
+912	4	both	char_voted,punct_voted	大→次@5	一日師燕居次門僧侍立時有僧問。
+912	5	both	char_disagree,punct_added	啐?咨/谷@1	唘啐上士某為生死事太無常迅速。
+912	6	punct	punct_added		未審此身生從何來死從何去師云。
+912	7	punct	punct_voted		長空縱使雙飛轂巨海何妨一點漚。
+912	8	both	char_extra,marker_removed	!エコーキング@2	一一エコーキング
+912	9	both	char_extra,punct_added	!士子@1	□士子。
+913	0	char	char_extra	!月右@2	十三月右
+913	10	punct	punct_added		何處更追尋。
+914	0	char	char_extra	!吉@1	□吉□□
+914	6	char	char_voted	日→曰@2	身師曰出入牛洩內鑽研馬糞中進
+914	8	char	char_extra	!曰@0	曰是清淨身聽吾偈曰
+915	0	char	char_disagree	塵?𦊱/罣@3	法身無塵礙
+916	0	punct	punct_voted		命意旨如何。僧無語。師喝出問水潦
+916	1	char	char_disagree,char_voted	蹕?蹬/蹍@12 躚→蹋@13	和尙初參馬祖問西來意祖一蹕蹋
+916	3	char	char_disagree	蹐?蹬/踏@7	麽生師云龍象蹴蹐非驢所堪進云
+916	7	punct	punct_added		師以偈示之。
+917	1	punct	punct_voted		問啓咨上士。靑靑翠竹總是法身是
+917	4	char	char_voted	我→作@0	作麽生師云桃花不是菩提樹何事
+918	2	char	char_voted	覓→兒@9	深進云歸宗道大似猫兒意作麽生
+918	3	char	char_voted	蓬→逢@7	師云口說不是身逢進云智堅道大
+918	6	char	char_voted	麥→麽@0	麽生師云狗子進云南泉道是箇大
+919	0	char	char_extra	!金@3	二二二金
+919	3	char	char_voted	災→父@6	麽生。師云漁父失金梭進云。如何是
+919	5	char	char_disagree	劒?釧/釣@17	進云。法身與色身。是同是別。師云。劒
+919	6	punct	punct_voted		著龍泉號。珠稱琥珀天問世尊道。四
+920	1	char	char_voted	壞→甕@9	不向蒲萄酒。稀逢破甕人。進云如何
+920	2	punct	punct_disagree		理會師云：大廈一夜眠，長江同渡船。
+921	0	char	char_extra	!眔@0 !指錘主人@2	眔三指錘主人
+921	2	char	char_disagree,char_inserted	篳?箪/箠@0 +師@15	篳篥吹進云。恁麼則無識亦無知。師
+921	3	char	char_disagree	羽?豺/召@13	云孔諲未進追風識薛燭非資截羽
+921	5	char	char_disagree	抱?兔@0	抱裸
+921	8	char	char_voted	唘→啓@0	啓問如何上士家風師云閑拋巖果
+922	1	char	char_disagree	葚?髭/揀@5	何師云水中葚味色裏膠清進云如
+922	2	char	char_extra	!23@0	23
+922	7	char	char_voted	玉→王@8	習定時如何師云君王下軾鬬蛙池
+922	9	both	char_extra,marker_removed	!王子去專@3	一二十王子去專
+922	10	char	char_extra	!父丁@2	□□父丁
+923	3	char	char_voted	人→久@9	即是空意旨如何師良久云會麽進
+923	6	punct	punct_voted		貌麽。進云無。師云何謂空卽是色。進
+923	7	punct	punct_added		云畢竟如何師云色本無空空本無。
+924	3	both	char_extra,punct_added	!正@0	正頌古舉涅槃經云諸行無常是生。
+924	4	punct	punct_added		滅法師云谁生滅頌曰。
+924	5	punct	punct_added		諸行無常。是生滅法。三界雨蒙蒙十。
+924	6	punct	punct_added		方風颯颯凡聖不同居龍蛇非混雜。
+924	7	char	char_voted	崟→空@6	諸行無常一切空生滅之心誰問答
+925	0	char	char_extra	!言鍾@1	一言鍾
+925	1	char	char_disagree,char_extra	驄?軃/驢@3 !雲@7 咻?喘@13	若逢凍驄老瞿曇雲未免欄胷踏咻
+925	3	char	char_voted	攢→攬@16	舉生滅滅已。寂滅爲樂。師云。淵明攬
+925	6	char	char_disagree	僣?楷@1	舊僣
+926	0	punct	punct_disagree		謀略。咦。
+926	1	char	char_disagree	楚?恐@0	楚荻
+926	2	char	char_disagree	萩?菽/薪@5	若也不因迷萩岸。胡爲得到武陵溪
+926	4	char	char_disagree	日?目/曰@3	一笑頌日。
+926	9	both	char_extra,marker_removed	!吾录@1	二吾录
+928	0	char	char_extra	!耳丁@0	耳丁
+928	1	both	char_inserted,marker_removed,punct_voted	+一@4	出序品第一上下無等匹。智者無實
+928	7	both	char_disagree,punct_disagree	貝?目@0	貝
+929	0	char	char_extra	!丁辰金武印@1	三丁辰金武印
+929	1	char	char_extra	!父丁@0	父丁一
+929	7	char	char_extra	!日@3	工夫頌日
+930	0	char	char_inserted	+山@9	舉潙山封一面鏡寄仰山山上堂提
+930	4	char	char_voted	日→曰@2	乘頌曰
+931	0	punct	punct_voted		千般物。心上緣生萬慮憂頌曰。
+931	4	punct	punct_disagree		祖師曰。祖佛俱不禮，塔主曰。祖佛與
+931	6	char	char_extra	!舊加@0	舊加
+931	8	char	char_disagree	師?盱@10	一重拂袖等閑行塔主購師汗不生
+932	0	char	char_disagree	環?璅/瑣@13 珠?瑛/瑣@14	佛祖到頭俱不禮。秋光曉澗玉環珠。
+932	3	char	char_voted	日→曰@3	無語頌曰
+932	8	punct	marker_removed		十一一十六
+932	9	char	char_extra	!亖年货@1	十亖年货
+933	3	char	char_extra	!图片中没有文字@0	图片中没有文字。
+933	7	punct	punct_voted		師乃趨出。師云。一箇將以暴兵當無
+934	1	punct	punct_voted		纔了千槍酣戰解又聞萬馬撼秋聲。
+934	3	char	char_voted	日→曰@9	尼女家不用開堂。尼曰。龍女八歲成
+934	7	char	char_voted	日→曰@2	道頌曰
+935	1	both	char_extra,marker_removed	!父癸@1	□父癸
+935	2	punct	marker_removed		打趁野狐精意旨前三一
+935	3	char	char_extra	!興@1	一興後

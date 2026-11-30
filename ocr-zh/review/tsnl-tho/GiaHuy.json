@@ -1,0 +1,154 @@
+{
+ "items": {
+  "20:0": {
+   "applied": true,
+   "at": "2026-11-26T23:21:37",
+   "base": "示修西方輩",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:qwen:length 5 of 3",
+    "row_drift:hpage:length 5 of 3",
+    "row_single",
+    "row_length:4 of 3"
+   ],
+   "idx": 0,
+   "orig": "示修方輩",
+   "page": 20,
+   "text": "示修西方輩"
+  },
+  "20:1": {
+   "applied": true,
+   "at": "2026-11-26T23:22:05",
+   "base": "心内彌陀紫磨軀",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:qwen:length 7 of 3",
+    "row_drift:hpage:length 7 of 3",
+    "row_drift:cols:length 6 of 3",
+    "row_all_drift",
+    "row_length:6 of 3"
+   ],
+   "idx": 1,
+   "orig": "心彌陀紫磨軀",
+   "page": 20,
+   "text": "心内彌陀紫磨軀"
+  },
+  "20:2": {
+   "applied": true,
+   "at": "2026-11-26T23:22:16",
+   "base": "東西南北法身周",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:qwen:length 7 of 3",
+    "row_drift:hpage:length 7 of 3",
+    "row_drift:cols:length 7 of 3",
+    "row_all_drift",
+    "row_length:7 of 3"
+   ],
+   "idx": 2,
+   "orig": "東西南北法身周",
+   "page": 20,
+   "text": "東西南北法身周"
+  },
+  "20:3": {
+   "applied": true,
+   "at": "2026-11-26T23:22:22",
+   "base": "長空只見孤輪月",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:qwen:length 7 of 3",
+    "row_drift:hpage:length 7 of 3",
+    "row_drift:cols:length 7 of 3",
+    "row_all_drift",
+    "row_length:7 of 3"
+   ],
+   "idx": 3,
+   "orig": "長空只見孤輪月",
+   "page": 20,
+   "text": "長空只見孤輪月"
+  },
+  "20:4": {
+   "applied": true,
+   "at": "2026-11-26T23:22:29",
+   "base": "剎海澄澄夜漫秋",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:qwen:length 7 of 3",
+    "row_drift:hpage:length 7 of 3",
+    "row_drift:cols:length 7 of 3",
+    "row_all_drift",
+    "row_length:7 of 3"
+   ],
+   "idx": 4,
+   "orig": "剎海澄澄夜漫秋",
+   "page": 20,
+   "text": "剎海澄澄夜漫秋"
+  },
+  "28:2": {
+   "applied": true,
+   "at": "2026-11-26T23:22:40",
+   "base": "肯羨醫王與鬼王",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_drift:hpage:unlike the others"
+   ],
+   "idx": 2,
+   "orig": "肯羨醫王與鬼王",
+   "page": 28,
+   "text": "肯羨醫王與鬼王"
+  },
+  "39:2": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "杖策優遊兮方外方",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [],
+   "idx": 2,
+   "orig": "杖策優遊兮方外",
+   "page": 39,
+   "text": "杖策優遊兮方外方"
+  },
+  "41:0": {
+   "applied": true,
+   "at": "2026-11-27T00:13:38",
+   "base": "生死閑而已",
+   "by": "GiaHuy",
+   "done": true,
+   "edits": [],
+   "flags": [],
+   "idx": 0,
+   "orig": "生死閑已",
+   "page": 41,
+   "text": "生死閑而已"
+  },
+  "41:2": {
+   "applied": true,
+   "at": "2026-11-26T23:22:51",
+   "base": "心之滅兮生死滅",
+   "by": "?",
+   "done": true,
+   "edits": [],
+   "flags": [
+    "row_disagree"
+   ],
+   "idx": 2,
+   "orig": "心之滅兮生死滅",
+   "page": 41,
+   "text": "心之滅兮生死滅"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+page	idx	type	flags	edits	text
+20	0	char	row_drift:qwen:length 5 of 3,row_drift:hpage:length 5 of 3,row_single,row_length:4 of 3		示修方輩
+20	1	char	row_drift:qwen:length 7 of 3,row_drift:hpage:length 7 of 3,row_drift:cols:length 6 of 3,row_all_drift,row_length:6 of 3		心彌陀紫磨軀
+20	2	char	row_drift:qwen:length 7 of 3,row_drift:hpage:length 7 of 3,row_drift:cols:length 7 of 3,row_all_drift,row_length:7 of 3		東西南北法身周
+20	3	char	row_drift:qwen:length 7 of 3,row_drift:hpage:length 7 of 3,row_drift:cols:length 7 of 3,row_all_drift,row_length:7 of 3		長空只見孤輪月
+20	4	char	row_drift:qwen:length 7 of 3,row_drift:hpage:length 7 of 3,row_drift:cols:length 7 of 3,row_all_drift,row_length:7 of 3		剎海澄澄夜漫秋
+28	2	char	row_drift:hpage:unlike the others		肯羨醫王與鬼王
+41	2	char	row_disagree		心之滅兮生死滅

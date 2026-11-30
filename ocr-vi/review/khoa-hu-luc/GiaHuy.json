@@ -1,0 +1,6020 @@
+{
+ "pdf": "../ttvh2-ocr/khoa-hu-luc/vi/vi.pdf",
+ "items": {
+  "1:14": {
+   "page": 1,
+   "idx": 14,
+   "box": [
+    605.0,
+    2482.0,
+    2350.0,
+    2560.0
+   ],
+   "merged": "Quyến trung gồm các bài về khóa lễ ban ngày.",
+   "text": "Quyển trung gồm các bài về khóa lễ ban ngày.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "3:10": {
+   "page": 3,
+   "idx": 10,
+   "box": [
+    328.0,
+    2229.0,
+    3277.0,
+    2342.0
+   ],
+   "merged": "Mù mù mịt mịt, nào biết nào hay; luẩn quẩn loanh quanh, chẳng giác",
+   "text": "Mù mù mịt mịt, nào biết nào hay; luẩn quẩn loanh quanh, chẳng giác",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "3:14": {
+   "page": 3,
+   "idx": 14,
+   "box": [
+    497.0,
+    2919.0,
+    3283.0,
+    3025.0
+   ],
+   "merged": "2. Tứ đại: bốn yếu tố tạo ra vạn vật theo quan niệm của triết học Phật giáo, đó",
+   "text": "2. Tứ đại: bốn yếu tố tạo ra vạn vật theo quan niệm của triết học Phật giáo, đó",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "3:16": {
+   "page": 3,
+   "idx": 16,
+   "box": [
+    491.0,
+    3109.0,
+    3289.0,
+    3221.0
+   ],
+   "merged": "3. Ngũ uẩn (còn gọi là ngũ ẩm): sắc, thụ, tưởng, hành, thức, những mối tương",
+   "text": "3. Ngũ uẩn (còn gọi là ngũ ẩm): sắc, thụ, tưởng, hành, thức, những mối tương",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "3:18": {
+   "page": 3,
+   "idx": 18,
+   "box": [
+    333.0,
+    3316.0,
+    2204.0,
+    3406.0
+   ],
+   "merged": "thích khác coi ngũ uẩn là: đất, nước, lửa, gió và ý thức.",
+   "text": "thích khác coi ngũ uẩn là: đất, nước, lửa, gió và ý thức.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "3:19": {
+   "page": 3,
+   "idx": 19,
+   "box": [
+    503.0,
+    3400.0,
+    3288.0,
+    3507.0
+   ],
+   "merged": "4. Hư vọng: giả, không có thật. Đạo Phật quan niệm thế giới vạn vật không có",
+   "text": "4. Hư vọng: giả, không có thật. Đạo Phật quan niệm thế giới vạn vật không có",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "5:1": {
+   "page": 5,
+   "idx": 1,
+   "box": [
+    288.0,
+    471.0,
+    3237.0,
+    566.0
+   ],
+   "merged": "thai bao bọc; bất luận một nhà trăm họ, thảy đều là lò bẽ nấu nung.",
+   "text": "thai bao bọc; bất luận một nhà trăm họ, thảy đều là lò bễ nấu nung.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "5:8": {
+   "page": 5,
+   "idx": 8,
+   "box": [
+    458.0,
+    1316.0,
+    3243.0,
+    1423.0
+   ],
+   "merged": "Tướng sinh của con người là mùa xuân trong năm. Khỏe khoắn",
+   "text": "Tướng sinh của con người là mùa xuân trong năm. Khỏe khoắn",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "5:21": {
+   "page": 5,
+   "idx": 21,
+   "box": [
+    452.0,
+    3154.0,
+    3237.0,
+    3232.0
+   ],
+   "merged": "bẽ: dịch chữ thác thược của Lão Tử. Lão Tử ví khoảng không gian giữa trời",
+   "text": "1. Lò bễ: dịch chữ thác thược của Lão Tử. Lão Tử ví khoảng không gian giữa trời",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "5:22": {
+   "page": 5,
+   "idx": 22,
+   "box": [
+    282.0,
+    3260.0,
+    3232.0,
+    3322.0
+   ],
+   "merged": "và đất như cái bẽ lò rèn, nhào nặn nên muôn vật. Lão Tử: nhà triết học vĩ đại của",
+   "text": "và đất như cái bễ lò rèn, nhào nặn nên muôn vật. Lão Tử: nhà triết học vĩ đại của",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "6:16": {
+   "page": 6,
+   "idx": 16,
+   "box": [
+    864.0,
+    2700.0,
+    2497.0,
+    2807.0
+   ],
+   "merged": "Phong trần thất thểu lầm thêm khách,",
+   "text": "Phong trần thất thểu lầm thêm khách,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "6:18": {
+   "page": 6,
+   "idx": 18,
+   "box": [
+    1853.0,
+    3064.0,
+    1915.0,
+    3120.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "6:19": {
+   "page": 6,
+   "idx": 19,
+   "box": [
+    1944.0,
+    3182.0,
+    2006.0,
+    3238.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "6:20": {
+   "page": 6,
+   "idx": 20,
+   "box": [
+    1763.0,
+    3182.0,
+    1825.0,
+    3238.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "8:15": {
+   "page": 8,
+   "idx": 15,
+   "box": [
+    1836.0,
+    2616.0,
+    1893.0,
+    2678.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "8:16": {
+   "page": 8,
+   "idx": 16,
+   "box": [
+    1893.0,
+    2728.0,
+    1983.0,
+    2795.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "8:24": {
+   "page": 8,
+   "idx": 24,
+   "box": [
+    587.0,
+    4128.0,
+    3363.0,
+    4286.0
+   ],
+   "merged": "1. Cây dâu, cây du: theo thần thoại Trung Quốc thì mặt trời lặn ở dưới gốc cây",
+   "text": "1. Cây dâu, cây du: theo thần thoại Trung Quốc thì mặt trời lặn ở dưới gốc cây",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "8:25": {
+   "page": 8,
+   "idx": 25,
+   "box": [
+    406.0,
+    4223.0,
+    3368.0,
+    4387.0
+   ],
+   "merged": "tang (cây dâu), cây du. Khi mặt trời sắp lặn, ánh sáng còn vương lại ở ngọn cây dâu,",
+   "text": "tang (cây dâu), cây du. Khi mặt trời sắp lặn, ánh sáng còn vương lại ở ngọn cây dâu,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "8:26": {
+   "page": 8,
+   "idx": 26,
+   "box": [
+    412.0,
+    4324.0,
+    3069.0,
+    4482.0
+   ],
+   "merged": "cây du. Vì thế người ta thường dùng hai chữ đó để chỉ cảnh chiều hay tuổi già.",
+   "text": "cây du. Vì thế người ta thường dùng hai chữ đó để chỉ cảnh chiều hay tuổi già.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "10:9": {
+   "page": 10,
+   "idx": 9,
+   "box": [
+    1729.0,
+    1675.0,
+    1785.0,
+    1737.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "10:10": {
+   "page": 10,
+   "idx": 10,
+   "box": [
+    1819.0,
+    1793.0,
+    1881.0,
+    1854.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "10:11": {
+   "page": 10,
+   "idx": 11,
+   "box": [
+    1627.0,
+    1798.0,
+    1695.0,
+    1854.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "10:20": {
+   "page": 10,
+   "idx": 20,
+   "box": [
+    271.0,
+    3165.0,
+    3226.0,
+    3294.0
+   ],
+   "merged": "nhà rộng có làm chi; ngọc dụn vàng kho thôi cũng bỏ. Dạ đài khép",
+   "text": "nhà rộng có làm chi; ngọc đụn vàng kho thôi cũng bỏ. Dạ đài khép",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "11:7": {
+   "page": 11,
+   "idx": 7,
+   "box": [
+    2588.0,
+    1143.0,
+    2616.0,
+    1182.0
+   ],
+   "merged": "2",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "12:17": {
+   "page": 12,
+   "idx": 17,
+   "box": [
+    322.0,
+    2739.0,
+    3277.0,
+    2846.0
+   ],
+   "merged": "dỡn lại, giống sống mà thôi; buông thả, thu hồi, thực là xác chết. Bát",
+   "text": "dỡn lại, giống sống mà thôi; buông thả, thu hồi, thực là xác chết. Bắt",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "13:4": {
+   "page": 13,
+   "idx": 4,
+   "box": [
+    396.0,
+    829.0,
+    3362.0,
+    924.0
+   ],
+   "merged": "mộng. Tim gan đau đớn; giống nỗi oan thù. Cơ thể héo rầu; khác nào",
+   "text": "mộng. Tim gan đau đớn; giống nỗi oan thù. Cơ thể héo rầu; khác nào",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "13:12": {
+   "page": 13,
+   "idx": 12,
+   "box": [
+    384.0,
+    1770.0,
+    3356.0,
+    1877.0
+   ],
+   "merged": "quạ rỉa, chó tha. Người người đều bịt mũi đi qua; con hiếu phải lấy",
+   "text": "quạ rỉa, chó tha. Người người đều bịt mũi đi qua; con hiếu phải lấy",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "13:15": {
+   "page": 13,
+   "idx": 15,
+   "box": [
+    390.0,
+    2134.0,
+    3356.0,
+    2230.0
+   ],
+   "merged": "non quạnh. Xưa kia má hồng tóc thắm; ngày nay xương trắng tro",
+   "text": "non quạnh. Xưa kia má hồng tóc thắm; ngày nay xương trắng tro",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "17:14": {
+   "page": 17,
+   "idx": 14,
+   "box": [
+    373.0,
+    2067.0,
+    3339.0,
+    2162.0
+   ],
+   "merged": "bổng. Gây thù tích oán; cắn xé lẫn nhau. Bấy giờ dù biết hối; học",
+   "text": "bỏng. Gây thù tích oán; cắn xé lẫn nhau. Bấy giờ dù biết hối; học",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "18:10": {
+   "page": 18,
+   "idx": 10,
+   "box": [
+    271.0,
+    1809.0,
+    1166.0,
+    1905.0
+   ],
+   "merged": "Ấn, trụ trì ở chùa Lư Sơn.",
+   "text": "Ấn, trụ trì ở chùa Lư Sơn.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "18:12": {
+   "page": 18,
+   "idx": 12,
+   "box": [
+    265.0,
+    1983.0,
+    3243.0,
+    2101.0
+   ],
+   "merged": "đại Nho, rất ghét đạo Phật, từng viết bài Nguyên đạo để phê phán. Vì bài văn này,",
+   "text": "đại Nho, rất ghét đạo Phật, từng viết bài Nguyên đạo để phê phán. Vì bài văn này,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "18:13": {
+   "page": 18,
+   "idx": 13,
+   "box": [
+    265.0,
+    2084.0,
+    3249.0,
+    2202.0
+   ],
+   "merged": "ông bị Đường Hiến Tông giận đầy ra Triều Châu. Ở đây ông không có bạn phải viết",
+   "text": "ông bị Đường Hiến Tông giận đầy ra Triều Châu. Ở đây ông không có bạn phải viết",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "18:23": {
+   "page": 18,
+   "idx": 23,
+   "box": [
+    442.0,
+    3075.0,
+    3254.0,
+    3193.0
+   ],
+   "merged": "6. Lục tổ: tức sư tổ Tuệ Năng (713), kế nghiệp thiền sư Hoằng Nhẫn – tổ thứ",
+   "text": "6. Lục tổ: tức sư tổ Tuệ Năng (?-713), kế nghiệp thiền sư Hoằng Nhẫn – tổ thứ",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "18:29": {
+   "page": 18,
+   "idx": 29,
+   "box": [
+    276.0,
+    3686.0,
+    3083.0,
+    3798.0
+   ],
+   "merged": "thần thông biến hóa. Trước cửa chùa thường có ba con qua nghe kinh và báo sáng.",
+   "text": "thần thông biến hóa. Trước cửa chùa thường có ba con quạ nghe kinh và báo sáng.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "18:30": {
+   "page": 18,
+   "idx": 30,
+   "box": [
+    442.0,
+    3781.0,
+    3254.0,
+    3899.0
+   ],
+   "merged": "9. Tu bồ đề: là một đề tử của Phật. Khi ông ngồi nhập định ở núi Kim Sơn",
+   "text": "9. Tu bồ đề: là một đề tử của Phật. Khi ông ngồi nhập định ở núi Kim Sơn",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "18:31": {
+   "page": 18,
+   "idx": 31,
+   "box": [
+    276.0,
+    3893.0,
+    1337.0,
+    4000.0
+   ],
+   "merged": "thường thấy Đế Thích rải hoa.",
+   "text": "thường thấy Đế Thích rải hoa.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "18:37": {
+   "page": 18,
+   "idx": 37,
+   "box": [
+    447.0,
+    4476.0,
+    3260.0,
+    4594.0
+   ],
+   "merged": "11. Phổ Hóa: Thiền sư cổ quái nhất trong Thiền sư Trung Hoa đời Đường. Một",
+   "text": "11. Phổ Hóa: Thiền sư cổ quái nhất trong Thiền sư Trung Hoa đời Đường. Một",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "18:38": {
+   "page": 18,
+   "idx": 38,
+   "box": [
+    276.0,
+    4577.0,
+    3260.0,
+    4695.0
+   ],
+   "merged": "hôm sư đánh mõ rao mời dân chúng đến xem sư chết. Đúng ngày sư chui vào quan tài",
+   "text": "hôm sư đánh mõ rao mời dân chúng đến xem sư chết. Đúng ngày sư chui vào quan tài",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "18:39": {
+   "page": 18,
+   "idx": 39,
+   "box": [
+    282.0,
+    4677.0,
+    3254.0,
+    4796.0
+   ],
+   "merged": "đậy nắp lại; mọi người đồ xô đến mở nắp áo quan thì không thấy sư đâu, chỉ nghe",
+   "text": "đậy nắp lại; mọi người đổ xô đến mở nắp áo quan thì không thấy sư đâu, chỉ nghe",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "19:13": {
+   "page": 19,
+   "idx": 13,
+   "box": [
+    514.0,
+    2101.0,
+    3282.0,
+    2179.0
+   ],
+   "merged": "Hòa thượng Ngưỡng Sơn: tên là Tuệ Tĩnh (807-883), xuất gia từ năm 14 tuổi,",
+   "text": "1. Hòa thượng Ngưỡng Sơn: tên là Tuệ Tĩnh (807-883), xuất gia từ năm 14 tuổi,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "19:14": {
+   "page": 19,
+   "idx": 14,
+   "box": [
+    348.0,
+    2202.0,
+    3287.0,
+    2280.0
+   ],
+   "merged": "tu ở núi Đại Ngưỡng Sơn, vì thế thành tên. Ông được tổ Quy Sơn truyền pháp và lập",
+   "text": "tu ở núi Đại Ngưỡng Sơn, vì thế thành tên. Ông được tổ Quy Sơn truyền pháp và lập",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "19:16": {
+   "page": 19,
+   "idx": 16,
+   "box": [
+    514.0,
+    2386.0,
+    3287.0,
+    2482.0
+   ],
+   "merged": "Nhạc dế... Tư Đại: Nhạc dế là chỉ chung quỷ thần. Tư Đại tức Thiền sư Nguyên",
+   "text": "2. Nhạc đế... Tư Đại: Nhạc đế là chỉ chung quỷ thần. Tư Đại tức Thiền sư Nguyên",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "19:18": {
+   "page": 19,
+   "idx": 18,
+   "box": [
+    519.0,
+    2588.0,
+    3287.0,
+    2667.0
+   ],
+   "merged": "Kính Sơn: ngọn núi ở phía Bắc huyện Dư Hàng, có thể thông tới núi Thiền",
+   "text": "3. Kính Sơn: ngọn núi ở phía Bắc huyện Dư Hàng, có thể thông tới núi Thiền",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "21:12": {
+   "page": 21,
+   "idx": 12,
+   "box": [
+    790.0,
+    1849.0,
+    2028.0,
+    1950.0
+   ],
+   "merged": "Ủy tử tham sinh khởi dị tình.",
+   "text": "Ủy tử tham sinh khởi dị tình.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "22:22": {
+   "page": 22,
+   "idx": 22,
+   "box": [
+    2563.0,
+    3467.0,
+    3227.0,
+    3574.0
+   ],
+   "merged": "Bảng Thanh dịch",
+   "text": "Băng Thanh dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "23:24": {
+   "page": 23,
+   "idx": 24,
+   "box": [
+    480.0,
+    3742.0,
+    2503.0,
+    3849.0
+   ],
+   "merged": "4. Dâm thất: chỉ nhà dâm đăng, buông thả chuyện gái trai.",
+   "text": "4. Dâm thất: chỉ nhà dâm đãng, buông thả chuyện gái trai.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "23:29": {
+   "page": 23,
+   "idx": 29,
+   "box": [
+    480.0,
+    4218.0,
+    3277.0,
+    4336.0
+   ],
+   "merged": "6. Châu Quân: có lẽ là nơi nói về Hứa Châu Quân. Ông Đỗ Hiếu Liêm, từng được",
+   "text": "6. Châu Quân: có lẽ là nơi nói về Hứa Châu Quân. Ông Đỗ Hiếu Liêm, từng được",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "23:32": {
+   "page": 23,
+   "idx": 32,
+   "box": [
+    486.0,
+    4504.0,
+    3271.0,
+    4622.0
+   ],
+   "merged": "7. Thán phụ: người đàn bà than. Tương truyền Trương Đạo Lăng thường lấy than",
+   "text": "7. Thán phụ: người đàn bà than. Tương truyền Trương Đạo Lăng thường lấy than",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "23:34": {
+   "page": 23,
+   "idx": 34,
+   "box": [
+    326.0,
+    4728.0,
+    851.0,
+    4807.0
+   ],
+   "merged": "dấu điểm được.",
+   "text": "dấu diếm được.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "23:36": {
+   "page": 23,
+   "idx": 36,
+   "box": [
+    315.0,
+    4896.0,
+    2973.0,
+    5008.0
+   ],
+   "merged": "túc thông, thiện nhĩ thông, tha tâm thông, túc mệnh thông, thiên nhân thông.",
+   "text": "túc thông, thiện nhĩ thông, tha tâm thông, túc mệnh thông, thiên nhãn thông.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "24:2": {
+   "page": 24,
+   "idx": 2,
+   "box": [
+    801.0,
+    784.0,
+    2846.0,
+    897.0
+   ],
+   "merged": "Mang tai thoảng hương mai, má thắm nhụy đào,",
+   "text": "Mang tai thoảng hương mai, má thắm nhụy đào,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "25:15": {
+   "page": 25,
+   "idx": 15,
+   "box": [
+    254.0,
+    2907.0,
+    3210.0,
+    3020.0
+   ],
+   "merged": "chê Phật dèm tăng. Miệng lẩm nhẩm mà hát ca; thân lõa lồ mà",
+   "text": "chê Phật dèm tăng. Miệng lảm nhảm mà hát ca; thân lõa lồ mà",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "32:24": {
+   "page": 32,
+   "idx": 24,
+   "box": [
+    265.0,
+    3664.0,
+    3227.0,
+    3782.0
+   ],
+   "merged": "bóng trăng trong trẻo, nhưng lại thò tay khoắng nước để vớt bóng",
+   "text": "bóng trăng trong trẻo, nhưng lại thò tay khoắng nước để vớt bóng",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "33:21": {
+   "page": 33,
+   "idx": 21,
+   "box": [
+    525.0,
+    3473.0,
+    3310.0,
+    3580.0
+   ],
+   "merged": "Trầm đành lúc rỗi trong muôn việc; đọc kỹ kinh tạng thật sâu",
+   "text": "Trầm đành lúc rỗi trong muôn việc; đọc kỹ kinh tạng thật sâu",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "34:18": {
+   "page": 34,
+   "idx": 18,
+   "box": [
+    226.0,
+    2739.0,
+    3199.0,
+    2868.0
+   ],
+   "merged": "Linh Sơn dặn bảo, đều về một chốn quẩn quanh; Thiếu Thất",
+   "text": "Linh Sơn dặn bảo, đều về một chốn quẩn quanh; Thiếu Thất",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "35:19": {
+   "page": 35,
+   "idx": 19,
+   "box": [
+    646.0,
+    2863.0,
+    3403.0,
+    2941.0
+   ],
+   "merged": "1. Đức Phật: chỉ Thích Ca, xem Cht. ở bài Rộng khuyên mọi người mở lòng bồ đề.",
+   "text": "1. Đức Phật: chỉ Thích Ca, xem Cht. ở bài Rộng khuyên mọi người mở lòng bồ đề.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "36:2": {
+   "page": 36,
+   "idx": 2,
+   "box": [
+    293.0,
+    577.0,
+    3260.0,
+    701.0
+   ],
+   "merged": "gối đá; lúc hứng vui cợt gió vịnh trăng. Nhổn nhơ nơi quán rượu",
+   "text": "gối đá; lúc hứng vui cợt gió vịnh trăng. Nhởn nhơ nơi quán rượu",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "36:3": {
+   "page": 36,
+   "idx": 3,
+   "box": [
+    292.0,
+    689.0,
+    3260.0,
+    818.0
+   ],
+   "merged": "phòng trà; đùa cợt chốn ngò hoa dặm liễu. Rờ rỡ hoa vàng, hết",
+   "text": "phòng trà; đùa cợt chốn ngò hoa dặm liễu. Rờ rỡ hoa vàng, hết",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "36:4": {
+   "page": 36,
+   "idx": 4,
+   "box": [
+    298.0,
+    806.0,
+    3266.0,
+    936.0
+   ],
+   "merged": "thầy là tâm bát nhã, xanh xanh trúc biếc cũng đều là lý chân như.",
+   "text": "thầy là tâm bát nhã, xanh xanh trúc biếc cũng đều là lý chân như",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "36:6": {
+   "page": 36,
+   "idx": 6,
+   "box": [
+    292.0,
+    1036.0,
+    3271.0,
+    1177.0
+   ],
+   "merged": "Quay đầu ngựa sắt lôi về; nắm mũi trâu bùn lùi bước. Nếu không",
+   "text": "Quay đầu ngựa sắt lôi về; nắm mũi trâu bùn lùi bước. Nếu không",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "38:1": {
+   "page": 38,
+   "idx": 1,
+   "box": [
+    751.0,
+    526.0,
+    2293.0,
+    645.0
+   ],
+   "merged": "Mây sinh đỉnh núi bệnh bồng trắng,",
+   "text": "Mây sinh đỉnh núi bềnh bồng trắng,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "38:31": {
+   "page": 38,
+   "idx": 31,
+   "box": [
+    491.0,
+    4408.0,
+    3288.0,
+    4544.0
+   ],
+   "merged": "1. Tiêu Tương: nơi hợp lưu của hai sông Tiêu và sông Tương của Trung Quốc. Cả",
+   "text": "1. Tiêu Tương: nơi hợp lưu của hai sông Tiêu và sông Tương của Trung Quốc. Cả",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "38:32": {
+   "page": 38,
+   "idx": 32,
+   "box": [
+    320.0,
+    4509.0,
+    3299.0,
+    4645.0
+   ],
+   "merged": "câu này tác giả muốn nói tính thuần nhất-nhất như-cua bản thể vũ trụ, giống như",
+   "text": "câu này tác giả muốn nói tính thuần nhất-nhất như-của bản thể vũ trụ, giống như",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "38:34": {
+   "page": 38,
+   "idx": 34,
+   "box": [
+    491.0,
+    4700.0,
+    3299.0,
+    4829.0
+   ],
+   "merged": "2. Thế Tôn: Phật Thích Ca, xem Cht. ở bài Rộng khuyên mọi người mở lòng bồ",
+   "text": "2. Thế Tôn: Phật Thích Ca, xem Cht. ở bài Rộng khuyên mọi người mở lòng bồ",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "39:10": {
+   "page": 39,
+   "idx": 10,
+   "box": [
+    2586.0,
+    1759.0,
+    3238.0,
+    1854.0
+   ],
+   "merged": "Bảng Thanh dịch",
+   "text": "Băng Thanh dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "39:24": {
+   "page": 39,
+   "idx": 24,
+   "box": [
+    1730.0,
+    3822.0,
+    1806.0,
+    3903.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "39:25": {
+   "page": 39,
+   "idx": 25,
+   "box": [
+    1646.0,
+    3961.0,
+    1702.0,
+    4017.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "40:15": {
+   "page": 40,
+   "idx": 15,
+   "box": [
+    1698.0,
+    2316.0,
+    1772.0,
+    2397.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "40:16": {
+   "page": 40,
+   "idx": 16,
+   "box": [
+    1801.0,
+    2454.0,
+    1862.0,
+    2510.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "40:17": {
+   "page": 40,
+   "idx": 17,
+   "box": [
+    1613.0,
+    2454.0,
+    1669.0,
+    2510.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "40:28": {
+   "page": 40,
+   "idx": 28,
+   "box": [
+    1707.0,
+    3865.0,
+    1762.0,
+    3921.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "40:29": {
+   "page": 40,
+   "idx": 29,
+   "box": [
+    1801.0,
+    3983.0,
+    1856.0,
+    4039.0
+   ],
+   "merged": "ck",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "41:5": {
+   "page": 41,
+   "idx": 5,
+   "box": [
+    1812.0,
+    1031.0,
+    1873.0,
+    1087.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "41:6": {
+   "page": 41,
+   "idx": 6,
+   "box": [
+    1696.0,
+    1171.0,
+    1751.0,
+    1232.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "41:15": {
+   "page": 41,
+   "idx": 15,
+   "box": [
+    519.0,
+    2431.0,
+    2824.0,
+    2549.0
+   ],
+   "merged": "Vương tiện trầm. Bạch nhũ dũng xuất, vương tí tự đọa.",
+   "text": "Vương tiện trảm. Bạch nhũ dũng xuất, vương tí tự đọa.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "41:18": {
+   "page": 41,
+   "idx": 18,
+   "box": [
+    812.0,
+    2840.0,
+    1895.0,
+    2953.0
+   ],
+   "merged": "Do như trầm xuân phong.",
+   "text": "Do như trầm xuân phong.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "41:20": {
+   "page": 41,
+   "idx": 20,
+   "box": [
+    812.0,
+    3103.0,
+    2244.0,
+    3222.0
+   ],
+   "merged": "Lợi dao đoạn thủy hòa xuy quang,",
+   "text": "Lợi dao đoạn thủy hòa xuy quang,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "41:24": {
+   "page": 41,
+   "idx": 24,
+   "box": [
+    1879.0,
+    3641.0,
+    1934.0,
+    3703.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "41:25": {
+   "page": 41,
+   "idx": 25,
+   "box": [
+    1967.0,
+    3787.0,
+    2028.0,
+    3843.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "41:26": {
+   "page": 41,
+   "idx": 26,
+   "box": [
+    1779.0,
+    3787.0,
+    1840.0,
+    3843.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "42:2": {
+   "page": 42,
+   "idx": 2,
+   "box": [
+    1785.0,
+    661.0,
+    1845.0,
+    711.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "42:3": {
+   "page": 42,
+   "idx": 3,
+   "box": [
+    1884.0,
+    773.0,
+    1939.0,
+    829.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "42:4": {
+   "page": 42,
+   "idx": 4,
+   "box": [
+    1691.0,
+    773.0,
+    1746.0,
+    829.0
+   ],
+   "merged": "X",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "42:18": {
+   "page": 42,
+   "idx": 18,
+   "box": [
+    1790.0,
+    2667.0,
+    1851.0,
+    2723.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "42:19": {
+   "page": 42,
+   "idx": 19,
+   "box": [
+    1884.0,
+    2812.0,
+    1939.0,
+    2868.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "42:20": {
+   "page": 42,
+   "idx": 20,
+   "box": [
+    1691.0,
+    2812.0,
+    1751.0,
+    2868.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "42:32": {
+   "page": 42,
+   "idx": 32,
+   "box": [
+    1790.0,
+    4476.0,
+    1845.0,
+    4532.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "42:33": {
+   "page": 42,
+   "idx": 33,
+   "box": [
+    1879.0,
+    4594.0,
+    1934.0,
+    4650.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "42:34": {
+   "page": 42,
+   "idx": 34,
+   "box": [
+    1685.0,
+    4594.0,
+    1751.0,
+    4650.0
+   ],
+   "merged": "sk",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "43:11": {
+   "page": 43,
+   "idx": 11,
+   "box": [
+    1740.0,
+    1927.0,
+    1796.0,
+    1989.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "43:12": {
+   "page": 43,
+   "idx": 12,
+   "box": [
+    1840.0,
+    2050.0,
+    1890.0,
+    2106.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "43:13": {
+   "page": 43,
+   "idx": 13,
+   "box": [
+    1641.0,
+    2050.0,
+    1702.0,
+    2106.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "43:25": {
+   "page": 43,
+   "idx": 25,
+   "box": [
+    1740.0,
+    3832.0,
+    1801.0,
+    3893.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "43:26": {
+   "page": 43,
+   "idx": 26,
+   "box": [
+    1851.0,
+    3955.0,
+    1906.0,
+    4011.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "43:27": {
+   "page": 43,
+   "idx": 27,
+   "box": [
+    1630.0,
+    3961.0,
+    1685.0,
+    4017.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "44:2": {
+   "page": 44,
+   "idx": 2,
+   "box": [
+    762.0,
+    689.0,
+    2249.0,
+    796.0
+   ],
+   "merged": "Thứ ý bằng thùy hiệu đoản trường.",
+   "text": "Thử ý bằng thùy hiệu đoản trường.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "44:5": {
+   "page": 44,
+   "idx": 5,
+   "box": [
+    1757.0,
+    1160.0,
+    1812.0,
+    1221.0
+   ],
+   "merged": "xx",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "44:6": {
+   "page": 44,
+   "idx": 6,
+   "box": [
+    1856.0,
+    1283.0,
+    1906.0,
+    1339.0
+   ],
+   "merged": "K",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "44:7": {
+   "page": 44,
+   "idx": 7,
+   "box": [
+    1658.0,
+    1283.0,
+    1718.0,
+    1339.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "44:20": {
+   "page": 44,
+   "idx": 20,
+   "box": [
+    1779.0,
+    3003.0,
+    1834.0,
+    3059.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "44:21": {
+   "page": 44,
+   "idx": 21,
+   "box": [
+    1873.0,
+    3120.0,
+    1928.0,
+    3176.0
+   ],
+   "merged": "ck",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "44:22": {
+   "page": 44,
+   "idx": 22,
+   "box": [
+    1680.0,
+    3120.0,
+    1740.0,
+    3176.0
+   ],
+   "merged": "sk",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "44:31": {
+   "page": 44,
+   "idx": 31,
+   "box": [
+    801.0,
+    4302.0,
+    2133.0,
+    4415.0
+   ],
+   "merged": "Đối diện khan khan tằn dã ma.",
+   "text": "Đối diện khan khan tằn dã ma.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "44:34": {
+   "page": 44,
+   "idx": 34,
+   "box": [
+    1796.0,
+    4678.0,
+    1845.0,
+    4739.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "44:35": {
+   "page": 44,
+   "idx": 35,
+   "box": [
+    1884.0,
+    4795.0,
+    1939.0,
+    4851.0
+   ],
+   "merged": "ck",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "44:36": {
+   "page": 44,
+   "idx": 36,
+   "box": [
+    1691.0,
+    4795.0,
+    1751.0,
+    4857.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "45:10": {
+   "page": 45,
+   "idx": 10,
+   "box": [
+    757.0,
+    1714.0,
+    2050.0,
+    1821.0
+   ],
+   "merged": "Trượng lê đồ ý đăng lâu vọng,",
+   "text": "Trượng lê đồ ỷ đăng lâu vọng,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "45:12": {
+   "page": 45,
+   "idx": 12,
+   "box": [
+    1746.0,
+    2078.0,
+    1807.0,
+    2140.0
+   ],
+   "merged": "xx",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "45:13": {
+   "page": 45,
+   "idx": 13,
+   "box": [
+    1840.0,
+    2196.0,
+    1895.0,
+    2252.0
+   ],
+   "merged": "sk",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "45:14": {
+   "page": 45,
+   "idx": 14,
+   "box": [
+    1646.0,
+    2196.0,
+    1707.0,
+    2252.0
+   ],
+   "merged": "sk",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "45:26": {
+   "page": 45,
+   "idx": 26,
+   "box": [
+    1735.0,
+    3837.0,
+    1796.0,
+    3899.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "45:27": {
+   "page": 45,
+   "idx": 27,
+   "box": [
+    1834.0,
+    3955.0,
+    1884.0,
+    4017.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "45:28": {
+   "page": 45,
+   "idx": 28,
+   "box": [
+    1641.0,
+    3961.0,
+    1691.0,
+    4017.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "46:5": {
+   "page": 46,
+   "idx": 5,
+   "box": [
+    1768.0,
+    1137.0,
+    1823.0,
+    1199.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "46:6": {
+   "page": 46,
+   "idx": 6,
+   "box": [
+    1862.0,
+    1255.0,
+    1917.0,
+    1316.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "46:7": {
+   "page": 46,
+   "idx": 7,
+   "box": [
+    1669.0,
+    1260.0,
+    1724.0,
+    1316.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "46:19": {
+   "page": 46,
+   "idx": 19,
+   "box": [
+    1774.0,
+    3020.0,
+    1829.0,
+    3076.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "46:20": {
+   "page": 46,
+   "idx": 20,
+   "box": [
+    1867.0,
+    3137.0,
+    1923.0,
+    3193.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "46:21": {
+   "page": 46,
+   "idx": 21,
+   "box": [
+    1674.0,
+    3137.0,
+    1735.0,
+    3193.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "46:33": {
+   "page": 46,
+   "idx": 33,
+   "box": [
+    1774.0,
+    4717.0,
+    1829.0,
+    4773.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "47:10": {
+   "page": 47,
+   "idx": 10,
+   "box": [
+    1823.0,
+    1759.0,
+    1884.0,
+    1815.0
+   ],
+   "merged": "6",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "47:11": {
+   "page": 47,
+   "idx": 11,
+   "box": [
+    1724.0,
+    1877.0,
+    1785.0,
+    1933.0
+   ],
+   "merged": "5",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "47:12": {
+   "page": 47,
+   "idx": 12,
+   "box": [
+    1923.0,
+    1882.0,
+    1972.0,
+    1933.0
+   ],
+   "merged": "14",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "48:5": {
+   "page": 48,
+   "idx": 5,
+   "box": [
+    1751.0,
+    1137.0,
+    1801.0,
+    1199.0
+   ],
+   "merged": "4",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "48:6": {
+   "page": 48,
+   "idx": 6,
+   "box": [
+    1845.0,
+    1255.0,
+    1901.0,
+    1316.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "48:7": {
+   "page": 48,
+   "idx": 7,
+   "box": [
+    1652.0,
+    1260.0,
+    1713.0,
+    1316.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "48:20": {
+   "page": 48,
+   "idx": 20,
+   "box": [
+    1741.0,
+    3116.0,
+    1817.0,
+    3192.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "48:21": {
+   "page": 48,
+   "idx": 21,
+   "box": [
+    1845.0,
+    3249.0,
+    1901.0,
+    3305.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "48:22": {
+   "page": 48,
+   "idx": 22,
+   "box": [
+    1652.0,
+    3249.0,
+    1713.0,
+    3305.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "48:33": {
+   "page": 48,
+   "idx": 33,
+   "box": [
+    1751.0,
+    4689.0,
+    1807.0,
+    4745.0
+   ],
+   "merged": "X",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "48:34": {
+   "page": 48,
+   "idx": 34,
+   "box": [
+    1851.0,
+    4812.0,
+    1901.0,
+    4863.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "48:35": {
+   "page": 48,
+   "idx": 35,
+   "box": [
+    1658.0,
+    4812.0,
+    1713.0,
+    4868.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "49:11": {
+   "page": 49,
+   "idx": 11,
+   "box": [
+    1729.0,
+    1894.0,
+    1790.0,
+    1955.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "49:12": {
+   "page": 49,
+   "idx": 12,
+   "box": [
+    1829.0,
+    2017.0,
+    1884.0,
+    2073.0
+   ],
+   "merged": "Sí",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "49:13": {
+   "page": 49,
+   "idx": 13,
+   "box": [
+    1635.0,
+    2022.0,
+    1696.0,
+    2073.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "49:24": {
+   "page": 49,
+   "idx": 24,
+   "box": [
+    1735.0,
+    3569.0,
+    1790.0,
+    3625.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "49:25": {
+   "page": 49,
+   "idx": 25,
+   "box": [
+    1635.0,
+    3692.0,
+    1691.0,
+    3748.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "50:3": {
+   "page": 50,
+   "idx": 3,
+   "box": [
+    1751.0,
+    941.0,
+    1812.0,
+    1003.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "50:12": {
+   "page": 50,
+   "idx": 12,
+   "box": [
+    363.0,
+    2222.0,
+    648.0,
+    2366.0
+   ],
+   "merged": "Tụng:",
+   "text": "Tụng:",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "50:17": {
+   "page": 50,
+   "idx": 17,
+   "box": [
+    1674.0,
+    2941.0,
+    1729.0,
+    3003.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "50:18": {
+   "page": 50,
+   "idx": 18,
+   "box": [
+    1768.0,
+    3064.0,
+    1829.0,
+    3120.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "50:19": {
+   "page": 50,
+   "idx": 19,
+   "box": [
+    1575.0,
+    3064.0,
+    1635.0,
+    3126.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "50:27": {
+   "page": 50,
+   "idx": 27,
+   "box": [
+    696.0,
+    4095.0,
+    1497.0,
+    4190.0
+   ],
+   "merged": "Hàn ynhiệt phiến.",
+   "text": "Hàn y nhiệt phiến.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "50:28": {
+   "page": 50,
+   "idx": 28,
+   "box": [
+    387.0,
+    4202.0,
+    657.0,
+    4330.0
+   ],
+   "merged": "Tụng:",
+   "text": "Tụng:",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "50:29": {
+   "page": 50,
+   "idx": 29,
+   "box": [
+    696.0,
+    4347.0,
+    1862.0,
+    4442.0
+   ],
+   "merged": "Uu chi thịch thịch lạc hi hi,",
+   "text": "Ưu chi thích thích lạc hi hi,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "50:30": {
+   "page": 50,
+   "idx": 30,
+   "box": [
+    696.0,
+    4470.0,
+    1856.0,
+    4566.0
+   ],
+   "merged": "Ti trực mi hoành bất dị tri,",
+   "text": "Tị trực mi hoành bất dị tri,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "50:31": {
+   "page": 50,
+   "idx": 31,
+   "box": [
+    696.0,
+    4588.0,
+    1956.0,
+    4683.0
+   ],
+   "merged": "Cơ khát nhiệt hàn tùy xứ đắc,",
+   "text": "Cơ khát nhiệt hàn tùy xứ đắc,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "50:32": {
+   "page": 50,
+   "idx": 32,
+   "box": [
+    696.0,
+    4706.0,
+    2000.0,
+    4801.0
+   ],
+   "merged": "Hà tu đặc địa khước sinh nghi.",
+   "text": "Hà tu đặc địa khước sinh nghi.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "51:0": {
+   "page": 51,
+   "idx": 0,
+   "box": [
+    1790.0,
+    459.0,
+    1840.0,
+    515.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "51:1": {
+   "page": 51,
+   "idx": 1,
+   "box": [
+    1884.0,
+    577.0,
+    1945.0,
+    633.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "51:2": {
+   "page": 51,
+   "idx": 2,
+   "box": [
+    1691.0,
+    577.0,
+    1751.0,
+    633.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "51:4": {
+   "page": 51,
+   "idx": 4,
+   "box": [
+    508.0,
+    829.0,
+    3282.0,
+    936.0
+   ],
+   "merged": "Thụy Nham thường hoán chủ nhân ông tinh tinh trước, hưởng",
+   "text": "Thụy Nham thường hoán chử nhân ông tinh tinh trước, hưởng",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "51:14": {
+   "page": 51,
+   "idx": 14,
+   "box": [
+    1796.0,
+    2190.0,
+    1851.0,
+    2246.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "51:15": {
+   "page": 51,
+   "idx": 15,
+   "box": [
+    1890.0,
+    2308.0,
+    1945.0,
+    2364.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "51:16": {
+   "page": 51,
+   "idx": 16,
+   "box": [
+    1702.0,
+    2308.0,
+    1757.0,
+    2370.0
+   ],
+   "merged": "xx",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "51:28": {
+   "page": 51,
+   "idx": 28,
+   "box": [
+    1901.0,
+    4101.0,
+    1961.0,
+    4157.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "51:29": {
+   "page": 51,
+   "idx": 29,
+   "box": [
+    1707.0,
+    4101.0,
+    1768.0,
+    4157.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "52:5": {
+   "page": 52,
+   "idx": 5,
+   "box": [
+    1713.0,
+    1098.0,
+    1768.0,
+    1160.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "52:6": {
+   "page": 52,
+   "idx": 6,
+   "box": [
+    1812.0,
+    1221.0,
+    1862.0,
+    1277.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "52:18": {
+   "page": 52,
+   "idx": 18,
+   "box": [
+    1724.0,
+    2879.0,
+    1785.0,
+    2935.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "52:19": {
+   "page": 52,
+   "idx": 19,
+   "box": [
+    1818.0,
+    2997.0,
+    1884.0,
+    3053.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "52:20": {
+   "page": 52,
+   "idx": 20,
+   "box": [
+    1624.0,
+    3003.0,
+    1691.0,
+    3053.0
+   ],
+   "merged": "X",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "52:32": {
+   "page": 52,
+   "idx": 32,
+   "box": [
+    740.0,
+    4594.0,
+    2227.0,
+    4700.0
+   ],
+   "merged": "Nhược thị tháng lưu chân cụ nhân,",
+   "text": "Nhược thị thắng lưu chân cụ nhãn,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "53:0": {
+   "page": 53,
+   "idx": 0,
+   "box": [
+    1845.0,
+    471.0,
+    1906.0,
+    532.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "53:13": {
+   "page": 53,
+   "idx": 13,
+   "box": [
+    1740.0,
+    2269.0,
+    1796.0,
+    2325.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "53:14": {
+   "page": 53,
+   "idx": 14,
+   "box": [
+    1851.0,
+    2386.0,
+    1901.0,
+    2443.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "53:15": {
+   "page": 53,
+   "idx": 15,
+   "box": [
+    1630.0,
+    2386.0,
+    1685.0,
+    2443.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "53:27": {
+   "page": 53,
+   "idx": 27,
+   "box": [
+    1740.0,
+    4090.0,
+    1796.0,
+    4146.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "53:28": {
+   "page": 53,
+   "idx": 28,
+   "box": [
+    1845.0,
+    4213.0,
+    1906.0,
+    4263.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "53:29": {
+   "page": 53,
+   "idx": 29,
+   "box": [
+    1624.0,
+    4213.0,
+    1685.0,
+    4263.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "54:7": {
+   "page": 54,
+   "idx": 7,
+   "box": [
+    1724.0,
+    1417.0,
+    1785.0,
+    1479.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "54:8": {
+   "page": 54,
+   "idx": 8,
+   "box": [
+    1840.0,
+    1535.0,
+    1890.0,
+    1597.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "54:9": {
+   "page": 54,
+   "idx": 9,
+   "box": [
+    1613.0,
+    1541.0,
+    1669.0,
+    1597.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "54:21": {
+   "page": 54,
+   "idx": 21,
+   "box": [
+    1740.0,
+    3188.0,
+    1790.0,
+    3244.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "54:22": {
+   "page": 54,
+   "idx": 22,
+   "box": [
+    1845.0,
+    3305.0,
+    1901.0,
+    3361.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "54:23": {
+   "page": 54,
+   "idx": 23,
+   "box": [
+    1619.0,
+    3305.0,
+    1680.0,
+    3367.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "55:0": {
+   "page": 55,
+   "idx": 0,
+   "box": [
+    1702.0,
+    527.0,
+    1751.0,
+    588.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "55:1": {
+   "page": 55,
+   "idx": 1,
+   "box": [
+    1890.0,
+    532.0,
+    1950.0,
+    594.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "55:15": {
+   "page": 55,
+   "idx": 15,
+   "box": [
+    1807.0,
+    2487.0,
+    1862.0,
+    2543.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "55:16": {
+   "page": 55,
+   "idx": 16,
+   "box": [
+    1895.0,
+    2605.0,
+    1956.0,
+    2667.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "55:17": {
+   "page": 55,
+   "idx": 17,
+   "box": [
+    1707.0,
+    2611.0,
+    1762.0,
+    2667.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "55:29": {
+   "page": 55,
+   "idx": 29,
+   "box": [
+    1807.0,
+    4291.0,
+    1862.0,
+    4353.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "55:30": {
+   "page": 55,
+   "idx": 30,
+   "box": [
+    1917.0,
+    4409.0,
+    1972.0,
+    4470.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "55:31": {
+   "page": 55,
+   "idx": 31,
+   "box": [
+    1691.0,
+    4414.0,
+    1751.0,
+    4470.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "56:3": {
+   "page": 56,
+   "idx": 3,
+   "box": [
+    381.0,
+    790.0,
+    663.0,
+    919.0
+   ],
+   "merged": "Tụng:",
+   "text": "Tụng:",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "56:8": {
+   "page": 56,
+   "idx": 8,
+   "box": [
+    1696.0,
+    1451.0,
+    1751.0,
+    1507.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "56:9": {
+   "page": 56,
+   "idx": 9,
+   "box": [
+    1807.0,
+    1569.0,
+    1867.0,
+    1625.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "56:10": {
+   "page": 56,
+   "idx": 10,
+   "box": [
+    1586.0,
+    1574.0,
+    1641.0,
+    1630.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "56:30": {
+   "page": 56,
+   "idx": 30,
+   "box": [
+    751.0,
+    4157.0,
+    1000.0,
+    4263.0
+   ],
+   "merged": "Đốt! 1",
+   "text": "Đốt!",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "57:9": {
+   "page": 57,
+   "idx": 9,
+   "box": [
+    790.0,
+    1737.0,
+    2088.0,
+    1832.0
+   ],
+   "merged": "Chưa hình ấu tử, chửa rời quê,",
+   "text": "Chưa hình ấu tử, chửa rời quê,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "57:11": {
+   "page": 57,
+   "idx": 11,
+   "box": [
+    801.0,
+    1989.0,
+    2381.0,
+    2067.0
+   ],
+   "merged": "Cao bước dạo chơi ngoài khoảng cách,",
+   "text": "Cao bước dạo chơi ngoài khoảng cách,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "57:20": {
+   "page": 57,
+   "idx": 20,
+   "box": [
+    2293.0,
+    3132.0,
+    2343.0,
+    3199.0
+   ],
+   "merged": "4",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "58:0": {
+   "page": 58,
+   "idx": 0,
+   "box": [
+    1762.0,
+    398.0,
+    1823.0,
+    454.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "58:1": {
+   "page": 58,
+   "idx": 1,
+   "box": [
+    1879.0,
+    515.0,
+    1934.0,
+    571.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "59:8": {
+   "page": 59,
+   "idx": 8,
+   "box": [
+    1685.0,
+    1501.0,
+    1746.0,
+    1557.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "59:9": {
+   "page": 59,
+   "idx": 9,
+   "box": [
+    1785.0,
+    1625.0,
+    1840.0,
+    1681.0
+   ],
+   "merged": "X",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "59:10": {
+   "page": 59,
+   "idx": 10,
+   "box": [
+    1591.0,
+    1625.0,
+    1652.0,
+    1681.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "59:28": {
+   "page": 59,
+   "idx": 28,
+   "box": [
+    1685.0,
+    4286.0,
+    1746.0,
+    4347.0
+   ],
+   "merged": "X",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "59:29": {
+   "page": 59,
+   "idx": 29,
+   "box": [
+    1779.0,
+    4409.0,
+    1840.0,
+    4465.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "59:30": {
+   "page": 59,
+   "idx": 30,
+   "box": [
+    1591.0,
+    4409.0,
+    1652.0,
+    4465.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "61:16": {
+   "page": 61,
+   "idx": 16,
+   "box": [
+    680.0,
+    2465.0,
+    2094.0,
+    2566.0
+   ],
+   "merged": "Chẳng bằng thuống tày một nhát.",
+   "text": "Chẳng bằng thuổng tày một nhát.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "61:22": {
+   "page": 61,
+   "idx": 22,
+   "box": [
+    1658.0,
+    3288.0,
+    1713.0,
+    3350.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "61:23": {
+   "page": 61,
+   "idx": 23,
+   "box": [
+    1558.0,
+    3406.0,
+    1619.0,
+    3468.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "62:0": {
+   "page": 62,
+   "idx": 0,
+   "box": [
+    1856.0,
+    504.0,
+    1912.0,
+    555.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "62:1": {
+   "page": 62,
+   "idx": 1,
+   "box": [
+    1669.0,
+    504.0,
+    1724.0,
+    560.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "62:14": {
+   "page": 62,
+   "idx": 14,
+   "box": [
+    1774.0,
+    2459.0,
+    1829.0,
+    2521.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "62:15": {
+   "page": 62,
+   "idx": 15,
+   "box": [
+    1879.0,
+    2577.0,
+    1939.0,
+    2639.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "62:16": {
+   "page": 62,
+   "idx": 16,
+   "box": [
+    1658.0,
+    2583.0,
+    1718.0,
+    2639.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "63:5": {
+   "page": 63,
+   "idx": 5,
+   "box": [
+    1747.0,
+    1032.0,
+    1822.0,
+    1108.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "63:6": {
+   "page": 63,
+   "idx": 6,
+   "box": [
+    1867.0,
+    1165.0,
+    1928.0,
+    1221.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "63:7": {
+   "page": 63,
+   "idx": 7,
+   "box": [
+    1646.0,
+    1165.0,
+    1707.0,
+    1221.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "63:20": {
+   "page": 63,
+   "idx": 20,
+   "box": [
+    1757.0,
+    2958.0,
+    1812.0,
+    3020.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "63:21": {
+   "page": 63,
+   "idx": 21,
+   "box": [
+    1867.0,
+    3081.0,
+    1923.0,
+    3137.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "63:22": {
+   "page": 63,
+   "idx": 22,
+   "box": [
+    1646.0,
+    3081.0,
+    1707.0,
+    3137.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "64:0": {
+   "page": 64,
+   "idx": 0,
+   "box": [
+    1729.0,
+    370.0,
+    1790.0,
+    431.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "64:1": {
+   "page": 64,
+   "idx": 1,
+   "box": [
+    1829.0,
+    493.0,
+    1884.0,
+    549.0
+   ],
+   "merged": "X",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "64:2": {
+   "page": 64,
+   "idx": 2,
+   "box": [
+    1635.0,
+    493.0,
+    1696.0,
+    549.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "64:13": {
+   "page": 64,
+   "idx": 13,
+   "box": [
+    1740.0,
+    2017.0,
+    1796.0,
+    2078.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "64:25": {
+   "page": 64,
+   "idx": 25,
+   "box": [
+    1746.0,
+    3849.0,
+    1801.0,
+    3910.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "64:26": {
+   "page": 64,
+   "idx": 26,
+   "box": [
+    1840.0,
+    3972.0,
+    1895.0,
+    4028.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "65:5": {
+   "page": 65,
+   "idx": 5,
+   "box": [
+    1845.0,
+    1182.0,
+    1901.0,
+    1244.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "65:16": {
+   "page": 65,
+   "idx": 16,
+   "box": [
+    1751.0,
+    2885.0,
+    1807.0,
+    2941.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "65:17": {
+   "page": 65,
+   "idx": 17,
+   "box": [
+    1840.0,
+    3003.0,
+    1895.0,
+    3059.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "65:18": {
+   "page": 65,
+   "idx": 18,
+   "box": [
+    1652.0,
+    3008.0,
+    1707.0,
+    3064.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "66:11": {
+   "page": 66,
+   "idx": 11,
+   "box": [
+    1702.0,
+    1837.0,
+    1762.0,
+    1894.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "66:12": {
+   "page": 66,
+   "idx": 12,
+   "box": [
+    1796.0,
+    1955.0,
+    1856.0,
+    2011.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "66:24": {
+   "page": 66,
+   "idx": 24,
+   "box": [
+    1707.0,
+    3541.0,
+    1762.0,
+    3602.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "66:25": {
+   "page": 66,
+   "idx": 25,
+   "box": [
+    1801.0,
+    3664.0,
+    1856.0,
+    3720.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "66:26": {
+   "page": 66,
+   "idx": 26,
+   "box": [
+    1608.0,
+    3664.0,
+    1663.0,
+    3720.0
+   ],
+   "merged": "sk",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "67:2": {
+   "page": 67,
+   "idx": 2,
+   "box": [
+    541.0,
+    627.0,
+    823.0,
+    751.0
+   ],
+   "merged": "Tụng:",
+   "text": "Tụng:",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "67:7": {
+   "page": 67,
+   "idx": 7,
+   "box": [
+    1840.0,
+    1367.0,
+    1901.0,
+    1429.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "67:16": {
+   "page": 67,
+   "idx": 16,
+   "box": [
+    856.0,
+    2667.0,
+    2127.0,
+    2762.0
+   ],
+   "merged": "Xét ra lời dậy vẫn chưa tuyền,",
+   "text": "Xét ra lời dạy vẫn chưa tuyền,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "67:19": {
+   "page": 67,
+   "idx": 19,
+   "box": [
+    1845.0,
+    3109.0,
+    1901.0,
+    3171.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "67:20": {
+   "page": 67,
+   "idx": 20,
+   "box": [
+    1729.0,
+    3227.0,
+    1790.0,
+    3288.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "67:21": {
+   "page": 67,
+   "idx": 21,
+   "box": [
+    1956.0,
+    3238.0,
+    2011.0,
+    3294.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "67:33": {
+   "page": 67,
+   "idx": 33,
+   "box": [
+    1851.0,
+    4767.0,
+    1906.0,
+    4823.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "68:10": {
+   "page": 68,
+   "idx": 10,
+   "box": [
+    1624.0,
+    2034.0,
+    1691.0,
+    2090.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "68:11": {
+   "page": 68,
+   "idx": 11,
+   "box": [
+    1856.0,
+    2039.0,
+    1906.0,
+    2090.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "68:23": {
+   "page": 68,
+   "idx": 23,
+   "box": [
+    1834.0,
+    3832.0,
+    1890.0,
+    3888.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "68:24": {
+   "page": 68,
+   "idx": 24,
+   "box": [
+    1641.0,
+    3832.0,
+    1707.0,
+    3888.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "69:28": {
+   "page": 69,
+   "idx": 28,
+   "box": [
+    1785.0,
+    4011.0,
+    1840.0,
+    4067.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "69:29": {
+   "page": 69,
+   "idx": 29,
+   "box": [
+    1685.0,
+    4129.0,
+    1740.0,
+    4185.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "69:30": {
+   "page": 69,
+   "idx": 30,
+   "box": [
+    1879.0,
+    4134.0,
+    1939.0,
+    4190.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "70:10": {
+   "page": 70,
+   "idx": 10,
+   "box": [
+    762.0,
+    1719.0,
+    2177.0,
+    1838.0
+   ],
+   "merged": "Kế giỏi mưu sâu cũng chửa hùng.",
+   "text": "Kế giỏi mưu sâu cũng chửa hùng.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "70:24": {
+   "page": 70,
+   "idx": 24,
+   "box": [
+    1779.0,
+    3653.0,
+    1834.0,
+    3714.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "70:25": {
+   "page": 70,
+   "idx": 25,
+   "box": [
+    1873.0,
+    3776.0,
+    1928.0,
+    3832.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "70:29": {
+   "page": 70,
+   "idx": 29,
+   "box": [
+    497.0,
+    4364.0,
+    3188.0,
+    4499.0
+   ],
+   "merged": "1. Thụy Nham: Thiền sư đời Đường tên là Sư Ngạn; thế hệ thứ 6 dòng Thanh Nguyên.",
+   "text": "1. Thụy Nham: Thiền sư đời Đường tên là Sư Ngạn; thế hệ thứ 6 dòng Thanh Nguyên.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "70:30": {
+   "page": 70,
+   "idx": 30,
+   "box": [
+    491.0,
+    4459.0,
+    3106.0,
+    4594.0
+   ],
+   "merged": "2. Tam thánh: ba vị thánh hoặc một vị có tên là Tam Thánh, chưa rõ sự tích.",
+   "text": "2. Tam thánh: ba vị thánh hoặc một vị có tên là Tam Thánh, chưa rõ sự tích.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "70:31": {
+   "page": 70,
+   "idx": 31,
+   "box": [
+    497.0,
+    4554.0,
+    3282.0,
+    4695.0
+   ],
+   "merged": "3. Hưng Hóa: tức Thiền sư Tồn Trưởng (thuộc thế hệ thứ năm dòng Tào Khê.",
+   "text": "3. Hưng Hóa: tức Thiền sư Tồn Trưởng (?-?); thuộc thế hệ thứ năm dòng Tào Khê.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "70:32": {
+   "page": 70,
+   "idx": 32,
+   "box": [
+    497.0,
+    4655.0,
+    3293.0,
+    4790.0
+   ],
+   "merged": "4. Đặng Ẩn Phong: một Thiền sư đời Đường, không rõ năm sinh năm mất, học",
+   "text": "4. Đặng Ẩn Phong: một Thiền sư đời Đường, không rõ năm sinh năm mất, học",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "71:8": {
+   "page": 71,
+   "idx": 8,
+   "box": [
+    1807.0,
+    1569.0,
+    1867.0,
+    1630.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "71:9": {
+   "page": 71,
+   "idx": 9,
+   "box": [
+    1685.0,
+    1692.0,
+    1751.0,
+    1748.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "71:21": {
+   "page": 71,
+   "idx": 21,
+   "box": [
+    1807.0,
+    3361.0,
+    1867.0,
+    3417.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "71:22": {
+   "page": 71,
+   "idx": 22,
+   "box": [
+    1901.0,
+    3479.0,
+    1961.0,
+    3535.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "71:23": {
+   "page": 71,
+   "idx": 23,
+   "box": [
+    1707.0,
+    3479.0,
+    1768.0,
+    3535.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "72:7": {
+   "page": 72,
+   "idx": 7,
+   "box": [
+    1796.0,
+    1272.0,
+    1851.0,
+    1333.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "72:8": {
+   "page": 72,
+   "idx": 8,
+   "box": [
+    1696.0,
+    1395.0,
+    1757.0,
+    1457.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "72:9": {
+   "page": 72,
+   "idx": 9,
+   "box": [
+    1890.0,
+    1401.0,
+    1950.0,
+    1457.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "73:1": {
+   "page": 73,
+   "idx": 1,
+   "box": [
+    1646.0,
+    627.0,
+    1707.0,
+    683.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "73:2": {
+   "page": 73,
+   "idx": 2,
+   "box": [
+    1740.0,
+    745.0,
+    1801.0,
+    801.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "73:3": {
+   "page": 73,
+   "idx": 3,
+   "box": [
+    1553.0,
+    745.0,
+    1613.0,
+    801.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "73:13": {
+   "page": 73,
+   "idx": 13,
+   "box": [
+    668.0,
+    2145.0,
+    2116.0,
+    2252.0
+   ],
+   "merged": "Nhược bằng còn chút tơ vương víu,",
+   "text": "Nhược bằng còn chút tơ vương víu,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "73:15": {
+   "page": 73,
+   "idx": 15,
+   "box": [
+    1646.0,
+    2532.0,
+    1707.0,
+    2588.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "73:16": {
+   "page": 73,
+   "idx": 16,
+   "box": [
+    1740.0,
+    2650.0,
+    1801.0,
+    2706.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "73:17": {
+   "page": 73,
+   "idx": 17,
+   "box": [
+    1553.0,
+    2655.0,
+    1608.0,
+    2706.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "73:29": {
+   "page": 73,
+   "idx": 29,
+   "box": [
+    1646.0,
+    4202.0,
+    1702.0,
+    4263.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:0": {
+   "page": 74,
+   "idx": 0,
+   "box": [
+    1812.0,
+    437.0,
+    1867.0,
+    499.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:1": {
+   "page": 74,
+   "idx": 1,
+   "box": [
+    1619.0,
+    443.0,
+    1669.0,
+    499.0
+   ],
+   "merged": "ck",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:10": {
+   "page": 74,
+   "idx": 10,
+   "box": [
+    729.0,
+    1625.0,
+    2144.0,
+    1720.0
+   ],
+   "merged": "Chẳng trầy, đường đi tự đến nhà.",
+   "text": "Chẳng trẩy, đường đi tự đến nhà.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "74:13": {
+   "page": 74,
+   "idx": 13,
+   "box": [
+    1713.0,
+    2045.0,
+    1774.0,
+    2106.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:14": {
+   "page": 74,
+   "idx": 14,
+   "box": [
+    1812.0,
+    2162.0,
+    1873.0,
+    2218.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:15": {
+   "page": 74,
+   "idx": 15,
+   "box": [
+    1619.0,
+    2162.0,
+    1680.0,
+    2218.0
+   ],
+   "merged": "sk",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:30": {
+   "page": 74,
+   "idx": 30,
+   "box": [
+    425.0,
+    4274.0,
+    3227.0,
+    4381.0
+   ],
+   "merged": "1.Vạn pháp trở về một: ý nói thế giới hữu hình (vạn pháp) chỉ là biến thế của cái",
+   "text": "1. Vạn pháp trở về một: ý nói thế giới hữu hình (vạn pháp) chỉ là biến thế của cái",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:31": {
+   "page": 74,
+   "idx": 31,
+   "box": [
+    259.0,
+    4381.0,
+    1243.0,
+    4471.0
+   ],
+   "merged": "duy nhất cái một (bán thế).",
+   "text": "duy nhất - cái một (bản thể).",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:32": {
+   "page": 74,
+   "idx": 32,
+   "box": [
+    420.0,
+    4470.0,
+    3221.0,
+    4571.0
+   ],
+   "merged": "2. Hoàng Hà: con sông lớn của Trung Quốc, tượng trưng cho sự vĩ đại, to rộng và",
+   "text": "2. Hoàng Hà: con sông lớn của Trung Quốc, tượng trưng cho sự vĩ đại, to rộng và",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:33": {
+   "page": 74,
+   "idx": 33,
+   "box": [
+    259.0,
+    4577.0,
+    790.0,
+    4667.0
+   ],
+   "merged": "cá trở ngại lớn.",
+   "text": "cả trở ngại lớn.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:34": {
+   "page": 74,
+   "idx": 34,
+   "box": [
+    431.0,
+    4666.0,
+    2006.0,
+    4756.0
+   ],
+   "merged": "3. Thương Châu: ở đây chi nơi người ấn dật. ở",
+   "text": "3. Thương Châu: ở đây chỉ nơi người ẩn dật ở.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:35": {
+   "page": 74,
+   "idx": 35,
+   "box": [
+    431.0,
+    4762.0,
+    3221.0,
+    4851.0
+   ],
+   "merged": "4. Tân Lư: tên một quốc gia ở bán đảo Triều Tiên, là một nước thịnh vượng trong",
+   "text": "4. Tân La: tên một quốc gia ở bán đảo Triều Tiên, là một nước thịnh vượng trong",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "74:36": {
+   "page": 74,
+   "idx": 36,
+   "box": [
+    254.0,
+    4851.0,
+    2829.0,
+    4958.0
+   ],
+   "merged": "khoảng đời Đường. Thiền tông Trung Quốc qua đây rồi mới sang Nhật Bản.",
+   "text": "khoảng đời Đường. Thiền tông Trung Quốc qua đây rồi mới sang Nhật Bản.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "75:1": {
+   "page": 75,
+   "idx": 1,
+   "box": [
+    1790.0,
+    611.0,
+    1840.0,
+    672.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "75:2": {
+   "page": 75,
+   "idx": 2,
+   "box": [
+    1884.0,
+    728.0,
+    1939.0,
+    784.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "75:3": {
+   "page": 75,
+   "idx": 3,
+   "box": [
+    1691.0,
+    728.0,
+    1746.0,
+    790.0
+   ],
+   "merged": "X",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "75:15": {
+   "page": 75,
+   "idx": 15,
+   "box": [
+    1884.0,
+    2454.0,
+    1939.0,
+    2510.0
+   ],
+   "merged": "X",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "75:28": {
+   "page": 75,
+   "idx": 28,
+   "box": [
+    1790.0,
+    4151.0,
+    1845.0,
+    4213.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "75:29": {
+   "page": 75,
+   "idx": 29,
+   "box": [
+    1884.0,
+    4274.0,
+    1939.0,
+    4330.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "75:30": {
+   "page": 75,
+   "idx": 30,
+   "box": [
+    1691.0,
+    4274.0,
+    1746.0,
+    4330.0
+   ],
+   "merged": "x",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "76:18": {
+   "page": 76,
+   "idx": 18,
+   "box": [
+    767.0,
+    2795.0,
+    2177.0,
+    2919.0
+   ],
+   "merged": "Lòng riêng nhắn nhủ bạn tri âm.",
+   "text": "Lòng riêng nhắn nhủ bạn tri âm.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "76:21": {
+   "page": 76,
+   "idx": 21,
+   "box": [
+    774.0,
+    3171.0,
+    967.0,
+    3277.0
+   ],
+   "merged": "Hứl!",
+   "text": "Hứ!",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "76:24": {
+   "page": 76,
+   "idx": 24,
+   "box": [
+    779.0,
+    3524.0,
+    972.0,
+    3636.0
+   ],
+   "merged": "Hừl!",
+   "text": "Hừ!",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "78:32": {
+   "page": 78,
+   "idx": 32,
+   "box": [
+    1381.0,
+    4229.0,
+    3271.0,
+    4336.0
+   ],
+   "merged": "Đỗ Văn Hỷ Nguyễn Đức Vân Bảng Thanh dịch",
+   "text": "Đỗ Văn Hỷ - Nguyễn Đức Vân - Bảng Thanh dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "79:18": {
+   "page": 79,
+   "idx": 18,
+   "box": [
+    790.0,
+    3742.0,
+    2066.0,
+    3837.0
+   ],
+   "merged": "Chớ tham giữ cái xác hội thối.",
+   "text": "Chớ tham giữ cái xác hôi thối.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "80:22": {
+   "page": 80,
+   "idx": 22,
+   "box": [
+    447.0,
+    3955.0,
+    3227.0,
+    4090.0
+   ],
+   "merged": "1. Vừng thiềm (thiềm luân): mặt trăng. Thiềm: con cóc, theo truyền thuyết, Hậu",
+   "text": "1. Vừng thiềm (thiềm luân): mặt trăng. Thiềm: con cóc, theo truyền thuyết, Hậu",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "80:23": {
+   "page": 80,
+   "idx": 23,
+   "box": [
+    270.0,
+    4050.0,
+    3233.0,
+    4191.0
+   ],
+   "merged": "Nghệ xin được thuốc bất tử của Tây Vương Mẫu; vợ chàng là Hằng Nga lấy trộm uống",
+   "text": "Nghệ xin được thuốc bất tử của Tây Vương Mẫu; vợ chàng là Hằng Nga lấy trộm uống",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "80:24": {
+   "page": 80,
+   "idx": 24,
+   "box": [
+    276.0,
+    4145.0,
+    3233.0,
+    4286.0
+   ],
+   "merged": "rồi trốn lên mặt trăng, hóa thành con cóc. Vì thế người ta thường dùng chữ thiềm",
+   "text": "rồi trốn lên mặt trăng, hóa thành con cóc. Vì thế người ta thường dùng chữ thiềm",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "80:28": {
+   "page": 80,
+   "idx": 28,
+   "box": [
+    453.0,
+    4526.0,
+    3238.0,
+    4667.0
+   ],
+   "merged": "3. Hương trí tuệ: nguyên văn: trí kiến chi bảo triện; tri: hiểu biết do suy xét bằng",
+   "text": "3. Hương trí tuệ: nguyên văn: trí kiến chi bảo triện; tri: hiểu biết do suy xét bằng",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "80:29": {
+   "page": 80,
+   "idx": 29,
+   "box": [
+    287.0,
+    4633.0,
+    3238.0,
+    4762.0
+   ],
+   "merged": "tư duy; kiến: nhận biết do mắt thấy. Đời xưa những loại hương quý người ta hay đóng",
+   "text": "tư duy; kiến: nhận biết do mắt thấy. Đời xưa những loại hương quý người ta hay đóng",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "80:30": {
+   "page": 80,
+   "idx": 30,
+   "box": [
+    287.0,
+    4722.0,
+    3244.0,
+    4863.0
+   ],
+   "merged": "dấu nên hương cũng gọi là bảo triện; Tri kiến chi bảo triện là nói loại hương của tri",
+   "text": "dấu nên hương cũng gọi là bảo triện; Tri kiến chi bảo triện là nói loại hương của tri",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "81:15": {
+   "page": 81,
+   "idx": 15,
+   "box": [
+    790.0,
+    2773.0,
+    2017.0,
+    2868.0
+   ],
+   "merged": "Dao từ bi vót hình non thẩm,",
+   "text": "Dao từ bi vót hình non thẳm,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "81:17": {
+   "page": 81,
+   "idx": 17,
+   "box": [
+    2608.0,
+    3036.0,
+    3254.0,
+    3115.0
+   ],
+   "merged": "Bảng Thanh dịch",
+   "text": "Băng Thanh dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "82:0": {
+   "page": 82,
+   "idx": 0,
+   "box": [
+    271.0,
+    415.0,
+    762.0,
+    515.0
+   ],
+   "merged": "Dịch nghĩa:",
+   "text": "Dịch nghĩa:",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "83:2": {
+   "page": 83,
+   "idx": 2,
+   "box": [
+    453.0,
+    633.0,
+    3398.0,
+    728.0
+   ],
+   "merged": "Tai mắt mái mê thanh sắc; mũi mồm theo đuổi vị hương. Nhà lửa",
+   "text": "Tai mắt mái mê thanh sắc; mũi mồm theo đuổi vị hương. Nhà lửa",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "85:5": {
+   "page": 85,
+   "idx": 5,
+   "box": [
+    2696.0,
+    958.0,
+    3354.0,
+    1053.0
+   ],
+   "merged": "Bảng Thanh dịch",
+   "text": "Băng Thanh dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "85:23": {
+   "page": 85,
+   "idx": 23,
+   "box": [
+    2702.0,
+    3793.0,
+    3348.0,
+    3871.0
+   ],
+   "merged": "Bảng Thanh dịch",
+   "text": "Băng Thanh dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "87:11": {
+   "page": 87,
+   "idx": 11,
+   "box": [
+    862.0,
+    2050.0,
+    2630.0,
+    2146.0
+   ],
+   "merged": "Hai nguyền dụi sạch con mắt trần mờ tối.",
+   "text": "Hai nguyền dụi sạch con mắt trần mờ tối.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "87:12": {
+   "page": 87,
+   "idx": 12,
+   "box": [
+    856.0,
+    2174.0,
+    2724.0,
+    2269.0
+   ],
+   "merged": "Ba nguyền nhìn mọi vật không quyến luyến,",
+   "text": "Ba nguyền nhìn mọi vật không quyến luyến,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "87:14": {
+   "page": 87,
+   "idx": 14,
+   "box": [
+    856.0,
+    2409.0,
+    2641.0,
+    2504.0
+   ],
+   "merged": "Năm nguyền đầu óc mê muội kíp nhận ra,",
+   "text": "Năm nguyền đầu óc mê muội kíp nhận ra,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "88:5": {
+   "page": 88,
+   "idx": 5,
+   "box": [
+    2602.0,
+    936.0,
+    3260.0,
+    1031.0
+   ],
+   "merged": "Bảng Thanh dịch",
+   "text": "Băng Thanh dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "88:27": {
+   "page": 88,
+   "idx": 27,
+   "box": [
+    348.0,
+    4761.0,
+    3172.0,
+    4885.0
+   ],
+   "merged": "là buổi trưa, buổi hoàng hôn, chập tối, nửa đêm...mỗi thi đều có một bài kệ vô thường.",
+   "text": "là buổi trưa, buổi hoàng hôn, chập tối, nửa đêm...mỗi thi đều có một bài kệ vô thường.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "89:13": {
+   "page": 89,
+   "idx": 13,
+   "box": [
+    718.0,
+    2061.0,
+    1851.0,
+    2174.0
+   ],
+   "merged": "Mệnh: ngọn đước gió tung.",
+   "text": "Mệnh: ngọn đước gió tung.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "89:25": {
+   "page": 89,
+   "idx": 25,
+   "box": [
+    398.0,
+    4095.0,
+    3194.0,
+    4202.0
+   ],
+   "merged": "Trong Khóa hư lục mỗi thì đều có các bài: hiến hương, hiến hoa, khải bạch, sám",
+   "text": "Trong Khóa hư lục mỗi thì đều có các bài: hiến hương, hiến hoa, khải bạch, sám",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "89:26": {
+   "page": 89,
+   "idx": 26,
+   "box": [
+    221.0,
+    4190.0,
+    3194.0,
+    4297.0
+   ],
+   "merged": "hối, khuyến thỉnh, tùy hỉ, hồi hướng, phát nguyện và vô thường kệ. Chúng tôi chỉ chọn",
+   "text": "hối, khuyến thỉnh, tùy hỉ, hồi hướng, phát nguyện và vô thường kệ. Chúng tôi chỉ chọn",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "89:27": {
+   "page": 89,
+   "idx": 27,
+   "box": [
+    226.0,
+    4285.0,
+    3188.0,
+    4392.0
+   ],
+   "merged": "một số bài，riêng thì Sơ nhật lấy toàn bộ theo như kết cấu của chính văn để giúp bạn",
+   "text": "một số bài, riêng thì Sơ nhật lấy toàn bộ theo như kết cấu của chính văn để giúp bạn",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "90:7": {
+   "page": 90,
+   "idx": 7,
+   "box": [
+    2558.0,
+    1272.0,
+    3182.0,
+    1367.0
+   ],
+   "merged": "Đỗ Văn Hỷ dịch",
+   "text": "Đỗ Văn Hỷ dịch",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "91:11": {
+   "page": 91,
+   "idx": 11,
+   "box": [
+    1961.0,
+    1737.0,
+    3326.0,
+    1832.0
+   ],
+   "merged": "Bảng Thanh Nguyễn Đức Vân dịch",
+   "text": "Băng Thanh - Nguyễn Đức Vân dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "91:20": {
+   "page": 91,
+   "idx": 20,
+   "box": [
+    370.0,
+    3232.0,
+    3326.0,
+    3328.0
+   ],
+   "merged": "nhiên để đại lời kinh câu kẹ, không chút lắng tai. Thoáng nghe lời",
+   "text": "nhiên để dại lời kinh câu kệ, không chút lắng tai. Thoáng nghe lời",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "92:2": {
+   "page": 92,
+   "idx": 2,
+   "box": [
+    464.0,
+    638.0,
+    3238.0,
+    785.0
+   ],
+   "merged": "Những tội như thế, vô lượng vô biên; đầy ấp bụi trần, kể sao cho",
+   "text": "Những tội như thế, vô lượng vô biên; đầy ấp bụi trần, kể sao cho",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "93:0": {
+   "page": 93,
+   "idx": 0,
+   "box": [
+    253.0,
+    363.0,
+    763.0,
+    483.0
+   ],
+   "merged": "Dịch nghĩa:",
+   "text": "Dịch nghĩa:",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "93:3": {
+   "page": 93,
+   "idx": 3,
+   "box": [
+    740.0,
+    1070.0,
+    2751.0,
+    1165.0
+   ],
+   "merged": "Hai nguyền nghe điều khổ thì sớm liệu tu hành.",
+   "text": "Hai nguyền nghe điều khổ thì sớm liệu tu hành.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "93:6": {
+   "page": 93,
+   "idx": 6,
+   "box": [
+    729.0,
+    1417.0,
+    2707.0,
+    1530.0
+   ],
+   "merged": "Năm nguyền lời nói xăng không để lọt vào tai,",
+   "text": "Năm nguyền lời nói xằng không để lọt vào tai,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "93:10": {
+   "page": 93,
+   "idx": 10,
+   "box": [
+    735.0,
+    1910.0,
+    2597.0,
+    2006.0
+   ],
+   "merged": "Mười nguyền cùng nổi danh với Khánh Hỉ.",
+   "text": "Mười nguyền cùng nổi danh với Khánh Hỉ.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "94:7": {
+   "page": 94,
+   "idx": 7,
+   "box": [
+    751.0,
+    1692.0,
+    2105.0,
+    1787.0
+   ],
+   "merged": "Miết nhãn ô luân tài xuất chán,",
+   "text": "Miết nhãn ô luân tài xuất chán,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "95:9": {
+   "page": 95,
+   "idx": 9,
+   "box": [
+    2680.0,
+    1496.0,
+    3293.0,
+    1591.0
+   ],
+   "merged": "Triều Chửu dịch",
+   "text": "Triều Chửu dịch",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "97:8": {
+   "page": 97,
+   "idx": 8,
+   "box": [
+    376.0,
+    1843.0,
+    3332.0,
+    1938.0
+   ],
+   "merged": "thiêu đốt, đặt trước Phật đài; nghển cổ hít hơi, trộm hương phảy",
+   "text": "thiêu đốt, đặt trước Phật đài; nghển cổ hít hơi, trộm hương phảy",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "97:11": {
+   "page": 97,
+   "idx": 11,
+   "box": [
+    365.0,
+    2190.0,
+    3332.0,
+    2297.0
+   ],
+   "merged": "tâm, kéo vê chẳng ngó. Hoặc ra phường phố, hoặc vào bếp trong;",
+   "text": "tâm, kéo về chẳng ngó. Hoặc ra phường phố, hoặc vào bếp trong;",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "98:0": {
+   "page": 98,
+   "idx": 0,
+   "box": [
+    166.0,
+    415.0,
+    608.0,
+    515.0
+   ],
+   "merged": "Phiên âm:",
+   "text": "Phiên âm:",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "98:17": {
+   "page": 98,
+   "idx": 17,
+   "box": [
+    469.0,
+    3238.0,
+    2354.0,
+    3356.0
+   ],
+   "merged": "Hai nguyền hít vào hương tuệ nức mùi thơm.",
+   "text": "Hai nguyền hít vào hương tuệ nức mùi thơm.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "98:22": {
+   "page": 98,
+   "idx": 22,
+   "box": [
+    469.0,
+    3826.0,
+    2492.0,
+    3967.0
+   ],
+   "merged": "Bảy nguyền hơi thở trừ hết chướng phiền não,",
+   "text": "Bảy nguyền hơi thở trừ hết chướng phiền não,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "99:7": {
+   "page": 99,
+   "idx": 7,
+   "box": [
+    856.0,
+    1462.0,
+    2348.0,
+    1557.0
+   ],
+   "merged": "Hai nguyền hít sâu hương tuệ hình.",
+   "text": "Hai nguyền hít sâu hương tuệ hình.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "99:9": {
+   "page": 99,
+   "idx": 9,
+   "box": [
+    851.0,
+    1692.0,
+    2337.0,
+    1798.0
+   ],
+   "merged": "Bốn nguyền thở tan cảnh hữu tình.",
+   "text": "Bốn nguyền thở tan cảnh hữu tình.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "99:10": {
+   "page": 99,
+   "idx": 10,
+   "box": [
+    851.0,
+    1821.0,
+    2392.0,
+    1916.0
+   ],
+   "merged": "Năm nguyền hướng mặt về Tam bảo",
+   "text": "Năm nguyền hướng mặt về Tam bảo",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "99:11": {
+   "page": 99,
+   "idx": 11,
+   "box": [
+    856.0,
+    1938.0,
+    2309.0,
+    2034.0
+   ],
+   "merged": "Sáu nguyền nhổ sạch xóm tú sinh.",
+   "text": "Sáu nguyền nhổ sạch xóm tứ sinh.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "101:6": {
+   "page": 101,
+   "idx": 6,
+   "box": [
+    2597.0,
+    1132.0,
+    3238.0,
+    1210.0
+   ],
+   "merged": "Bảng Thanh dịch",
+   "text": "Băng Thanh dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "102:9": {
+   "page": 102,
+   "idx": 9,
+   "box": [
+    2547.0,
+    1781.0,
+    3166.0,
+    1860.0
+   ],
+   "merged": "Triều Chửu dịch.",
+   "text": "Triều Chửu dịch.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "102:13": {
+   "page": 102,
+   "idx": 13,
+   "box": [
+    701.0,
+    2330.0,
+    2254.0,
+    2443.0
+   ],
+   "merged": "Quang âm thấm thoắt nào mong giữ,",
+   "text": "Quang âm thấm thoắt nào mong giữ,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "105:16": {
+   "page": 105,
+   "idx": 16,
+   "box": [
+    2591.0,
+    2723.0,
+    3249.0,
+    2818.0
+   ],
+   "merged": "Bảng Thanh dịch",
+   "text": "Băng Thanh dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "105:25": {
+   "page": 105,
+   "idx": 25,
+   "box": [
+    447.0,
+    4403.0,
+    3227.0,
+    4527.0
+   ],
+   "merged": "Đài Phượng hoàng, lầu Anh Vũ: có lẽ là những tên tượng trưng chỉ chốn ăn",
+   "text": "1, 2. Đài Phượng hoàng, lầu Anh Vũ: có lẽ là những tên tượng trưng chỉ chốn ăn",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "105:27": {
+   "page": 105,
+   "idx": 27,
+   "box": [
+    436.0,
+    4593.0,
+    3221.0,
+    4717.0
+   ],
+   "merged": "3. Cửu dệ nhất nghĩa: Ở đây là dệ nhất nghĩa thiện, là tầng trời của Phật và Bồ",
+   "text": "3. Cửu đệ nhất nghĩa: Ở đây là đệ nhất nghĩa thiện, là tầng trời của Phật và Bồ",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "106:16": {
+   "page": 106,
+   "idx": 16,
+   "box": [
+    326.0,
+    2302.0,
+    3266.0,
+    2443.0
+   ],
+   "merged": "cảm đặc. Nếu không sám hối, sao được tiêu trừ; nay trước Phật đài, thả",
+   "text": "câm đặc. Nếu không sám hối, sao được tiêu trừ; nay trước Phật đài,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "106:17": {
+   "page": 106,
+   "idx": 17,
+   "box": [
+    325.0,
+    2448.0,
+    1100.0,
+    2561.0
+   ],
+   "merged": "đều sám hối.",
+   "text": "thảy đều sám hối.",
+   "status": "fixed",
+   "applied": true,
+   "flag": ""
+  },
+  "106:22": {
+   "page": 106,
+   "idx": 22,
+   "box": [
+    812.0,
+    3411.0,
+    2354.0,
+    3535.0
+   ],
+   "merged": "Nhị nguyện thổ khuớc thế gian tinh.",
+   "text": "Nhị nguyện thổ khuớc thế gian tinh.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "106:29": {
+   "page": 106,
+   "idx": 29,
+   "box": [
+    823.0,
+    4246.0,
+    2431.0,
+    4370.0
+   ],
+   "merged": "Cửu nguyện quản trường dữ Phật phú.",
+   "text": "Cửu nguyện quản trường dữ Phật phú.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "106:30": {
+   "page": 106,
+   "idx": 30,
+   "box": [
+    823.0,
+    4352.0,
+    2642.0,
+    4493.0
+   ],
+   "merged": "Thập nguyện thanh tịnh đẳng thiện thành.",
+   "text": "Thập nguyện thanh tịnh đẳng thiện thành.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "107:0": {
+   "page": 107,
+   "idx": 0,
+   "box": [
+    282.0,
+    392.0,
+    779.0,
+    493.0
+   ],
+   "merged": "Dịch nghĩa:",
+   "text": "Dịch nghĩa:",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "107:3": {
+   "page": 107,
+   "idx": 3,
+   "box": [
+    762.0,
+    1081.0,
+    2553.0,
+    1176.0
+   ],
+   "merged": "Hai nguyền thổ hết mùi tanh tao thế gian.",
+   "text": "Hai nguyền thổ hết mùi tanh tao thế gian.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "107:6": {
+   "page": 107,
+   "idx": 6,
+   "box": [
+    762.0,
+    1440.0,
+    2917.0,
+    1535.0
+   ],
+   "merged": "Năm nguyền chuyển hết kinh pháp của kho vô tận.",
+   "text": "Năm nguyền chuyển hết kinh pháp của kho vô tận.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "107:8": {
+   "page": 107,
+   "idx": 8,
+   "box": [
+    2984.0,
+    1664.0,
+    3028.0,
+    1725.0
+   ],
+   "merged": "2",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "107:10": {
+   "page": 107,
+   "idx": 10,
+   "box": [
+    757.0,
+    1793.0,
+    2995.0,
+    1899.0
+   ],
+   "merged": "Tám nguyền chóng được cùng thanh thế của Lâm Tế.",
+   "text": "Tám nguyền chóng được cùng thanh thế của Lâm Tế.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "107:11": {
+   "page": 107,
+   "idx": 11,
+   "box": [
+    768.0,
+    1922.0,
+    2796.0,
+    2017.0
+   ],
+   "merged": "Chín nguyền rộng dài cùng sự che chở của Phật.",
+   "text": "Chín nguyền rộng dài cùng sự che chở của Phật.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "107:17": {
+   "page": 107,
+   "idx": 17,
+   "box": [
+    762.0,
+    2913.0,
+    2149.0,
+    3008.0
+   ],
+   "merged": "Hai nguyền nhá hết vị trần tanh.",
+   "text": "Hai nguyền nhả hết vị trần tanh.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "108:1": {
+   "page": 108,
+   "idx": 1,
+   "box": [
+    768.0,
+    672.0,
+    2409.0,
+    807.0
+   ],
+   "merged": "THỬ THỜI VÔ THƯỜNG KẾ",
+   "text": "THỬ THỜI VÔ THƯỜNG KỆ",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "108:11": {
+   "page": 108,
+   "idx": 11,
+   "box": [
+    740.0,
+    2308.0,
+    2807.0,
+    2454.0
+   ],
+   "merged": "KẾ “VÔ THƯỜNG” LÚC BẤY GIỜ",
+   "text": "KẾ “VÔ THƯỜNG” LÚC BẤY GIỜ",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "109:5": {
+   "page": 109,
+   "idx": 5,
+   "box": [
+    757.0,
+    1148.0,
+    1912.0,
+    1244.0
+   ],
+   "merged": "Lừ đừ bóng áo non tây lẩn,",
+   "text": "Lừ đừ bóng áo non tây lẩn,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "109:9": {
+   "page": 109,
+   "idx": 9,
+   "box": [
+    2591.0,
+    1641.0,
+    3227.0,
+    1737.0
+   ],
+   "merged": "Triều Chửu dịch.",
+   "text": "Triều Chửu dịch.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "109:21": {
+   "page": 109,
+   "idx": 21,
+   "box": [
+    282.0,
+    3731.0,
+    3221.0,
+    3826.0
+   ],
+   "merged": "che chở. Giống lạ chớ đem cây tục do; hương thanh dâu để kẻ phàm",
+   "text": "che chở. Giống lạ chớ đem cây tục đọ; hương thanh dâu để kẻ phàm",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "110:10": {
+   "page": 110,
+   "idx": 10,
+   "box": [
+    320.0,
+    2061.0,
+    3277.0,
+    2191.0
+   ],
+   "merged": "muôn dặm; một vầng trăng tỏ canh ba. Lưu thưa rừng trúc rầy vàng;",
+   "text": "muôn dặm; một vầng trăng tỏ canh ba. Lưu thưa rừng trúc rây vàng;",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "110:11": {
+   "page": 110,
+   "idx": 11,
+   "box": [
+    320.0,
+    2179.0,
+    3277.0,
+    2308.0
+   ],
+   "merged": "thấp thoáng hoa sân dỡn ngọc. Hạc oán im hơi nơi trướng huệ; vượn",
+   "text": "thấp thoáng hoa sân dỡn ngọc. Hạc oán im hơi nơi trướng huệ; vượn",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "110:20": {
+   "page": 110,
+   "idx": 20,
+   "box": [
+    331.0,
+    3271.0,
+    3288.0,
+    3401.0
+   ],
+   "merged": "mòn. Luân hồi tam giới biết bao thôi; luẩn quẩn tứ sinh chưa lúc",
+   "text": "mòn. Luân hồi tam giới biết bao thôi; luẩn quẩn tứ sinh chưa lúc",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "111:0": {
+   "page": 111,
+   "idx": 0,
+   "box": [
+    254.0,
+    370.0,
+    3193.0,
+    465.0
+   ],
+   "merged": "dứt. Nên đi tới lối vãng sinh; hãy vịn vào xe tiếp diền. Cửa ngục nơi",
+   "text": "dứt. Nên đi tới lối vãng sinh; hãy vịn vào xe tiếp diền. Cửa ngục nơi",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "111:27": {
+   "page": 111,
+   "idx": 27,
+   "box": [
+    238.0,
+    4515.0,
+    3199.0,
+    4616.0
+   ],
+   "merged": "giới (thế giới chúng sinh còn phải ăn uống và nhiều ham muốn); sắc giới (thế giới các",
+   "text": "giới (thế giới chúng sinh còn phải ăn uống và nhiều ham muốn); sắc giới (thế giới các",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "113:0": {
+   "page": 113,
+   "idx": 0,
+   "box": [
+    293.0,
+    375.0,
+    790.0,
+    476.0
+   ],
+   "merged": "Dịch nghĩa:",
+   "text": "Dịch nghĩa:",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "113:2": {
+   "page": 113,
+   "idx": 2,
+   "box": [
+    2718.0,
+    829.0,
+    2746.0,
+    874.0
+   ],
+   "merged": "2",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "113:4": {
+   "page": 113,
+   "idx": 4,
+   "box": [
+    774.0,
+    947.0,
+    2729.0,
+    1042.0
+   ],
+   "merged": "Hai nguyền thể tướng biến thành chân thân.",
+   "text": "Hai nguyền thể tướng biến thành chân thân.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "113:17": {
+   "page": 113,
+   "idx": 17,
+   "box": [
+    774.0,
+    2633.0,
+    2425.0,
+    2728.0
+   ],
+   "merged": "Hai nguyền thể tướng biến thành chân.",
+   "text": "Hai nguyền thể tướng biến thành chân.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "113:28": {
+   "page": 113,
+   "idx": 28,
+   "box": [
+    2083.0,
+    3961.0,
+    3238.0,
+    4056.0
+   ],
+   "merged": "Đỗ Văn Hỷ Bàng Thanh dịch",
+   "text": "Đỗ Văn Hỷ - Băng Thanh dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "114:11": {
+   "page": 114,
+   "idx": 11,
+   "box": [
+    724.0,
+    1978.0,
+    1696.0,
+    2073.0
+   ],
+   "merged": "Do tham thụy nhất dừ.",
+   "text": "Do tham thụy nhất dừ.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "116:19": {
+   "page": 116,
+   "idx": 19,
+   "box": [
+    331.0,
+    3434.0,
+    3287.0,
+    3541.0
+   ],
+   "merged": "vương, trời thẳm sương mai mờ mịt. Đúng là khi đạo sĩ chầu tiên, vừa",
+   "text": "vương, trời thẳm sương mai mờ mịt. Đúng là khi đạo sĩ chầu tiên, vừa",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "116:22": {
+   "page": 116,
+   "idx": 22,
+   "box": [
+    343.0,
+    3798.0,
+    3282.0,
+    3893.0
+   ],
+   "merged": "gối đương đêm thảng thốt, vẫn chưa tan giấc ngủ một đời. Các phật tử!",
+   "text": "gối đương đêm thảng thốt, vẫn chưa tan giấc ngủ một đời. Các phật",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "116:23": {
+   "page": 116,
+   "idx": 23,
+   "box": [
+    343.0,
+    3921.0,
+    3287.0,
+    4017.0
+   ],
+   "merged": "Nếu mặc sức suốt đêm vui thú, thì trọn ngày tâm địa tối tăm. Đến",
+   "text": "tử! Nếu mặc sức suốt đêm vui thú, thì trọn ngày tâm địa tối tăm. Đến",
+   "status": "fixed",
+   "applied": true,
+   "flag": ""
+  },
+  "117:18": {
+   "page": 117,
+   "idx": 18,
+   "box": [
+    265.0,
+    2985.0,
+    3222.0,
+    3126.0
+   ],
+   "merged": "đồng, cho là hao lớn. Trên từ châu báu; dưới đến tơ gai; kho đun chất",
+   "text": "đồng, cho là hao lớn. Trên từ châu báu; dưới đến tơ gai; kho đụn chất",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "117:21": {
+   "page": 117,
+   "idx": 21,
+   "box": [
+    442.0,
+    3529.0,
+    3233.0,
+    3664.0
+   ],
+   "merged": "1. Tịnh thổ: Tịnh có nghĩa là không còn vấn vương phiền não; tịnh thổ là đất",
+   "text": "1. Tịnh thổ: Tịnh có nghĩa là không còn vấn vương phiền não; tịnh thổ là đất",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "117:23": {
+   "page": 117,
+   "idx": 23,
+   "box": [
+    430.0,
+    3725.0,
+    3227.0,
+    3860.0
+   ],
+   "merged": "2. Di Đà: tức A Di Đà, là vị Phật chủ trì thế giới Tây phương cực lạc. A Di Đà là",
+   "text": "2. Di Đà: tức A Di Đà, là vị Phật chủ trì thế giới Tây phương cực lạc. A Di Đà là",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "117:25": {
+   "page": 117,
+   "idx": 25,
+   "box": [
+    265.0,
+    3921.0,
+    3233.0,
+    4056.0
+   ],
+   "merged": "Đinh Phật, một trong mười sáu người con của Phật Đại thông trí thắng và là anh em",
+   "text": "Đinh Phật, một trong mười sáu người con của Phật Đại thông trí thắng và là anh em",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "117:26": {
+   "page": 117,
+   "idx": 26,
+   "box": [
+    265.0,
+    4022.0,
+    3232.0,
+    4152.0
+   ],
+   "merged": "với Phật Thích Ca. Đây là vị Phật có hào quang sáng suốt chiếu khắp mọi phương (Vô",
+   "text": "với Phật Thích Ca. Đây là vị Phật có hào quang sáng suốt chiếu khắp mọi phương (Vô",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "117:29": {
+   "page": 117,
+   "idx": 29,
+   "box": [
+    436.0,
+    4308.0,
+    3238.0,
+    4437.0
+   ],
+   "merged": "3. Lắp tâm chấp tướng: theo quan niệm đạo phật: chúng sinh vì mê muội nên",
+   "text": "3. Lắp tâm chấp tướng: theo quan niệm đạo phật: chúng sinh vì mê muội nên",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "117:30": {
+   "page": 117,
+   "idx": 30,
+   "box": [
+    270.0,
+    4403.0,
+    3238.0,
+    4538.0
+   ],
+   "merged": "không nhận ra cái tâm bản thể, đã để nó bị che lấp, trong khi đó lại khu như coi thế",
+   "text": "không nhận ra cái tâm bản thể, đã để nó bị che lấp, trong khi đó lại khư khư coi thế",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "117:32": {
+   "page": 117,
+   "idx": 32,
+   "box": [
+    447.0,
+    4593.0,
+    3238.0,
+    4723.0
+   ],
+   "merged": "4. Tam độc: chỉ ba thứ độc hại, ba mối phiền não lớn là tham (tham lam), sân",
+   "text": "4. Tam độc: chỉ ba thứ độc hại, ba mối phiền não lớn là tham (tham lam), sân",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:0": {
+   "page": 118,
+   "idx": 0,
+   "box": [
+    486.0,
+    364.0,
+    3266.0,
+    510.0
+   ],
+   "merged": "Tội giận dữ là: cảm tham là gốc lửa giận tự thiêu. Quắc mắt quát",
+   "text": "Tội giận dữ là: căm tham là gốc lửa giận tự thiêu. Quắc mắt quát",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:16": {
+   "page": 118,
+   "idx": 16,
+   "box": [
+    2121.0,
+    2341.0,
+    3282.0,
+    2454.0
+   ],
+   "merged": "Bảng Thanh Đỗ Văn Hỷ dịch",
+   "text": "Băng Thanh - Đỗ Văn Hỷ dịch",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:25": {
+   "page": 118,
+   "idx": 25,
+   "box": [
+    502.0,
+    3848.0,
+    3299.0,
+    3972.0
+   ],
+   "merged": "2. Cổ nhân: nghĩa là chịu dựng, nhẫn nhục. Người tu hành tu được đức",
+   "text": "2. Cổ nhẫn: nghĩa là chịu dựng, nhẫn nhục. Người tu hành tu được đức",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:26": {
+   "page": 118,
+   "idx": 26,
+   "box": [
+    337.0,
+    3949.0,
+    2619.0,
+    4056.0
+   ],
+   "merged": "nhẫn thì trừ được tính sân (giận), một trong ba độc (tham, sân, sỉ).",
+   "text": "nhẫn thì trừ được tính sân (giận), một trong ba độc (tham, sân, si).",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:28": {
+   "page": 118,
+   "idx": 28,
+   "box": [
+    337.0,
+    4117.0,
+    3304.0,
+    4235.0
+   ],
+   "merged": "huyễn, không có thật, chỉ có cái bản thể mới là thật. Tuy nhiên, cái bản thể ấy cũng",
+   "text": "huyễn, không có thật, chỉ có cái bản thể mới là thật. Tuy nhiên, cái bản thể ấy cũng",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:31": {
+   "page": 118,
+   "idx": 31,
+   "box": [
+    508.0,
+    4375.0,
+    3299.0,
+    4493.0
+   ],
+   "merged": "4. Vô ngã: nghĩa là không có cái ta. Không công nhận có một “cái thể” nhất định,",
+   "text": "4. Vô ngã: nghĩa là không có cái ta. Không công nhận có một “cái thể” nhất định,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:32": {
+   "page": 118,
+   "idx": 32,
+   "box": [
+    342.0,
+    4465.0,
+    3299.0,
+    4583.0
+   ],
+   "merged": "một “tướng”, một “dung” chủ thể nào, quan niệm này không công nhận một thân thể",
+   "text": "một “tướng”, một “dung” chủ thể nào, quan niệm này không công nhận một thân thể",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:33": {
+   "page": 118,
+   "idx": 33,
+   "box": [
+    342.0,
+    4549.0,
+    3304.0,
+    4672.0
+   ],
+   "merged": "nào là tồn tại, mà ta cũng như người chỉ là do ngũ uấn tạm hợp thành mà thôi. Có hai",
+   "text": "nào là tồn tại, mà ta cũng như người chỉ là do ngũ uẩn tạm hợp thành mà thôi. Có hai",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:34": {
+   "page": 118,
+   "idx": 34,
+   "box": [
+    348.0,
+    4638.0,
+    3304.0,
+    4762.0
+   ],
+   "merged": "thứ vô ngã: Nhân vô ngã: nghĩa là không có ta; không có người, không có chúng sinh;",
+   "text": "thứ vô ngã: Nhân vô ngã: nghĩa là không có ta; không có người, không có chúng sinh;",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:35": {
+   "page": 118,
+   "idx": 35,
+   "box": [
+    342.0,
+    4728.0,
+    3299.0,
+    4846.0
+   ],
+   "merged": "pháp vô ngã: nghĩa là hiểu pháp là do nhân duyên hợp thành, cũng không có thật.",
+   "text": "pháp vô ngã: nghĩa là hiểu pháp là do nhân duyên hợp thành, cũng không có thật.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:36": {
+   "page": 118,
+   "idx": 36,
+   "box": [
+    348.0,
+    4818.0,
+    3078.0,
+    4936.0
+   ],
+   "merged": "Hiểu được hai thứ vô ngã này sẽ dứt được mọi phiền não, tri thức sẽ thông sáng.",
+   "text": "Hiểu được hai thứ vô ngã này sẽ dứt được mọi phiền não, tri thức sẽ thông sáng.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "119:10": {
+   "page": 119,
+   "idx": 10,
+   "box": [
+    669.0,
+    1905.0,
+    2879.0,
+    2006.0
+   ],
+   "merged": "Một nguyền nguồn linh thiêng mãi mãi trong lặng,",
+   "text": "Một nguyền nguồn linh thiêng mãi mãi trong lặng,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "119:11": {
+   "page": 119,
+   "idx": 11,
+   "box": [
+    669.0,
+    2022.0,
+    2475.0,
+    2123.0
+   ],
+   "merged": "Hai nguyền tạng thức dứt mọi vấn vương.",
+   "text": "Hai nguyền tạng thức dứt mọi vấn vương.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "119:12": {
+   "page": 119,
+   "idx": 12,
+   "box": [
+    663.0,
+    2134.0,
+    2453.0,
+    2247.0
+   ],
+   "merged": "Ba nguyền mọi mối nghi ngờ được phá vỡ,",
+   "text": "Ba nguyền mọi mối nghi ngờ được phá vỡ,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "119:14": {
+   "page": 119,
+   "idx": 14,
+   "box": [
+    657.0,
+    2369.0,
+    2509.0,
+    2482.0
+   ],
+   "merged": "Năm nguyền mọi bụi pháp không nổi, tắt,",
+   "text": "Năm nguyền mọi bụi pháp không nổi, tắt,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "119:15": {
+   "page": 119,
+   "idx": 15,
+   "box": [
+    657.0,
+    2476.0,
+    2669.0,
+    2611.0
+   ],
+   "merged": "Sáu nguyền thoát khỏi sự lôi kéo của lưới yêu.",
+   "text": "Sáu nguyền thoát khỏi sự lôi kéo của lưới yêu.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "119:16": {
+   "page": 119,
+   "idx": 16,
+   "box": [
+    657.0,
+    2599.0,
+    2520.0,
+    2728.0
+   ],
+   "merged": "Bảy nguyền tư duy đi khắp hàng thập địa,",
+   "text": "Bảy nguyền tư duy đi khắp hàng thập địa,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "119:17": {
+   "page": 119,
+   "idx": 17,
+   "box": [
+    657.0,
+    2711.0,
+    2713.0,
+    2846.0
+   ],
+   "merged": "Tám nguyền nghe kỹ mà bỏ cảnh trời thứ ba.",
+   "text": "Tám nguyền nghe kỹ mà bỏ cảnh trời thứ ba.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "120:0": {
+   "page": 120,
+   "idx": 0,
+   "box": [
+    779.0,
+    347.0,
+    2686.0,
+    477.0
+   ],
+   "merged": "Chín nguyền lòng vượn thôi không vùng vẫy,",
+   "text": "Chín nguyền lòng vượn thôi không vùng vẫy,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "120:2": {
+   "page": 120,
+   "idx": 2,
+   "box": [
+    784.0,
+    588.0,
+    2907.0,
+    712.0
+   ],
+   "merged": "Mười một nguyền rộng mở lòng theo lời Phật dạy,",
+   "text": "Mười một nguyền rộng mở lòng theo lời Phật dạy,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "120:9": {
+   "page": 120,
+   "idx": 9,
+   "box": [
+    795.0,
+    1697.0,
+    2426.0,
+    1815.0
+   ],
+   "merged": "Năm nguyền phép trần không nổi bụi,",
+   "text": "Năm nguyền phép trần không nổi bụi,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "120:13": {
+   "page": 120,
+   "idx": 13,
+   "box": [
+    801.0,
+    2173.0,
+    2498.0,
+    2292.0
+   ],
+   "merged": "Chín nguyền bụng vượn thôi nhảy nhót,",
+   "text": "Chín nguyền bụng vượn thôi nhảy nhót,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "121:0": {
+   "page": 121,
+   "idx": 0,
+   "box": [
+    221.0,
+    375.0,
+    729.0,
+    493.0
+   ],
+   "merged": "Dịch nghĩa:",
+   "text": "Dịch nghĩa:",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "121:6": {
+   "page": 121,
+   "idx": 6,
+   "box": [
+    707.0,
+    1417.0,
+    2227.0,
+    1524.0
+   ],
+   "merged": "Đêm dài đằng dặc có lúc phải sáng,",
+   "text": "Đêm dài dằng dặc có lúc phải sáng,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "121:15": {
+   "page": 121,
+   "idx": 15,
+   "box": [
+    718.0,
+    2767.0,
+    2177.0,
+    2874.0
+   ],
+   "merged": "Đằng đăng đêm dài rồi phải sáng,",
+   "text": "Đằng đẵng đêm dài rồi phải sáng,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  }
+ }
+}

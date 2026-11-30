@@ -1,0 +1,65 @@
+{
+ "pdf": "../tsnl-ocr/tho/vi/vi.pdf",
+ "items": {
+  "60:5": {
+   "page": 60,
+   "idx": 5,
+   "box": [
+    505.0,
+    901.0,
+    1874.0,
+    1009.0
+   ],
+   "merged": "Sát hải trừng trừng dạ mạn thu.",
+   "text": "Sát hải trừng trừng dạ mạn thu.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "reviewed"
+  },
+  "63:4": {
+   "page": 63,
+   "idx": 4,
+   "box": [
+    487.0,
+    800.0,
+    1968.0,
+    916.0
+   ],
+   "merged": "Tam giới mang mang tâm liễu liễu,",
+   "text": "Tam giới mang mang tâm liễu liễu,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "reviewed"
+  },
+  "115:5": {
+   "page": 115,
+   "idx": 5,
+   "box": [
+    502.0,
+    882.0,
+    2022.0,
+    997.0
+   ],
+   "merged": "Hoặc thâm thâm hề thủy chi dương.",
+   "text": "Hoặc thâm thâm hề thủy chi dương.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "reviewed"
+  },
+  "121:1": {
+   "page": 121,
+   "idx": 1,
+   "box": [
+    1000.0,
+    207.0,
+    2013.0,
+    382.0
+   ],
+   "merged": "SỐNG VÀ CHẾT, CHỈ",
+   "text": "SỐNG VÀ CHẾT, CHỈ",
+   "status": "fixed",
+   "applied": true,
+   "flag": "reviewed"
+  }
+ }
+}
