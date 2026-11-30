@@ -73,17 +73,14 @@ def test_lane_moves_keep_every_line(dirs):
 
 def test_split_join_edit_undo(dirs):
     eng = engine(dirs)
-    with pytest.raises(UserError):
-        eng.apply("T1", "split", id=C, texts=["hai,", "Bốn"])  # splitting must not change text
     new = eng.apply("T1", "split", id=C, texts=["hai,", "Ba"])["focus_id"]
-    assert cells(eng, "dn")[0] == ["hai,", "Ba", "bốn"]
-    eng.apply("T1", "move_row", id=new, dir=1)
-    assert cells(eng, "dn") == [["hai,"], ["Ba", "bốn"]]
+    assert cells(eng, "dn") == [["hai,"], ["Ba", "bốn"], []]  # the tail opens a new row
+    assert not eng.state["T1"]["edits"] and cells(eng, "zh") == [["甲"], [""], ["乙"]]  # all columns move
     joined = eng.apply("T1", "join", id=new)["focus_id"]
     assert cells(eng, "dn")[1] == ["Ba bốn"]
     eng.apply("T1", "edit", id=joined, text="ba bốn")
     assert eng.section_payload("T1")["lines"][joined]["edited"]
-    for _ in range(4):
+    for _ in range(3):
         eng.apply("T1", "undo")
     assert cells(eng, "dn") == [["hai,Ba", "bốn"], []] and not eng.state["T1"]["made"]
     with pytest.raises(UserError):
@@ -135,3 +132,22 @@ def test_reading_hints_mark_same_and_shifted_words():
 
 def test_section_payload_carries_hints(dirs):
     assert len(engine(dirs).section_payload("T1")["hints"]) == 2
+
+
+def test_split_and_add_row_push_every_column(dirs):
+    eng = engine(dirs)
+    eng.apply("T1", "move_row", id=D, dir=1)
+    eng.apply("T1", "split", id=C, texts=["hai, x", "Ba"])  # text retyped before the cut is kept
+    assert cells(eng, "dn") == [["hai, x"], ["Ba"], ["bốn"]]
+    assert len(eng.state["T1"]["edits"]) == 2 and cells(eng, "zh") == [["甲"], [""], ["乙"]]
+    eng.apply("T1", "undo")
+    assert cells(eng, "dn") == [["hai,Ba"], ["bốn"]]
+    blank = eng.apply("T1", "add_row", k=0)["focus_id"]
+    assert cells(eng, "dn") == [["hai,Ba"], [""], ["bốn"]]
+    assert cells(eng, "zh") == [["甲"], [""], ["乙"]] and eng.state["T1"]["rows"][1]["pa"] == [blank]
+    eng.apply("T1", "edit", id=blank, text="mới")
+    eng.apply("T1", "move_row", id=D, dir=-1)  # a real line moved into a blank cell replaces the blank
+    assert cells(eng, "dn") == [["hai,Ba"], ["bốn"], []]
+    eng.set_reviewed("T1", True)
+    eng.save()
+    assert cells(engine(dirs), "pa") == [["một"], ["mới"], []]

@@ -1,0 +1,72 @@
+REVIEW BẢN GIÓNG HÁN – VIỆT: KHÓA HƯ LỤC
+============================================
+{PART_INFO}
+Mỗi tiết là một bài. Tiết 1.x = quyển thượng, 2.x = quyển hạ.
+
+CHẠY
+----
+1. Giải nén TOÀN BỘ file zip ra một thư mục (chuột phải > Extract All). Đừng chạy ngay bên trong cửa sổ zip.
+2. Bấm đúp CHAY.bat. Nếu Windows chặn: More info > Run anyway.
+3. Trình duyệt tự mở. Giữ nguyên cửa sổ đen trong lúc làm; đóng nó là tắt công cụ.
+Không cần cài Python, không cần mạng, không cần git. Chỉ mở một cửa sổ CHAY.bat tại một thời điểm.
+
+KỆ, THƠ
+-------
+Kệ chữ Hán được gióng với phần DỊCH NGHĨA. Phiên âm và dịch thơ đã được bỏ khỏi cột Việt;
+nếu thấy còn sót thì đánh dấu rác (Delete).
+
+NHỮNG CHỖ ĐÃ BIẾT LÀ SAI (gặp thì sửa)
+--------------------------------------
+- Tiết 1.2: còn sót dòng dịch thơ cuối ở cột Việt, không có Hán: đánh dấu rác.
+- Tiết 2.30: còn sót đuôi chú thích ở cột Việt, không có Hán: đánh dấu rác.
+- Hàng đầu tiết 1.1: dòng tiêu đề dính với lời mở đầu.
+- Cột Hán của kệ còn vài chữ giản thể (ví dụ 晓, 阴, 难): sửa bằng phím e theo ảnh.
+Nghi lễ nhỏ (kiểu 再拈香胡跪) có thể không có bản Việt: hàng chỉ có Hán là đúng.
+
+CÁCH ĐỌC MỘT HÀNG
+-----------------
+Chữ HÁN LÀM CHUẨN: mỗi hàng là một hay vài vế Hán (cắt ở dấu 。 đã được duyệt ở bước OCR) và
+phần Việt dịch đúng các vế đó. Câu hỏi cho mỗi hàng: phần Việt có đúng là bản dịch của phần Hán
+trong hàng này, không thừa không thiếu, hay không? Nếu lệch thì sửa ranh giới.
+Cột MT là máy dịch để gợi ý, thường sai tên riêng; luôn căn cứ chữ Hán.
+
+PHẢI LƯỚT QUA TẤT CẢ CÁC HÀNG
+-----------------------------
+Hàng đỏ ("human") là chỗ máy không chắc, xem kỹ. Hàng "auto" và "llm" cũng phải đọc qua:
+chưa có bản chuẩn để đo, nên hàng không đỏ vẫn có thể sai.
+Ghi chú dưới cờ:
+  LLM OMISSION / ADDITION / MISSING   máy kiểm nghi thiếu ý / thừa ý / sai cặp. Hay báo nhầm với
+                                      vế Hán ngắn, đừng tin ngay.
+  LLM nhóm khác                       một máy khác đề xuất chia ranh giới khác ở đoạn này.
+  không Hán / không Việt              hàng chỉ có một bên. Có thể đúng (bản Việt thêm câu dẫn),
+                                      nhưng thường nên kiểm xem có phải gộp với hàng kề không.
+
+THAO TÁC
+--------
+  a hoặc Enter     hàng đúng: duyệt, sang hàng sau
+  ↑ ↓              hàng trước / sau
+  n / p            hàng đỏ kế tiếp / trước
+  ← →              đẩy vế Hán đầu / cuối của hàng lên hàng trên / xuống hàng dưới
+  Shift + ← →      như trên, một vế Việt
+  m / Backspace    gộp với hàng dưới / hàng trên
+  b                thêm một dòng trống dưới dòng đang chọn, ở mọi cột (Backspace trên dòng đó
+                   để bỏ); rồi gõ vào (e) hoặc đẩy câu vào bằng ← →
+  s                tách hàng
+  e                sửa chữ
+  Ctrl + Enter     (đang sửa) tách tại con trỏ: chữ sau con trỏ xuống một dòng mới,
+                   cột kia để trống, các dòng sau lùi xuống một dòng
+  Delete           đánh dấu rác
+  u                hoàn tác
+  o                xem cả trang PDF của hàng
+  v                tab Toàn văn
+  F                xong cả tiết (bấm sau khi đã xem hết hàng của tiết)
+  Ctrl + S         LƯU (không tự lưu; nhớ lưu thường xuyên)
+
+Làm nhiều buổi được: lưu, đóng, hôm sau chạy lại CHAY.bat.
+Nếu thấy chữ sai do OCR thì sửa bằng phím e.
+
+GỬI KẾT QUẢ
+-----------
+Bấm nút "Xuất file kết quả". File {RESULT} xuất hiện trong thư mục này (cạnh CHAY.bat).
+Gửi đúng file đó cho người tổng hợp. Hộp thông báo sẽ liệt kê các tiết chưa đánh dấu duyệt.
+Đừng xóa thư mục cho tới khi người tổng hợp xác nhận đã nhận.

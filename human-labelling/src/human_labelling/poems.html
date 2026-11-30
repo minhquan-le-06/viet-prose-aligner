@@ -42,6 +42,7 @@
   .row.cur{background:#f3f7fd}
   .zh{font-size:17px}
   .ln{border:1px solid transparent;border-radius:3px;padding:0 3px;cursor:pointer;overflow-wrap:anywhere}
+  .ln:empty::before{content:"(dòng trống)";color:#999;font-style:italic}
   .ln.moved{background:var(--moved)}
   .ln.edited{background:var(--edited)}
   .ln.sel{border-color:var(--sel);box-shadow:0 0 0 1px var(--sel)}
@@ -105,6 +106,7 @@
   <button data-act="dt" title="3">3 dịch thơ</button>
   <button data-act="khac" title="0">0 khác</button>
   <button data-act="edit" title="E hoặc nhấp đúp">Sửa / tách</button>
+  <button data-act="add" title="N: chèn một hàng trống bên dưới hàng đang chọn (mọi cột lùi xuống)">Thêm dòng</button>
   <button data-act="join" title="J: nối với dòng sau trong ô">Nối</button>
   <button data-act="flag" title="M: đánh dấu hàng thiếu / ghi chú">Ghi chú hàng</button>
   <button id="hint" class="on" title="A: bật/tắt âm Hán-Việt và màu gợi ý">Gợi ý âm</button>
@@ -120,11 +122,11 @@
   <div id="other"></div>
 </main>
 <footer>
-  <div id="info"><small>↑↓←→ chọn · Alt+↑↓ chuyển hàng · 1/2/3/0 đổi cột · E sửa, J nối · M ghi chú hàng · F đã duyệt · Ctrl+S lưu · O / P hoặc PgUp/PgDn đổi bài · A bật/tắt gợi ý âm · H / V xem Hán / Việt trong sách. Vàng = máy đã đổi cột, xanh = đã sửa chữ.<br>Gợi ý: âm Hán-Việt dưới mỗi chữ, <mark class="miss">gạch đỏ / âm đỏ</mark> = phiên âm không khớp chữ; trong bản dịch <mark class="same">xanh</mark> = từ đọc được từ chữ Hán cùng hàng, <mark class="near">cam</mark> = chỉ có ở hàng kề (xem lại có lệch hàng không).</small></div>
+  <div id="info"><small>↑↓←→ chọn · Alt+↑↓ chuyển hàng · 1/2/3/0 đổi cột · E sửa (Ctrl+Enter tách xuống hàng mới), N chèn hàng trống, J nối · M ghi chú hàng · F đã duyệt · Ctrl+S lưu · O / P hoặc PgUp/PgDn đổi bài · A bật/tắt gợi ý âm · H / V xem Hán / Việt trong sách. Vàng = máy đã đổi cột, xanh = đã sửa chữ.<br>Gợi ý: âm Hán-Việt dưới mỗi chữ, <mark class="miss">gạch đỏ / âm đỏ</mark> = phiên âm không khớp chữ; trong bản dịch <mark class="same">xanh</mark> = từ đọc được từ chữ Hán cùng hàng, <mark class="near">cam</mark> = chỉ có ở hàng kề (xem lại có lệch hàng không).</small></div>
   <div id="editor" hidden>
     <textarea id="text" rows="2"></textarea>
     <button id="ok">Lưu chữ (Enter)</button>
-    <button id="cut">Tách tại con trỏ (Ctrl+Enter)</button>
+    <button id="cut">Tách xuống hàng mới (Ctrl+Enter)</button>
     <button id="cancel">Thôi (Esc)</button>
   </div>
   <div id="crops"></div>
@@ -358,6 +360,7 @@ function act(name){
     if(note===null)return;
     return op("flag",{k:curRow,flag:flag.trim().toUpperCase(),note});
   }
+  if(name==="add")return op("add_row",{k:curRow});
   if(!sel)return msg("chọn một dòng trước");
   if(name==="up"||name==="down")return op("move_row",{id:sel,dir:name==="up"?-1:1});
   if(name==="edit")return edit();
@@ -408,7 +411,7 @@ document.addEventListener("keydown",e=>{
   if(e.key.startsWith("Arrow")){e.preventDefault();return navigate(e.key)}
   if(["PageUp","PageDown"].includes(e.key)||k==="o"||k==="p"){e.preventDefault();return step(e.key==="PageUp"||k==="o"?-1:1)}
   if(k==="a"){e.preventDefault();return toggleHints()}
-  const map={"1":"pa","2":"dn","3":"dt","0":"khac",e:"edit",j:"join",m:"flag"};
+  const map={"1":"pa","2":"dn","3":"dt","0":"khac",e:"edit",j:"join",n:"add",m:"flag"};
   if(map[k]){e.preventDefault();return act(map[k])}
   if(k==="f"){e.preventDefault();return toggleReviewed()}
   if(k==="h"||k==="v"){e.preventDefault();return openBook(k==="h"?"zh":"vi")}

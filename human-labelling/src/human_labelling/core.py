@@ -8,6 +8,7 @@ candidate bead strictly inside a locked bead is removed, so the locked bead is t
 from __future__ import annotations
 
 import difflib
+import hashlib
 import json
 import math
 import os
@@ -21,6 +22,9 @@ from auto_aligner import align
 from . import local
 
 HUMAN_POST = 0.9
+# books where a pipeline row that triage re-grouped (no matching triage row) is shown as `human`, not by posterior
+FLAG_REGROUPED = {"tam-to-thuc-luc", "khoa-hu-luc"}
+REGROUPED = {"label": "nhóm khác", "reason": "LLM đề xuất cách nhóm khác cho đoạn này"}
 ERROR_TAGS = ["OMISSION", "ADDITION", "MISSING", "MISALIGN", "OTHER"]
 MAX_LOG = 200
 
@@ -50,9 +54,10 @@ def constrain(pot: dict, locks: list[tuple]) -> tuple[dict, list[tuple]]:
     P = dict(pot)
     links = []
     for lk in locks:
-        for bd in [bd for bd in P if _inside(bd, lk)]:
-            del P[bd]
-        P[lk] = 0.0
+        if lk[2] or lk[3]:  # a blank row (0-0) is only a boundary: as a bead it would loop on one cell
+            for bd in [bd for bd in P if _inside(bd, lk)]:
+                del P[bd]
+            P[lk] = 0.0
         links += [(lk[0], lk[1]), (lk[0] + lk[2], lk[1] + lk[3])]
     return P, sorted(set(links))
 
@@ -211,6 +216,12 @@ def _posmap(ops):
     return mp
 
 
+def units_hash(units) -> str:
+    """Fingerprint of the prepared corpus: review files only apply to the units they were made on."""
+    rows = sorted((u["id"], u["text"]) for u in units)
+    return hashlib.sha1(json.dumps(rows, ensure_ascii=False).encode()).hexdigest()
+
+
 def bead_key(zh, vi) -> tuple:
     return tuple(zh), tuple(vi)
 
@@ -240,6 +251,10 @@ class Engine:
         self.has_triage = triage_rows is not None
         for r in triage_rows or []:
             self.triage.setdefault(r["sec"], {})[bead_key(r["zh"], r["vi"])] = r
+        self.regrouped: set[tuple] = set()
+        if book in FLAG_REGROUPED and self.has_triage:
+            self.regrouped = {(r["sec"], bead_key(r["zh"], r["vi"])) for r in base_rows
+                              if bead_key(r["zh"], r["vi"]) not in self.triage.get(r["sec"], {})}
         self.kind: dict[str, dict[tuple, dict]] = {}  # pipeline tags of 05_align rows (swap, vi_extra)
         for r in base_rows:
             if r.get("tag"):
@@ -326,6 +341,8 @@ class Engine:
 
     def _cpu_local(self, sec: str, zh: list[str], vi: list[str]) -> tuple[float, str] | None:
         """auto_aligner.cpu logit of one edited bead, scored on the bead's own atoms (a tiny grid: fast).
+        vi-anchor books are scored with the rows around it instead (CTX units each side): their model leans on the
+        margin features, which are all 0 on a one-bead grid.
         -> (logit, model) or None when the bead falls outside the scorer's band."""
         stale = self.stale_zh(sec)
         key = (sec, tuple(zh), tuple(vi), tuple(self.text(sec, x) for x in zh + vi), tuple(sorted(stale & set(zh))))
@@ -335,8 +352,19 @@ class Engine:
         def atoms(ids):
             return [{k: v for k, v in self._unit(sec, x).items() if k != "text"} | {"id": x, "text": self.text(sec, x)}
                     for x in ids]
-        r = self.cpu(sec, {}, {"zh": atoms(zh), "vi": atoms(vi)}, sorted(stale & set(zh)))
-        bd = (0, 0, len(zh), len(vi))
+        if "zsent" in self._unit(sec, zh[0]):
+            sd, CTX = self.secs[sec], 20
+            i, j = sd.zids.index(zh[0]), sd.vids.index(vi[0])
+            i0, j0 = max(0, i - CTX), max(0, j - CTX)
+            zw, vw = sd.zids[i0:i + len(zh) + CTX], sd.vids[j0:j + len(vi) + CTX]
+            key = key + (tuple(zw), tuple(vw), tuple(self.text(sec, x) for x in zw + vw))
+            if key in self._cpu_cache:
+                return self._cpu_cache[key]
+            r = self.cpu(sec, {}, {"zh": atoms(zw), "vi": atoms(vw)}, sorted(stale & set(zw)))
+            bd = (i - i0, j - j0, len(zh), len(vi))
+        else:
+            r = self.cpu(sec, {}, {"zh": atoms(zh), "vi": atoms(vi)}, sorted(stale & set(zh)))
+            bd = (0, 0, len(zh), len(vi))
         out = (r["pot"][bd], r["model"].get(bd)) if bd in r["pot"] else None
         if len(self._cpu_cache) > 2000:
             self._cpu_cache.clear()
@@ -347,7 +375,7 @@ class Engine:
         st = self.state[sec]
         st["updated"] = now()
         st["reviewer"] = self.reviewer
-        st["beads"] = [{k: b[k] for k in ("zh", "vi", "type", "posterior", "locked", "tag", "junk", "summary")} for b in self.cache[sec]]
+        st["beads"] = [{k: b[k] for k in ("zh", "vi", "type", "posterior", "locked", "tag", "junk", "summary")} for b in self.cache[sec] if b["a"] + b["b"]]
         tmp = self.path(sec).with_suffix(".tmp")
         tmp.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
         os.replace(tmp, self.path(sec))
@@ -372,6 +400,8 @@ class Engine:
                 status = "done"
             elif t:
                 status = t["status"]
+            elif (sd.sec, bead_key(zh, vi)) in self.regrouped:
+                status, t = "human", {"judge": REGROUPED}
             else:
                 status = "auto" if p >= HUMAN_POST else "human"
             row = {"i": i, "j": j, "a": a, "b": b, "zh": zh, "vi": vi, "type": f"{a}-{b}",
@@ -418,6 +448,10 @@ class Engine:
                     path, post, _ = local_realign(bpath, bpost, locks, sd.pot, fixed=fixed, **self.align_kw)
                 else:
                     path, post = self._base_path(sd)
+                blanks = [b for b in locks if not b[2] + b[3]]
+                if blanks:  # a blank row sits before the row that starts where it does
+                    path = sorted({*(b for b in path if b[2] + b[3]), *blanks},
+                                  key=lambda b: (b[0], b[1], bool(b[2] + b[3])))
                 self.cache[sec] = self._decorate(sd, path, post)
             return self.cache[sec]
 
@@ -485,9 +519,28 @@ class Engine:
                     if k is None or not 0 <= k < len(cur):
                         raise UserError("không có hàng này")
                     old_splits = json.loads(json.dumps(st["splits"]))
-                    new, tag_for = self._new_beads(sec, cur, k, op, **kw)
-                    fb = tag_for.pop("_focus", None) or new[0]
+                    empty = lambda x: not cur[x]["a"] + cur[x]["b"]  # noqa: E731
+                    used = self._rows_used(cur, k, op, **kw)  # rows whose blank-ness this op consumes
+                    gone = {(cur[x]["i"], cur[x]["j"]) for x in used if empty(x)}
+                    if gone and (op in ("merge", "junk") and (empty(k) or op == "merge")):
+                        # merging with / deleting a blank row only removes it
+                        other = next((x for x in (*used, k - 1, k + 1) if 0 <= x < len(cur) and not empty(x)), k)
+                        new, tag_for, fb = [], {}, (cur[other]["i"], cur[other]["j"], cur[other]["a"], cur[other]["b"])
+                    else:
+                        if op in ("accept", "tag", "junk", "split", "summary") and empty(k):
+                            raise UserError("dòng trống: gõ chữ (e), đẩy câu vào, hoặc Backspace để bỏ")
+                        if op == "reviewed":  # empty rows are not part of the result
+                            cur = [r for r in cur if r["a"] + r["b"]]
+                            gone = {(b[0], b[1]) for b in (lk["b"] for lk in st["locks"]) if not b[2] + b[3]}
+                        new, tag_for = self._new_beads(sec, cur, k, op, **kw)
+                        fb = tag_for.pop("_focus", None) or new[0]
                     self._reindex_locks(sec, old_splits)
+                    if gone:  # positions are those before any new atom split
+                        mp = self.maps[sec]
+                        old_z, old_v = apply_splits(self.orig[sec], old_splits)[1].values()
+                        gone = {(mp["z"][old_z.index(i)], mp["v"][old_v.index(j)]) for i, j in gone}
+                        st["locks"] = [lk for lk in st["locks"]
+                                       if lk["b"][2] + lk["b"][3] or (lk["b"][0], lk["b"][1]) not in gone]
                     st["locks"] = self._merge_locks(sec, st["locks"], new, tag_for, op)
                     focus_at, reviewed = (fb[0], fb[1]), op == "reviewed"
                     st["log"].append({"ts": now(), "reviewer": self.reviewer, "op": op, "k": k,
@@ -502,6 +555,8 @@ class Engine:
                 raise
             self.dirty.add(sec)
             focus = 0
+            if op != "undo" and not fb[2] + fb[3]:  # the new blank row itself
+                return {"focus": next((x for x, b in enumerate(nb) if (b["i"], b["j"], b["a"] + b["b"]) == (*fb[:2], 0)), 0)}
             for x, b in enumerate(nb):
                 if (b["i"], b["j"]) == focus_at and (b["a"] + b["b"]) > 0:
                     focus = x
@@ -533,6 +588,57 @@ class Engine:
             lk["b"] = [ni, nj, ne - ni, nf - nj]
             lk["zh"], lk["vi"] = new.zids[ni:ne], new.vids[nj:nf]
 
+    @staticmethod
+    def _rows_used(cur, k, op, **kw) -> list[int]:
+        if op in ("edit", "junk", "newrow"):
+            rows = [k]
+        elif op == "merge":
+            rows = [k, k + 1]
+        elif op == "move":
+            rows = [k, k + int(kw.get("d", 0))]
+        elif op == "resplit":
+            rows = range(k, int(kw.get("k1", k)) + 1)
+        elif op == "shift":
+            rows = range(k, len(cur))
+            rows = rows[:next((n for n, x in enumerate(rows) if n and cur[x]["a"] + cur[x]["b"]), len(rows)) + 1]
+        else:
+            rows = []
+        return [x for x in rows if 0 <= x < len(cur)]
+
+    def _newrow(self, sec, cur, k, side, texts, pos):
+        """A new row under row k. side=None: an empty one. Otherwise row k is cut at character `pos` of the typed
+        `side` text: what follows goes to the new row, the other side stays on row k."""
+        c = cur[k]
+        i, j, a, b = c["i"], c["j"], c["a"], c["b"]
+        below = (i + a, j + b, 0, 0)
+        if side is not None and side not in ("zh", "vi"):
+            raise UserError("side phải là zh|vi")
+        text = (texts.get(side) or "") if side else ""
+        pos = max(0, min(len(text), pos))
+        head, tail = text[:pos].strip(), text[pos:].strip()
+        changed = [s for s in ("zh", "vi") if c[s] and texts.get(s) is not None]
+        if not a + b:
+            raise UserError("đã có dòng trống ở đây")
+        per = {}
+        for s in ("zh", "vi"):
+            if s in changed:
+                lines = [head, tail] if s == side else [texts[s], ""]
+                per[s] = self._resplit_side(sec, s, list(c[s]), lines)
+            else:
+                if s == side and text.strip():
+                    raise UserError("ô này chưa có đơn vị: gõ xong bấm Enter trước, rồi mới tách")
+                per[s] = [list(c[s]), []]
+        self._rebuild(sec)
+        (z1, z2), (v1, v2) = per["zh"], per["vi"]
+        first = (i, j, len(z1), len(v1))
+        second = (i + len(z1), j + len(v1), len(z2), len(v2))
+        if not second[2] + second[3]:  # nothing after the cursor: an empty row below
+            below = (*second[:2], 0, 0)
+            edited = self.state[sec]["edits"] and any(u in self.state[sec]["edits"] for u in z1 + v1)
+            return ([first, below] if edited else [below]), {"_focus": below}
+        # cursor at the very start of the only filled side: first is blank, i.e. the row is pushed down
+        return [first, second], {"_focus": second}
+
     def _new_beads(self, sec, cur, k, op, **kw):
         c = cur[k]
         i, j, a, b = c["i"], c["j"], c["a"], c["b"]
@@ -556,6 +662,9 @@ class Engine:
             return [(i, j, a, b)], {(i, j, a, b): c["tag"]}
         if op == "edit":
             return self._edit(sec, cur, k, kw.get("zh"), kw.get("vi"), bool(kw.get("flow", False))), {}
+        if op == "newrow":
+            return self._newrow(sec, cur, k, kw.get("side"), {"zh": kw.get("zh"), "vi": kw.get("vi")},
+                                int(kw.get("pos", 0)))
         if op == "resplit":
             return self._resplit(sec, cur, k, int(kw.get("k1", k)), kw.get("zh_lines"), kw.get("vi_lines")), {}
         if op == "move":
@@ -870,6 +979,7 @@ class Engine:
             if summ:
                 lk["summary"] = True
             keep.append(lk)
+        keep = list({tuple(lk["b"]): lk for lk in keep}.values())
         keep.sort(key=lambda lk: tuple(lk["b"]))
         return keep
 
@@ -903,6 +1013,22 @@ class Engine:
             self.dirty.clear()
             return done
 
+    def export_result(self, path: Path, part: str | None = None) -> dict:
+        """Save, then write the one file a reviewer sends back: every saved section state of this session."""
+        with self.lock:
+            self.save()
+            files = {s: json.loads(self.path(s).read_text(encoding="utf-8")) for s in self.secs if self.path(s).exists()}
+            out = {"format": "human-labelling-result", "book": self.book, "part": part, "reviewer": self.reviewer,
+                   "exported": now(), "units_sha1": units_hash(self.units.values()), "assigned": list(self.secs),
+                   "reviewed": [s for s in self.secs if self.state[s]["reviewed"]], "sections": files}
+            path = Path(path)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = path.with_suffix(".tmp")
+            tmp.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+            os.replace(tmp, path)
+            return {"path": str(path.resolve()), "reviewed": len(out["reviewed"]), "assigned": len(out["assigned"]),
+                    "todo": [s for s in self.secs if not self.state[s]["reviewed"]]}
+
     # ---- views
     def section_payload(self, sec: str) -> dict:
         with self.lock:
@@ -916,9 +1042,10 @@ class Engine:
                     o = self._unit(sec, x)
                     out.append({"id": x, "text": self.text(sec, x), "src": o.get("src", []), "para": o.get("para"),
                                 "sent": o.get("sent"), "edited": x in edits,
-                                "mt": self.mt_of(sec, x) if zh else None, "mt_stale": zh and x in stale})
+                                "mt": self.mt_of(sec, x) if zh else None, "mt_stale": zh and x in stale, "pa": o.get("pa")})
                 return out
-            return {"sec": sec, "zh": u(sd.zids, True), "vi": u(sd.vids, False), "beads": self.beads(sec),
+            anchor = "vi" if sd.zids and "zsent" in self._unit(sec, sd.zids[0]) else "zh"  # which side leads a row
+            return {"sec": sec, "anchor": anchor, "zh": u(sd.zids, True), "vi": u(sd.vids, False), "beads": self.beads(sec),
                     "reviewed": self.state[sec]["reviewed"], "undo": len(self.state[sec]["log"]),
                     "dirty": sorted(self.dirty),
                     "reviewer": self.reviewer}
@@ -972,6 +1099,8 @@ class Engine:
                 if not st["reviewed"]:
                     continue
                 for b in self.beads(sec):
+                    if not b["a"] + b["b"]:
+                        continue
                     lines.append(json.dumps({
                         "sec": sec, "type": b["type"], "zh": b["zh"], "vi": b["vi"],
                         "zh_text": _norm_join("zh", [self.text(sec, x) for x in b["zh"]]),

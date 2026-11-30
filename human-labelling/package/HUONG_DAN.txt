@@ -1,0 +1,51 @@
+REVIEW BẢN GIÓNG HÁN – VIỆT: THIỀN UYỂN TẬP ANH
+================================================
+{PART_INFO}
+
+CHẠY
+----
+1. Giải nén TOÀN BỘ file zip ra một thư mục (chuột phải > Extract All). Đừng chạy ngay bên trong cửa sổ zip.
+2. Bấm đúp CHAY.bat. Nếu Windows chặn: More info > Run anyway.
+3. Trình duyệt tự mở. Giữ nguyên cửa sổ đen trong lúc làm; đóng nó là tắt công cụ.
+Không cần cài Python, không cần mạng, không cần git. Chỉ mở một cửa sổ CHAY.bat tại một thời điểm.
+
+HAI ĐIỀU PHẢI BIẾT TRƯỚC KHI LÀM
+--------------------------------
+(1) Ảnh preview và chữ Hán sẽ KHÓ DÒ.
+    Bản khắc Hán gốc KHÔNG có chấm câu. Dấu câu bạn thấy trong phần chữ Hán là do máy thêm vào để
+    cắt hàng. Ảnh cắt theo dòng của bản in, còn một hàng cắt theo dấu câu máy thêm, nên hàng có thể
+    bắt đầu hoặc kết thúc ở giữa dòng ảnh, hoặc kéo qua nhiều dòng.
+    Cách dò: bỏ qua dấu câu, tìm vài chữ đầu và vài chữ cuối của hàng trong ảnh. Cần xem rộng hơn
+    thì bấm "Xem trang PDF" (phím o). Chữ xanh dưới chữ Hán là phiên âm (nếu có), dùng để dò rất tiện.
+
+(2) PHẢI LƯỚT QUA TẤT CẢ CÁC HÀNG NHƯ NHAU.
+    Hàng tô đỏ và hàng không tô đỏ đều phải xem kỹ như nhau. Màu và cờ chỉ là máy tự đoán; hàng
+    không đỏ vẫn sai được. Đừng chỉ sửa hàng đỏ.
+
+THAO TÁC
+--------
+Mỗi hàng: câu Việt khớp với đúng các vế Hán của nó chưa?
+  a hoặc Enter     hàng đúng: duyệt, sang hàng sau
+  ↑ ↓              hàng trước / sau
+  ← →              đẩy vế Hán đầu / cuối của hàng lên hàng trên / xuống hàng dưới
+  Shift + ← →      như trên, với đơn vị Việt
+  m / Backspace    gộp với hàng dưới / hàng trên
+  s                tách hàng
+  b                thêm một dòng trống dưới dòng đang chọn (Backspace trên dòng đó để bỏ);
+                   rồi gõ vào (e) hoặc đẩy câu vào bằng ← →
+  e                sửa chữ
+  Ctrl + Enter     (đang sửa) tách tại con trỏ: chữ sau con trỏ xuống một dòng mới
+  Delete           đánh dấu rác
+  u                hoàn tác
+  o                xem cả trang PDF của hàng
+  v                tab Toàn văn
+  F                xong cả tiết (đánh dấu tiết đã duyệt) - bấm sau khi đã xem hết hàng của tiết
+  Ctrl + S         LƯU (không tự lưu; nhớ lưu thường xuyên)
+
+Chọn tiết ở ô phía trên. Dấu ✓ là tiết đã duyệt. Làm nhiều buổi được: lưu, đóng, hôm sau chạy lại CHAY.bat.
+
+GỬI KẾT QUẢ
+-----------
+Bấm nút "Xuất file kết quả". File {RESULT} xuất hiện trong thư mục này (cạnh CHAY.bat).
+Gửi đúng file đó cho người tổng hợp. Hộp thông báo sẽ liệt kê các tiết chưa đánh dấu duyệt.
+Đừng xóa thư mục cho tới khi người tổng hợp xác nhận đã nhận.

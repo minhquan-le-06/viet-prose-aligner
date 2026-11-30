@@ -79,12 +79,13 @@ class Crops:
 class SourceBook:
     """The scanned book the region crops were cut from: a whole page, and where a crop line sits on it.
     `regions[side][n]` = {page, box_px} says that page n of that side's crop PDF is `box_px` (pixels of the
-    book page's embedded scan) of book page `page`; that crop page is 1 point per scan pixel."""
+    book page's embedded scan) of book page `page`; that crop page is 1 point per scan pixel. With `box_dpi`,
+    `box_px` are pixels of the book page rendered at that dpi and the crop page keeps the book's points."""
 
     DPI = 150
 
-    def __init__(self, pdf: Path, crops: Crops, offset: int = 0):
-        self.pdf, self.crops, self.offset = Path(pdf), crops, offset
+    def __init__(self, pdf: Path, crops: Crops, offset: int = 0, box_dpi: int | None = None):
+        self.pdf, self.crops, self.offset, self.box_dpi = Path(pdf), crops, offset, box_dpi
         self.regions: dict[str, dict] = {}
         for side, crop in crops.pdfs.items():
             found = list(Path(crop).parent.glob("*_regions.json")) if crop else []
@@ -118,17 +119,21 @@ class SourceBook:
         when there is no line box."""
         import pymupdf
         region = self.regions[side][str(page)]
-        x0, y0, x1, y1 = region["box_px"]
+        unit = 72 / self.box_dpi if self.box_dpi else 1  # region box -> points of the crop page
+        x0, y0, x1, y1 = (v * unit for v in region["box_px"])
         box = None if idx is None else self.crops.boxes.get(side, {}).get((page, idx))
         if box:
             k = 72 / self.crops.dpi[side]  # line boxes are pixels of the crop page at the OCR dpi
             x0, y0, x1, y1 = x0 + box[0] * k, y0 + box[1] * k, x0 + box[2] * k, y0 + box[3] * k
         with pymupdf.open(self.pdf) as d:
-            width, height = d[region["page"] - 1].get_images()[0][2:4]
+            page_ = d[region["page"] - 1]
+            width, height = (page_.rect.width, page_.rect.height) if self.box_dpi else page_.get_images()[0][2:4]
         return {"page": region["page"], "rect": [x0 / width, y0 / height, x1 / width, y1 / height]}
 
 
-def make_handler(eng: Engine, crops: Crops, book: SourceBook | None = None):
+def make_handler(eng: Engine, crops: Crops, book: SourceBook | None = None, result: Path | None = None,
+                 part: str | None = None):
+    result = Path(result) if result else eng.dir / f"KET_QUA_{eng.book}.json"
     info = book.info() if book else None
 
     class H(BaseHTTPRequestHandler):
@@ -203,6 +208,11 @@ def make_handler(eng: Engine, crops: Crops, book: SourceBook | None = None):
                     sec = body.get("sec")
                     self._json({"done": done, **(eng.section_payload(sec) if sec else {}),
                                 "queue": eng.queue(), "sections": eng.overview()})
+                elif u.path == "/api/result":
+                    r = eng.export_result(result, part)
+                    sec = body.get("sec")
+                    self._json({"result": r, "done": [], **(eng.section_payload(sec) if sec else {}),
+                                "queue": eng.queue(), "sections": eng.overview()})
                 elif u.path == "/api/export":
                     self._json({"path": str(eng.export_gold())})
                 else:
@@ -215,8 +225,9 @@ def make_handler(eng: Engine, crops: Crops, book: SourceBook | None = None):
     return H
 
 
-def serve(eng: Engine, crops: Crops, port: int, open_browser: bool = True, book: SourceBook | None = None) -> int:
-    srv = ThreadingHTTPServer(("127.0.0.1", port), make_handler(eng, crops, book))
+def serve(eng: Engine, crops: Crops, port: int, open_browser: bool = True, book: SourceBook | None = None,
+          result: Path | None = None, part: str | None = None) -> int:
+    srv = ThreadingHTTPServer(("127.0.0.1", port), make_handler(eng, crops, book, result, part))
     url = f"http://127.0.0.1:{srv.server_address[1]}/"
     print(f"human-labelling: {url}  (Ctrl+C to stop)", flush=True)
     if open_browser:

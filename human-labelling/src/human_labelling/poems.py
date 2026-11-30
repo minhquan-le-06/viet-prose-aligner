@@ -2,7 +2,7 @@
 (phiên âm, dịch nghĩa, dịch thơ) plus `other` (labels, signatures, stray rows). Reads auto-aligner's `02_units.jsonl` + `06_poem_rows.jsonl`.
 
 Nothing is realigned: the reviewer moves, splits, joins and retypes lines. Every Vietnamese line stays somewhere
-(a cell or `other`). Review state is `<review>/<sec>.json` (read by `auto-aligner export`), written only on
+(a cell or `other`). A split or an added blank row inserts a whole grid row, so every column below moves down. Review state is `<review>/<sec>.json` (read by `auto-aligner export`), written only on
 save; `gold.jsonl` holds the poems marked reviewed.
 """
 from __future__ import annotations
@@ -114,10 +114,10 @@ class PoemEngine:
                 continue
             for n, r in enumerate(st["rows"]):
                 ids = r["zh"] + [x for k in LANES for x in r[k]]
-                if not ids and not r["flag"] and not r["note"]:
+                if not any(self._text(st, x) for x in ids) and not r["flag"] and not r["note"]:
                     continue
                 out.append({"sec": sec, "row": n, "head": bool(r.get("head")), "dan": bool(r.get("dan")), **{k: r[k] for k in ("zh", *LANES)},
-                            **{f"{k}_text": " ".join(self._text(st, x) for x in r[k]) for k in ("zh", *LANES)},
+                            **{f"{k}_text": " ".join(filter(None, (self._text(st, x) for x in r[k]))) for k in ("zh", *LANES)},
                             "edited": any(x in st["edits"] for x in ids), "flag": r["flag"], "note": r["note"],
                             "reviewer": st["reviewer"], "ts": st["updated"]})
         path = self.dir / "gold.jsonl"
@@ -167,6 +167,9 @@ class PoemEngine:
                 raise UserError(f"thao tác không hợp lệ: {op}")
             work = copy.deepcopy({key: st[key] for key in BODY}) | {"sec": sec}
             focus = fn(work, k=k, **args)  # raises before anything is changed
+            for r in work["rows"]:  # a blank line goes away once real text shares its cell
+                for lane in ("zh", *LANES):
+                    r[lane] = [x for x in r[lane] if self._text(work, x)] or r[lane]
             before = {key: st[key] for key in BODY}
             if all(work[key] == st[key] for key in BODY):
                 return {"focus_id": focus}
@@ -239,14 +242,44 @@ class PoemEngine:
         parts = [" ".join(str(t).split()) for t in texts or []]
         if len(parts) != 2 or not all(parts):
             raise UserError("tách cần hai phần khác rỗng (đặt con trỏ giữa dòng)")
-        if "".join("".join(parts).split()) != "".join(self._text(st, id).split()):
-            raise UserError("tách không được đổi chữ (sửa chữ trước hoặc sau khi tách)")
+        changed = "".join("".join(parts).split()) != "".join(self._text(st, id).split())
         order, origin = self._order(st, id), self._origin(st, id)
         new = [self._make(st, id + s, t, origin, order + [n]) for n, (s, t) in enumerate(zip("ab", parts))]
+        _, row, _ = self._find(st, id)
         at = cell.index(id)
-        cell[at:at + 1] = new
+        if changed or id in st["edits"]:  # text typed before the cut is kept and stays marked as edited
+            st["edits"].update({x: st["made"][x]["text"] for x in new})
         st["edits"].pop(id, None)
+        if row is None:  # `other` has no rows
+            cell[at:at + 1] = new
+        else:  # a new row under this one: the second part (and what followed it) opens it, other columns blank
+            tail = new[1:] + cell[at + 1:]
+            cell[at:] = new[:1]
+            self._insert_row(st, row + 1)[lane] = tail
         return new[1]
+
+    def _op_add_row(self, st: dict, k=None) -> str:
+        """A whole blank row under row `k`; every column below moves down. Each cell gets a blank line to type into."""
+        if k is None or not 0 <= int(k) < len(st["rows"]):
+            raise UserError("chưa chọn hàng")
+        row = self._insert_row(st, int(k) + 1)
+        return next(iter(row["pa"] + row["zh"]), None)
+
+    def _insert_row(self, st: dict, at: int) -> dict:
+        """A new grid row at `at`, each cell holding a blank line to type into."""
+        row = {"zh": [], "pa": [], "dn": [], "dt": [], "score": 1, "posterior": 0, "flag": "", "note": ""}
+        if at < len(st["rows"]) and st["rows"][at].get("dan"):
+            row["dan"] = True
+        n = 1
+        while any(x.endswith(f"r{n}") for x in st["made"]):
+            n += 1
+        for lane in ("zh", *LANES):
+            side = "zh" if lane == "zh" else "vi"
+            origin = next((u for u in self.of_sec[st["sec"]] if self.units[u]["side"] == side), None)
+            if origin:
+                row[lane] = [self._make(st, f"{origin}{lane}r{n}", "", [origin], self._order(st, origin) + [2, n])]
+        st["rows"].insert(at, row)
+        return row
 
     def _op_join(self, st: dict, k=None, id: str = "") -> str:
         """Join a line with the next one of the same cell (or of `other`)."""
@@ -255,7 +288,7 @@ class PoemEngine:
         if at + 1 >= len(cell):
             raise UserError("không có dòng sau trong cùng ô để nối")
         nxt = cell[at + 1]
-        new = self._make(st, id + "j", f"{self._text(st, id)} {self._text(st, nxt)}",
+        new = self._make(st, id + "j", f"{self._text(st, id)} {self._text(st, nxt)}".strip(),
                          self._origin(st, id) + [x for x in self._origin(st, nxt) if x not in self._origin(st, id)],
                          self._order(st, id))
         edited = id in st["edits"] or nxt in st["edits"]

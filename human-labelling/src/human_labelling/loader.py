@@ -107,7 +107,8 @@ class Fitter:
         return self.pots[sec]
 
 
-def load_engine(book: str, work: Path, review: Path, reviewer: str, fit: bool = True, cache: Path | None = None):
+def load_engine(book: str, work: Path, review: Path, reviewer: str, fit: bool = True, cache: Path | None = None,
+                sections: list[str] | None = None):
     work = Path(work)
     units_l = read_jsonl(work / "02_units.jsonl")
     units = {u["id"]: u for u in units_l}
@@ -123,7 +124,9 @@ def load_engine(book: str, work: Path, review: Path, reviewer: str, fit: bool = 
     params = load_params(work)
     fitter = None
     sig = work / "04_signals.npz"
-    if fit and sig.exists():
+    pk = work / "pots.pkl"  # potentials shipped with a review package instead of 04_signals.npz
+    shipped = pickle.loads(pk.read_bytes()) if fit and pk.exists() else None
+    if shipped is None and fit and sig.exists():
         fitter = Fitter(sig, params=params, cache=cache)
     cpu = None
     try:
@@ -134,8 +137,12 @@ def load_engine(book: str, work: Path, review: Path, reviewer: str, fit: bool = 
         print("auto_aligner.cpu not found: using the local fallback scorer", file=sys.stderr)
     secs = {}
     for sec in sorted(order, key=lambda s: [int(x) for x in s.split(".")]):
+        if sections is not None and sec not in sections:  # a reviewer's part of the book
+            continue
         o = order[sec]
         fn = (lambda sec=sec: fitter.pot(sec)) if fitter else None
+        if shipped is not None:
+            fn = lambda sec=sec: shipped[sec]
         secs[sec] = SecData(sec, o["zh"], o["vi"], fn)
     return Engine(book, secs, units, base, Path(review), reviewer, triage, mt, cpu,
                   align_kw=accepted(align.run, params)), fitter
