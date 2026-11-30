@@ -1,5 +1,8 @@
 # human-labelling
 
+Đã dùng để duyệt: Kiến văn lục, Hoan Châu Ký (`hoan-chau-ky-v2b`), thơ Trạng Bùng (`tbung`) và bốn tác phẩm của Tổng tập tập 2
+(`khoa-hu-luc`, `tsnl-tho`, `tsnl-van`, `thien-uyen-tap-anh`, `tam-to-thuc-luc`). Quyết định của người duyệt nằm trong `review/<book>/`.
+
 Giao diện người soát cho bước gióng Hán–Việt (`../auto-aligner`). Chỉ hiện chỗ máy chưa chắc; mỗi chỗ sửa là một **ràng buộc cứng**, tiết đó được gióng lại và posterior cập nhật ngay.
 
 ## Cài đặt
@@ -86,7 +89,7 @@ trạng thái overlay (~4 giây lần đầu). Điểm hiển thị ở dòng "l
 
 ## Chạy trên bản align khác (v2) và chuyển review
 
-- `review-ui-v2` (cổng 8766, `.claude/launch.json`) mở `auto-aligner/work/hoan-chau-ky-v2` với review riêng `review/hoan-chau-ky-v2`.
+- Mỗi bản align có thư mục review riêng, ví dụ `--work ../auto-aligner/work/hoan-chau-ky-v2 --review review/hoan-chau-ky-v2 --port 8766`.
 - Tham số `null_pot`, `cut_relief`, `merge_pen`, `max_vi`, `max_zh`, `max_d` được đọc từ `<work>/scorer.json` (mặc định cũ nếu thiếu; chỉ truyền cho hàm nhận chúng).
 - `human-labelling migrate --old-work A --old-review A_review/1.1.json --new-work B --out B_review/1.1.json [--force] [--report r.md]`:
   mang locks/edits/splits/loại lỗi/rác/tóm lược/reviewed theo chữ của unit; chỉ mang lock khi mọi unit map rõ ràng; không ghi đè file đích nếu chưa có `--force`; in báo cáo phần không mang được.
@@ -98,7 +101,7 @@ trạng thái overlay (~4 giây lần đầu). Điểm hiển thị ở dòng "l
 human-labelling/.venv/Scripts/human-labelling.exe serve --book hoan-chau-ky --work auto-aligner/work/hoan-chau-ky-v2b --review human-labelling/review/hoan-chau-ky-v2b --port 8767
 ```
 
-(hoặc cấu hình `review-ui-v2b` trong `.claude/launch.json`). Review được ghi vào `human-labelling/review/hoan-chau-ky-v2b/<tiết>.json` khi bấm Lưu (`Ctrl`+`S`).
+Review được ghi vào `human-labelling/review/hoan-chau-ky-v2b/<tiết>.json` khi bấm Lưu (`Ctrl`+`S`).
 
 File cần có ngoài git (đều bị `.gitignore`):
 
@@ -119,7 +122,7 @@ Mỗi truyện là một tiết (`1.1`–`2.22`). Khi `auto-aligner/work/kien-va
 human-labelling/.venv/Scripts/human-labelling.exe serve --book kien-van-luc --work auto-aligner/work/kien-van-luc --review human-labelling/review/kien-van-luc --port 8768
 ```
 
-`review/kien-van-luc/` ghi review của người soát (tạo khi lưu lần đầu). Đã kiểm: UI mở được với `--no-fit` (843 bead, 54% posterior ≥ 0.9; chưa chạy triage LLM nên không có `06_triage.jsonl`). Bỏ `--no-fit` để gióng lại sau khi sửa (cần `04_signals.npz`, tạo bằng `auto-aligner signals-local`).
+`review/kien-van-luc/` chứa review của người soát. Sách này không chạy triage LLM (không có `06_triage.jsonl`). Muốn gióng lại sau khi sửa cần `04_signals.npz` (tạo bằng `auto-aligner signals-local`); không có thì dùng `--no-fit`.
 
 ## Thơ (`tbung`)
 
@@ -131,7 +134,7 @@ human-labelling/.venv/Scripts/human-labelling serve --book tbung --work auto-ali
 
 **Gợi ý âm** (cho người không đọc được chữ Hán): âm Hán-Việt hiện dưới mỗi chữ; âm đỏ / gạch đỏ = phiên âm không khớp chữ. Trong bản dịch, nền xanh = từ đọc được từ chữ Hán cùng hàng, nền cam = chỉ có ở hàng kề (xem lại có lệch hàng không). Hàng không có màu nào thì gợi ý không nói được gì, không có nghĩa là đúng hay sai.
 
-Khung trên là bảng; khung dưới là toàn bộ ảnh cắt từ PDF của bài (Hán trái, Việt phải). Mỗi khung có nút thu nhỏ. Ảnh là các vùng đã đưa vào OCR, nên phần bị sót khi cắt vùng không hiện ở đây. Ô "Ẩn bài không có cờ" lọc danh sách.\n\n**Xem trong sách** (hai nút trên khung ảnh: Hán phím `H`, Việt phím `V`): popup hiện nguyên trang sách gốc và tô dòng đang chọn, hoặc dòng bên kia ở cùng hàng (chưa chọn thì vùng đầu bài); `←` `→` lật trang, `Esc` đóng. Dòng Việt tô đúng dòng, chữ Hán tô cả khối. File sách nằm ngoài repo: mặc định theo `SOURCE_BOOKS` trong `cli.py`, đổi bằng `--book-pdf`; không có file thì nút bị ẩn.
+Khung trên là bảng; khung dưới là toàn bộ ảnh cắt từ PDF của bài (Hán trái, Việt phải). Mỗi khung có nút thu nhỏ. Ảnh là các vùng đã đưa vào OCR, nên phần bị sót khi cắt vùng không hiện ở đây. Ô "Ẩn bài không có cờ" lọc danh sách. **Xem trong sách** (hai nút trên khung ảnh: Hán phím `H`, Việt phím `V`): popup hiện nguyên trang sách gốc và tô dòng đang chọn, hoặc dòng bên kia ở cùng hàng (chưa chọn thì vùng đầu bài); `←` `→` lật trang, `Esc` đóng. Dòng Việt tô đúng dòng, chữ Hán tô cả khối. File sách nằm ngoài repo: mặc định theo `SOURCE_BOOKS` trong `cli.py`, đổi bằng `--book-pdf`; không có file thì nút bị ẩn.
 
 Lưới: hàng đầu là mục đề (đề, số thứ tự, lời chú); nếu bài có bài dẫn văn xuôi thì tiếp theo là các hàng `dẫn 1, 2, …` (mỗi hàng một câu Hán, nền xanh nhạt, `dan` trong gold); sau đó mỗi hàng một dòng thơ Hán, cột Hán / phiên âm / dịch nghĩa / dịch thơ; cuối bài là `Khác` (không vào corpus). Danh sách bài xếp bài nhiều cờ lên trước. Vàng = máy đã đổi cột, xanh = đã sửa chữ; chọn dòng để xem ảnh cắt.
 
@@ -140,10 +143,53 @@ Lưới: hàng đầu là mục đề (đề, số thứ tự, lời chú); nế
 | ↑↓←→ | chọn dòng |
 | Alt+↑ / Alt+↓ | dòng này và các dòng trên / dưới nó trong ô lên / xuống một hàng |
 | 1 / 2 / 3 / 0 | chuyển sang phiên âm / dịch nghĩa / dịch thơ / khác (dòng lấy từ `Khác`: bấm vào hàng đích trước khi bấm số) |
-| E | sửa chữ (Enter lưu, Ctrl+Enter tách tại con trỏ) |
+| E | sửa chữ (Enter lưu; Ctrl+Enter tách tại con trỏ: phần sau xuống một hàng mới chèn bên dưới, mọi cột lùi 1 hàng) |
+| N | chèn hàng trống dưới hàng đang chọn, mọi cột lùi 1 hàng |
 | J | nối với dòng sau trong ô |
 | M | đánh dấu hàng MISSING / OTHER kèm ghi chú |
 | F, Ctrl+S, Ctrl+Z, O / P (hoặc PgUp/PgDn) | đã duyệt, lưu, hoàn tác, bài trước / sau |
 | A | bật/tắt gợi ý âm Hán-Việt |
 
 Tách khối dịch để cả ở hàng thơ 1: chọn dòng thứ hai, Alt+↓; chọn dòng kế, Alt+↓; cứ thế. Chỉ ghi file khi lưu; sửa bài đã duyệt thì phải đánh dấu duyệt lại. `gold.jsonl` chỉ gồm bài đã duyệt.
+
+## Sách lấy câu Việt làm chuẩn (`thien-uyen-tap-anh`)
+
+Cột xếp Việt | MT | Hán; một hàng là một câu Việt với 1–8 vế Hán. Ảnh dòng lấy từ `ttvh2-ocr/<book>/{han,vi}/`. Điểm của hàng vừa sửa được chấm trong cửa sổ ±20 đơn vị mỗi phía quanh hàng đó. Lệnh chạy: xem `auto-aligner/README.md`.
+
+## Cột cờ và xem trang PDF
+
+- Toàn văn có cột **Cờ** ở đầu: số hàng, kiểu, trạng thái, posterior và các cờ. Chỉ hàng **nguy hiểm** bị tô đỏ (chưa khoá và: posterior < 0.5, hoặc chạm trần 8 vế Hán, hoặc có Hán mà không có Việt); ngưỡng là `LOW_P` / `dangerOf` trong `review.html`.
+- Nút **Xem trang PDF** (phím `o`): cả trang của hàng đang chọn, hai phía, các dòng của hàng được tô vàng (tô cả dòng, không tới từng chữ); `←` `→` hoặc ô số trang để lật, "về hàng" để quay lại.
+
+## Chia cho teammate review (gói zip, không cần git)
+
+```powershell
+human-labelling\.venv\Scripts\python.exe -X utf8 human-labelling\package\make_packages.py
+```
+
+- Ra 3 zip trong `dist/<book>-review/`, chia tiết liên tiếp cho số hàng gần bằng nhau (hoặc theo tỉ lệ: `--ratio 30:40:30`). Mỗi zip tự đủ: Python, mã, dữ liệu, PDF trang, `CHAY.bat`, `HUONG_DAN.txt` (mẫu ở `package/HUONG_DAN.txt`).
+- Teammate bấm **Xuất file kết quả** và gửi lại `KET_QUA_phanN.json`.
+- Gộp lại (từ chối nếu `02_units` đã đổi hoặc file tiết đã có; `--force` để ghi đè), rồi chạy `auto-aligner export`:
+
+```powershell
+human-labelling\.venv\Scripts\python.exe -m human_labelling.cli import-results KET_QUA_phan1.json KET_QUA_phan2.json KET_QUA_phan3.json --work auto-aligner\work\thien-uyen-tap-anh --review human-labelling\review\thien-uyen-tap-anh
+```
+
+- **Không chạy lại `prep`/align sau khi đã phát gói**: id đơn vị đổi thì kết quả không nhập được.
+
+## Thượng sĩ ngữ lục
+
+Chạy từ thư mục repo. Thơ (UI thơ; ảnh cắt vùng cần `vi.pdf` / `han.pdf` trong `ocr-vi/work/tsnl-tho-vi/` và `ocr-zh/work/tsnl-tho-zh/`, chép từ `kaggle_upload_tsnl_tho/`):
+
+```powershell
+human-labelling\.venv\Scripts\human-labelling.exe serve --book tsnl-tho --work auto-aligner\work\tsnl-tho --review human-labelling\review\tsnl-tho --port 8771
+```
+
+Văn xuôi (sau khi `align`):
+
+```powershell
+human-labelling\.venv\Scripts\human-labelling.exe serve --book tsnl-van --work auto-aligner\work\tsnl-van --review human-labelling\review\tsnl-van --port 8772 --vi-lines ocr-vi\out\tsnl-van-vi\lines.jsonl --zh-lines ocr-zh\out\tsnl-zh\lines.jsonl --vi-pdf ocr-vi\kaggle_upload_tsnl\vi.pdf --zh-pdf ocr-zh\kaggle_upload_tsnl\han.pdf
+```
+
+Gói review cho teammate (một zip, cả thơ lẫn văn xuôi, ra `tsnl-ket-qua.zip` ở gốc repo, không đưa lên git): `human-labelling\.venv\Scripts\python.exe -X utf8 human-labelling\package\make_tsnl_package.py`. Teammate gửi lại `ketqua_tsnl_*.zip`; giải nén vào `human-labelling\review\` rồi chạy `export` cho từng book. Không chạy lại `prep`/align sau khi đã phát gói.
+

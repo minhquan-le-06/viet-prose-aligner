@@ -1,7 +1,8 @@
 # ocr-zh — OCR Hán cho sách scan in dọc
 
-For the mixed-language **Thơ văn Trạng Bùng** PDF, use the region-crop workflow in [docs/TBUNG.md](docs/TBUNG.md).
-It runs horizontal Hán rows left-to-right and exports each line with its item ID and source page.
+Đã dùng cho: Hoan Châu Ký, Kiến văn lục, Thơ văn Trạng Bùng và bốn tác phẩm trong Tổng tập văn học Việt Nam tập 2.
+Sách chữ Hán in ngang lẫn tiếng Việt (Trạng Bùng, thơ Thượng sĩ ngữ lục) dùng cách cắt vùng trong
+[docs/TBUNG.md](docs/TBUNG.md) và [docs/TSNL.md](docs/TSNL.md).
 
 Module 2 trong 4 module của dự án gióng hàng Hán–Việt (`ocr-vi`, `ocr-zh`, `auto-aligner`, `human-labelling`).
 Đầu vào là PDF scan bản Hán (cột chữ dọc, đọc từ phải sang trái); đầu ra là văn bản theo từng cột, kèm hộp toạ độ,
@@ -33,6 +34,12 @@ render → PP-OCR dò cột → layout_zh → ba bản đọc → xóa số chú
 Số đo trên 5 trang Hoan Châu ký (PDF pp.8–12): dấu câu F1 = 1.000 và 53/53 ranh giới câu trên pp.8–9 (có bản chuẩn),
 lỗi chữ 13 → 1 trên 881 chữ. Con số pp.8–9 **không độc lập** (luật được viết sau khi xem chính hai trang này).
 Chi tiết, các phương án đã thử và giới hạn: [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md).
+
+### Bản khắc (`work/<sách>/book.json`)
+
+`{"profile": "woodblock"}`: không tự thêm dấu câu, ghép chú nhỏ hai hàng thành `（）`, nhận tiêu đề. Thêm
+`"ring_pages": [938, 939, 940]` cho những trang có chấm câu in sẵn (chỉ cần một bản đọc thấy là giữ). Sách không có
+file này chạy như bản in thường. Ghi chú lần chạy thật: [docs/TTVH2_PILOT.md](docs/TTVH2_PILOT.md).
 
 ## Cài đặt
 
@@ -152,10 +159,10 @@ dấu câu trên dữ liệu mẫu; `ocr-zh variants` ghi từng bản đọc v�
 
 ## Giới hạn đã biết
 
-- Mới đo trên 5 trang của một cuốn sách; chưa thử thơ nhiều, 校記 cuối 回, bảng.
+- Dấu câu và lỗi chữ mới đo trên 5 trang của một cuốn sách; các sách khác được người review sửa nhưng không đo.
 - **Chú nhỏ hai hàng trong dòng chưa tự đánh dấu** (không bản đọc nào làm được); người review tự bọc `（）`.
 - Tên `灝` đọc sai ở mọi bản đọc (ảnh scan mờ); bảng thay chữ đổi `瀕 瀦 瀡 瀾 瀲 瀬` thành `灝`, có thể đổi nhầm nếu sách
   dùng các chữ đó ở nghĩa khác (có cờ `char_glossary` để xem).
 - Hai bản đọc cùng sai giống nhau sẽ thắng `cols` dù `cols` đúng; chỗ cả ba bản đọc cùng sai thì không có cờ.
 - Số chú thích trần trùng đúng số kế tiếp sẽ bị xóa nhầm số thật (có cờ `marker_removed`).
-- Chưa chạy trên cả quyển; thời gian cả 103 trang ước 3,4 giờ trên T4 x2.
+- Thời gian tham khảo trên T4 x2: Thiền uyển tập anh phần Hán (147 trang) mất 149 phút.

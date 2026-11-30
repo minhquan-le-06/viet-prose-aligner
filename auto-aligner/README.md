@@ -8,7 +8,15 @@ Pipeline (mỗi bước đọc file của bước trước, ghi vào `work/<sác
 prep (clean → structure → segment) → signals (Kaggle) → scorer → align → triage → review → export
 ```
 
-Hiện có: **prep**, **signals** (Kaggle + local), **align** (scorer + HMM posterior), **triage** (LLM judge + gióng lại vùng bất định).
+Tất cả các bước đã chạy cho các sách của bản nộp; `review` là module [`../human-labelling`](../human-labelling/README.md).
+Sách thơ (`tbung`, `tsnl-tho`) chỉ dùng prep → align → review → export, chạy CPU.
+
+| Mã nộp | Book | Mục bên dưới |
+|---|---|---|
+| VPR_01 | `kien-van-luc` | Kiến Văn Lục |
+| VPR_02 | `hoan-chau-ky` (`work/hoan-chau-ky-v2b`) | prep → triage |
+| VPR_03 | `tbung` | Thơ |
+| VPR_04 | `khoa-hu-luc`, `tsnl-tho`, `tsnl-van`, `thien-uyen-tap-anh`, `tam-to-thuc-luc` | các mục cùng tên, và `scripts/` |
 
 ## Cài đặt
 
@@ -191,14 +199,6 @@ auto-aligner signals-local --work work/kien-van-luc && auto-aligner align --work
 
 Lưu ý: Việt/Hán ký tự lệch nhiều ở vài truyện (2.9 = 2,2; 2.14 = 8,7; 2.7, 2.10 > 6.9) vì bản Việt có phần giải nghĩa/diễn dịch/lời bàn không có ở Hán; aligner sẽ ra nhiều hàng `0-1`.
 
-## Test
-
-```bash
-.venv/Scripts/python -m pytest -q
-```
-
-`tests/test_hoan_chau_ky.py` chạy trên dữ liệu thật; nếu chưa export `ocr-*/out/` thì test này được bỏ qua.
-
 ## Thơ (`tbung`, Thơ văn Trạng Bùng)
 
 `mode: "poems"` trong `books.py`, mã ở `poetry.py`. Bài = `item_id` (4 bài bị tách hai mã được gộp bằng `merge`), hàng của bảng = một dòng thơ Hán, bốn cột Hán / phiên âm / dịch nghĩa / dịch thơ. Chấm bằng âm Hán-Việt, không MT/embedding/GPU.
@@ -218,7 +218,7 @@ Lưu ý: Việt/Hán ký tự lệch nhiều ở vài truyện (2.9 = 2,2; 2.14 
   - Câu Hán cắt theo dấu chấm của phiên âm, chiếu sang chữ Hán bằng LCS.
   - Dịch nghĩa gióng bằng scorer văn xuôi CPU `work/kien-van-luc/scorer.json`; thiếu file thì cả khối nằm ở hàng dẫn đầu. Cờ `dan_thap`.
 - `align` ghi `05_align.jsonl`, `06_poem_rows.jsonl` (đầu vào của review), `poem_table.md/.tsv`, `align_report.md` (cờ từng bài).
-- `export` đọc thêm `--review` (bài đã lưu trên UI) và ghi `tbung_parallel.tsv/.xlsx` 4 cột.
+- `export` đọc thêm `--review` (bài đã lưu trên UI) và ghi `tbung_parallel.tsv/.xlsx` theo định dạng nộp: 4 cột Hán / Phiên âm / Dịch nghĩa / Dịch thơ, TSV không tiêu đề; bỏ hàng đề và hàng thiếu Hán hoặc thiếu mọi cột Việt; chữ Hán viết liền; năm trong ngoặc người dịch chú thêm bị bỏ.
 
 ```
 auto-aligner prep --book tbung --vi ../ocr-vi/out/tbung-vi/lines.jsonl --zh ../ocr-zh/out/tbung-zh/lines.jsonl --work work/tbung --out out/tbung
@@ -227,3 +227,196 @@ auto-aligner export --book tbung --work work/tbung --review ../human-labelling/r
 ```
 
 Review: xem `human-labelling/README.md`, mục "Thơ". Chạy lại `prep` sau khi đã review làm đổi mã dòng; bài đã lưu khi đó bị từ chối mở. Triage chưa hỗ trợ. Chữ thiếu trong OCR (cả khối hay vài câu) không bù được ở đây: phải cắt vùng và OCR lại.
+
+## Thiền uyển tập anh (`thien-uyen-tap-anh`): câu Việt làm chuẩn
+
+Bản khắc Hán gần như không có dấu câu nên chiều gióng đảo so với HCK: **một hàng = một câu Việt + 1–8 vế Hán**.
+
+- Hán: model `raynardj/classical-chinese-punctuation-guwen-biaodian` (CPU) chèn dấu, cắt vế ở `，。！？；：`. Chỉ chèn dấu, không đổi chữ.
+- Việt: câu (`. ? ! …`); lời dẫn "Sư đáp: –" là đơn vị riêng; kệ cắt theo dòng thụt; đề mục là một đơn vị.
+- Kệ in hai lần (phiên âm, "Dịch:", bản dịch): chỉ **bản dịch** đem gióng với Hán. Dòng phiên âm được nhận bằng bảng âm Hán-Việt (`01_phien_am.jsonl`), gắn vào vế Hán tương ứng (`pa`), hiện dưới chữ Hán trong UI và xuất thêm `<book>_phien_am.tsv`. Phiên âm không có "Dịch:" đi kèm thì giữ nguyên là văn Việt.
+- Section: Bài tựa `0.1`, mỗi truyện một `1.k`. Đề mục không khớp được liệt kê trong `prep_report.md`; sửa tay bằng `work/<book>/sections_override.json` (`{"<tên Việt>": [trang, idx] | null}`).
+- Dải tìm kiếm quanh đường chéo là ±96 đơn vị (HCK: 12): đường đúng có thể lệch xa đường chéo; với 12, tiết 1.8 gióng lệch mà posterior vẫn cao.
+- Bộ gióng tự nhận chế độ này (unit Hán có `zsent`). Hàng null được nối lại không xét vị trí (`pass2.py`, ghi dạng `swap`). `triage` chạy không cần LLM.
+
+```powershell
+$B="thien-uyen-tap-anh"; $PY=".venv\Scripts\python.exe"
+& $PY -X utf8 -m auto_aligner.cli punct --book $B --zh ..\ocr-zh\out\$B\lines.jsonl --work work\$B
+& $PY -X utf8 -m auto_aligner.cli prep --book $B --vi ..\ocr-vi\out\$B\lines.jsonl --zh ..\ocr-zh\out\$B\lines.jsonl --work work\$B --out out\$B
+Copy-Item work\$B\02_units.jsonl kaggle_upload_tuta\
+& $PY -X utf8 kaggle\build_tuta.py
+kaggle datasets create -p kaggle_upload_tuta        # lần sau: datasets version -p ... -m "..."
+kaggle kernels push -p kaggle/signals_tuta --accelerator NvidiaTeslaT4
+kaggle kernels status lmcu000/aa-signals-tuta
+kaggle kernels output lmcu000/aa-signals-tuta -p work\$B   # mt_vi.jsonl, emb.npz
+& $PY -X utf8 -m auto_aligner.cli signals-local --work work\$B
+& $PY -X utf8 -m auto_aligner.cli align --work work\$B
+& $PY -X utf8 -m auto_aligner.cli triage --work work\$B
+# UI (từ gốc repo): cổng 8768
+human-labelling\.venv\Scripts\human-labelling.exe serve --book $B --work auto-aligner\work\$B --review human-labelling\review\$B --port 8768
+# xuất (--vi-first: cột Việt | Hán)
+& $PY -X utf8 -m auto_aligner.cli export --work work\$B --review ..\human-labelling\review\$B --out out\$B --vi-first
+```
+
+Giới hạn đã biết (ghi ở lần chạy `prep` đầu, 2026-11-26, trước khi người duyệt sửa):
+
+- 4932 vế Hán, 3185 đơn vị Việt (đã tách 552 dòng phiên âm), 63 section; 6/68 đề mục truyện chưa khớp (gộp vào section trước).
+- Kết quả gióng lại 2026-11-26 (sau khi tách phiên âm): 3191 hàng, posterior ≥0.9 59%, triage auto 1716 / human 1475 (chưa có gold).
+- 6 dấu "Dịch:" không tìm được phiên âm phía trên (xem `prep_report.md`); các dòng đó vẫn nằm trong đơn vị Việt.
+- Section 1.2 Cảm Thành: bản scan Hán thiếu phần giữa truyện (78 chữ Hán / 2345 chữ cái Việt), phần Việt đó sẽ thành hàng 0-1.
+- Section 1.37 Pháp Hiền có tỷ lệ Việt/Hán thấp (2.5): nên soát mốc.
+
+## Khóa hư lục (`khoa-hu-luc`): khuôn Tam tổ thực lục
+
+Khác Tam tổ thực lục ở chỗ:
+- 56 section theo từng bài / từng bước khóa lễ (`1.1`–`1.19` quyển thượng, `2.1`–`2.37` quyển hạ). Mốc đề mục hai bên nằm trong `_KHL` ở `books.py`.
+- Hán gióng với **dịch nghĩa**. Phiên âm và dịch thơ không vào đơn vị gióng, giữ trong `work/khoa-hu-luc/01_lines.jsonl` (`role` = `phien_am` / `dich_tho`). Đây là suy luận từ guideline (guideline không có quy tắc cho văn xen thơ); bản nộp làm theo cách này và ghi rõ trong báo cáo VPR_04.
+- Bỏ khỏi gióng: chữ ký dịch giả, nhãn "Phiên âm/Dịch nghĩa", phụ đề Hán-Việt trong ngoặc, chú thích; phía Hán bỏ 禪宗指南序 và 無心金剛三昧經序 (tr. 44–57, bản Việt không dịch).
+- Cột kệ Hán bị OCR gán `header` được đưa lại vào thân bài (`zh_verse`, đọc từng cột từ trên xuống, thêm `。` cuối câu kệ). Các cột này chưa qua review OCR nên còn vài chữ giản thể (晓, 阴, 难); sửa ở UI. Chú nhỏ "再拈香胡跪" bị tách riêng thì không lấy.
+- Còn lọt 4 vế Việt (hàng 0-1): câu cuối một bài dịch thơ (trang 10 dòng 8, mục 1.2) và đoạn cuối một chú thích (trang 111 dòng 27–29, mục 2.30). Xóa khi duyệt; sửa trong `books.py` chỉ khi chạy lại Kaggle bước 1.
+- Dữ liệu: `ocr-{zh,vi}/out/khoa-hu-luc/lines.jsonl` (đã áp review); ảnh trang `ttvh2-ocr/khoa-hu-luc/{han/han.pdf,vi/vi.pdf}` (vi.pdf = trang 33–153 của PDF Tổng tập).
+
+```powershell
+$B="khoa-hu-luc"; $PY=".venv\Scripts\python.exe"     # chạy trong auto-aligner/
+& $PY -X utf8 -m auto_aligner.cli prep --book $B --vi ..\ocr-vi\out\$B\lines.jsonl --zh ..\ocr-zh\out\$B\lines.jsonl --work work\$B --out out\$B   # 2699 đơn vị Hán, 2895 vế Việt
+Copy-Item work\$B\02_units.jsonl kaggle_upload_khl\
+& $PY -X utf8 kaggle\build_khl.py
+# GPU 1: MT + embedding
+kaggle datasets create -p kaggle_upload_khl           # lần sau: datasets version -p ... -m "..."
+kaggle kernels push -p kaggle/signals_khl --accelerator NvidiaTeslaT4
+kaggle kernels status lmcu000/aa-signals-khl
+kaggle kernels output lmcu000/aa-signals-khl -p work\$B   # mt_vi.jsonl, emb.npz
+& $PY -X utf8 -m auto_aligner.cli signals-local --work work\$B --width 48 --max-zh 3
+& $PY -X utf8 -m auto_aligner.cli align --work work\$B --merge-pen 1.0 --pass2
+# GPU 2: LLM triage
+& $PY -X utf8 -m auto_aligner.cli triage-requests --work work\$B --tau 0.9
+Copy-Item work\$B\llm_requests.jsonl kaggle_upload_llm_khl\
+kaggle datasets create -p kaggle_upload_llm_khl
+kaggle kernels push -p kaggle/llm_khl --accelerator NvidiaTeslaT4
+kaggle kernels output lmcu000/aa-llm-khl -p work\$B       # llm_raw.jsonl
+& $PY -X utf8 -m auto_aligner.cli triage --work work\$B --tau 0.9
+# UI (từ gốc repo), cổng 8773
+human-labelling\.venv\Scripts\human-labelling.exe serve --book $B --work auto-aligner\work\$B --review human-labelling\review\$B --port 8773
+# xuất
+& $PY -X utf8 -m auto_aligner.cli export --work work\$B --review ..\human-labelling\review\$B --out out\$B
+```
+
+## Tam tổ thực lục (`tam-to-thuc-luc`): như Hoan Châu Ký, Hán làm chuẩn
+
+Khác HCK ở chỗ:
+- Ba truyện thay cho hồi/tiết (tiết `1.1`–`1.3`). Nhãn OCR hai bên đã được người review nên prep không đoán nhãn, không sửa chữ; mốc tiêu đề, 4 vùng chú thích bị nhãn `body` và chữ ký dịch giả khai trong `layout` ở `books.py`.
+- Đơn vị Hán cắt ở `。` do reviewer chấm (~6 chữ, ngắn như một vế): cho phép 1–3 đơn vị Hán một hàng (`--max-zh 3`, phạt gộp nhẹ `--merge-pen 1.0`).
+- Tiết dài (460–740 đơn vị Hán) nên dải quanh đường chéo là ±48 (HCK 12).
+- `--pass2`: nối các hàng 1-0 / 0-1 còn lại không xét vị trí (ghi dạng `swap`).
+- Dữ liệu: `ocr-{zh,vi}/out/tam-to-thuc-luc/lines.jsonl`; ảnh trang cho UI: `ttvh2-ocr/tam-to-thuc-luc/{han/han.pdf,vi/vi.pdf}` (vi.pdf = trang 714–749 của PDF Tổng tập).
+
+```powershell
+$B="tam-to-thuc-luc"; $PY=".venv\Scripts\python.exe"     # chạy trong auto-aligner/
+& $PY -X utf8 -m auto_aligner.cli prep --book $B --vi ..\ocr-vi\out\$B\lines.jsonl --zh ..\ocr-zh\out\$B\lines.jsonl --work work\$B --out out\$B   # 1806 đơn vị Hán, 1509 vế Việt
+Copy-Item work\$B\02_units.jsonl kaggle_upload_tttl\
+& $PY -X utf8 kaggle\build_tttl.py
+# GPU 1: MT + embedding
+kaggle datasets create -p kaggle_upload_tttl          # lần sau: datasets version -p ... -m "..."
+kaggle kernels push -p kaggle/signals_tttl --accelerator NvidiaTeslaT4
+kaggle kernels status lmcu000/aa-signals-tttl
+kaggle kernels output lmcu000/aa-signals-tttl -p work\$B   # mt_vi.jsonl, emb.npz
+& $PY -X utf8 -m auto_aligner.cli signals-local --work work\$B --width 48 --max-zh 3
+& $PY -X utf8 -m auto_aligner.cli align --work work\$B --merge-pen 1.0 --pass2
+# GPU 2: LLM triage
+& $PY -X utf8 -m auto_aligner.cli triage-requests --work work\$B --tau 0.9
+Copy-Item work\$B\llm_requests.jsonl kaggle_upload_llm_tttl\
+kaggle datasets create -p kaggle_upload_llm_tttl
+kaggle kernels push -p kaggle/llm_tttl --accelerator NvidiaTeslaT4
+kaggle kernels output lmcu000/aa-llm-tttl -p work\$B       # llm_raw.jsonl
+& $PY -X utf8 -m auto_aligner.cli triage --work work\$B --tau 0.9
+# UI (từ gốc repo), cổng 8769
+human-labelling\.venv\Scripts\human-labelling.exe serve --book $B --work auto-aligner\work\$B --review human-labelling\review\$B --port 8769
+# xuất
+& $PY -X utf8 -m auto_aligner.cli export --work work\$B --review ..\human-labelling\review\$B --out out\$B
+```
+
+Sau khi `align` với tín hiệu thật, kiểm đường gióng không chạm biên dải ±48; nếu chạm thì tăng `--width`.
+
+### Chia review cho nhóm (TTTL)
+
+3 zip tự chạy trên Windows, mỗi zip một tiết (`dist/tam-to-thuc-luc-review/`); hướng dẫn cho người review ở
+`human-labelling/package/HUONG_DAN_tam-to-thuc-luc.txt`. Đừng chạy lại `prep`/`align`/`triage` khi đang review.
+
+```powershell
+human-labelling/.venv/Scripts/python.exe -X utf8 human-labelling/package/make_packages.py --book tam-to-thuc-luc
+```
+
+Gộp kết quả trả về:
+
+```powershell
+human-labelling/.venv/Scripts/human-labelling.exe import-results KET_QUA_phan1.json KET_QUA_phan2.json KET_QUA_phan3.json --work auto-aligner/work/tam-to-thuc-luc --review human-labelling/review/tam-to-thuc-luc
+```
+
+## Thượng sĩ ngữ lục (`tsnl-tho`, `tsnl-van`)
+
+Sách có hai phần khác bản chất nên chạy thành hai book. Dữ liệu là OCR **đã review** (`KETQUA_TSNL_GiaHuy.zip`); giải nén ở gốc repo phải **ghi đè** (`unzip -o`), vì `out/` có thể còn bản OCR trước review.
+
+- `tsnl-tho`: 40 bài thơ (S001–S040), mode `poems` như Trạng Bùng, chỉ CPU. S000 (lời giới thiệu) bị bỏ; đoạn cuối dịch nghĩa bài 40 nằm ở đầu trang 219 (file OCR văn xuôi) được ghép vào (`vi_tail`).
+- `tsnl-van`: Đối cơ (`1.1`) và Tụng cổ (`1.2`), Hán làm chuẩn như Tam tổ thực lục. Hán là bản khắc đọc theo cột: `layout` đưa các cột kệ bị nhãn `header` vào đúng chỗ (trang 915, 917) và bỏ chữ ghi lề. Giữ nguyên dấu 。 của reviewer.
+
+```powershell
+$PY=".venv\Scripts\python.exe"     # chạy trong auto-aligner/
+# Thơ (xong, không cần GPU)
+& $PY -X utf8 -m auto_aligner.cli prep --book tsnl-tho --vi ..\ocr-vi\out\tsnl-tho-vi\lines.jsonl --zh ..\ocr-zh\out\tsnl-tho-zh\lines.jsonl --work work\tsnl-tho --out out\tsnl-tho
+& $PY -X utf8 -m auto_aligner.cli align --work work\tsnl-tho
+& $PY -X utf8 -m auto_aligner.cli export --book tsnl-tho --work work\tsnl-tho --review ..\human-labelling\review\tsnl-tho --out out\tsnl-tho
+# Văn xuôi (đã duyệt)
+& $PY -X utf8 -m auto_aligner.cli prep --book tsnl-van --vi ..\ocr-vi\out\tsnl-van-vi\lines.jsonl --zh ..\ocr-zh\out\tsnl-zh\lines.jsonl --work work\tsnl-van --out out\tsnl-van   # 307 đơn vị Hán, 537 vế Việt
+Copy-Item work\tsnl-van\02_units.jsonl kaggle_upload_tsnl\
+& $PY -X utf8 kaggle\build_tsnl.py
+# GPU 1: MT + embedding
+kaggle datasets create -p kaggle_upload_tsnl          # lần sau: datasets version -p ... -m "..."
+kaggle kernels push -p kaggle/signals_tsnl --accelerator NvidiaTeslaT4
+kaggle kernels status lmcu000/aa-signals-tsnl
+kaggle kernels output lmcu000/aa-signals-tsnl -p work\tsnl-van   # mt_vi.jsonl, emb.npz
+& $PY -X utf8 -m auto_aligner.cli signals-local --work work\tsnl-van --width 48 --max-zh 3
+& $PY -X utf8 -m auto_aligner.cli align --work work\tsnl-van --merge-pen 1.0 --pass2
+# GPU 2: LLM triage
+& $PY -X utf8 -m auto_aligner.cli triage-requests --work work\tsnl-van --tau 0.9
+Copy-Item work\tsnl-van\llm_requests.jsonl kaggle_upload_llm_tsnl\
+kaggle datasets create -p kaggle_upload_llm_tsnl
+kaggle kernels push -p kaggle/llm_tsnl --accelerator NvidiaTeslaT4
+kaggle kernels output lmcu000/aa-llm-tsnl -p work\tsnl-van       # llm_raw.jsonl
+# Chỉ lấy nhãn judge, giữ cách nhóm của align (xem ghi chú dưới)
+Copy-Item work\tsnl-van\llm_raw.jsonl work\tsnl-van\llm_raw.full.jsonl
+Get-Content work\tsnl-van\llm_raw.full.jsonl -Encoding utf8 | Where-Object { $_ -notmatch '"key": *"region:' } | ForEach-Object -Begin { $l=@() } -Process { $l+=$_ } -End { [IO.File]::WriteAllLines("$PWD\work\tsnl-van\llm_raw.jsonl", [string[]]$l) }
+& $PY -X utf8 -m auto_aligner.cli triage --work work\tsnl-van --tau 0.9
+& $PY -X utf8 -m auto_aligner.cli export --work work\tsnl-van --review ..\human-labelling\review\tsnl-van --out out\tsnl-van
+```
+
+Giới hạn đã biết:
+
+- `tsnl-van`: LLM nhóm lại vùng không chắc hay lệch một câu và để trống nhiều (hàng trống tăng từ 12 lên 73), nên bản đang dùng bỏ phần nhóm lại. Bản đầy đủ để đối chiếu: `work/tsnl-van/06_triage.llm-regroup.jsonl`. Kết quả: 224 hàng, 59 `auto`, 165 `human` (chưa có gold, chưa đo độ đúng).
+- `tsnl-van`: một số đơn vị Hán vẫn dài (21 đơn vị >25 chữ, dài nhất 78) vì ở đó không có dấu; tách tay khi duyệt.
+- Ảnh trang 928 in `曰。` nhưng bản review ghi `日。` (2 dòng); chưa sửa.
+- Cột cuối trang 935 có thể thiếu chữ (`旨前三三與後`).
+- Trang 912 dòng 0–2 (tên sách, người khảo đính / biên) không có bản dịch nên không vào corpus.
+
+## scripts/ (nộp bài và kiểm tra)
+
+Chạy từ gốc repo.
+
+| File | Việc |
+|---|---|
+| `build_vpr04.py [thư_mục_deliver]` | Xoá và dựng lại `CV03_VPR_04` từ dữ liệu review (export lại, chuẩn hoá dấu câu, tiêu đề theo `vpr04_titles.json`, sửa sau chấm mẫu theo `vpr04_fixes.json`). Cần `pymupdf`, `openpyxl` |
+| `selfcheck.py check\|sample\|score <thư_mục_nộp>` | Kiểm hình thức bản nộp, bốc mẫu 50 cặp, tính tỷ lệ lỗi từ mẫu người đã chấm |
+| `grade_ui.py [thư_mục_deliver]` | Web chấm các dòng mẫu còn trống (cổng 8820) |
+| `textlayer_diff.py run`, `textlayer_edit.py` | So lớp chữ có sẵn trong PDF với văn bản đã review (VPR_01, VPR_03) và làm trang chọn bản đúng; kết quả tóm tắt ở `analysis/textlayer/` |
+| `tuta_raw_ocr.py`, `tuta_witness_check.py` | Thiền uyển tập anh: trích OCR thô; chỉ giữ chữ sửa ở bước gióng nếu có model OCR đọc như vậy |
+
+`build_vpr04.py` còn cần các đầu vào **không có trên git**: PDF gốc trong `ocr-vi/docs/pdf/`, `ocr-*/out/` (kể cả
+`ocr-zh/out/khoa-hu-luc.pre-review/`) và gói OCR máy Khóa hư lục `nop_GiaHuy_ttvh2_khl_vi.zip` trong `Downloads`.
+OCR trước review của Thượng sĩ ngữ lục lấy từ `tsnl-ocr/pre-review-backup/` (có trên git).
+
+## Test
+
+```bash
+.venv/Scripts/python -m pytest -q
+```
+
+`tests/test_hoan_chau_ky.py` chạy trên dữ liệu thật; nếu chưa export `ocr-*/out/` thì test này được bỏ qua.

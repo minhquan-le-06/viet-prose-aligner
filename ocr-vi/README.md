@@ -1,9 +1,8 @@
 # ocr-vi — OCR tiếng Việt cho sách scan
 
-For the shared-language **Thơ văn Trạng Bùng** PDF, OCR only the manually marked
-`Phiên âm` crops. See [docs/HUONG_DAN.md](docs/HUONG_DAN.md) and
-[`ocr-zh/docs/TBUNG.md`](../ocr-zh/docs/TBUNG.md) for the separate `work/tbung-vi`
-flow, crop manifests, review state files, and exports.
+Đã dùng cho: Hoan Châu Ký, Kiến văn lục, Thơ văn Trạng Bùng và bốn tác phẩm trong Tổng tập văn học Việt Nam tập 2.
+Riêng Trạng Bùng (một PDF lẫn cả hai thứ chữ) chỉ OCR các vùng được đánh dấu tay, xem
+[`ocr-zh/docs/TBUNG.md`](../ocr-zh/docs/TBUNG.md).
 
 Module 1 trong 4 module của dự án gióng hàng Hán–Việt (`ocr-vi`, `ocr-zh`, `auto-aligner`, `human-labelling`).
 Đầu vào là PDF scan bản dịch tiếng Việt; đầu ra là văn bản theo từng dòng, kèm hộp toạ độ, loại dòng và cờ
@@ -90,7 +89,7 @@ thống nhất (`vietocr` đọc "nghi", `hunyuan` đọc "nghĩ"). Cờ `ocr_di
 
 Dòng vẫn là dòng in trên trang: nối dòng thành câu, ghép câu qua trang và tách câu là việc của `auto-aligner`.
 
-Mỗi sách một thư mục `work/<sách>/` (`work/hoan-chau-ky`, `work/kien-van-luc`; `--workdir`/`--out` là bắt buộc)
+Mỗi sách một thư mục `work/<sách>/` (ví dụ `work/hoan-chau-ky`, `work/kien-van-luc`; `--workdir`/`--out` là bắt buộc)
 vì file trang chỉ đặt tên theo số trang. Trong đó: `ocr/vi_NNNN.json` (kết quả ghép từng trang), `ocr_alt/<bản đọc>/vi_NNNN.json` (từng bản đọc,
 giữ lại để ghép lại hoặc đối chiếu), `pages/` (ảnh trang).
 
@@ -108,7 +107,7 @@ giữ lại để ghép lại hoặc đối chiếu), `pages/` (ảnh trang).
 
 ## Giới hạn đã biết
 
-- Mới đo trên 5 trang của một cuốn sách; bố cục khác (hai cột, bảng, nhiều thơ) chưa thử.
+- WER mới đo trên 5 trang của một cuốn sách; các sách khác được người review sửa nhưng không đo WER.
 - Lỗi còn lại chủ yếu là dấu thanh mà cả hai VLM cùng đoán theo nghĩa quen (ngước → ngược, biếu → biểu); cờ
   `ocr_disagree` không bắt được loại này.
 - Phát hiện chú thích dựa vào dòng bắt đầu bằng `1.` ở nửa dưới trang; chú thích kiểu khác cần sửa `layout.py`.
