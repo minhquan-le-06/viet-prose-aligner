@@ -10,3 +10,31 @@ ocr-zh/work/tbung-vi/
 ocr-zh/work/tbung-zh/
 **/work/tbung*/
 *tbung*.zip
+ttvh2-handover/
+ttvh2-ocr/
+dist/
+
+# Thư mục nộp bài và gói bàn giao: chia sẻ ngoài git
+CV03_[0-9]*/
+*.zip
+# Nháp, log, backup, cấu hình máy cá nhân
+tsnl-ocr/*
+!tsnl-ocr/pre-review-backup/
+tsnl-ocr2/
+.scratch_cs/
+.claude/
+__pycache__/
+*.log
+*.bak
+auto-aligner/work/*.v1/
+auto-aligner/work/tbung/pilot/
+human-labelling/review/*.bak-*/
+# Sinh lại được bằng auto-aligner/scripts/textlayer_*.py
+analysis/textlayer/*.html
+analysis/textlayer/*.xlsx
+analysis/textlayer/goc/
+# Bản sao để upload Kaggle: chỉ giữ metadata
+auto-aligner/kaggle_upload*/*
+!auto-aligner/kaggle_upload*/dataset-metadata.json
+ocr-vi/kaggle_upload*/
+ocr-zh/kaggle_upload*/
