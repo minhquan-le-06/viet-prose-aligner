@@ -1,0 +1,1 @@
+{"id": "lmcu000/tsnl-vi-run", "title": "tsnl-vi-run", "code_file": "kaggle_ocr_vi.ipynb", "language": "python", "kernel_type": "notebook", "is_private": true, "enable_gpu": true, "enable_tpu": false, "enable_internet": true, "dataset_sources": ["lmcu000/tsnl-vi"], "kernel_sources": [], "competition_sources": [], "model_sources": [], "machine_shape": "NvidiaTeslaT4"}

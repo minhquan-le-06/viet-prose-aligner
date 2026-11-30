@@ -30,7 +30,7 @@ Thấp hơn nhiều so với ước lượng thô ban đầu (6–8 nghìn) vì 
 ## Thiền uyển tập anh: OCR cả quyển (Hán 937–1083, Việt 556–713)
 - Kaggle T4 x2: Hán 149 phút (`lmcu000/tuta-han-run`), Việt 4,2 giờ (`lmcu000/tuta-vi-run`).
 - Công tắc `work/thien-uyen-tap-anh/book.json` = `{"profile": "woodblock"}` (cả hai bên): không tự thêm dấu, ghép chú nhỏ hai hàng, nhận tiêu đề, bỏ câu máy tả ảnh. Sách không có file này xuất như cũ.
-- Hán: 1931 dòng, 854 dòng có cờ; 13 dấu câu cả quyển. Việt: 5030 dòng, 114 dòng cần xem.
-- Còn tồn: trang 1028 không đọc được (mờ; `qwen` lặp vô tận, bộ cắt cột không ra khung); chấm in sẵn ở 938–940 không được đọc; khoảng 40 dòng năm sinh Việt bị đọc hỏng mà không có cờ; 161 dòng kết thúc bằng `: –`.
+- Hán: 1931 dòng, 865 dòng có cờ; 23 dấu câu cả quyển. Việt: 5030 dòng, 114 dòng cần xem.
+- Còn tồn: trang 1028 không đọc được (mờ; `qwen` lặp vô tận, bộ cắt cột không ra khung); chấm tròn đen in sẵn chỉ có ở bài tựa 938–940 (`book.json` `"ring_pages"`: một máy thấy là đủ, chỉ ba trang này), nhưng máy chỉ đọc được 10 dấu ở 939, còn 938 và 940 không đọc được dấu nào (cờ `punct_sparse`); khoảng 40 dòng năm sinh Việt bị đọc hỏng mà không có cờ; 161 dòng kết thúc bằng `: –`.
 - Cho bước gióng: Việt 556 mở đầu bằng "Lời giới thiệu" (không có bản Hán), BÀI TỰA ở 559, Quyển Thượng ở 562.
 - Gói review: `ttvh2-handover/ttvh2-tuta.zip` (hướng dẫn và chia việc bên trong).

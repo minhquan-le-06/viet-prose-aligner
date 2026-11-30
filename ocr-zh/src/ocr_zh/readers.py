@@ -592,6 +592,7 @@ def merge_pages(workdir: Path, pages: list[int], use: tuple[str, ...] = ("hpage"
     horizontal_rows = (workdir / "tbung_regions.json").exists()
     profile = book_profile(workdir)
     woodblock, rings = profile.get("profile") == "woodblock", profile.get("marks") == "ring"
+    dotted = set(profile.get("ring_pages", []))      # only these pages print marks (a preface); the layout stays
     done: dict[int, tuple[list[dict], dict]] = {}
     expected = 1
     for p in sorted(pages):
@@ -607,13 +608,16 @@ def merge_pages(workdir: Path, pages: list[int], use: tuple[str, ...] = ("hpage"
             drop_junk(lines, others)
         if post and not rings:      # markers first, in page order: their count must not depend on the other readers
             expected = strip_page_markers(lines, expected)
-        lines, stats = merge_page(lines, others, chars=chars, punctuation=not woodblock, rings=rings and bool(use))
+        lines, stats = merge_page(lines, others, chars=chars, punctuation=not woodblock,
+                                  rings=(rings or p in dotted) and bool(use))
         for ln in lines:      # small-print note of two columns: the vote would have dropped the brackets
             if "note_pair" in ln["flags"] and not ln["text"].startswith("（"):
                 ln["text"] = "（" + ln["text"] + "）"
         done[p] = (lines, stats)
     if rings and use:
         flag_sparse([lines for lines, _ in done.values()])
+    elif dotted and use:
+        flag_sparse([done[p][0] for p in sorted(dotted & done.keys())])
     order = sorted(done)
     for i, p in enumerate(order):
         lines, stats = done[p]

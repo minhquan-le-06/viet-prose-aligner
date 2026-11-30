@@ -1,0 +1,1 @@
+{"id": "lmcu000/tsnl-han-run", "title": "tsnl-han-run", "code_file": "kaggle_ocr_zh.ipynb", "language": "python", "kernel_type": "notebook", "is_private": true, "enable_gpu": true, "enable_tpu": false, "enable_internet": true, "dataset_sources": ["lmcu000/tsnl-han"], "kernel_sources": [], "competition_sources": [], "model_sources": [], "machine_shape": "NvidiaTeslaT4"}
