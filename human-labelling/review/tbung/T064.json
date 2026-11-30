@@ -1,0 +1,742 @@
+{
+ "book": "tbung",
+ "sec": "T064",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T12:03:15+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT064-0001"
+   ],
+   "pa": [
+    "viT064-0002"
+   ],
+   "dn": [
+    "viT064-0013"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT064-0002"
+   ],
+   "pa": [
+    "viT064-0003"
+   ],
+   "dn": [
+    "viT064-0014"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT064-0003"
+   ],
+   "pa": [
+    "viT064-0004"
+   ],
+   "dn": [
+    "viT064-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.8914,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT064-0004"
+   ],
+   "pa": [
+    "viT064-0005"
+   ],
+   "dn": [
+    "viT064-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.873,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT064-0005"
+   ],
+   "pa": [
+    "viT064-0006"
+   ],
+   "dn": [
+    "viT064-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.8666,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT064-0006"
+   ],
+   "pa": [
+    "viT064-0007"
+   ],
+   "dn": [
+    "viT064-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.8738,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT064-0007"
+   ],
+   "pa": [
+    "viT064-0008"
+   ],
+   "dn": [
+    "viT064-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8837,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT064-0008"
+   ],
+   "pa": [
+    "viT064-0009"
+   ],
+   "dn": [
+    "viT064-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8937,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT064-0009"
+   ],
+   "pa": [
+    "viT064-0010"
+   ],
+   "dn": [
+    "viT064-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9084,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT064-0010"
+   ],
+   "pa": [
+    "viT064-0011"
+   ],
+   "dn": [
+    "viT064-0022"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9268,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT064-0001",
+  "viT064-0012"
+ ],
+ "edits": {
+  "viT064-0004": "Mãn đình dạ dạ nguyệt quang ngưng,",
+  "viT064-0017": "(Mùa hè) sông tựa đai ngọc, quấn quanh chảy như chực nuốt bờ,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT064-0001",
+       "zhT064-0002"
+      ],
+      "pa": [
+       "viT064-0002",
+       "viT064-0003"
+      ],
+      "dn": [
+       "viT064-0013",
+       "viT064-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0003"
+      ],
+      "pa": [
+       "viT064-0004"
+      ],
+      "dn": [
+       "viT064-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8914,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0004"
+      ],
+      "pa": [
+       "viT064-0005"
+      ],
+      "dn": [
+       "viT064-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.873,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0005"
+      ],
+      "pa": [
+       "viT064-0006"
+      ],
+      "dn": [
+       "viT064-0017"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8666,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0006"
+      ],
+      "pa": [
+       "viT064-0007"
+      ],
+      "dn": [
+       "viT064-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8738,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0007"
+      ],
+      "pa": [
+       "viT064-0008"
+      ],
+      "dn": [
+       "viT064-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8837,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0008"
+      ],
+      "pa": [
+       "viT064-0009"
+      ],
+      "dn": [
+       "viT064-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8937,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0009"
+      ],
+      "pa": [
+       "viT064-0010"
+      ],
+      "dn": [
+       "viT064-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9084,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0010"
+      ],
+      "pa": [
+       "viT064-0011"
+      ],
+      "dn": [
+       "viT064-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9268,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT064-0001",
+     "viT064-0012"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT064-0001",
+       "zhT064-0002"
+      ],
+      "pa": [
+       "viT064-0002",
+       "viT064-0003"
+      ],
+      "dn": [
+       "viT064-0013",
+       "viT064-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0003"
+      ],
+      "pa": [
+       "viT064-0004"
+      ],
+      "dn": [
+       "viT064-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8914,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0004"
+      ],
+      "pa": [
+       "viT064-0005"
+      ],
+      "dn": [
+       "viT064-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.873,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0005"
+      ],
+      "pa": [
+       "viT064-0006"
+      ],
+      "dn": [
+       "viT064-0017"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8666,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0006"
+      ],
+      "pa": [
+       "viT064-0007"
+      ],
+      "dn": [
+       "viT064-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8738,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0007"
+      ],
+      "pa": [
+       "viT064-0008"
+      ],
+      "dn": [
+       "viT064-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8837,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0008"
+      ],
+      "pa": [
+       "viT064-0009"
+      ],
+      "dn": [
+       "viT064-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8937,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0009"
+      ],
+      "pa": [
+       "viT064-0010"
+      ],
+      "dn": [
+       "viT064-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9084,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0010"
+      ],
+      "pa": [
+       "viT064-0011"
+      ],
+      "dn": [
+       "viT064-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9268,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT064-0001",
+     "viT064-0012"
+    ],
+    "edits": {
+     "viT064-0004": "Mãn đình dạ dạ nguyệt quang ngưng,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT064-0001",
+       "zhT064-0002"
+      ],
+      "pa": [
+       "viT064-0002",
+       "viT064-0003"
+      ],
+      "dn": [
+       "viT064-0013",
+       "viT064-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0003"
+      ],
+      "pa": [
+       "viT064-0004"
+      ],
+      "dn": [
+       "viT064-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8914,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0004"
+      ],
+      "pa": [
+       "viT064-0005"
+      ],
+      "dn": [
+       "viT064-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.873,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0005"
+      ],
+      "pa": [
+       "viT064-0006"
+      ],
+      "dn": [
+       "viT064-0017"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8666,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0006"
+      ],
+      "pa": [
+       "viT064-0007"
+      ],
+      "dn": [
+       "viT064-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8738,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0007"
+      ],
+      "pa": [
+       "viT064-0008"
+      ],
+      "dn": [
+       "viT064-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8837,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0008"
+      ],
+      "pa": [
+       "viT064-0009"
+      ],
+      "dn": [
+       "viT064-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8937,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0009"
+      ],
+      "pa": [
+       "viT064-0010"
+      ],
+      "dn": [
+       "viT064-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9084,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT064-0010"
+      ],
+      "pa": [
+       "viT064-0011"
+      ],
+      "dn": [
+       "viT064-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9268,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT064-0001",
+     "viT064-0012"
+    ],
+    "edits": {
+     "viT064-0004": "Mãn đình dạ dạ nguyệt quang ngưng,",
+     "viT064-0017": "(Mùa hè) sông tựa đai ngọc, quấn quanh chảy như chực nuốt bờ,"
+    },
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT064-0001": "其五",
+  "zhT064-0002": "碧水繞欄",
+  "zhT064-0003": "滿庭夜夜月光凝",
+  "zhT064-0004": "碧遶欄杆水又澄",
+  "zhT064-0005": "吞岸迴環縈玉帶",
+  "zhT064-0006": "映窗皎潔淨寒冰",
+  "zhT064-0007": "倒流泝出詞源闊",
+  "zhT064-0008": "到海深期道岸登",
+  "zhT064-0009": "性水未波塵未混",
+  "zhT064-0010": "臨淵戒謹日兢兢",
+  "viT064-0001": "Phiên âm:",
+  "viT064-0002": "KỲ NGŨ",
+  "viT064-0003": "BÍCH THỦY NHIỄU LAN",
+  "viT064-0004": "Mãn đình dạ dạ nguyệt quang ngưng.",
+  "viT064-0005": "Bích nhiễu lan can thủy hựu trừng.",
+  "viT064-0006": "Thôn ngạn hồi hoàn oanh ngọc đái,",
+  "viT064-0007": "Ánh song hạo khiết tịnh hàn băng.",
+  "viT064-0008": "Đảo lưu tố xuất từ nguyên khoát,",
+  "viT064-0009": "Đáo hải thâm kỳ đạo ngạn đăng.",
+  "viT064-0010": "Tính thủy vị ba trần vị hỗn,",
+  "viT064-0011": "Lâm uyên giới cẩn nhật căng căng.",
+  "viT064-0012": "Dịch nghĩa:",
+  "viT064-0013": "BÀI NĂM",
+  "viT064-0014": "DÒNG NƯỚC BIẾC CHẢY QUANH BAO LAN NHÀ HỌC",
+  "viT064-0015": "Đêm đêm trăng sáng đầy sân nhà học,",
+  "viT064-0016": "Dòng nước trong xanh chảy quanh bao lan.",
+  "viT064-0017": "(Mùa hè) sông tựa đai ngọc, quấn quanh chảy như chục nuốt bờ,",
+  "viT064-0018": "(Mùa đông) sông có băng lạnh trong sạch, sáng ánh lên cửa sổ.",
+  "viT064-0019": "Đi ngược dòng sông, lên mãi thấy nguồn văn từ rộng rãi,",
+  "viT064-0020": "Xuôi ra đến biển, rất mong được bờ đạo lý để lên.",
+  "viT064-0021": "Thiên tính như nước lặng không sóng, bụi không lẫn vào được,",
+  "viT064-0022": "Cẩn thận giữ mình như lại gần vực sâu."
+ }
+}

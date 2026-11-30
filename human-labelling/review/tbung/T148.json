@@ -1,0 +1,415 @@
+{
+ "book": "tbung",
+ "sec": "T148",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT148-0001"
+   ],
+   "pa": [
+    "viT148-0003"
+   ],
+   "dn": [
+    "viT148-0013"
+   ],
+   "dt": [
+    "viT148-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9655,
+   "dt_post": 0.9607,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT148-0002"
+   ],
+   "pa": [
+    "viT148-0004"
+   ],
+   "dn": [
+    "viT148-0014"
+   ],
+   "dt": [
+    "viT148-0023"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9586,
+   "dt_post": 0.9562,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT148-0003"
+   ],
+   "pa": [
+    "viT148-0005"
+   ],
+   "dn": [
+    "viT148-0015"
+   ],
+   "dt": [
+    "viT148-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9581,
+   "dt_post": 0.952,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT148-0004"
+   ],
+   "pa": [
+    "viT148-0006"
+   ],
+   "dn": [
+    "viT148-0016"
+   ],
+   "dt": [
+    "viT148-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9599,
+   "dt_post": 0.9496,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT148-0005"
+   ],
+   "pa": [
+    "viT148-0007"
+   ],
+   "dn": [
+    "viT148-0017"
+   ],
+   "dt": [
+    "viT148-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9604,
+   "dt_post": 0.9493,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT148-0006"
+   ],
+   "pa": [
+    "viT148-0008"
+   ],
+   "dn": [
+    "viT148-0018"
+   ],
+   "dt": [
+    "viT148-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9154,
+   "dt_post": 0.9521,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT148-0007"
+   ],
+   "pa": [
+    "viT148-0009"
+   ],
+   "dn": [
+    "viT148-0019"
+   ],
+   "dt": [
+    "viT148-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9164,
+   "dt_post": 0.9555,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT148-0008"
+   ],
+   "pa": [
+    "viT148-0010"
+   ],
+   "dn": [
+    "viT148-0020"
+   ],
+   "dt": [
+    "viT148-0029"
+   ],
+   "score": 0.9333,
+   "posterior": 0.9964,
+   "dn_post": 0.9344,
+   "dt_post": 0.9623,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT148-0001",
+  "viT148-0011",
+  "viT148-0021",
+  "viT148-0030",
+  "viT148-0002",
+  "viT148-0012"
+ ],
+ "edits": {
+  "viT148-0010": "Mai lĩnh thanh hương tưởng mãn xư."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [],
+      "pa": [
+       "viT148-0002"
+      ],
+      "dn": [
+       "viT148-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT148-0001"
+      ],
+      "pa": [
+       "viT148-0003"
+      ],
+      "dn": [
+       "viT148-0013"
+      ],
+      "dt": [
+       "viT148-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9655,
+      "dt_post": 0.9607,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT148-0002"
+      ],
+      "pa": [
+       "viT148-0004"
+      ],
+      "dn": [
+       "viT148-0014"
+      ],
+      "dt": [
+       "viT148-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9586,
+      "dt_post": 0.9562,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT148-0003"
+      ],
+      "pa": [
+       "viT148-0005"
+      ],
+      "dn": [
+       "viT148-0015"
+      ],
+      "dt": [
+       "viT148-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9581,
+      "dt_post": 0.952,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT148-0004"
+      ],
+      "pa": [
+       "viT148-0006"
+      ],
+      "dn": [
+       "viT148-0016"
+      ],
+      "dt": [
+       "viT148-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9599,
+      "dt_post": 0.9496,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT148-0005"
+      ],
+      "pa": [
+       "viT148-0007"
+      ],
+      "dn": [
+       "viT148-0017"
+      ],
+      "dt": [
+       "viT148-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9604,
+      "dt_post": 0.9493,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT148-0006"
+      ],
+      "pa": [
+       "viT148-0008"
+      ],
+      "dn": [
+       "viT148-0018"
+      ],
+      "dt": [
+       "viT148-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9154,
+      "dt_post": 0.9521,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT148-0007"
+      ],
+      "pa": [
+       "viT148-0009"
+      ],
+      "dn": [
+       "viT148-0019"
+      ],
+      "dt": [
+       "viT148-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9164,
+      "dt_post": 0.9555,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT148-0008"
+      ],
+      "pa": [
+       "viT148-0010"
+      ],
+      "dn": [
+       "viT148-0020"
+      ],
+      "dt": [
+       "viT148-0029"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9964,
+      "dn_post": 0.9344,
+      "dt_post": 0.9623,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT148-0001",
+     "viT148-0011",
+     "viT148-0021",
+     "viT148-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT148-0001": "辛苦梯航走帝居",
+  "zhT148-0002": "越中歸路一年餘",
+  "zhT148-0003": "相逢海外難逢客",
+  "zhT148-0004": "得見人間未見書",
+  "zhT148-0005": "蠻館旅懷無竹葉",
+  "zhT148-0006": "瘴江行李有藍輿",
+  "zhT148-0007": "君還正値春風早",
+  "zhT148-0008": "梅嶺清香想滿車",
+  "viT148-0001": "Phiên âm:",
+  "viT148-0002": "NHỊ",
+  "viT148-0003": "Tân khổ thê hàng tẩu đế cư,",
+  "viT148-0004": "Việt trung qui lộ nhất niên dư.",
+  "viT148-0005": "Tương phùng hải ngoại nan phùng khách,",
+  "viT148-0006": "Đắc kiến nhân gian vị kiến thư.",
+  "viT148-0007": "Man quán lữ hoài vô trúc diệp,",
+  "viT148-0008": "Chướng giang hành lý hữu lam dư.",
+  "viT148-0009": "Quân hoàn chính trị xuân phong tảo,",
+  "viT148-0010": "Mai lĩnh thanh hương tưởng mãn xư (xa).",
+  "viT148-0011": "Dịch nghĩa:",
+  "viT148-0012": "BÀI HAI",
+  "viT148-0013": "Vất vả vượt biển trèo non tới đế kinh,",
+  "viT148-0014": "Đường về nước Việt kể tới hơn một năm.",
+  "viT148-0015": "Được gặp khách khó gặp nơi hải ngoại,",
+  "viT148-0016": "Lại được xem sách quí nhân gian chưa từng thấy.",
+  "viT148-0017": "Tình lữ thứ nơi man quán, không có rượu “Trúc diệp”,",
+  "viT148-0018": "Hành lý chốn chướng giang có cỗ xe mầu lam",
+  "viT148-0019": "Ngài về đúng lúc gió xuân sớm,",
+  "viT148-0020": "Có lẽ rằng hương thơm dịu ở Mai Lĩnh sẽ phả đầy xe.",
+  "viT148-0021": "Dịch thơ:",
+  "viT148-0022": "Tới kinh vượt biển trèo non,",
+  "viT148-0023": "Đường về nước Việt kể hơn năm giòng.",
+  "viT148-0024": "Biển ngoài gặp khách nan phùng,",
+  "viT148-0025": "Gặp người nhường sách lạ lùng chưa coi.",
+  "viT148-0026": "Lòng quê quán rượu bồi hồi,",
+  "viT148-0027": "Có xe hành lý sắp rời bến sông.",
+  "viT148-0028": "Bạn về sớm gặp gió đông,",
+  "viT148-0029": "Núi Mai hoa nở, hương lừng đầy xe.",
+  "viT148-0030": "Trần Văn Giáp dịch"
+ }
+}

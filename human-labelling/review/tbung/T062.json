@@ -1,0 +1,973 @@
+{
+ "book": "tbung",
+ "sec": "T062",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T12:03:15+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT062-0001"
+   ],
+   "pa": [
+    "viT062-0002"
+   ],
+   "dn": [
+    "viT062-0013"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT062-0002"
+   ],
+   "pa": [
+    "viT062-0003"
+   ],
+   "dn": [
+    "viT062-0014"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT062-0003"
+   ],
+   "pa": [
+    "viT062-0004"
+   ],
+   "dn": [
+    "viT062-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9753,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT062-0004"
+   ],
+   "pa": [
+    "viT062-0005"
+   ],
+   "dn": [
+    "viT062-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9667,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT062-0005"
+   ],
+   "pa": [
+    "viT062-0006"
+   ],
+   "dn": [
+    "viT062-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9676,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT062-0006"
+   ],
+   "pa": [
+    "viT062-0007"
+   ],
+   "dn": [
+    "viT062-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9744,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT062-0007"
+   ],
+   "pa": [
+    "viT062-0008"
+   ],
+   "dn": [
+    "viT062-0019j"
+   ],
+   "dt": [],
+   "score": 0.9231,
+   "posterior": 0.9919,
+   "dn_post": 0.5278,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT062-0008"
+   ],
+   "pa": [
+    "viT062-0009"
+   ],
+   "dn": [
+    "viT062-0021j"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.5461,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT062-0009"
+   ],
+   "pa": [
+    "viT062-0010"
+   ],
+   "dn": [
+    "viT062-0023"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.6417,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT062-0010"
+   ],
+   "pa": [
+    "viT062-0011"
+   ],
+   "dn": [
+    "viT062-0024"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9725,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT062-0001",
+  "viT062-0012"
+ ],
+ "edits": {
+  "viT062-0008": "Chu tử hung trung ngu Khổng, Mạnh,"
+ },
+ "made": {
+  "viT062-0019j": {
+   "text": "Lòng Chu Đôn Di luôn vui với đạo Khổng, Mạnh,",
+   "from": [
+    "viT062-0019",
+    "viT062-0020"
+   ],
+   "order": [
+    18
+   ]
+  },
+  "viT062-0021j": {
+   "text": "Nơi Trình Di ngồi, có học trò là Du, Dương đứng hầu.",
+   "from": [
+    "viT062-0021",
+    "viT062-0022"
+   ],
+   "order": [
+    20
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT062-0001",
+       "zhT062-0002"
+      ],
+      "pa": [
+       "viT062-0002",
+       "viT062-0003"
+      ],
+      "dn": [
+       "viT062-0013",
+       "viT062-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0003"
+      ],
+      "pa": [
+       "viT062-0004"
+      ],
+      "dn": [
+       "viT062-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9753,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0004"
+      ],
+      "pa": [
+       "viT062-0005"
+      ],
+      "dn": [
+       "viT062-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9667,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0005"
+      ],
+      "pa": [
+       "viT062-0006"
+      ],
+      "dn": [
+       "viT062-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9676,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0006"
+      ],
+      "pa": [
+       "viT062-0007"
+      ],
+      "dn": [
+       "viT062-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9744,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0007"
+      ],
+      "pa": [
+       "viT062-0008"
+      ],
+      "dn": [
+       "viT062-0019",
+       "viT062-0020"
+      ],
+      "dt": [],
+      "score": 0.9231,
+      "posterior": 0.9919,
+      "dn_post": 0.5278,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0008"
+      ],
+      "pa": [
+       "viT062-0009"
+      ],
+      "dn": [
+       "viT062-0021",
+       "viT062-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.5461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0009"
+      ],
+      "pa": [
+       "viT062-0010"
+      ],
+      "dn": [
+       "viT062-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6417,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0010"
+      ],
+      "pa": [
+       "viT062-0011"
+      ],
+      "dn": [
+       "viT062-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9725,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT062-0001",
+     "viT062-0012"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "join",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT062-0001",
+       "zhT062-0002"
+      ],
+      "pa": [
+       "viT062-0002",
+       "viT062-0003"
+      ],
+      "dn": [
+       "viT062-0013",
+       "viT062-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0003"
+      ],
+      "pa": [
+       "viT062-0004"
+      ],
+      "dn": [
+       "viT062-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9753,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0004"
+      ],
+      "pa": [
+       "viT062-0005"
+      ],
+      "dn": [
+       "viT062-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9667,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0005"
+      ],
+      "pa": [
+       "viT062-0006"
+      ],
+      "dn": [
+       "viT062-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9676,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0006"
+      ],
+      "pa": [
+       "viT062-0007"
+      ],
+      "dn": [
+       "viT062-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9744,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0007"
+      ],
+      "pa": [
+       "viT062-0008"
+      ],
+      "dn": [
+       "viT062-0019",
+       "viT062-0020"
+      ],
+      "dt": [],
+      "score": 0.9231,
+      "posterior": 0.9919,
+      "dn_post": 0.5278,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0008"
+      ],
+      "pa": [
+       "viT062-0009"
+      ],
+      "dn": [
+       "viT062-0021",
+       "viT062-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.5461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0009"
+      ],
+      "pa": [
+       "viT062-0010"
+      ],
+      "dn": [
+       "viT062-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6417,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0010"
+      ],
+      "pa": [
+       "viT062-0011"
+      ],
+      "dn": [
+       "viT062-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9725,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT062-0001",
+     "viT062-0012"
+    ],
+    "edits": {
+     "viT062-0008": "Chu tử hung trung ngu Khổng, Mạnh,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "join",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT062-0001",
+       "zhT062-0002"
+      ],
+      "pa": [
+       "viT062-0002",
+       "viT062-0003"
+      ],
+      "dn": [
+       "viT062-0013",
+       "viT062-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0003"
+      ],
+      "pa": [
+       "viT062-0004"
+      ],
+      "dn": [
+       "viT062-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9753,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0004"
+      ],
+      "pa": [
+       "viT062-0005"
+      ],
+      "dn": [
+       "viT062-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9667,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0005"
+      ],
+      "pa": [
+       "viT062-0006"
+      ],
+      "dn": [
+       "viT062-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9676,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0006"
+      ],
+      "pa": [
+       "viT062-0007"
+      ],
+      "dn": [
+       "viT062-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9744,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0007"
+      ],
+      "pa": [
+       "viT062-0008"
+      ],
+      "dn": [
+       "viT062-0019j"
+      ],
+      "dt": [],
+      "score": 0.9231,
+      "posterior": 0.9919,
+      "dn_post": 0.5278,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0008"
+      ],
+      "pa": [
+       "viT062-0009"
+      ],
+      "dn": [
+       "viT062-0021",
+       "viT062-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.5461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0009"
+      ],
+      "pa": [
+       "viT062-0010"
+      ],
+      "dn": [
+       "viT062-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6417,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0010"
+      ],
+      "pa": [
+       "viT062-0011"
+      ],
+      "dn": [
+       "viT062-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9725,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT062-0001",
+     "viT062-0012"
+    ],
+    "edits": {
+     "viT062-0008": "Chu tử hung trung ngu Khổng, Mạnh,"
+    },
+    "made": {
+     "viT062-0019j": {
+      "text": "Lòng Chu Đôn Di luôn vui với đạo Khổng, Mạnh,",
+      "from": [
+       "viT062-0019",
+       "viT062-0020"
+      ],
+      "order": [
+       18
+      ]
+     }
+    },
+    "reviewed": false
+   }
+  },
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT062-0001",
+       "zhT062-0002"
+      ],
+      "pa": [
+       "viT062-0002",
+       "viT062-0003"
+      ],
+      "dn": [
+       "viT062-0013",
+       "viT062-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0003"
+      ],
+      "pa": [
+       "viT062-0004"
+      ],
+      "dn": [
+       "viT062-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9753,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0004"
+      ],
+      "pa": [
+       "viT062-0005"
+      ],
+      "dn": [
+       "viT062-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9667,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0005"
+      ],
+      "pa": [
+       "viT062-0006"
+      ],
+      "dn": [
+       "viT062-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9676,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0006"
+      ],
+      "pa": [
+       "viT062-0007"
+      ],
+      "dn": [
+       "viT062-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9744,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0007"
+      ],
+      "pa": [
+       "viT062-0008"
+      ],
+      "dn": [
+       "viT062-0019j"
+      ],
+      "dt": [],
+      "score": 0.9231,
+      "posterior": 0.9919,
+      "dn_post": 0.5278,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0008"
+      ],
+      "pa": [
+       "viT062-0009"
+      ],
+      "dn": [
+       "viT062-0021j"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.5461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0009"
+      ],
+      "pa": [
+       "viT062-0010"
+      ],
+      "dn": [
+       "viT062-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6417,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT062-0010"
+      ],
+      "pa": [
+       "viT062-0011"
+      ],
+      "dn": [
+       "viT062-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9725,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT062-0001",
+     "viT062-0012"
+    ],
+    "edits": {
+     "viT062-0008": "Chu tử hung trung ngu Khổng, Mạnh,"
+    },
+    "made": {
+     "viT062-0019j": {
+      "text": "Lòng Chu Đôn Di luôn vui với đạo Khổng, Mạnh,",
+      "from": [
+       "viT062-0019",
+       "viT062-0020"
+      ],
+      "order": [
+       18
+      ]
+     },
+     "viT062-0021j": {
+      "text": "Nơi Trình Di ngồi, có học trò là Du, Dương đứng hầu.",
+      "from": [
+       "viT062-0021",
+       "viT062-0022"
+      ],
+      "order": [
+       20
+      ]
+     }
+    },
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT062-0001": "其三",
+  "zhT062-0002": "清風入戶",
+  "zhT062-0003": "談道軒中趣味長",
+  "zhT062-0004": "清風入户好乘涼",
+  "zhT062-0005": "竹陰吹動庭階靜",
+  "zhT062-0006": "花氣濃薰幾案香",
+  "zhT062-0007": "周子胸中娛孔孟",
+  "zhT062-0008": "程公座上揖游楊",
+  "zhT062-0009": "時來好把仁風出",
+  "zhT062-0010": "均此清陰及四方",
+  "viT062-0001": "Phiên âm:",
+  "viT062-0002": "KỲ TAM",
+  "viT062-0003": "THANH PHONG NHẬP HỘ",
+  "viT062-0004": "Đàm đạo hiên trung thú vị trường,",
+  "viT062-0005": "Thanh phong nhập hộ hảo thừa lương.",
+  "viT062-0006": "Trúc âm xuy động đình giai tĩnh,",
+  "viT062-0007": "Hoa khí nùng huân kỷ án hương.",
+  "viT062-0008": "Chu tử hung ngu Khổng, Mạnh,",
+  "viT062-0009": "Trình công tọa thượng ấp Du, Dương.",
+  "viT062-0010": "Thời lai hảo bả nhân phong xuất,",
+  "viT062-0011": "Quân thử thanh âm cập tứ phương.",
+  "viT062-0012": "Dịch nghĩa:",
+  "viT062-0013": "BÀI BA",
+  "viT062-0014": "GIÓ MÁT VÀO CỬA",
+  "viT062-0015": "Ở trong hiên đàm đạo, thú vị rất nhiều,",
+  "viT062-0016": "Gió trong lành vào cửa, hóng mát rất tốt.",
+  "viT062-0017": "Gió thổi lay bóng trúc, sân thềm yên tĩnh,",
+  "viT062-0018": "Hương hoa bay thổi làm thơm cả kỷ án.",
+  "viT062-0019": "Lòng Chu Đôn Di luôn vui với đạo Khổng,",
+  "viT062-0020": "Mạnh,",
+  "viT062-0021": "Nơi Trình Di ngồi, có học trò là Du,",
+  "viT062-0022": "Dương đứng hầu.",
+  "viT062-0023": "Thời đến ta sẽ thổi gió nhân tốt lành này ra,",
+  "viT062-0024": "Để chia đều mát trong cho khắp bốn phương."
+ }
+}

@@ -1,0 +1,570 @@
+{
+ "book": "tbung",
+ "sec": "T059",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T12:03:15+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT059-0001"
+   ],
+   "pa": [
+    "viT059-0002"
+   ],
+   "dn": [
+    "viT059-0009"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT059-0002"
+   ],
+   "pa": [
+    "viT059-0003"
+   ],
+   "dn": [
+    "viT059-0010"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT059-0003"
+   ],
+   "pa": [
+    "viT059-0004"
+   ],
+   "dn": [
+    "viT059-0011j"
+   ],
+   "dt": [
+    "viT059-0018"
+   ],
+   "score": 1.0,
+   "posterior": 0.9836,
+   "dn_post": 0.5115,
+   "dt_post": 0.9793,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT059-0004"
+   ],
+   "pa": [
+    "viT059-0005"
+   ],
+   "dn": [
+    "viT059-0013j"
+   ],
+   "dt": [
+    "viT059-0019"
+   ],
+   "score": 0.5,
+   "posterior": 0.5581,
+   "dn_post": 0.5234,
+   "dt_post": 0.9779,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT059-0005"
+   ],
+   "pa": [
+    "viT059-0006"
+   ],
+   "dn": [
+    "viT059-0015"
+   ],
+   "dt": [
+    "viT059-0020"
+   ],
+   "score": 0.8333,
+   "posterior": 0.967,
+   "dn_post": 0.6932,
+   "dt_post": 0.9793,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT059-0006"
+   ],
+   "pa": [
+    "viT059-0007"
+   ],
+   "dn": [
+    "viT059-0016"
+   ],
+   "dt": [
+    "viT059-0021"
+   ],
+   "score": 1.0,
+   "posterior": 0.9952,
+   "dn_post": 0.8546,
+   "dt_post": 0.9832,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT059-0001",
+  "viT059-0008",
+  "viT059-0017",
+  "viT059-0022"
+ ],
+ "edits": {},
+ "made": {
+  "viT059-0011j": {
+   "text": "Cảnh này giống như núi Bồng Hồ, Phương Trượng ngoài biển.",
+   "from": [
+    "viT059-0011",
+    "viT059-0012"
+   ],
+   "order": [
+    10
+   ]
+  },
+  "viT059-0013j": {
+   "text": "Cảnh này giống như núi Câu Lậu, Thiên Thai ở nhân gian.",
+   "from": [
+    "viT059-0013",
+    "viT059-0014"
+   ],
+   "order": [
+    12
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "join",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT059-0001",
+       "zhT059-0002"
+      ],
+      "pa": [
+       "viT059-0002",
+       "viT059-0003"
+      ],
+      "dn": [
+       "viT059-0009",
+       "viT059-0010"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0003"
+      ],
+      "pa": [
+       "viT059-0004"
+      ],
+      "dn": [
+       "viT059-0011",
+       "viT059-0012"
+      ],
+      "dt": [
+       "viT059-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9836,
+      "dn_post": 0.5115,
+      "dt_post": 0.9793,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0004"
+      ],
+      "pa": [
+       "viT059-0005"
+      ],
+      "dn": [
+       "viT059-0013",
+       "viT059-0014"
+      ],
+      "dt": [
+       "viT059-0019"
+      ],
+      "score": 0.5,
+      "posterior": 0.5581,
+      "dn_post": 0.5234,
+      "dt_post": 0.9779,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0005"
+      ],
+      "pa": [
+       "viT059-0006"
+      ],
+      "dn": [
+       "viT059-0015"
+      ],
+      "dt": [
+       "viT059-0020"
+      ],
+      "score": 0.8333,
+      "posterior": 0.967,
+      "dn_post": 0.6932,
+      "dt_post": 0.9793,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0006"
+      ],
+      "pa": [
+       "viT059-0007"
+      ],
+      "dn": [
+       "viT059-0016"
+      ],
+      "dt": [
+       "viT059-0021"
+      ],
+      "score": 1.0,
+      "posterior": 0.9952,
+      "dn_post": 0.8546,
+      "dt_post": 0.9832,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT059-0001",
+     "viT059-0008",
+     "viT059-0017",
+     "viT059-0022"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "join",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT059-0001",
+       "zhT059-0002"
+      ],
+      "pa": [
+       "viT059-0002",
+       "viT059-0003"
+      ],
+      "dn": [
+       "viT059-0009",
+       "viT059-0010"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0003"
+      ],
+      "pa": [
+       "viT059-0004"
+      ],
+      "dn": [
+       "viT059-0011j"
+      ],
+      "dt": [
+       "viT059-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9836,
+      "dn_post": 0.5115,
+      "dt_post": 0.9793,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0004"
+      ],
+      "pa": [
+       "viT059-0005"
+      ],
+      "dn": [
+       "viT059-0013",
+       "viT059-0014"
+      ],
+      "dt": [
+       "viT059-0019"
+      ],
+      "score": 0.5,
+      "posterior": 0.5581,
+      "dn_post": 0.5234,
+      "dt_post": 0.9779,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0005"
+      ],
+      "pa": [
+       "viT059-0006"
+      ],
+      "dn": [
+       "viT059-0015"
+      ],
+      "dt": [
+       "viT059-0020"
+      ],
+      "score": 0.8333,
+      "posterior": 0.967,
+      "dn_post": 0.6932,
+      "dt_post": 0.9793,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0006"
+      ],
+      "pa": [
+       "viT059-0007"
+      ],
+      "dn": [
+       "viT059-0016"
+      ],
+      "dt": [
+       "viT059-0021"
+      ],
+      "score": 1.0,
+      "posterior": 0.9952,
+      "dn_post": 0.8546,
+      "dt_post": 0.9832,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT059-0001",
+     "viT059-0008",
+     "viT059-0017",
+     "viT059-0022"
+    ],
+    "edits": {},
+    "made": {
+     "viT059-0011j": {
+      "text": "Cảnh này giống như núi Bồng Hồ, Phương Trượng ngoài biển.",
+      "from": [
+       "viT059-0011",
+       "viT059-0012"
+      ],
+      "order": [
+       10
+      ]
+     }
+    },
+    "reviewed": false
+   }
+  },
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT059-0001",
+       "zhT059-0002"
+      ],
+      "pa": [
+       "viT059-0002",
+       "viT059-0003"
+      ],
+      "dn": [
+       "viT059-0009",
+       "viT059-0010"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0003"
+      ],
+      "pa": [
+       "viT059-0004"
+      ],
+      "dn": [
+       "viT059-0011j"
+      ],
+      "dt": [
+       "viT059-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9836,
+      "dn_post": 0.5115,
+      "dt_post": 0.9793,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0004"
+      ],
+      "pa": [
+       "viT059-0005"
+      ],
+      "dn": [
+       "viT059-0013j"
+      ],
+      "dt": [
+       "viT059-0019"
+      ],
+      "score": 0.5,
+      "posterior": 0.5581,
+      "dn_post": 0.5234,
+      "dt_post": 0.9779,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0005"
+      ],
+      "pa": [
+       "viT059-0006"
+      ],
+      "dn": [
+       "viT059-0015"
+      ],
+      "dt": [
+       "viT059-0020"
+      ],
+      "score": 0.8333,
+      "posterior": 0.967,
+      "dn_post": 0.6932,
+      "dt_post": 0.9793,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT059-0006"
+      ],
+      "pa": [
+       "viT059-0007"
+      ],
+      "dn": [
+       "viT059-0016"
+      ],
+      "dt": [
+       "viT059-0021"
+      ],
+      "score": 1.0,
+      "posterior": 0.9952,
+      "dn_post": 0.8546,
+      "dt_post": 0.9832,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT059-0001",
+     "viT059-0008",
+     "viT059-0017",
+     "viT059-0022"
+    ],
+    "edits": {},
+    "made": {
+     "viT059-0011j": {
+      "text": "Cảnh này giống như núi Bồng Hồ, Phương Trượng ngoài biển.",
+      "from": [
+       "viT059-0011",
+       "viT059-0012"
+      ],
+      "order": [
+       10
+      ]
+     },
+     "viT059-0013j": {
+      "text": "Cảnh này giống như núi Câu Lậu, Thiên Thai ở nhân gian.",
+      "from": [
+       "viT059-0013",
+       "viT059-0014"
+      ],
+      "order": [
+       12
+      ]
+     }
+    },
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT059-0001": "戲題劄山石洞",
+  "zhT059-0002": "用六言律",
+  "zhT059-0003": "海外蓬壺方丈",
+  "zhT059-0004": "人間岣嶁天台",
+  "zhT059-0005": "些中有絶奇處",
+  "zhT059-0006": "引得群仙到來",
+  "viT059-0001": "Phiên âm:",
+  "viT059-0002": "HÝ ĐỀ TRÁP SƠN THẠCH ĐỘNG",
+  "viT059-0003": "(Dụng lục ngôn luật)",
+  "viT059-0004": "Hải ngoại Bồng Hồ, Phương Trượng,",
+  "viT059-0005": "Nhân gian Câu Lậu, Thiên Thai.",
+  "viT059-0006": "Tá trung hữu tuyệt kỳ xứ,",
+  "viT059-0007": "Dẫn đắc quần tiên đáo lai.",
+  "viT059-0008": "Dịch nghĩa:",
+  "viT059-0009": "ĐỀ CHƠI VÀO ĐỘNG ĐÁ TRÁP SƠN",
+  "viT059-0010": "(Dùng thơ lục ngôn luật)",
+  "viT059-0011": "Cảnh này giống như núi Bồng Hồ,",
+  "viT059-0012": "Phương Trượng ngoài biển.",
+  "viT059-0013": "Cảnh này giống như núi Câu Lậu,",
+  "viT059-0014": "Thiên Thai ở nhân gian.",
+  "viT059-0015": "Trong núi này có những chỗ kỳ lạ tuyệt vời,",
+  "viT059-0016": "Thu hút được quần tiên thường đến chơi.",
+  "viT059-0017": "Dịch thơ:",
+  "viT059-0018": "Thật giống non tiên ngoài biển,",
+  "viT059-0019": "Khác chi núi lạ trên đời.",
+  "viT059-0020": "Nơi đây phong cảnh đẹp tuyệt,",
+  "viT059-0021": "Vẫy gọi quần tiên lại chơi.",
+  "viT059-0022": "Bùi Duy Tân dịch"
+ }
+}

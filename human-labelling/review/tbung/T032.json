@@ -1,0 +1,372 @@
+{
+ "book": "tbung",
+ "sec": "T032",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT032-0001"
+   ],
+   "pa": [
+    "viT032-0002"
+   ],
+   "dn": [
+    "viT032-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT032-0002"
+   ],
+   "pa": [
+    "viT032-0003"
+   ],
+   "dn": [
+    "viT032-0013"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9522,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT032-0003"
+   ],
+   "pa": [
+    "viT032-0004"
+   ],
+   "dn": [
+    "viT032-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.95,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT032-0004"
+   ],
+   "pa": [
+    "viT032-0005"
+   ],
+   "dn": [
+    "viT032-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9514,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT032-0005"
+   ],
+   "pa": [
+    "viT032-0006"
+   ],
+   "dn": [
+    "viT032-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.952,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT032-0006"
+   ],
+   "pa": [
+    "viT032-0007"
+   ],
+   "dn": [
+    "viT032-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9477,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT032-0007"
+   ],
+   "pa": [
+    "viT032-0008"
+   ],
+   "dn": [
+    "viT032-0018"
+   ],
+   "dt": [],
+   "score": 0.9333,
+   "posterior": 0.9939,
+   "dn_post": 0.9448,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT032-0008"
+   ],
+   "pa": [
+    "viT032-0009"
+   ],
+   "dn": [
+    "viT032-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9465,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT032-0009"
+   ],
+   "pa": [
+    "viT032-0010"
+   ],
+   "dn": [
+    "viT032-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9582,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT032-0001",
+  "viT032-0011"
+ ],
+ "edits": {
+  "viT032-0012": "CẢM HỨNG",
+  "viT032-0008": "Sổ quyển đồ thư trị vạn câm."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT032-0001"
+      ],
+      "pa": [
+       "viT032-0002"
+      ],
+      "dn": [
+       "viT032-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT032-0002"
+      ],
+      "pa": [
+       "viT032-0003"
+      ],
+      "dn": [
+       "viT032-0013"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9522,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT032-0003"
+      ],
+      "pa": [
+       "viT032-0004"
+      ],
+      "dn": [
+       "viT032-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.95,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT032-0004"
+      ],
+      "pa": [
+       "viT032-0005"
+      ],
+      "dn": [
+       "viT032-0015"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9514,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT032-0005"
+      ],
+      "pa": [
+       "viT032-0006"
+      ],
+      "dn": [
+       "viT032-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.952,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT032-0006"
+      ],
+      "pa": [
+       "viT032-0007"
+      ],
+      "dn": [
+       "viT032-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9477,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT032-0007"
+      ],
+      "pa": [
+       "viT032-0008"
+      ],
+      "dn": [
+       "viT032-0018"
+      ],
+      "dt": [],
+      "score": 0.9333,
+      "posterior": 0.9939,
+      "dn_post": 0.9448,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT032-0008"
+      ],
+      "pa": [
+       "viT032-0009"
+      ],
+      "dn": [
+       "viT032-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9465,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT032-0009"
+      ],
+      "pa": [
+       "viT032-0010"
+      ],
+      "dn": [
+       "viT032-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9582,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT032-0001",
+     "viT032-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT032-0001": "感興",
+  "zhT032-0002": "眼看世事幾浮沉",
+  "zhT032-0003": "反爲春光著意深",
+  "zhT032-0004": "藏器待時曾有志",
+  "zhT032-0005": "安常守分豈其心",
+  "zhT032-0006": "一毫榮辱都餘事",
+  "zhT032-0007": "數卷圖書值萬金",
+  "zhT032-0008": "終日以思常在學",
+  "zhT032-0009": "豈徒飽食費光陰",
+  "viT032-0001": "Phiên âm:",
+  "viT032-0002": "CẢM HỨNG",
+  "viT032-0003": "Nhãn khan thế sự kỷ phù trầm,",
+  "viT032-0004": "Phản vị xuân quang trước ý thâm.",
+  "viT032-0005": "Tàng khí đãi thời tầng hữu chí,",
+  "viT032-0006": "An thường thủ phận khởi kỳ tâm.",
+  "viT032-0007": "Nhất hào vinh nhục đô dư sự,",
+  "viT032-0008": "Sổ quyển đồ thư trị vạn câm (kim).",
+  "viT032-0009": "Chung nhật dĩ tư thường tại học,",
+  "viT032-0010": "Khởi đồ bão thực phí quang âm.",
+  "viT032-0011": "Dịch nghĩa:",
+  "viT032-0012": "CẢM HÚNG",
+  "viT032-0013": "Mắt nhìn cuộc đời mấy phen chìm nổi,",
+  "viT032-0014": "Lại càng để ý nhiều đến tuổi xuân xanh.",
+  "viT032-0015": "Từng có chí chứa đạo ở thân để đợi thời,",
+  "viT032-0016": "Nào phải chủ tâm an phận thủ thường.",
+  "viT032-0017": "Mảy may vinh nhục đều là việc không đáng kể,",
+  "viT032-0018": "Mấy quyển sách đáng giá hơn ngàn vàng.",
+  "viT032-0019": "Suốt ngày luôn tập trung tâm tưởng vào việc học,",
+  "viT032-0020": "Đâu phải chỉ biết ăn no làm phí thời giờ."
+ }
+}

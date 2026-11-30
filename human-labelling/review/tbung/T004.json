@@ -1,0 +1,1229 @@
+{
+ "book": "tbung",
+ "sec": "T004",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT004-0001"
+   ],
+   "pa": [
+    "viT004-0002"
+   ],
+   "dn": [
+    "viT004-0014"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT004-0002j"
+   ],
+   "pa": [
+    "viT004-0003j"
+   ],
+   "dn": [
+    "viT004-0015j"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT004-0004"
+   ],
+   "pa": [
+    "viT004-0005"
+   ],
+   "dn": [
+    "viT004-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9114,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT004-0005"
+   ],
+   "pa": [
+    "viT004-0006"
+   ],
+   "dn": [
+    "viT004-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.917,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT004-0006"
+   ],
+   "pa": [
+    "viT004-0007"
+   ],
+   "dn": [
+    "viT004-0019j"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.7069,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT004-0007"
+   ],
+   "pa": [
+    "viT004-0008"
+   ],
+   "dn": [
+    "viT004-0021j"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.674,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT004-0008"
+   ],
+   "pa": [
+    "viT004-0009"
+   ],
+   "dn": [
+    "viT004-0023"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.7256,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT004-0009"
+   ],
+   "pa": [
+    "viT004-0010"
+   ],
+   "dn": [
+    "viT004-0024"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9034,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT004-0010"
+   ],
+   "pa": [
+    "viT004-0011"
+   ],
+   "dn": [
+    "viT004-0025"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.8921,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT004-0011"
+   ],
+   "pa": [
+    "viT004-0012"
+   ],
+   "dn": [
+    "viT004-0026"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.901,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT004-0001",
+  "viT004-0013"
+ ],
+ "edits": {
+  "viT004-0003j": "(Thời cái Ất tị niên chi thập bát tuế dã. Thời dư chi Vân Canh du học, Nghiêm phụ tác thử thi dĩ huấn chi)"
+ },
+ "made": {
+  "viT004-0019j": {
+   "text": "Một sọt đất làm nên núi cũng phải cố hết sức, nên học lời Khổng Tử,",
+   "from": [
+    "viT004-0019",
+    "viT004-0020"
+   ],
+   "order": [
+    18
+   ]
+  },
+  "viT004-0021j": {
+   "text": "Một khắc thời gian trôi qua cũng phải tiếc, hãy học theo chí của Đào Khản.",
+   "from": [
+    "viT004-0021",
+    "viT004-0022"
+   ],
+   "order": [
+    20
+   ]
+  },
+  "zhT004-0002j": {
+   "text": "時蓋乙巳年之十八歲也時余之耘耕遊學嚴父作此詩以訓之",
+   "from": [
+    "zhT004-0002",
+    "zhT004-0003"
+   ],
+   "order": [
+    1
+   ]
+  },
+  "viT004-0003j": {
+   "text": "(Thời cái Ất tị niên chi thập bát tuế dã. Thời dư chi Vân Canh du học, Nghiêm phụ tác thử thi dĩ huấn chi)",
+   "from": [
+    "viT004-0003",
+    "viT004-0004"
+   ],
+   "order": [
+    2
+   ]
+  },
+  "viT004-0015j": {
+   "text": "(Bấy giờ là năm Ất tị [1545], tôi 18 tuổi. Khi ấy tôi đi học tại làng Vân Canh, cha tôi làm bài thơ này để dạy bảo tôi)",
+   "from": [
+    "viT004-0015",
+    "viT004-0016"
+   ],
+   "order": [
+    14
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T15:57:59+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT004-0001",
+       "zhT004-0002",
+       "zhT004-0003"
+      ],
+      "pa": [
+       "viT004-0002",
+       "viT004-0003",
+       "viT004-0004"
+      ],
+      "dn": [
+       "viT004-0014",
+       "viT004-0015",
+       "viT004-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0004"
+      ],
+      "pa": [
+       "viT004-0005"
+      ],
+      "dn": [
+       "viT004-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9114,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0005"
+      ],
+      "pa": [
+       "viT004-0006"
+      ],
+      "dn": [
+       "viT004-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.917,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0006"
+      ],
+      "pa": [
+       "viT004-0007"
+      ],
+      "dn": [
+       "viT004-0019",
+       "viT004-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7069,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0007"
+      ],
+      "pa": [
+       "viT004-0008"
+      ],
+      "dn": [
+       "viT004-0021",
+       "viT004-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.674,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0008"
+      ],
+      "pa": [
+       "viT004-0009"
+      ],
+      "dn": [
+       "viT004-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7256,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0009"
+      ],
+      "pa": [
+       "viT004-0010"
+      ],
+      "dn": [
+       "viT004-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9034,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0010"
+      ],
+      "pa": [
+       "viT004-0011"
+      ],
+      "dn": [
+       "viT004-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8921,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0011"
+      ],
+      "pa": [
+       "viT004-0012"
+      ],
+      "dn": [
+       "viT004-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.901,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT004-0001",
+     "viT004-0013"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "join",
+   "ts": "2026-11-27T05:56:24+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT004-0001",
+       "zhT004-0002",
+       "zhT004-0003"
+      ],
+      "pa": [
+       "viT004-0002",
+       "viT004-0003",
+       "viT004-0004"
+      ],
+      "dn": [
+       "viT004-0014",
+       "viT004-0015",
+       "viT004-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0004"
+      ],
+      "pa": [
+       "viT004-0005"
+      ],
+      "dn": [
+       "viT004-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9114,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0005"
+      ],
+      "pa": [
+       "viT004-0006"
+      ],
+      "dn": [
+       "viT004-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.917,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0006"
+      ],
+      "pa": [
+       "viT004-0007"
+      ],
+      "dn": [
+       "viT004-0019",
+       "viT004-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7069,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0007"
+      ],
+      "pa": [
+       "viT004-0008"
+      ],
+      "dn": [
+       "viT004-0021",
+       "viT004-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.674,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0008"
+      ],
+      "pa": [
+       "viT004-0009"
+      ],
+      "dn": [
+       "viT004-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7256,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0009"
+      ],
+      "pa": [
+       "viT004-0010"
+      ],
+      "dn": [
+       "viT004-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9034,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0010"
+      ],
+      "pa": [
+       "viT004-0011"
+      ],
+      "dn": [
+       "viT004-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8921,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0011"
+      ],
+      "pa": [
+       "viT004-0012"
+      ],
+      "dn": [
+       "viT004-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.901,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT004-0001",
+     "viT004-0013"
+    ],
+    "edits": {
+     "viT004-0004": "Canh du học, Nghiêm phụ tác thử thi dĩ huấn chi)"
+    },
+    "made": {},
+    "reviewed": true
+   }
+  },
+  {
+   "op": "join",
+   "ts": "2026-11-27T05:56:24+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT004-0001",
+       "zhT004-0002",
+       "zhT004-0003"
+      ],
+      "pa": [
+       "viT004-0002",
+       "viT004-0003",
+       "viT004-0004"
+      ],
+      "dn": [
+       "viT004-0014",
+       "viT004-0015",
+       "viT004-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0004"
+      ],
+      "pa": [
+       "viT004-0005"
+      ],
+      "dn": [
+       "viT004-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9114,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0005"
+      ],
+      "pa": [
+       "viT004-0006"
+      ],
+      "dn": [
+       "viT004-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.917,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0006"
+      ],
+      "pa": [
+       "viT004-0007"
+      ],
+      "dn": [
+       "viT004-0019j"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7069,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0007"
+      ],
+      "pa": [
+       "viT004-0008"
+      ],
+      "dn": [
+       "viT004-0021",
+       "viT004-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.674,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0008"
+      ],
+      "pa": [
+       "viT004-0009"
+      ],
+      "dn": [
+       "viT004-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7256,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0009"
+      ],
+      "pa": [
+       "viT004-0010"
+      ],
+      "dn": [
+       "viT004-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9034,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0010"
+      ],
+      "pa": [
+       "viT004-0011"
+      ],
+      "dn": [
+       "viT004-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8921,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0011"
+      ],
+      "pa": [
+       "viT004-0012"
+      ],
+      "dn": [
+       "viT004-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.901,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT004-0001",
+     "viT004-0013"
+    ],
+    "edits": {
+     "viT004-0004": "Canh du học, Nghiêm phụ tác thử thi dĩ huấn chi)"
+    },
+    "made": {
+     "viT004-0019j": {
+      "text": "Một sọt đất làm nên núi cũng phải cố hết sức, nên học lời Khổng Tử,",
+      "from": [
+       "viT004-0019",
+       "viT004-0020"
+      ],
+      "order": [
+       18
+      ]
+     }
+    },
+    "reviewed": false
+   }
+  },
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:14+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT004-0001",
+       "zhT004-0002",
+       "zhT004-0003"
+      ],
+      "pa": [
+       "viT004-0002",
+       "viT004-0003",
+       "viT004-0004"
+      ],
+      "dn": [
+       "viT004-0014",
+       "viT004-0015",
+       "viT004-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0004"
+      ],
+      "pa": [
+       "viT004-0005"
+      ],
+      "dn": [
+       "viT004-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9114,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0005"
+      ],
+      "pa": [
+       "viT004-0006"
+      ],
+      "dn": [
+       "viT004-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.917,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0006"
+      ],
+      "pa": [
+       "viT004-0007"
+      ],
+      "dn": [
+       "viT004-0019j"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7069,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0007"
+      ],
+      "pa": [
+       "viT004-0008"
+      ],
+      "dn": [
+       "viT004-0021j"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.674,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0008"
+      ],
+      "pa": [
+       "viT004-0009"
+      ],
+      "dn": [
+       "viT004-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7256,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0009"
+      ],
+      "pa": [
+       "viT004-0010"
+      ],
+      "dn": [
+       "viT004-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9034,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0010"
+      ],
+      "pa": [
+       "viT004-0011"
+      ],
+      "dn": [
+       "viT004-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8921,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0011"
+      ],
+      "pa": [
+       "viT004-0012"
+      ],
+      "dn": [
+       "viT004-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.901,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT004-0001",
+     "viT004-0013"
+    ],
+    "edits": {
+     "viT004-0004": "Canh du học, Nghiêm phụ tác thử thi dĩ huấn chi)"
+    },
+    "made": {
+     "viT004-0019j": {
+      "text": "Một sọt đất làm nên núi cũng phải cố hết sức, nên học lời Khổng Tử,",
+      "from": [
+       "viT004-0019",
+       "viT004-0020"
+      ],
+      "order": [
+       18
+      ]
+     },
+     "viT004-0021j": {
+      "text": "Một khắc thời gian trôi qua cũng phải tiếc, hãy học theo chí của Đào Khản.",
+      "from": [
+       "viT004-0021",
+       "viT004-0022"
+      ],
+      "order": [
+       20
+      ]
+     }
+    },
+    "reviewed": true
+   }
+  },
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT004-0001"
+      ],
+      "pa": [
+       "viT004-0002"
+      ],
+      "dn": [
+       "viT004-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0002",
+       "zhT004-0003"
+      ],
+      "pa": [
+       "viT004-0003",
+       "viT004-0004"
+      ],
+      "dn": [
+       "viT004-0015",
+       "viT004-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0004"
+      ],
+      "pa": [
+       "viT004-0005"
+      ],
+      "dn": [
+       "viT004-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9114,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0005"
+      ],
+      "pa": [
+       "viT004-0006"
+      ],
+      "dn": [
+       "viT004-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.917,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0006"
+      ],
+      "pa": [
+       "viT004-0007"
+      ],
+      "dn": [
+       "viT004-0019j"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7069,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0007"
+      ],
+      "pa": [
+       "viT004-0008"
+      ],
+      "dn": [
+       "viT004-0021j"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.674,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0008"
+      ],
+      "pa": [
+       "viT004-0009"
+      ],
+      "dn": [
+       "viT004-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7256,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0009"
+      ],
+      "pa": [
+       "viT004-0010"
+      ],
+      "dn": [
+       "viT004-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9034,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0010"
+      ],
+      "pa": [
+       "viT004-0011"
+      ],
+      "dn": [
+       "viT004-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8921,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT004-0011"
+      ],
+      "pa": [
+       "viT004-0012"
+      ],
+      "dn": [
+       "viT004-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.901,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT004-0001",
+     "viT004-0013"
+    ],
+    "edits": {
+     "viT004-0004": "Canh du học, Nghiêm phụ tác thử thi dĩ huấn chi)"
+    },
+    "made": {
+     "viT004-0019j": {
+      "text": "Một sọt đất làm nên núi cũng phải cố hết sức, nên học lời Khổng Tử,",
+      "from": [
+       "viT004-0019",
+       "viT004-0020"
+      ],
+      "order": [
+       18
+      ]
+     },
+     "viT004-0021j": {
+      "text": "Một khắc thời gian trôi qua cũng phải tiếc, hãy học theo chí của Đào Khản.",
+      "from": [
+       "viT004-0021",
+       "viT004-0022"
+      ],
+      "order": [
+       20
+      ]
+     }
+    },
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT004-0001": "記嚴父示訓詩",
+  "zhT004-0002": "時蓋乙巳年之十八歲也",
+  "zhT004-0003": "時余之耘耕遊學嚴父作此詩以訓之",
+  "zhT004-0004": "爾離吾裏屬吾毛",
+  "zhT004-0005": "性本聰明見識高",
+  "zhT004-0006": "一簣用功須學孔",
+  "zhT004-0007": "分陰惜過且師陶",
+  "zhT004-0008": "顯揚二字宜深念",
+  "zhT004-0009": "遠大前程勿憚勞",
+  "zhT004-0010": "跨竈克家皆令子",
+  "zhT004-0011": "中紅方可副吾胞",
+  "viT004-0001": "Phiên âm:",
+  "viT004-0002": "KÝ NGHIÊM PHỤ THỊ HUẤN THI",
+  "viT004-0003": "(Thời cái Ất tị niên chi thập bát tuế dã. Thời dư chi Vân",
+  "viT004-0004": "Canh du học, Nghiêm phụ tác thử thi dĩ huấn chi.",
+  "viT004-0005": "Nhĩ ly ngô lý chúc ngô mao,",
+  "viT004-0006": "Tính bản thông minh kiến thức cao.",
+  "viT004-0007": "Nhất quỹ dụng công tu học Khổng,",
+  "viT004-0008": "Phân âm tích quá thả sư Đào.",
+  "viT004-0009": "Hiển dương nhị tự nghi thâm niệm,",
+  "viT004-0010": "Viễn đại tiền trình vật đạn lao,",
+  "viT004-0011": "Khoa táo khắc gia giai lệnh tử,",
+  "viT004-0012": "Trúng hồng phương khả phó ngô bào.",
+  "viT004-0013": "Dịch nghĩa:",
+  "viT004-0014": "CHÉP BÀI THƠ CHA DẠY BẢO",
+  "viT004-0015": "(Bấy giờ là năm Ất tị [1545], tôi 18 tuổi. Khi ấy tôi đi học",
+  "viT004-0016": "tại làng Vân Canh, cha tôi làm bài thơ này để dạy bảo tôi)",
+  "viT004-0017": "Con trai, bên trong con gắn liền với tâm phúc cha, bên ngoài con sát chặt với lông da cha,",
+  "viT004-0018": "Bẩm tính con vốn thông minh, kiến thức con vốn cao.",
+  "viT004-0019": "Một sọt đất làm nên núi cũng phải cố hết sức, nên học lời",
+  "viT004-0020": "Khổng Tử,",
+  "viT004-0021": "Một khắc thời gian trôi qua cũng phải tiếc, hãy học theo chí của",
+  "viT004-0022": "Đào Khản.",
+  "viT004-0023": "Hai chữ “hiển dương” nên để sâu trong tâm niệm,",
+  "viT004-0024": "Tương lai phía trước bao la rộng lớn, chớ có ngại nỗi gian lao.",
+  "viT004-0025": "Hơn cha hay nối được nghiệp cha đều là người con tốt cả,",
+  "viT004-0026": "Sao cho đỗ cao mới không phụ lòng cha."
+ }
+}

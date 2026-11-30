@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T025",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT025-0001"
+   ],
+   "pa": [
+    "viT025-0002"
+   ],
+   "dn": [
+    "viT025-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT025-0002"
+   ],
+   "pa": [
+    "viT025-0003"
+   ],
+   "dn": [
+    "viT025-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9587,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT025-0003"
+   ],
+   "pa": [
+    "viT025-0004"
+   ],
+   "dn": [
+    "viT025-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9573,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT025-0004"
+   ],
+   "pa": [
+    "viT025-0005"
+   ],
+   "dn": [
+    "viT025-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9688,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT025-0005"
+   ],
+   "pa": [
+    "viT025-0006"
+   ],
+   "dn": [
+    "viT025-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9797,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT025-0006"
+   ],
+   "pa": [
+    "viT025-0007"
+   ],
+   "dn": [
+    "viT025-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9685,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT025-0007"
+   ],
+   "pa": [
+    "viT025-0008"
+   ],
+   "dn": [
+    "viT025-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9574,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT025-0008"
+   ],
+   "pa": [
+    "viT025-0009"
+   ],
+   "dn": [
+    "viT025-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.95,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT025-0009"
+   ],
+   "pa": [
+    "viT025-0010"
+   ],
+   "dn": [
+    "viT025-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9491,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT025-0001",
+  "viT025-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT025-0001": "其三",
+  "zhT025-0002": "耳目聰明男子身",
+  "zhT025-0003": "定知孺子不長貧",
+  "zhT025-0004": "傳家未泯詩書澤",
+  "zhT025-0005": "為學常期忠孝人",
+  "zhT025-0006": "非是世間全鸑鷟",
+  "zhT025-0007": "也應天上有麒麟",
+  "zhT025-0008": "丈夫豈以窮通論",
+  "zhT025-0009": "久屈應知必大伸",
+  "viT025-0001": "Phiên âm:",
+  "viT025-0002": "KỲ TAM",
+  "viT025-0003": "Nhĩ mục thông minh nam tử thân,",
+  "viT025-0004": "Định tri nhụ tử bất trường bần.",
+  "viT025-0005": "Truyền gia vị dẫn thi thư trạch,",
+  "viT025-0006": "Vi học thường kỳ trung hiếu nhân.",
+  "viT025-0007": "Phi thị thế gian toàn nhạc thác,",
+  "viT025-0008": "Dã ưng thiên thượng hữu kỳ lân.",
+  "viT025-0009": "Trượng phu khởi dĩ cùng thông luận,",
+  "viT025-0010": "Cửu khuất ưng tri tất đại thân.",
+  "viT025-0011": "Dịch nghĩa:",
+  "viT025-0012": "BÀI BA",
+  "viT025-0013": "Làm thân trai tai tinh mắt sáng,",
+  "viT025-0014": "Biết rõ người thiếu niên này không nghèo khổ mãi.",
+  "viT025-0015": "Truyền gia vẫn còn có thửa ruộng Thi Thư,",
+  "viT025-0016": "Đi học vẫn thường mong làm người trung hiếu.",
+  "viT025-0017": "Không phải thế gian đều là nhạc thác cả.",
+  "viT025-0018": "Vậy nên trên trời cũng có kỳ lân.",
+  "viT025-0019": "Chớ đem cảnh cùng hay thông mà luận trượng phu,",
+  "viT025-0020": "Nên biết bị co khuất dồn nén lâu ngày ắt sẽ có lúc bộc phát lớn."
+ }
+}

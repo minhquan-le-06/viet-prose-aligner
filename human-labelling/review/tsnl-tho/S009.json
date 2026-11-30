@@ -1,0 +1,497 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S009",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T08:58:51+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS009-0001"
+   ],
+   "pa": [
+    "viS009-0002"
+   ],
+   "dn": [
+    "viS009-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS009-0002"
+   ],
+   "pa": [
+    "viS009-0003"
+   ],
+   "dn": [
+    "viS009-0009"
+   ],
+   "dt": [
+    "viS009-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9271,
+   "dt_post": 0.9824,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS009-0003"
+   ],
+   "pa": [
+    "viS009-0004"
+   ],
+   "dn": [
+    "viS009-0010"
+   ],
+   "dt": [
+    "viS009-0016"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.8757,
+   "dt_post": 0.9804,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS009-0004"
+   ],
+   "pa": [
+    "viS009-0005"
+   ],
+   "dn": [
+    "viS009-0011"
+   ],
+   "dt": [
+    "viS009-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.8143,
+   "dt_post": 0.9802,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS009-0005"
+   ],
+   "pa": [
+    "viS009-0006"
+   ],
+   "dn": [
+    "viS009-0012"
+   ],
+   "dt": [
+    "viS009-0018"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.8128,
+   "dt_post": 0.9832,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS009-0001",
+  "viS009-0007",
+  "viS009-0013",
+  "viS009-0014",
+  "viS009-0019"
+ ],
+ "edits": {
+  "zhS009-0003": "徒將瓴甋苦相磨",
+  "zhS009-0005": "一點春光處處花",
+  "viS009-0012": "Chỉ một chấm sáng mùa xuân vừa lóe hiện thì khắp chốn đều nở hoa."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:57:11+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS009-0001"
+      ],
+      "pa": [
+       "viS009-0002"
+      ],
+      "dn": [
+       "viS009-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0002"
+      ],
+      "pa": [
+       "viS009-0003"
+      ],
+      "dn": [
+       "viS009-0009"
+      ],
+      "dt": [
+       "viS009-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9271,
+      "dt_post": 0.9824,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0003"
+      ],
+      "pa": [
+       "viS009-0004"
+      ],
+      "dn": [
+       "viS009-0010"
+      ],
+      "dt": [
+       "viS009-0016"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8757,
+      "dt_post": 0.9804,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0004"
+      ],
+      "pa": [
+       "viS009-0005"
+      ],
+      "dn": [
+       "viS009-0011"
+      ],
+      "dt": [
+       "viS009-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.8143,
+      "dt_post": 0.9802,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0005"
+      ],
+      "pa": [
+       "viS009-0006"
+      ],
+      "dn": [
+       "viS009-0012"
+      ],
+      "dt": [
+       "viS009-0018"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.8128,
+      "dt_post": 0.9832,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS009-0001",
+     "viS009-0007",
+     "viS009-0013",
+     "viS009-0014",
+     "viS009-0019"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:57:47+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS009-0001"
+      ],
+      "pa": [
+       "viS009-0002"
+      ],
+      "dn": [
+       "viS009-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0002"
+      ],
+      "pa": [
+       "viS009-0003"
+      ],
+      "dn": [
+       "viS009-0009"
+      ],
+      "dt": [
+       "viS009-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9271,
+      "dt_post": 0.9824,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0003"
+      ],
+      "pa": [
+       "viS009-0004"
+      ],
+      "dn": [
+       "viS009-0010"
+      ],
+      "dt": [
+       "viS009-0016"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8757,
+      "dt_post": 0.9804,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0004"
+      ],
+      "pa": [
+       "viS009-0005"
+      ],
+      "dn": [
+       "viS009-0011"
+      ],
+      "dt": [
+       "viS009-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.8143,
+      "dt_post": 0.9802,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0005"
+      ],
+      "pa": [
+       "viS009-0006"
+      ],
+      "dn": [
+       "viS009-0012"
+      ],
+      "dt": [
+       "viS009-0018"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.8128,
+      "dt_post": 0.9832,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS009-0001",
+     "viS009-0007",
+     "viS009-0013",
+     "viS009-0014",
+     "viS009-0019"
+    ],
+    "edits": {
+     "zhS009-0003": "徒將瓴甋苦相磨"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:58:33+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS009-0001"
+      ],
+      "pa": [
+       "viS009-0002"
+      ],
+      "dn": [
+       "viS009-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0002"
+      ],
+      "pa": [
+       "viS009-0003"
+      ],
+      "dn": [
+       "viS009-0009"
+      ],
+      "dt": [
+       "viS009-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9271,
+      "dt_post": 0.9824,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0003"
+      ],
+      "pa": [
+       "viS009-0004"
+      ],
+      "dn": [
+       "viS009-0010"
+      ],
+      "dt": [
+       "viS009-0016"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8757,
+      "dt_post": 0.9804,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0004"
+      ],
+      "pa": [
+       "viS009-0005"
+      ],
+      "dn": [
+       "viS009-0011"
+      ],
+      "dt": [
+       "viS009-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.8143,
+      "dt_post": 0.9802,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS009-0005"
+      ],
+      "pa": [
+       "viS009-0006"
+      ],
+      "dn": [
+       "viS009-0012"
+      ],
+      "dt": [
+       "viS009-0018"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.8128,
+      "dt_post": 0.9832,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS009-0001",
+     "viS009-0007",
+     "viS009-0013",
+     "viS009-0014",
+     "viS009-0019"
+    ],
+    "edits": {
+     "zhS009-0003": "徒將瓴甋苦相磨",
+     "zhS009-0005": "一點春光處處花"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS009-0001": "示學",
+  "zhS009-0002": "學者紛紛不奈何",
+  "zhS009-0003": "徒將瓴甑苦相磨",
+  "zhS009-0004": "報君休倚他門戶",
+  "zhS009-0005": "一點光春處處花",
+  "viS009-0001": "Phiên âm:",
+  "viS009-0002": "THỊ HỌC",
+  "viS009-0003": "Học giả phân phân bất nại hà,",
+  "viS009-0004": "Đồ tương linh đích khổ tương ma.",
+  "viS009-0005": "Báo quân hưu ỷ tha môn hộ,",
+  "viS009-0006": "Nhất điểm xuân quang xứ xứ hoa.",
+  "viS009-0007": "Dịch nghĩa:",
+  "viS009-0008": "GỢI BẢO NGƯỜI HỌC ĐẠO",
+  "viS009-0009": "Người học đạo rối bời chẳng biết làm sao đây,",
+  "viS009-0010": "Luống công đem viên gạch mài vào nhau một cách khổ sở.",
+  "viS009-0011": "Báo cho anh biết đừng có dựa vào cổng ngõ nhà khác,",
+  "viS009-0012": "Chỉ một chấm sáng mùa xuân vừa lóe hiện thì khắp chốn",
+  "viS009-0013": "đều nở hoa.",
+  "viS009-0014": "Dịch thơ:",
+  "viS009-0015": "Học đạo mênh mang ai có hay,",
+  "viS009-0016": "Gạch đem mài gạch, nhọc nhằn thay!",
+  "viS009-0017": "Cửa người anh hãy thôi nương dựa,",
+  "viS009-0018": "Một ánh xuân về hoa đó đây.",
+  "viS009-0019": "Đỗ Văn Hỷ dịch"
+ }
+}

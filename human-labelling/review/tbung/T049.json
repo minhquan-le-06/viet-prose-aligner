@@ -1,0 +1,542 @@
+{
+ "book": "tbung",
+ "sec": "T049",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT049-0001"
+   ],
+   "pa": [
+    "viT049-0002"
+   ],
+   "dn": [
+    "viT049-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT049-0002"
+   ],
+   "pa": [
+    "viT049-0003"
+   ],
+   "dn": [
+    "viT049-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9457,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT049-0003"
+   ],
+   "pa": [
+    "viT049-0004"
+   ],
+   "dn": [
+    "viT049-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9438,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT049-0004"
+   ],
+   "pa": [
+    "viT049-0005"
+   ],
+   "dn": [
+    "viT049-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9522,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT049-0005"
+   ],
+   "pa": [
+    "viT049-0006"
+   ],
+   "dn": [
+    "viT049-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9686,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT049-0006"
+   ],
+   "pa": [
+    "viT049-0007"
+   ],
+   "dn": [
+    "viT049-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9606,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT049-0007"
+   ],
+   "pa": [
+    "viT049-0008"
+   ],
+   "dn": [
+    "viT049-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9588,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT049-0008"
+   ],
+   "pa": [
+    "viT049-0009"
+   ],
+   "dn": [
+    "viT049-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9618,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT049-0009"
+   ],
+   "pa": [
+    "viT049-0010"
+   ],
+   "dn": [
+    "viT049-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9731,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT049-0001",
+  "viT049-0011"
+ ],
+ "edits": {
+  "viT049-0007": "Vị thủy điếu hoàng kỳ Thượng Phụ,",
+  "viT049-0018": "Như Cao Dao ở triều nhà Ngu chăm ban bố đức trạch cho dân."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT049-0001"
+      ],
+      "pa": [
+       "viT049-0002"
+      ],
+      "dn": [
+       "viT049-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0002"
+      ],
+      "pa": [
+       "viT049-0003"
+      ],
+      "dn": [
+       "viT049-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9457,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0003"
+      ],
+      "pa": [
+       "viT049-0004"
+      ],
+      "dn": [
+       "viT049-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9438,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0004"
+      ],
+      "pa": [
+       "viT049-0005"
+      ],
+      "dn": [
+       "viT049-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9522,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0005"
+      ],
+      "pa": [
+       "viT049-0006"
+      ],
+      "dn": [
+       "viT049-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9686,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0006"
+      ],
+      "pa": [
+       "viT049-0007"
+      ],
+      "dn": [
+       "viT049-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9606,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0007"
+      ],
+      "pa": [
+       "viT049-0008"
+      ],
+      "dn": [
+       "viT049-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9588,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0008"
+      ],
+      "pa": [
+       "viT049-0009"
+      ],
+      "dn": [
+       "viT049-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9618,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0009"
+      ],
+      "pa": [
+       "viT049-0010"
+      ],
+      "dn": [
+       "viT049-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9731,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT049-0001",
+     "viT049-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT049-0001"
+      ],
+      "pa": [
+       "viT049-0002"
+      ],
+      "dn": [
+       "viT049-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0002"
+      ],
+      "pa": [
+       "viT049-0003"
+      ],
+      "dn": [
+       "viT049-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9457,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0003"
+      ],
+      "pa": [
+       "viT049-0004"
+      ],
+      "dn": [
+       "viT049-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9438,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0004"
+      ],
+      "pa": [
+       "viT049-0005"
+      ],
+      "dn": [
+       "viT049-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9522,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0005"
+      ],
+      "pa": [
+       "viT049-0006"
+      ],
+      "dn": [
+       "viT049-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9686,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0006"
+      ],
+      "pa": [
+       "viT049-0007"
+      ],
+      "dn": [
+       "viT049-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9606,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0007"
+      ],
+      "pa": [
+       "viT049-0008"
+      ],
+      "dn": [
+       "viT049-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9588,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0008"
+      ],
+      "pa": [
+       "viT049-0009"
+      ],
+      "dn": [
+       "viT049-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9618,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT049-0009"
+      ],
+      "pa": [
+       "viT049-0010"
+      ],
+      "dn": [
+       "viT049-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9731,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT049-0001",
+     "viT049-0011"
+    ],
+    "edits": {
+     "viT049-0007": "Vị thủy điếu hoàng kỳ Thượng Phụ,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT049-0001": "遙壽父親",
+  "zhT049-0002": "六十年強七十交",
+  "zhT049-0003": "巍然道德仰彌高",
+  "zhT049-0004": "兼三天下達尊老",
+  "zhT049-0005": "第一風流冠世豪",
+  "zhT049-0006": "渭水釣璜期尚父",
+  "zhT049-0007": "虞庭種德邁皋陶",
+  "zhT049-0008": "古來作善天其福",
+  "zhT049-0009": "何必瑤池醉碧桃",
+  "viT049-0001": "Phiên âm:",
+  "viT049-0002": "DAO THỌ PHỤ THÂN",
+  "viT049-0003": "Lục thập niên cường thất thập giao,",
+  "viT049-0004": "Nguy nhiên đạo đức ngưỡng di cao.",
+  "viT049-0005": "Kiêm tam thiên hạ đạt tôn lão,",
+  "viT049-0006": "Đệ nhất phong lưu quán thế hào.",
+  "viT049-0007": "Vị thủy điếu hoàng kỳ Thượng Phụ.",
+  "viT049-0008": "Ngu đình chủng đức mại Cao Dao.",
+  "viT049-0009": "Cổ lai tác thiện thiên kỳ phúc,",
+  "viT049-0010": "Hà tất Dao Trì túy bích đào.",
+  "viT049-0011": "Dịch nghĩa:",
+  "viT049-0012": "TỪ NƠI XA CHÚC THỌ PHỤ THÂN",
+  "viT049-0013": "Cha quá sáu mươi đã gần bảy mươi,",
+  "viT049-0014": "Càng trông lên càng thấy cha đạo cao đức cả.",
+  "viT049-0015": "Là bậc phụ lão kiêm cả ba điều tôn quý trong thiên hạ,",
+  "viT049-0016": "Là người hào kiệt đệ nhất phong lưu ở trên đời.",
+  "viT049-0017": "Giống Thượng Phụ ở bờ sông Vị, trước còn câu cá đợi thời,",
+  "viT049-0018": "Như Cao Dao ở triều nhà Ngu chām ban bố đức trạch cho dân.",
+  "viT049-0019": "Xưa nay ai làm thiện, trời sẽ giáng phúc,",
+  "viT049-0020": "Hà tất phải đến Dao Trì mới được chén quả đào tiên."
+ }
+}

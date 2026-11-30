@@ -1,0 +1,492 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S007",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T09:05:59+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS007-0001"
+   ],
+   "pa": [
+    "viS007-0002"
+   ],
+   "dn": [
+    "viS007-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS007-0002"
+   ],
+   "pa": [
+    "viS007-0003"
+   ],
+   "dn": [
+    "viS007-0009"
+   ],
+   "dt": [
+    "viS007-0014"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9924,
+   "dn_post": 0.9672,
+   "dt_post": 0.9825,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS007-0003"
+   ],
+   "pa": [
+    "viS007-0004"
+   ],
+   "dn": [
+    "viS007-0010"
+   ],
+   "dt": [
+    "viS007-0015"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9523,
+   "dt_post": 0.9789,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS007-0004"
+   ],
+   "pa": [
+    "viS007-0005"
+   ],
+   "dn": [
+    "viS007-0011"
+   ],
+   "dt": [
+    "viS007-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9936,
+   "dn_post": 0.952,
+   "dt_post": 0.9788,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS007-0005"
+   ],
+   "pa": [
+    "viS007-0006"
+   ],
+   "dn": [
+    "viS007-0012"
+   ],
+   "dt": [
+    "viS007-0017"
+   ],
+   "score": 0.6667,
+   "posterior": 0.94,
+   "dn_post": 0.9538,
+   "dt_post": 0.9802,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS007-0001",
+  "viS007-0007",
+  "viS007-0013",
+  "viS007-0018"
+ ],
+ "edits": {
+  "zhS007-0003": "擔橫篳栗故鄉歸",
+  "viS007-0006": "Nhất cá nê ngưu nhậm đảo ky (kỵ).",
+  "viS007-0017": "Cưỡi ngược trâu bùn mặc sức ta."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:03:09+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS007-0001"
+      ],
+      "pa": [
+       "viS007-0002"
+      ],
+      "dn": [
+       "viS007-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0002"
+      ],
+      "pa": [
+       "viS007-0003"
+      ],
+      "dn": [
+       "viS007-0009"
+      ],
+      "dt": [
+       "viS007-0014"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9924,
+      "dn_post": 0.9672,
+      "dt_post": 0.9825,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0003"
+      ],
+      "pa": [
+       "viS007-0004"
+      ],
+      "dn": [
+       "viS007-0010"
+      ],
+      "dt": [
+       "viS007-0015"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9523,
+      "dt_post": 0.9789,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0004"
+      ],
+      "pa": [
+       "viS007-0005"
+      ],
+      "dn": [
+       "viS007-0011"
+      ],
+      "dt": [
+       "viS007-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9936,
+      "dn_post": 0.952,
+      "dt_post": 0.9788,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0005"
+      ],
+      "pa": [
+       "viS007-0006"
+      ],
+      "dn": [
+       "viS007-0012"
+      ],
+      "dt": [
+       "viS007-0017"
+      ],
+      "score": 0.6667,
+      "posterior": 0.94,
+      "dn_post": 0.9538,
+      "dt_post": 0.9802,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS007-0001",
+     "viS007-0007",
+     "viS007-0013",
+     "viS007-0018"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:04:03+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS007-0001"
+      ],
+      "pa": [
+       "viS007-0002"
+      ],
+      "dn": [
+       "viS007-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0002"
+      ],
+      "pa": [
+       "viS007-0003"
+      ],
+      "dn": [
+       "viS007-0009"
+      ],
+      "dt": [
+       "viS007-0014"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9924,
+      "dn_post": 0.9672,
+      "dt_post": 0.9825,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0003"
+      ],
+      "pa": [
+       "viS007-0004"
+      ],
+      "dn": [
+       "viS007-0010"
+      ],
+      "dt": [
+       "viS007-0015"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9523,
+      "dt_post": 0.9789,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0004"
+      ],
+      "pa": [
+       "viS007-0005"
+      ],
+      "dn": [
+       "viS007-0011"
+      ],
+      "dt": [
+       "viS007-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9936,
+      "dn_post": 0.952,
+      "dt_post": 0.9788,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0005"
+      ],
+      "pa": [
+       "viS007-0006"
+      ],
+      "dn": [
+       "viS007-0012"
+      ],
+      "dt": [
+       "viS007-0017"
+      ],
+      "score": 0.6667,
+      "posterior": 0.94,
+      "dn_post": 0.9538,
+      "dt_post": 0.9802,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS007-0001",
+     "viS007-0007",
+     "viS007-0013",
+     "viS007-0018"
+    ],
+    "edits": {
+     "zhS007-0003": "擔橫篳栗故鄉歸"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:05:57+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS007-0001"
+      ],
+      "pa": [
+       "viS007-0002"
+      ],
+      "dn": [
+       "viS007-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0002"
+      ],
+      "pa": [
+       "viS007-0003"
+      ],
+      "dn": [
+       "viS007-0009"
+      ],
+      "dt": [
+       "viS007-0014"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9924,
+      "dn_post": 0.9672,
+      "dt_post": 0.9825,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0003"
+      ],
+      "pa": [
+       "viS007-0004"
+      ],
+      "dn": [
+       "viS007-0010"
+      ],
+      "dt": [
+       "viS007-0015"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9523,
+      "dt_post": 0.9789,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0004"
+      ],
+      "pa": [
+       "viS007-0005"
+      ],
+      "dn": [
+       "viS007-0011"
+      ],
+      "dt": [
+       "viS007-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9936,
+      "dn_post": 0.952,
+      "dt_post": 0.9788,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS007-0005"
+      ],
+      "pa": [
+       "viS007-0006"
+      ],
+      "dn": [
+       "viS007-0012"
+      ],
+      "dt": [
+       "viS007-0017"
+      ],
+      "score": 0.6667,
+      "posterior": 0.94,
+      "dn_post": 0.9538,
+      "dt_post": 0.9802,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS007-0001",
+     "viS007-0007",
+     "viS007-0013",
+     "viS007-0018"
+    ],
+    "edits": {
+     "zhS007-0003": "擔橫篳栗故鄉歸",
+     "viS007-0006": "Nhất cá nê ngưu nhậm đảo ky (kỵ)."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS007-0001": "悼先師",
+  "zhS007-0002": "一曲無生唱了時",
+  "zhS007-0003": "擔橫華栗故鄉歸",
+  "zhS007-0004": "上頭打過胡何有",
+  "zhS007-0005": "一箇泥牛任倒騎",
+  "viS007-0001": "Phiên âm:",
+  "viS007-0002": "ĐIỆU TIÊN SƯ",
+  "viS007-0003": "Nhất khúc vô sinh xướng liễu thì,",
+  "viS007-0004": "Đảm hoành tất lật cố hương quy.",
+  "viS007-0005": "Thượng đầu đả quá hồ hà hữu,",
+  "viS007-0006": "Nhất cá nê ngưu nhậm đảo ky (ky).",
+  "viS007-0007": "Dịch nghĩa:",
+  "viS007-0008": "THƯƠNG XÓT BẬC THẦY XƯA",
+  "viS007-0009": "Khi hát xong khúc hát vô sinh,",
+  "viS007-0010": "Thì cầm ngang ống sáo trở về làng cũ.",
+  "viS007-0011": "Bỏ qua cái trước đây không có gì cả,",
+  "viS007-0012": "Mặc sức cưỡi ngược con trâu đất.",
+  "viS007-0013": "Dịch thơ:",
+  "viS007-0014": "Vừa lúc “vô sinh” dứt khúc ca,",
+  "viS007-0015": "Cầm ngang ống sáo lại quê nhà.",
+  "viS007-0016": "Vượt qua mọi cái “không chi cả”,",
+  "viS007-0017": "Cuối ngược trâu bùn mặc sức ta.",
+  "viS007-0018": "Đỗ Văn Hỷ dịch"
+ }
+}

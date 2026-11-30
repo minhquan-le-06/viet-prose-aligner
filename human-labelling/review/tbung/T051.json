@@ -1,0 +1,1428 @@
+{
+ "book": "tbung",
+ "sec": "T051",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT051-0001"
+   ],
+   "pa": [
+    "viT051-0002"
+   ],
+   "dn": [
+    "viT051-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT051-0002"
+   ],
+   "pa": [
+    "viT051-0003"
+   ],
+   "dn": [
+    "viT051-0013"
+   ],
+   "dt": [
+    "viT051-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9505,
+   "dt_post": 0.9702,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT051-0003"
+   ],
+   "pa": [
+    "viT051-0004"
+   ],
+   "dn": [
+    "viT051-0014"
+   ],
+   "dt": [
+    "viT051-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9439,
+   "dt_post": 0.9668,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT051-0004"
+   ],
+   "pa": [
+    "viT051-0005"
+   ],
+   "dn": [
+    "viT051-0015"
+   ],
+   "dt": [
+    "viT051-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9312,
+   "dt_post": 0.9662,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT051-0005"
+   ],
+   "pa": [
+    "viT051-0006"
+   ],
+   "dn": [
+    "viT051-0016"
+   ],
+   "dt": [
+    "viT051-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9211,
+   "dt_post": 0.9653,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT051-0006"
+   ],
+   "pa": [
+    "viT051-0007"
+   ],
+   "dn": [
+    "viT051-0017"
+   ],
+   "dt": [
+    "viT051-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9044,
+   "dt_post": 0.9654,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT051-0007"
+   ],
+   "pa": [
+    "viT051-0008"
+   ],
+   "dn": [
+    "viT051-0018"
+   ],
+   "dt": [
+    "viT051-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8862,
+   "dt_post": 0.967,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT051-0008"
+   ],
+   "pa": [
+    "viT051-0009"
+   ],
+   "dn": [
+    "viT051-0019"
+   ],
+   "dt": [
+    "viT051-0028"
+   ],
+   "score": 0.9333,
+   "posterior": 0.9934,
+   "dn_post": 0.866,
+   "dt_post": 0.9702,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT051-0009"
+   ],
+   "pa": [
+    "viT051-0010"
+   ],
+   "dn": [
+    "viT051-0020"
+   ],
+   "dt": [
+    "viT051-0029"
+   ],
+   "score": 0.7692,
+   "posterior": 0.9754,
+   "dn_post": 0.8624,
+   "dt_post": 0.9734,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT051-0001",
+  "viT051-0011",
+  "viT051-0021",
+  "viT051-0030"
+ ],
+ "edits": {
+  "viT051-0021": "Dịch thơ:",
+  "viT051-0012": "CẢM TƯỞNG KHI QUA LAM SƠN MIẾU",
+  "viT051-0024": "Thú múa, phượng chầu, vẻ hệt cũ,",
+  "viT051-0009": "Tự cổ tác tiền công đức hậu,",
+  "viT051-0010": "Dũ trưng thiên hựu dữ dân thân.",
+  "viT051-0020": "Càng nghiệm rõ trời giúp người có đức và dân quy về người có nhân."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT051-0001"
+      ],
+      "pa": [
+       "viT051-0002"
+      ],
+      "dn": [
+       "viT051-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0002"
+      ],
+      "pa": [
+       "viT051-0003"
+      ],
+      "dn": [
+       "viT051-0013"
+      ],
+      "dt": [
+       "viT051-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9505,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0003"
+      ],
+      "pa": [
+       "viT051-0004"
+      ],
+      "dn": [
+       "viT051-0014"
+      ],
+      "dt": [
+       "viT051-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9439,
+      "dt_post": 0.9668,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0004"
+      ],
+      "pa": [
+       "viT051-0005"
+      ],
+      "dn": [
+       "viT051-0015"
+      ],
+      "dt": [
+       "viT051-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9312,
+      "dt_post": 0.9662,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0005"
+      ],
+      "pa": [
+       "viT051-0006"
+      ],
+      "dn": [
+       "viT051-0016"
+      ],
+      "dt": [
+       "viT051-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9211,
+      "dt_post": 0.9653,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0006"
+      ],
+      "pa": [
+       "viT051-0007"
+      ],
+      "dn": [
+       "viT051-0017"
+      ],
+      "dt": [
+       "viT051-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9044,
+      "dt_post": 0.9654,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0007"
+      ],
+      "pa": [
+       "viT051-0008"
+      ],
+      "dn": [
+       "viT051-0018"
+      ],
+      "dt": [
+       "viT051-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8862,
+      "dt_post": 0.967,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0008"
+      ],
+      "pa": [
+       "viT051-0009"
+      ],
+      "dn": [
+       "viT051-0019"
+      ],
+      "dt": [
+       "viT051-0028"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9934,
+      "dn_post": 0.866,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0009"
+      ],
+      "pa": [
+       "viT051-0010"
+      ],
+      "dn": [
+       "viT051-0020"
+      ],
+      "dt": [
+       "viT051-0029"
+      ],
+      "score": 0.7692,
+      "posterior": 0.9754,
+      "dn_post": 0.8624,
+      "dt_post": 0.9734,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT051-0001",
+     "viT051-0011",
+     "viT051-0021",
+     "viT051-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT051-0001"
+      ],
+      "pa": [
+       "viT051-0002"
+      ],
+      "dn": [
+       "viT051-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0002"
+      ],
+      "pa": [
+       "viT051-0003"
+      ],
+      "dn": [
+       "viT051-0013"
+      ],
+      "dt": [
+       "viT051-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9505,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0003"
+      ],
+      "pa": [
+       "viT051-0004"
+      ],
+      "dn": [
+       "viT051-0014"
+      ],
+      "dt": [
+       "viT051-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9439,
+      "dt_post": 0.9668,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0004"
+      ],
+      "pa": [
+       "viT051-0005"
+      ],
+      "dn": [
+       "viT051-0015"
+      ],
+      "dt": [
+       "viT051-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9312,
+      "dt_post": 0.9662,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0005"
+      ],
+      "pa": [
+       "viT051-0006"
+      ],
+      "dn": [
+       "viT051-0016"
+      ],
+      "dt": [
+       "viT051-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9211,
+      "dt_post": 0.9653,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0006"
+      ],
+      "pa": [
+       "viT051-0007"
+      ],
+      "dn": [
+       "viT051-0017"
+      ],
+      "dt": [
+       "viT051-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9044,
+      "dt_post": 0.9654,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0007"
+      ],
+      "pa": [
+       "viT051-0008"
+      ],
+      "dn": [
+       "viT051-0018"
+      ],
+      "dt": [
+       "viT051-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8862,
+      "dt_post": 0.967,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0008"
+      ],
+      "pa": [
+       "viT051-0009"
+      ],
+      "dn": [
+       "viT051-0019"
+      ],
+      "dt": [
+       "viT051-0028"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9934,
+      "dn_post": 0.866,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0009"
+      ],
+      "pa": [
+       "viT051-0010"
+      ],
+      "dn": [
+       "viT051-0020"
+      ],
+      "dt": [
+       "viT051-0029"
+      ],
+      "score": 0.7692,
+      "posterior": 0.9754,
+      "dn_post": 0.8624,
+      "dt_post": 0.9734,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT051-0001",
+     "viT051-0011",
+     "viT051-0021",
+     "viT051-0030"
+    ],
+    "edits": {
+     "viT051-0021": "Dịch thơ:"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT051-0001"
+      ],
+      "pa": [
+       "viT051-0002"
+      ],
+      "dn": [
+       "viT051-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0002"
+      ],
+      "pa": [
+       "viT051-0003"
+      ],
+      "dn": [
+       "viT051-0013"
+      ],
+      "dt": [
+       "viT051-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9505,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0003"
+      ],
+      "pa": [
+       "viT051-0004"
+      ],
+      "dn": [
+       "viT051-0014"
+      ],
+      "dt": [
+       "viT051-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9439,
+      "dt_post": 0.9668,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0004"
+      ],
+      "pa": [
+       "viT051-0005"
+      ],
+      "dn": [
+       "viT051-0015"
+      ],
+      "dt": [
+       "viT051-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9312,
+      "dt_post": 0.9662,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0005"
+      ],
+      "pa": [
+       "viT051-0006"
+      ],
+      "dn": [
+       "viT051-0016"
+      ],
+      "dt": [
+       "viT051-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9211,
+      "dt_post": 0.9653,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0006"
+      ],
+      "pa": [
+       "viT051-0007"
+      ],
+      "dn": [
+       "viT051-0017"
+      ],
+      "dt": [
+       "viT051-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9044,
+      "dt_post": 0.9654,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0007"
+      ],
+      "pa": [
+       "viT051-0008"
+      ],
+      "dn": [
+       "viT051-0018"
+      ],
+      "dt": [
+       "viT051-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8862,
+      "dt_post": 0.967,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0008"
+      ],
+      "pa": [
+       "viT051-0009"
+      ],
+      "dn": [
+       "viT051-0019"
+      ],
+      "dt": [
+       "viT051-0028"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9934,
+      "dn_post": 0.866,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0009"
+      ],
+      "pa": [
+       "viT051-0010"
+      ],
+      "dn": [
+       "viT051-0020"
+      ],
+      "dt": [
+       "viT051-0029"
+      ],
+      "score": 0.7692,
+      "posterior": 0.9754,
+      "dn_post": 0.8624,
+      "dt_post": 0.9734,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT051-0001",
+     "viT051-0011",
+     "viT051-0021",
+     "viT051-0030"
+    ],
+    "edits": {
+     "viT051-0021": "Dịch thơ:",
+     "viT051-0012": "CẢM TƯỞNG KHI QUA LAM SƠN MIẾU"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT051-0001"
+      ],
+      "pa": [
+       "viT051-0002"
+      ],
+      "dn": [
+       "viT051-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0002"
+      ],
+      "pa": [
+       "viT051-0003"
+      ],
+      "dn": [
+       "viT051-0013"
+      ],
+      "dt": [
+       "viT051-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9505,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0003"
+      ],
+      "pa": [
+       "viT051-0004"
+      ],
+      "dn": [
+       "viT051-0014"
+      ],
+      "dt": [
+       "viT051-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9439,
+      "dt_post": 0.9668,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0004"
+      ],
+      "pa": [
+       "viT051-0005"
+      ],
+      "dn": [
+       "viT051-0015"
+      ],
+      "dt": [
+       "viT051-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9312,
+      "dt_post": 0.9662,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0005"
+      ],
+      "pa": [
+       "viT051-0006"
+      ],
+      "dn": [
+       "viT051-0016"
+      ],
+      "dt": [
+       "viT051-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9211,
+      "dt_post": 0.9653,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0006"
+      ],
+      "pa": [
+       "viT051-0007"
+      ],
+      "dn": [
+       "viT051-0017"
+      ],
+      "dt": [
+       "viT051-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9044,
+      "dt_post": 0.9654,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0007"
+      ],
+      "pa": [
+       "viT051-0008"
+      ],
+      "dn": [
+       "viT051-0018"
+      ],
+      "dt": [
+       "viT051-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8862,
+      "dt_post": 0.967,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0008"
+      ],
+      "pa": [
+       "viT051-0009"
+      ],
+      "dn": [
+       "viT051-0019"
+      ],
+      "dt": [
+       "viT051-0028"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9934,
+      "dn_post": 0.866,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0009"
+      ],
+      "pa": [
+       "viT051-0010"
+      ],
+      "dn": [
+       "viT051-0020"
+      ],
+      "dt": [
+       "viT051-0029"
+      ],
+      "score": 0.7692,
+      "posterior": 0.9754,
+      "dn_post": 0.8624,
+      "dt_post": 0.9734,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT051-0001",
+     "viT051-0011",
+     "viT051-0021",
+     "viT051-0030"
+    ],
+    "edits": {
+     "viT051-0021": "Dịch thơ:",
+     "viT051-0012": "CẢM TƯỞNG KHI QUA LAM SƠN MIẾU",
+     "viT051-0024": "Thú múa, phượng chầu, vẻ hệt cũ,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT051-0001"
+      ],
+      "pa": [
+       "viT051-0002"
+      ],
+      "dn": [
+       "viT051-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0002"
+      ],
+      "pa": [
+       "viT051-0003"
+      ],
+      "dn": [
+       "viT051-0013"
+      ],
+      "dt": [
+       "viT051-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9505,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0003"
+      ],
+      "pa": [
+       "viT051-0004"
+      ],
+      "dn": [
+       "viT051-0014"
+      ],
+      "dt": [
+       "viT051-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9439,
+      "dt_post": 0.9668,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0004"
+      ],
+      "pa": [
+       "viT051-0005"
+      ],
+      "dn": [
+       "viT051-0015"
+      ],
+      "dt": [
+       "viT051-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9312,
+      "dt_post": 0.9662,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0005"
+      ],
+      "pa": [
+       "viT051-0006"
+      ],
+      "dn": [
+       "viT051-0016"
+      ],
+      "dt": [
+       "viT051-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9211,
+      "dt_post": 0.9653,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0006"
+      ],
+      "pa": [
+       "viT051-0007"
+      ],
+      "dn": [
+       "viT051-0017"
+      ],
+      "dt": [
+       "viT051-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9044,
+      "dt_post": 0.9654,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0007"
+      ],
+      "pa": [
+       "viT051-0008"
+      ],
+      "dn": [
+       "viT051-0018"
+      ],
+      "dt": [
+       "viT051-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8862,
+      "dt_post": 0.967,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0008"
+      ],
+      "pa": [
+       "viT051-0009"
+      ],
+      "dn": [
+       "viT051-0019"
+      ],
+      "dt": [
+       "viT051-0028"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9934,
+      "dn_post": 0.866,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0009"
+      ],
+      "pa": [
+       "viT051-0010"
+      ],
+      "dn": [
+       "viT051-0020"
+      ],
+      "dt": [
+       "viT051-0029"
+      ],
+      "score": 0.7692,
+      "posterior": 0.9754,
+      "dn_post": 0.8624,
+      "dt_post": 0.9734,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT051-0001",
+     "viT051-0011",
+     "viT051-0021",
+     "viT051-0030"
+    ],
+    "edits": {
+     "viT051-0021": "Dịch thơ:",
+     "viT051-0012": "CẢM TƯỞNG KHI QUA LAM SƠN MIẾU",
+     "viT051-0024": "Thú múa, phượng chầu, vẻ hệt cũ,",
+     "viT051-0009": "Tự cổ tác tiền công đức hậu,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT051-0001"
+      ],
+      "pa": [
+       "viT051-0002"
+      ],
+      "dn": [
+       "viT051-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0002"
+      ],
+      "pa": [
+       "viT051-0003"
+      ],
+      "dn": [
+       "viT051-0013"
+      ],
+      "dt": [
+       "viT051-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9505,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0003"
+      ],
+      "pa": [
+       "viT051-0004"
+      ],
+      "dn": [
+       "viT051-0014"
+      ],
+      "dt": [
+       "viT051-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9439,
+      "dt_post": 0.9668,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0004"
+      ],
+      "pa": [
+       "viT051-0005"
+      ],
+      "dn": [
+       "viT051-0015"
+      ],
+      "dt": [
+       "viT051-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9312,
+      "dt_post": 0.9662,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0005"
+      ],
+      "pa": [
+       "viT051-0006"
+      ],
+      "dn": [
+       "viT051-0016"
+      ],
+      "dt": [
+       "viT051-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9211,
+      "dt_post": 0.9653,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0006"
+      ],
+      "pa": [
+       "viT051-0007"
+      ],
+      "dn": [
+       "viT051-0017"
+      ],
+      "dt": [
+       "viT051-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9044,
+      "dt_post": 0.9654,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0007"
+      ],
+      "pa": [
+       "viT051-0008"
+      ],
+      "dn": [
+       "viT051-0018"
+      ],
+      "dt": [
+       "viT051-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8862,
+      "dt_post": 0.967,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0008"
+      ],
+      "pa": [
+       "viT051-0009"
+      ],
+      "dn": [
+       "viT051-0019"
+      ],
+      "dt": [
+       "viT051-0028"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9934,
+      "dn_post": 0.866,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT051-0009"
+      ],
+      "pa": [
+       "viT051-0010"
+      ],
+      "dn": [
+       "viT051-0020"
+      ],
+      "dt": [
+       "viT051-0029"
+      ],
+      "score": 0.7692,
+      "posterior": 0.9754,
+      "dn_post": 0.8624,
+      "dt_post": 0.9734,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT051-0001",
+     "viT051-0011",
+     "viT051-0021",
+     "viT051-0030"
+    ],
+    "edits": {
+     "viT051-0021": "Dịch thơ:",
+     "viT051-0012": "CẢM TƯỞNG KHI QUA LAM SƠN MIẾU",
+     "viT051-0024": "Thú múa, phượng chầu, vẻ hệt cũ,",
+     "viT051-0009": "Tự cổ tác tiền công đức hậu,",
+     "viT051-0010": "Dũ trưng thiên hựu dữ dân thân."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT051-0001": "過藍山廟有感",
+  "zhT051-0002": "煙迷草樹幾荊榛",
+  "zhT051-0003": "元氣于今喜復春",
+  "zhT051-0004": "獸舞鳳儀渾似舊",
+  "zhT051-0005": "龍蟠虎踞宛然新",
+  "zhT051-0006": "對人目滿無雙景",
+  "zhT051-0007": "向化心猶不貳民",
+  "zhT051-0008": "自古作前功德厚",
+  "zhT051-0009": "愈徵天祐與民親",
+  "viT051-0001": "Phiên âm:",
+  "viT051-0002": "QUÁ LAM SƠN MIẾU HỮU CẢM",
+  "viT051-0003": "Yên mê thảo thụ kỷ kinh trăn,",
+  "viT051-0004": "Nguyên khí vu kim hỷ phục xuân.",
+  "viT051-0005": "Thú vũ phượng nghi hồn tự cựu,",
+  "viT051-0006": "Long bàn hổ cứ uyển nhiên tân.",
+  "viT051-0007": "Đối nhân mục mãn vô song cảnh,",
+  "viT051-0008": "Hướng hóa tâm do bất nhị dân.",
+  "viT051-0009": "Tự cổ tác tiền công đức hậu, Dũng",
+  "viT051-0010": "trưng thiên hựu dữ dân thân.",
+  "viT051-0011": "Dịch nghĩa:",
+  "viT051-0012": "CẢM TƯỜNG KHI QUA LAM SƠN MIẾU",
+  "viT051-0013": "Mây khói mờ mịt cỏ cây, bao lớp gai góc rậm rạp,",
+  "viT051-0014": "Nguyên khí tới nay, mừng lại xuân tươi.",
+  "viT051-0015": "Con thú múa, con phượng chầu, cảnh vật thấy y như cũ cả,",
+  "viT051-0016": "Rồng cuộn hổ ngồi, giang sơn dường như còn nguyên mới.",
+  "viT051-0017": "Đối với người, trong mắt nhìn phong cảnh thật độc nhất vô nhị,",
+  "viT051-0018": "Hướng theo giáo hóa, người dân vẫn không hai lòng.",
+  "viT051-0019": "Xưa nay người sáng nghiệp công đức đầy đặn,",
+  "viT051-0020": "Càng nghiệm rõ trời giúp người có đức và dân quy về người",
+  "viT051-0021": "- Dịch thơ:",
+  "viT051-0022": "Khói mây cây cỏ trải bao thời,",
+  "viT051-0023": "Từ thuở ban đầu, nay vẫn tươi.",
+  "viT051-0024": "Thú múa, phượng châu, vẻ hệt cũ,",
+  "viT051-0025": "Hổ ngồi, rồng cuộn, dáng tinh khôi.",
+  "viT051-0026": "Mắt trông phong cảnh, đẹp có một,",
+  "viT051-0027": "Dân được giáo hóa, bền không hai.",
+  "viT051-0028": "Để nghiệp cho đời, công đức lớn,",
+  "viT051-0029": "Đã công trời giúp lại công người.",
+  "viT051-0030": "Quách Vinh dịch"
+ }
+}

@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T100",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:13:48+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT100-0001"
+   ],
+   "pa": [
+    "viT100-0002"
+   ],
+   "dn": [
+    "viT100-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT100-0002"
+   ],
+   "pa": [
+    "viT100-0003"
+   ],
+   "dn": [
+    "viT100-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9647,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT100-0003"
+   ],
+   "pa": [
+    "viT100-0004"
+   ],
+   "dn": [
+    "viT100-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9519,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT100-0004"
+   ],
+   "pa": [
+    "viT100-0005"
+   ],
+   "dn": [
+    "viT100-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9514,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT100-0005"
+   ],
+   "pa": [
+    "viT100-0006"
+   ],
+   "dn": [
+    "viT100-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.952,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT100-0006"
+   ],
+   "pa": [
+    "viT100-0007"
+   ],
+   "dn": [
+    "viT100-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9526,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT100-0007"
+   ],
+   "pa": [
+    "viT100-0008"
+   ],
+   "dn": [
+    "viT100-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9632,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT100-0008"
+   ],
+   "pa": [
+    "viT100-0009"
+   ],
+   "dn": [
+    "viT100-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9758,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT100-0009"
+   ],
+   "pa": [
+    "viT100-0010"
+   ],
+   "dn": [
+    "viT100-0020"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9815,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT100-0001",
+  "viT100-0011"
+ ],
+ "edits": {
+  "viT100-0007": "Bắc nhân đồ họa nhan tương thức,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:13:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT100-0001"
+      ],
+      "pa": [
+       "viT100-0002"
+      ],
+      "dn": [
+       "viT100-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT100-0002"
+      ],
+      "pa": [
+       "viT100-0003"
+      ],
+      "dn": [
+       "viT100-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9647,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT100-0003"
+      ],
+      "pa": [
+       "viT100-0004"
+      ],
+      "dn": [
+       "viT100-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9519,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT100-0004"
+      ],
+      "pa": [
+       "viT100-0005"
+      ],
+      "dn": [
+       "viT100-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9514,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT100-0005"
+      ],
+      "pa": [
+       "viT100-0006"
+      ],
+      "dn": [
+       "viT100-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.952,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT100-0006"
+      ],
+      "pa": [
+       "viT100-0007"
+      ],
+      "dn": [
+       "viT100-0017"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9526,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT100-0007"
+      ],
+      "pa": [
+       "viT100-0008"
+      ],
+      "dn": [
+       "viT100-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9632,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT100-0008"
+      ],
+      "pa": [
+       "viT100-0009"
+      ],
+      "dn": [
+       "viT100-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9758,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT100-0009"
+      ],
+      "pa": [
+       "viT100-0010"
+      ],
+      "dn": [
+       "viT100-0020"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9815,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT100-0001",
+     "viT100-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT100-0001": "荔枝",
+  "zhT100-0002": "生成氣得土之宜",
+  "zhT100-0003": "琪樹羅庭有荔枝",
+  "zhT100-0004": "黛葉綠陰團似蓋",
+  "zhT100-0005": "青華朱實簇成帷",
+  "zhT100-0006": "北人圖畫顏相識",
+  "zhT100-0007": "南國名標首見推",
+  "zhT100-0008": "本是價高聞上國",
+  "zhT100-0009": "紅塵豈是污楊妃",
+  "viT100-0001": "Phiên âm:",
+  "viT100-0002": "LỆ CHI",
+  "viT100-0003": "Sinh thành khí đắc thổ chi nghi,",
+  "viT100-0004": "Kỳ thụ la đình hữu lệ chi.",
+  "viT100-0005": "Đại diệp lục âm đoàn tự cái,",
+  "viT100-0006": "Thanh hoa chu thực thốc thành duy.",
+  "viT100-0007": "Bắc nhân đồ họa nhan tương thư,",
+  "viT100-0008": "Nam quốc danh tiêu thủ kiến suy.",
+  "viT100-0009": "Bản thị giá cao văn thượng quốc,",
+  "viT100-0010": "Hồng trần khởi thị ố Dương Phi.",
+  "viT100-0011": "Dịch nghĩa:",
+  "viT100-0012": "CÂY VẢI",
+  "viT100-0013": "Được sinh thành ở nơi hợp với thổ ngơi,",
+  "viT100-0014": "Trồng ngay ngắn trong sân, có cây vải quý.",
+  "viT100-0015": "Lá biếc, bóng mát xòe ra tựa cái lọng,",
+  "viT100-0016": "Hoa xanh, quả đỏ thành khóm như cái màn.",
+  "viT100-0017": "Người phương Bắc vẽ hình biết được gương mặt nhau,",
+  "viT100-0018": "Người nước Nam nêu danh suy tôn vào loại hàng đầu.",
+  "viT100-0019": "Vốn là cao giá nổi tiếng ở Thượng quốc,",
+  "viT100-0020": "Bụi hồng há lại làm nhơ danh Dương Quý Phi."
+ }
+}

@@ -1,0 +1,341 @@
+{
+ "book": "thien-uyen-tap-anh",
+ "sec": "1.17",
+ "reviewer": "phan2",
+ "updated": "2026-11-28T17:27:24+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "zh": [
+    "zh1.17-0001"
+   ],
+   "vi": [],
+   "tag": null,
+   "op": "junk",
+   "by": "phan2",
+   "ts": "2026-11-28T17:26:14+00:00",
+   "junk": true
+  },
+  {
+   "b": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "zh": [],
+   "vi": [
+    "vi1.17-0001"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan2",
+   "ts": "2026-11-28T17:26:14+00:00"
+  },
+  {
+   "b": [
+    1,
+    1,
+    4,
+    1
+   ],
+   "zh": [
+    "zh1.17-0002",
+    "zh1.17-0003",
+    "zh1.17-0004",
+    "zh1.17-0005"
+   ],
+   "vi": [
+    "vi1.17-0002"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan2",
+   "ts": "2026-11-28T17:26:14+00:00"
+  }
+ ],
+ "edits": {
+  "zh1.17-0001": "。"
+ },
+ "splits": [],
+ "log": [
+  {
+   "ts": "2026-11-28T17:25:34+00:00",
+   "reviewer": "phan2",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [],
+    "edits": {},
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-28T17:26:14+00:00",
+   "reviewer": "phan2",
+   "op": "resplit",
+   "k": 0,
+   "args": {
+    "k1": 1,
+    "zh_lines": [
+     "利安置。",
+     "",
+     "龍京萬歲寺辦才禪師。廣州人。孝聖宗時來子。我勑編修虜對錄。"
+    ],
+    "vi_lines": [
+     "",
+     "Thiền sư BIỆN TÀI",
+     "Người Quảng Châu (Trung Quốc), đến nước ta vào thời Lý Thánh Tông (1054 – 1071) nối pháp tự của Thông Biện quốc sư, từng vâng sắc chỉ biên sửa sách Chiếu đồi lục."
+    ]
+   },
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": true,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "zh": [
+       "zh1.17-0001"
+      ],
+      "vi": [
+       "vi1.17-0001"
+      ],
+      "tag": null,
+      "op": "reviewed",
+      "by": "phan2",
+      "ts": "2026-11-28T17:25:34+00:00"
+     },
+     {
+      "b": [
+       1,
+       1,
+       4,
+       1
+      ],
+      "zh": [
+       "zh1.17-0002",
+       "zh1.17-0003",
+       "zh1.17-0004",
+       "zh1.17-0005"
+      ],
+      "vi": [
+       "vi1.17-0002"
+      ],
+      "tag": null,
+      "op": "reviewed",
+      "by": "phan2",
+      "ts": "2026-11-28T17:25:34+00:00"
+     }
+    ],
+    "edits": {},
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-28T17:26:14+00:00",
+   "reviewer": "phan2",
+   "op": "junk",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       0
+      ],
+      "zh": [
+       "zh1.17-0001"
+      ],
+      "vi": [],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-28T17:26:14+00:00"
+     },
+     {
+      "b": [
+       1,
+       0,
+       0,
+       1
+      ],
+      "zh": [],
+      "vi": [
+       "vi1.17-0001"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-28T17:26:14+00:00"
+     },
+     {
+      "b": [
+       1,
+       1,
+       4,
+       1
+      ],
+      "zh": [
+       "zh1.17-0002",
+       "zh1.17-0003",
+       "zh1.17-0004",
+       "zh1.17-0005"
+      ],
+      "vi": [
+       "vi1.17-0002"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-28T17:26:14+00:00"
+     }
+    ],
+    "edits": {},
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-28T17:27:24+00:00",
+   "reviewer": "phan2",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       0
+      ],
+      "zh": [
+       "zh1.17-0001"
+      ],
+      "vi": [],
+      "tag": null,
+      "op": "junk",
+      "by": "phan2",
+      "ts": "2026-11-28T17:26:14+00:00",
+      "junk": true
+     },
+     {
+      "b": [
+       1,
+       0,
+       0,
+       1
+      ],
+      "zh": [],
+      "vi": [
+       "vi1.17-0001"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-28T17:26:14+00:00"
+     },
+     {
+      "b": [
+       1,
+       1,
+       4,
+       1
+      ],
+      "zh": [
+       "zh1.17-0002",
+       "zh1.17-0003",
+       "zh1.17-0004",
+       "zh1.17-0005"
+      ],
+      "vi": [
+       "vi1.17-0002"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-28T17:26:14+00:00"
+     }
+    ],
+    "edits": {},
+    "splits": []
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh1.17-0001"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": true,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.17-0001"
+   ],
+   "type": "0-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.17-0002",
+    "zh1.17-0003",
+    "zh1.17-0004",
+    "zh1.17-0005"
+   ],
+   "vi": [
+    "vi1.17-0002"
+   ],
+   "type": "4-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}

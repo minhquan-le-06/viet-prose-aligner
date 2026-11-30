@@ -1,0 +1,444 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S037",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T05:00:44+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS037-0001"
+   ],
+   "pa": [
+    "viS037-0002"
+   ],
+   "dn": [
+    "viS037-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS037-0002"
+   ],
+   "pa": [
+    "viS037-0003"
+   ],
+   "dn": [
+    "viS037-0013"
+   ],
+   "dt": [
+    "viS037-0023"
+   ],
+   "score": 0.9333,
+   "posterior": 0.9964,
+   "dn_post": 0.9335,
+   "dt_post": 0.8435,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS037-0003"
+   ],
+   "pa": [
+    "viS037-0004"
+   ],
+   "dn": [
+    "viS037-0014"
+   ],
+   "dt": [
+    "viS037-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9075,
+   "dt_post": 0.6972,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS037-0004"
+   ],
+   "pa": [
+    "viS037-0005"
+   ],
+   "dn": [
+    "viS037-0015"
+   ],
+   "dt": [
+    "viS037-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9043,
+   "dt_post": 0.4646,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS037-0005"
+   ],
+   "pa": [
+    "viS037-0006"
+   ],
+   "dn": [
+    "viS037-0016"
+   ],
+   "dt": [
+    "viS037-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9078,
+   "dt_post": 0.4525,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS037-0006"
+   ],
+   "pa": [
+    "viS037-0007"
+   ],
+   "dn": [
+    "viS037-0017"
+   ],
+   "dt": [
+    "viS037-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9124,
+   "dt_post": 0.4358,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS037-0007"
+   ],
+   "pa": [
+    "viS037-0008"
+   ],
+   "dn": [
+    "viS037-0018"
+   ],
+   "dt": [
+    "viS037-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9265,
+   "dt_post": 0.4543,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS037-0008"
+   ],
+   "pa": [
+    "viS037-0009"
+   ],
+   "dn": [
+    "viS037-0019"
+   ],
+   "dt": [
+    "viS037-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.5745,
+   "dt_post": 0.5756,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS037-0009"
+   ],
+   "pa": [
+    "viS037-0010"
+   ],
+   "dn": [
+    "viS037-0020j"
+   ],
+   "dt": [
+    "viS037-0030"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.4958,
+   "dt_post": 0.809,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS037-0001",
+  "viS037-0011",
+  "viS037-0022",
+  "viS037-0031"
+ ],
+ "edits": {},
+ "made": {
+  "viS037-0020j": {
+   "text": "Thì ta bảo: “Ma ha bát nhã, tát bà ha”.",
+   "from": [
+    "viS037-0020",
+    "viS037-0021"
+   ],
+   "order": [
+    19
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "join",
+   "ts": "2026-11-27T04:59:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS037-0001"
+      ],
+      "pa": [
+       "viS037-0002"
+      ],
+      "dn": [
+       "viS037-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS037-0002"
+      ],
+      "pa": [
+       "viS037-0003"
+      ],
+      "dn": [
+       "viS037-0013"
+      ],
+      "dt": [
+       "viS037-0023"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9964,
+      "dn_post": 0.9335,
+      "dt_post": 0.8435,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS037-0003"
+      ],
+      "pa": [
+       "viS037-0004"
+      ],
+      "dn": [
+       "viS037-0014"
+      ],
+      "dt": [
+       "viS037-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9075,
+      "dt_post": 0.6972,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS037-0004"
+      ],
+      "pa": [
+       "viS037-0005"
+      ],
+      "dn": [
+       "viS037-0015"
+      ],
+      "dt": [
+       "viS037-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9043,
+      "dt_post": 0.4646,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS037-0005"
+      ],
+      "pa": [
+       "viS037-0006"
+      ],
+      "dn": [
+       "viS037-0016"
+      ],
+      "dt": [
+       "viS037-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9078,
+      "dt_post": 0.4525,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS037-0006"
+      ],
+      "pa": [
+       "viS037-0007"
+      ],
+      "dn": [
+       "viS037-0017"
+      ],
+      "dt": [
+       "viS037-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9124,
+      "dt_post": 0.4358,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS037-0007"
+      ],
+      "pa": [
+       "viS037-0008"
+      ],
+      "dn": [
+       "viS037-0018"
+      ],
+      "dt": [
+       "viS037-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9265,
+      "dt_post": 0.4543,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS037-0008"
+      ],
+      "pa": [
+       "viS037-0009"
+      ],
+      "dn": [
+       "viS037-0019"
+      ],
+      "dt": [
+       "viS037-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.5745,
+      "dt_post": 0.5756,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS037-0009"
+      ],
+      "pa": [
+       "viS037-0010"
+      ],
+      "dn": [
+       "viS037-0020",
+       "viS037-0021"
+      ],
+      "dt": [
+       "viS037-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.4958,
+      "dt_post": 0.809,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS037-0001",
+     "viS037-0011",
+     "viS037-0022",
+     "viS037-0031"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS037-0001": "頓省",
+  "zhS037-0002": "斷知空有不相差",
+  "zhS037-0003": "生死原從一派波",
+  "zhS037-0004": "昨夜月明今夜月",
+  "zhS037-0005": "新年花發故年花",
+  "zhS037-0006": "三生倏忽真風燭",
+  "zhS037-0007": "九界循環是蟻磨",
+  "zhS037-0008": "或問如何爲究竟",
+  "zhS037-0009": "摩訶般若薩婆訶",
+  "viS037-0001": "Phiên âm:",
+  "viS037-0002": "ĐỐN TỈNH",
+  "viS037-0003": "Đoán tri không hữu bất tương sa (sai),",
+  "viS037-0004": "Sinh tử nguyên tòng nhất phái ba.",
+  "viS037-0005": "Tạc dạ nguyệt minh kim dạ nguyệt,",
+  "viS037-0006": "Tân niên hoa phát cố niên hoa.",
+  "viS037-0007": "Tam sinh thúc hốt chân phong chúc,",
+  "viS037-0008": "Cửu giới tuần hoàn thị nghĩ ma.",
+  "viS037-0009": "Hoặc vấn như hà vi cứu cánh,",
+  "viS037-0010": "Ma ha bát nhã tát bà ha.",
+  "viS037-0011": "Dịch nghĩa:",
+  "viS037-0012": "CHỢT TỈNH",
+  "viS037-0013": "Đoán biết rằng “không” và “có” không cách nhau lắm.",
+  "viS037-0014": "Sống và chết vốn từ một đợt sóng.",
+  "viS037-0015": "Trăng sáng qua đêm vẫn là trăng đêm nay,",
+  "viS037-0016": "Hoa nở năm mới cũng là hoa năm cũ.",
+  "viS037-0017": "Ba sinh thấm thoát thực như ngọn đuốc trong gió.",
+  "viS037-0018": "Chín cõi tuần hoàn, giống như cái kiến bò trên miệng cối xay bột.",
+  "viS037-0019": "Có người hỏi thế nào là cứu cánh.",
+  "viS037-0020": "Thì ta bảo:",
+  "viS037-0021": "“Ma ha bát nhã, tát bà ha”.",
+  "viS037-0022": "Dịch thơ:",
+  "viS037-0023": "Biết rằng “không”, “có” chẳng cách xa,",
+  "viS037-0024": "“Sống”, “chết” nguyên từ đợt sóng ra.",
+  "viS037-0025": "Trăng rọi tối nay: trăng tối trước.",
+  "viS037-0026": "Hoa cười năm mới: hoa năm qua.",
+  "viS037-0027": "Ba sinh: gió thổi, đuốc lòe tắt,",
+  "viS037-0028": "Chín cõi: cối vần, kiến nhần nha.",
+  "viS037-0029": "Muốn hỏi thế nào là cứu cánh,",
+  "viS037-0030": "Ma ha bát nhã, tát bà ha!",
+  "viS037-0031": "Huệ Chi dịch"
+ }
+}

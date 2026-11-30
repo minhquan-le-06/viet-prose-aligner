@@ -1,0 +1,374 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S022",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T06:05:09+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS022-0001"
+   ],
+   "pa": [
+    "viS022-0002"
+   ],
+   "dn": [
+    "viS022-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS022-0002"
+   ],
+   "pa": [
+    "viS022-0003"
+   ],
+   "dn": [
+    "viS022-0009"
+   ],
+   "dt": [
+    "viS022-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9685,
+   "dt_post": 0.9809,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS022-0003"
+   ],
+   "pa": [
+    "viS022-0004"
+   ],
+   "dn": [
+    "viS022-0010"
+   ],
+   "dt": [
+    "viS022-0015"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.966,
+   "dt_post": 0.9798,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS022-0004"
+   ],
+   "pa": [
+    "viS022-0005"
+   ],
+   "dn": [
+    "viS022-0011"
+   ],
+   "dt": [
+    "viS022-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9656,
+   "dt_post": 0.9801,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS022-0005"
+   ],
+   "pa": [
+    "viS022-0006"
+   ],
+   "dn": [
+    "viS022-0012"
+   ],
+   "dt": [
+    "viS022-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9732,
+   "dt_post": 0.9824,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS022-0001",
+  "viS022-0007",
+  "viS022-0013",
+  "viS022-0018"
+ ],
+ "edits": {
+  "viS022-0008": "VUI THÍCH GIANG HỒ",
+  "viS022-0012": "Bất giác thấy gió thu thổi khắp mười cõi."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T06:04:36+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS022-0001"
+      ],
+      "pa": [
+       "viS022-0002"
+      ],
+      "dn": [
+       "viS022-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS022-0002"
+      ],
+      "pa": [
+       "viS022-0003"
+      ],
+      "dn": [
+       "viS022-0009"
+      ],
+      "dt": [
+       "viS022-0014"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9685,
+      "dt_post": 0.9809,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS022-0003"
+      ],
+      "pa": [
+       "viS022-0004"
+      ],
+      "dn": [
+       "viS022-0010"
+      ],
+      "dt": [
+       "viS022-0015"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.966,
+      "dt_post": 0.9798,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS022-0004"
+      ],
+      "pa": [
+       "viS022-0005"
+      ],
+      "dn": [
+       "viS022-0011"
+      ],
+      "dt": [
+       "viS022-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9656,
+      "dt_post": 0.9801,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS022-0005"
+      ],
+      "pa": [
+       "viS022-0006"
+      ],
+      "dn": [
+       "viS022-0012"
+      ],
+      "dt": [
+       "viS022-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9732,
+      "dt_post": 0.9824,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS022-0001",
+     "viS022-0007",
+     "viS022-0013",
+     "viS022-0018"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T06:04:56+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS022-0001"
+      ],
+      "pa": [
+       "viS022-0002"
+      ],
+      "dn": [
+       "viS022-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS022-0002"
+      ],
+      "pa": [
+       "viS022-0003"
+      ],
+      "dn": [
+       "viS022-0009"
+      ],
+      "dt": [
+       "viS022-0014"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9685,
+      "dt_post": 0.9809,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS022-0003"
+      ],
+      "pa": [
+       "viS022-0004"
+      ],
+      "dn": [
+       "viS022-0010"
+      ],
+      "dt": [
+       "viS022-0015"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.966,
+      "dt_post": 0.9798,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS022-0004"
+      ],
+      "pa": [
+       "viS022-0005"
+      ],
+      "dn": [
+       "viS022-0011"
+      ],
+      "dt": [
+       "viS022-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9656,
+      "dt_post": 0.9801,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS022-0005"
+      ],
+      "pa": [
+       "viS022-0006"
+      ],
+      "dn": [
+       "viS022-0012"
+      ],
+      "dt": [
+       "viS022-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9732,
+      "dt_post": 0.9824,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS022-0001",
+     "viS022-0007",
+     "viS022-0013",
+     "viS022-0018"
+    ],
+    "edits": {
+     "viS022-0008": "VUI THÍCH GIANG HỒ"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS022-0001": "江湖自適",
+  "zhS022-0002": "小艇長江蕩漾浮",
+  "zhS022-0003": "悠揚棹撥過灘頭",
+  "zhS022-0004": "一聲何處新來雁",
+  "zhS022-0005": "陟覺秋風遍十州",
+  "viS022-0001": "Phiên âm:",
+  "viS022-0002": "GIANG HỒ TỰ THÍCH",
+  "viS022-0003": "Tiểu đĩnh trường giang đãng dạng phù,",
+  "viS022-0004": "Du dương trạo bát quá than đầu.",
+  "viS022-0005": "Nhất thanh hà xứ tân lai nhạn,",
+  "viS022-0006": "Trắc giác thu phong biến thập châu.",
+  "viS022-0007": "Dịch nghĩa:",
+  "viS022-0008": "VUI THÍCH GLANG HỒ",
+  "viS022-0009": "Thuyền nhỏ lênh đênh trên dòng sông dài,",
+  "viS022-0010": "Mái chèo nhịp nhàng lướt qua đầu ghềnh.",
+  "viS022-0011": "Từ đâu vẳng lại một tiếng nhạn mới.",
+  "viS022-0012": "Bất giác thấy gió thu thổi khắp mười cõi..",
+  "viS022-0013": "Dịch thơ:",
+  "viS022-0014": "Sông dài, thuyền nhỏ nổi lênh đênh,",
+  "viS022-0015": "Cất mái chèo qua đoạn thác ghềnh.",
+  "viS022-0016": "Một tiếng nhạn trời đâu vẳng đến,",
+  "viS022-0017": "Gió thu như đã dậy mông mênh.",
+  "viS022-0018": "Đào Phương Bình dịch"
+ }
+}

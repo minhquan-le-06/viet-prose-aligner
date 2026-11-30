@@ -1,0 +1,765 @@
+{
+ "book": "tbung",
+ "sec": "T024",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT024-0001"
+   ],
+   "pa": [
+    "viT024-0002"
+   ],
+   "dn": [
+    "viT024-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT024-0002"
+   ],
+   "pa": [
+    "viT024-0003"
+   ],
+   "dn": [
+    "viT024-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.8864,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT024-0003"
+   ],
+   "pa": [
+    "viT024-0004"
+   ],
+   "dn": [
+    "viT024-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.6136,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT024-0004"
+   ],
+   "pa": [
+    "viT024-0005"
+   ],
+   "dn": [
+    "viT024-0015j"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.5208,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT024-0005"
+   ],
+   "pa": [
+    "viT024-0006"
+   ],
+   "dn": [
+    "viT024-0017j"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.508,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT024-0006"
+   ],
+   "pa": [
+    "viT024-0007"
+   ],
+   "dn": [
+    "viT024-0019"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.8987,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT024-0007"
+   ],
+   "pa": [
+    "viT024-0008"
+   ],
+   "dn": [
+    "viT024-0020"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9898,
+   "dn_post": 0.9303,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT024-0008"
+   ],
+   "pa": [
+    "viT024-0009"
+   ],
+   "dn": [
+    "viT024-0021"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9576,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT024-0009"
+   ],
+   "pa": [
+    "viT024-0010"
+   ],
+   "dn": [
+    "viT024-0022"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9789,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT024-0001",
+  "viT024-0011"
+ ],
+ "edits": {
+  "viT024-0011": "Dịch nghĩa:"
+ },
+ "made": {
+  "viT024-0015j": {
+   "text": "Công danh của Y Doãn, Phó Duyệt mãi mãi vẫn được coi trọng,",
+   "from": [
+    "viT024-0015",
+    "viT024-0016"
+   ],
+   "order": [
+    14
+   ]
+  },
+  "viT024-0017j": {
+   "text": "Phú quý như Thạch Sùng, Vương Khải chỉ là nhất thời, đáng xem khinh.",
+   "from": [
+    "viT024-0017",
+    "viT024-0018"
+   ],
+   "order": [
+    16
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "join",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT024-0001"
+      ],
+      "pa": [
+       "viT024-0002"
+      ],
+      "dn": [
+       "viT024-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0002"
+      ],
+      "pa": [
+       "viT024-0003"
+      ],
+      "dn": [
+       "viT024-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8864,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0003"
+      ],
+      "pa": [
+       "viT024-0004"
+      ],
+      "dn": [
+       "viT024-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6136,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0004"
+      ],
+      "pa": [
+       "viT024-0005"
+      ],
+      "dn": [
+       "viT024-0015",
+       "viT024-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.5208,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0005"
+      ],
+      "pa": [
+       "viT024-0006"
+      ],
+      "dn": [
+       "viT024-0017",
+       "viT024-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.508,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0006"
+      ],
+      "pa": [
+       "viT024-0007"
+      ],
+      "dn": [
+       "viT024-0019"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8987,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0007"
+      ],
+      "pa": [
+       "viT024-0008"
+      ],
+      "dn": [
+       "viT024-0020"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9898,
+      "dn_post": 0.9303,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0008"
+      ],
+      "pa": [
+       "viT024-0009"
+      ],
+      "dn": [
+       "viT024-0021"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9576,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0009"
+      ],
+      "pa": [
+       "viT024-0010"
+      ],
+      "dn": [
+       "viT024-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9789,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT024-0001",
+     "viT024-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "join",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT024-0001"
+      ],
+      "pa": [
+       "viT024-0002"
+      ],
+      "dn": [
+       "viT024-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0002"
+      ],
+      "pa": [
+       "viT024-0003"
+      ],
+      "dn": [
+       "viT024-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8864,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0003"
+      ],
+      "pa": [
+       "viT024-0004"
+      ],
+      "dn": [
+       "viT024-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6136,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0004"
+      ],
+      "pa": [
+       "viT024-0005"
+      ],
+      "dn": [
+       "viT024-0015j"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.5208,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0005"
+      ],
+      "pa": [
+       "viT024-0006"
+      ],
+      "dn": [
+       "viT024-0017",
+       "viT024-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.508,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0006"
+      ],
+      "pa": [
+       "viT024-0007"
+      ],
+      "dn": [
+       "viT024-0019"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8987,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0007"
+      ],
+      "pa": [
+       "viT024-0008"
+      ],
+      "dn": [
+       "viT024-0020"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9898,
+      "dn_post": 0.9303,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0008"
+      ],
+      "pa": [
+       "viT024-0009"
+      ],
+      "dn": [
+       "viT024-0021"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9576,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0009"
+      ],
+      "pa": [
+       "viT024-0010"
+      ],
+      "dn": [
+       "viT024-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9789,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT024-0001",
+     "viT024-0011"
+    ],
+    "edits": {},
+    "made": {
+     "viT024-0015j": {
+      "text": "Công danh của Y Doãn, Phó Duyệt mãi mãi vẫn được coi trọng,",
+      "from": [
+       "viT024-0015",
+       "viT024-0016"
+      ],
+      "order": [
+       14
+      ]
+     }
+    },
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT024-0001"
+      ],
+      "pa": [
+       "viT024-0002"
+      ],
+      "dn": [
+       "viT024-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0002"
+      ],
+      "pa": [
+       "viT024-0003"
+      ],
+      "dn": [
+       "viT024-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8864,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0003"
+      ],
+      "pa": [
+       "viT024-0004"
+      ],
+      "dn": [
+       "viT024-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6136,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0004"
+      ],
+      "pa": [
+       "viT024-0005"
+      ],
+      "dn": [
+       "viT024-0015j"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.5208,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0005"
+      ],
+      "pa": [
+       "viT024-0006"
+      ],
+      "dn": [
+       "viT024-0017j"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.508,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0006"
+      ],
+      "pa": [
+       "viT024-0007"
+      ],
+      "dn": [
+       "viT024-0019"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8987,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0007"
+      ],
+      "pa": [
+       "viT024-0008"
+      ],
+      "dn": [
+       "viT024-0020"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9898,
+      "dn_post": 0.9303,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0008"
+      ],
+      "pa": [
+       "viT024-0009"
+      ],
+      "dn": [
+       "viT024-0021"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9576,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT024-0009"
+      ],
+      "pa": [
+       "viT024-0010"
+      ],
+      "dn": [
+       "viT024-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9789,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT024-0001",
+     "viT024-0011"
+    ],
+    "edits": {},
+    "made": {
+     "viT024-0015j": {
+      "text": "Công danh của Y Doãn, Phó Duyệt mãi mãi vẫn được coi trọng,",
+      "from": [
+       "viT024-0015",
+       "viT024-0016"
+      ],
+      "order": [
+       14
+      ]
+     },
+     "viT024-0017j": {
+      "text": "Phú quý như Thạch Sùng, Vương Khải chỉ là nhất thời, đáng xem khinh.",
+      "from": [
+       "viT024-0017",
+       "viT024-0018"
+      ],
+      "order": [
+       16
+      ]
+     }
+    },
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT024-0001": "其二",
+  "zhT024-0002": "古來只見讀書榮",
+  "zhT024-0003": "有志須知事竟成",
+  "zhT024-0004": "伊傅功名千古重",
+  "zhT024-0005": "石王富貴一時輕",
+  "zhT024-0006": "眼看世事浮雲改",
+  "zhT024-0007": "心靜凡塵皎月明",
+  "zhT024-0008": "尊主庇民儒事業",
+  "zhT024-0009": "肯爲白面一書生",
+  "viT024-0001": "Phiên âm:",
+  "viT024-0002": "KỲ NHỊ",
+  "viT024-0003": "Cổ lai chỉ kiến độc thư vinh,",
+  "viT024-0004": "Hữu chí tu tri sự cánh thành.",
+  "viT024-0005": "Y, Phó công danh thiên cổ trọng,",
+  "viT024-0006": "Thạch, Vương phú quý nhất thời khinh.",
+  "viT024-0007": "Nhãn khan thế sự phù vân cải,",
+  "viT024-0008": "Tâm tĩnh phàm trần hạo nguyệt minh.",
+  "viT024-0009": "Tôn chủ tí dân Nho sự nghiệp,",
+  "viT024-0010": "Khẳng vi bạch diện nhất thư sinh.",
+  "viT024-0011": "Dịch nghia:",
+  "viT024-0012": "BÀI HAI",
+  "viT024-0013": "Xưa nay chỉ thấy người có học được hiển vinh,",
+  "viT024-0014": "Nên biết rằng có chí ắt sẽ làm nên sự nghiệp.",
+  "viT024-0015": "Công danh của Y Doãn,",
+  "viT024-0016": "Phó Duyệt mãi mãi vẫn được coi trọng,",
+  "viT024-0017": "Phú quý như Thạch Sùng,",
+  "viT024-0018": "Vương Khải chỉ là nhất thời, đáng xem khinh.",
+  "viT024-0019": "Nhìn xem thế sự như đám mây trôi luôn thay hình đổi dạng,",
+  "viT024-0020": "Tâm lắng hết bụi bặm, như mặt trăng sáng mãi.",
+  "viT024-0021": "Tôn chúa, cứu dân là sự nghiệp của nhà Nho ta,",
+  "viT024-0022": "Sao chịu làm một anh học trò bạch diện thư sinh mãi."
+ }
+}

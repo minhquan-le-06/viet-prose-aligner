@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T111",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:43:40+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT111-0001"
+   ],
+   "pa": [
+    "viT111-0002"
+   ],
+   "dn": [
+    "viT111-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT111-0002"
+   ],
+   "pa": [
+    "viT111-0003"
+   ],
+   "dn": [
+    "viT111-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9218,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT111-0003"
+   ],
+   "pa": [
+    "viT111-0004"
+   ],
+   "dn": [
+    "viT111-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8912,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT111-0004"
+   ],
+   "pa": [
+    "viT111-0005"
+   ],
+   "dn": [
+    "viT111-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8742,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT111-0005"
+   ],
+   "pa": [
+    "viT111-0006"
+   ],
+   "dn": [
+    "viT111-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8655,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT111-0006"
+   ],
+   "pa": [
+    "viT111-0007"
+   ],
+   "dn": [
+    "viT111-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8659,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT111-0007"
+   ],
+   "pa": [
+    "viT111-0008"
+   ],
+   "dn": [
+    "viT111-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8863,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT111-0008"
+   ],
+   "pa": [
+    "viT111-0009"
+   ],
+   "dn": [
+    "viT111-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9243,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT111-0009"
+   ],
+   "pa": [
+    "viT111-0010"
+   ],
+   "dn": [
+    "viT111-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9545,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT111-0001",
+  "viT111-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT111-0001": "鼠",
+  "zhT111-0002": "禮稱鼯鼫種難分",
+  "zhT111-0003": "穴處胡爲聚以群",
+  "zhT111-0004": "資厥廩倉愚太甚",
+  "zhT111-0005": "驅之陷阱智奚云",
+  "zhT111-0006": "穿墉未免詩人刺",
+  "zhT111-0007": "依社難逃烈焰薰",
+  "zhT111-0008": "我本至誠能動物",
+  "zhT111-0009": "劾投每用草湯文",
+  "viT111-0001": "Phiên âm:",
+  "viT111-0002": "THỬ",
+  "viT111-0003": "Lễ xưng ngô thạch chủng nan phân,",
+  "viT111-0004": "Huyệt xử hồ vi tụ dĩ quần.",
+  "viT111-0005": "Tư quyết lẫm thương ngu thái thậm,",
+  "viT111-0006": "Khu chi hãm tỉnh trí hề vân.",
+  "viT111-0007": "Xuyên dung vị miễn thi nhân thích,",
+  "viT111-0008": "Y xã nan đào liệt diễm huân.",
+  "viT111-0009": "Ngã bản chí thành năng động vật,",
+  "viT111-0010": "Hặc đầu mỗi dụng thảo Thang văn.",
+  "viT111-0011": "Dịch nghĩa:",
+  "viT111-0012": "CHUỘT",
+  "viT111-0013": "Kinh Lễ gọi là “ngô”, “thạch”, thật khó phân biệt các loài chuột,",
+  "viT111-0014": "Đã ở hang ở hốc, sao lại họp thành bầy.",
+  "viT111-0015": "Nó chỉ ở nhờ vào kho đụn, chứ thật là ngu,",
+  "viT111-0016": "Bị xua vào cạm bẫy, khôn mà như thế ư?",
+  "viT111-0017": "Đục tường cũng không tránh khỏi bị nhà thơ châm chích,",
+  "viT111-0018": "Dựa vào nền xã, khó tránh khỏi ngọn lửa dữ hun đốt...",
+  "viT111-0019": "Ta vốn rất thành thật, có thể cảm động đến cả loài vật,",
+  "viT111-0020": "Khi đàn hặc ta thường dùng văn của Trương Thang."
+ }
+}

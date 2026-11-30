@@ -1,0 +1,140 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S013",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T08:53:14+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS013-0001"
+   ],
+   "pa": [
+    "viS013-0002"
+   ],
+   "dn": [
+    "viS013-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS013-0002"
+   ],
+   "pa": [
+    "viS013-0003"
+   ],
+   "dn": [
+    "viS013-0009"
+   ],
+   "dt": [
+    "viS013-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9449,
+   "dt_post": 0.9824,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS013-0003"
+   ],
+   "pa": [
+    "viS013-0004"
+   ],
+   "dn": [
+    "viS013-0010"
+   ],
+   "dt": [
+    "viS013-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9397,
+   "dt_post": 0.9801,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS013-0004"
+   ],
+   "pa": [
+    "viS013-0005"
+   ],
+   "dn": [
+    "viS013-0011"
+   ],
+   "dt": [
+    "viS013-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9377,
+   "dt_post": 0.9798,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS013-0005"
+   ],
+   "pa": [
+    "viS013-0006"
+   ],
+   "dn": [
+    "viS013-0012"
+   ],
+   "dt": [
+    "viS013-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9473,
+   "dt_post": 0.9809,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS013-0001",
+  "viS013-0007",
+  "viS013-0013",
+  "viS013-0018"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS013-0001": "至道無難",
+  "zhS013-0002": "至道無難莫道難",
+  "zhS013-0003": "回頭轉腦覺瞞肝",
+  "zhS013-0004": "將心卻向求心漸",
+  "zhS013-0005": "大似粘魚上竹竿",
+  "viS013-0001": "Phiên âm:",
+  "viS013-0002": "CHÍ ĐẠO VÔ NAN",
+  "viS013-0003": "Chí đạo vô nan mạc đạo nan,",
+  "viS013-0004": "Hồi đầu chuyển não giác man can.",
+  "viS013-0005": "Tương tâm khước hướng cầu tâm tiệm,",
+  "viS013-0006": "Đại tự niêm ngư thướng trúc can.",
+  "viS013-0007": "Dịch nghĩa:",
+  "viS013-0008": "ĐẠO LỚN KHÔNG KHÓ",
+  "viS013-0009": "Đạo lớn không khó đừng nói khó,",
+  "viS013-0010": "Quay đầu, động não, cảm thấy mờ mịt.",
+  "viS013-0011": "Nếu đem lại lòng mình hướng vào tìm ma quỷ ở trong lòng,",
+  "viS013-0012": "Thì có khác gì con cá măng nhảy lên ngọn trúc.",
+  "viS013-0013": "Dịch thơ:",
+  "viS013-0014": "Đạo lớn khó gì đừng nói khó,",
+  "viS013-0015": "Bần thần vặn óc với quay đầu.",
+  "viS013-0016": "Tâm kia, lại muốn tìm ra quỷ,",
+  "viS013-0017": "Cá vọt cành tre, có khác đâu.",
+  "viS013-0018": "Huệ Chi dịch"
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S021",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T06:06:14+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS021-0001"
+   ],
+   "pa": [
+    "viS021-0002"
+   ],
+   "dn": [
+    "viS021-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS021-0002"
+   ],
+   "pa": [
+    "viS021-0003"
+   ],
+   "dn": [
+    "viS021-0009"
+   ],
+   "dt": [
+    "viS021-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9553,
+   "dt_post": 0.979,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS021-0003"
+   ],
+   "pa": [
+    "viS021-0004"
+   ],
+   "dn": [
+    "viS021-0010"
+   ],
+   "dt": [
+    "viS021-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9526,
+   "dt_post": 0.9679,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS021-0004"
+   ],
+   "pa": [
+    "viS021-0005"
+   ],
+   "dn": [
+    "viS021-0011"
+   ],
+   "dt": [
+    "viS021-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9543,
+   "dt_post": 0.9553,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS021-0005"
+   ],
+   "pa": [
+    "viS021-0006"
+   ],
+   "dn": [
+    "viS021-0012"
+   ],
+   "dt": [
+    "viS021-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9608,
+   "dt_post": 0.951,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS021-0001",
+  "viS021-0007",
+  "viS021-0013",
+  "viS021-0018"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS021-0001": "脱世",
+  "zhS021-0002": "翻身一擲出焚籠",
+  "zhS021-0003": "萬事都盧入眼空",
+  "zhS021-0004": "三界茫茫心了了",
+  "zhS021-0005": "月華西沒日升東",
+  "viS021-0001": "Phiên âm:",
+  "viS021-0002": "THOÁT THẾ",
+  "viS021-0003": "Phiên thân nhất trịch xuất phần lung,",
+  "viS021-0004": "Vạn sự đô lô nhập nhãn không.",
+  "viS021-0005": "Tam giới mang mang tâm liễu liễu,",
+  "viS021-0006": "Nguyệt hoa Tây một nhật thăng Đông.",
+  "viS021-0007": "Dịch nghĩa:",
+  "viS021-0008": "THOÁT ĐỜI",
+  "viS021-0009": "Vươn mình một cái vượt ra khỏi lồng,",
+  "viS021-0010": "Muôn việc đều như trò chơi, vào mắt cũng thành hư không.",
+  "viS021-0011": "Tam giới mênh mông cõi lòng sáng rõ,",
+  "viS021-0012": "Bóng trăng chìm xuống phương Tây, mặt trời mọc ở phương Đông.",
+  "viS021-0013": "Dịch thơ:",
+  "viS021-0014": "Xoay mình một ném vượt ra lồng,",
+  "viS021-0015": "Muôn sự đều không, nhập mắt không.",
+  "viS021-0016": "Ba cõi thênh thang, lòng sáng rỡ,",
+  "viS021-0017": "Trăng Tây vừa lặn, nhú vầng Đông",
+  "viS021-0018": "Đào Phương Bình dịch"
+ }
+}

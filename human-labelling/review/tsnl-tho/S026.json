@@ -1,0 +1,433 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S026",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T05:33:20+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS026-0001"
+   ],
+   "pa": [
+    "viS026-0002"
+   ],
+   "dn": [
+    "viS026-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS026-0002"
+   ],
+   "pa": [
+    "viS026-0003"
+   ],
+   "dn": [
+    "viS026-0013"
+   ],
+   "dt": [
+    "viS026-0022"
+   ],
+   "score": 0.5714,
+   "posterior": 0.782,
+   "dn_post": 0.9433,
+   "dt_post": 0.9599,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS026-0003"
+   ],
+   "pa": [
+    "viS026-0004"
+   ],
+   "dn": [
+    "viS026-0014"
+   ],
+   "dt": [
+    "viS026-0023"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9862,
+   "dn_post": 0.9121,
+   "dt_post": 0.9466,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS026-0004"
+   ],
+   "pa": [
+    "viS026-0005"
+   ],
+   "dn": [
+    "viS026-0015"
+   ],
+   "dt": [
+    "viS026-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9178,
+   "dt_post": 0.934,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS026-0005"
+   ],
+   "pa": [
+    "viS026-0006"
+   ],
+   "dn": [
+    "viS026-0016"
+   ],
+   "dt": [
+    "viS026-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9298,
+   "dt_post": 0.9213,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS026-0006"
+   ],
+   "pa": [
+    "viS026-0007"
+   ],
+   "dn": [
+    "viS026-0017"
+   ],
+   "dt": [
+    "viS026-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9224,
+   "dt_post": 0.9095,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS026-0007"
+   ],
+   "pa": [
+    "viS026-0008"
+   ],
+   "dn": [
+    "viS026-0018"
+   ],
+   "dt": [
+    "viS026-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9239,
+   "dt_post": 0.9014,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS026-0008"
+   ],
+   "pa": [
+    "viS026-0009"
+   ],
+   "dn": [
+    "viS026-0019"
+   ],
+   "dt": [
+    "viS026-0028"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9373,
+   "dt_post": 0.8966,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS026-0009"
+   ],
+   "pa": [
+    "viS026-0010"
+   ],
+   "dn": [
+    "viS026-0020"
+   ],
+   "dt": [
+    "viS026-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9617,
+   "dt_post": 0.8967,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS026-0001",
+  "viS026-0011",
+  "viS026-0021",
+  "viS026-0030"
+ ],
+ "edits": {
+  "viS026-0015": "Xóm Bắc nhởn nhơ rơi vào bụng ngựa,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T05:32:20+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS026-0001"
+      ],
+      "pa": [
+       "viS026-0002"
+      ],
+      "dn": [
+       "viS026-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS026-0002"
+      ],
+      "pa": [
+       "viS026-0003"
+      ],
+      "dn": [
+       "viS026-0013"
+      ],
+      "dt": [
+       "viS026-0022"
+      ],
+      "score": 0.5714,
+      "posterior": 0.782,
+      "dn_post": 0.9433,
+      "dt_post": 0.9599,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS026-0003"
+      ],
+      "pa": [
+       "viS026-0004"
+      ],
+      "dn": [
+       "viS026-0014"
+      ],
+      "dt": [
+       "viS026-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9862,
+      "dn_post": 0.9121,
+      "dt_post": 0.9466,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS026-0004"
+      ],
+      "pa": [
+       "viS026-0005"
+      ],
+      "dn": [
+       "viS026-0015"
+      ],
+      "dt": [
+       "viS026-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9178,
+      "dt_post": 0.934,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS026-0005"
+      ],
+      "pa": [
+       "viS026-0006"
+      ],
+      "dn": [
+       "viS026-0016"
+      ],
+      "dt": [
+       "viS026-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9298,
+      "dt_post": 0.9213,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS026-0006"
+      ],
+      "pa": [
+       "viS026-0007"
+      ],
+      "dn": [
+       "viS026-0017"
+      ],
+      "dt": [
+       "viS026-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9224,
+      "dt_post": 0.9095,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS026-0007"
+      ],
+      "pa": [
+       "viS026-0008"
+      ],
+      "dn": [
+       "viS026-0018"
+      ],
+      "dt": [
+       "viS026-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9239,
+      "dt_post": 0.9014,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS026-0008"
+      ],
+      "pa": [
+       "viS026-0009"
+      ],
+      "dn": [
+       "viS026-0019"
+      ],
+      "dt": [
+       "viS026-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9373,
+      "dt_post": 0.8966,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS026-0009"
+      ],
+      "pa": [
+       "viS026-0010"
+      ],
+      "dn": [
+       "viS026-0020"
+      ],
+      "dt": [
+       "viS026-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9617,
+      "dt_post": 0.8967,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS026-0001",
+     "viS026-0011",
+     "viS026-0021",
+     "viS026-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS026-0001": "入塵",
+  "zhS026-0002": "迢迢闊入步塵來",
+  "zhS026-0003": "黃色眉頭鼎鼎開",
+  "zhS026-0004": "北里憂遊投馬腹",
+  "zhS026-0005": "東家散誕入驢胎",
+  "zhS026-0006": "金鞭打趁泥牛走",
+  "zhS026-0007": "鐵索牽抽石虎回",
+  "zhS026-0008": "自得一朝風解凍",
+  "zhS026-0009": "百花仍舊淚春臺",
+  "viS026-0001": "Phiên âm:",
+  "viS026-0002": "NHẬP TRẦN",
+  "viS026-0003": "Thiều thiều khoát bộ nhập trần lai,",
+  "viS026-0004": "Hoàng sắc my đầu đỉnh đỉnh khai.",
+  "viS026-0005": "Bắc lý ưu du đầu mã phúc,",
+  "viS026-0006": "Đông gia tán đản nhập lư thai.",
+  "viS026-0007": "Kim tiên đả sấn nê ngưu tẩu,",
+  "viS026-0008": "Thiết sách khiên trừu thạch hổ hồi.",
+  "viS026-0009": "Tự đắc nhất triêu phong giải đống,",
+  "viS026-0010": "Bách hoa nhưng cựu lệ xuân đài.",
+  "viS026-0011": "Dịch nghĩa:",
+  "viS026-0012": "VÀO VÒNG CÁT BỤI",
+  "viS026-0013": "Xăm xăm rộng bước đi vào chốn cát bụi,",
+  "viS026-0014": "Lông mi sắc vàng mạnh mẽ giương lên",
+  "viS026-0015": "Xóm Bắc nhỏ nhơ rơi vào bụng ngựa,",
+  "viS026-0016": "Nhà Đông tản mạn rúc vào thai lừa.",
+  "viS026-0017": "Roi vàng đánh đuổi con trâu đất đi,",
+  "viS026-0018": "Giây sắt dắt con hổ đá về.",
+  "viS026-0019": "Một sớm gió Đông thổi tan băng giá,",
+  "viS026-0020": "Trăm hoa như cũ reo trước gió xuân.",
+  "viS026-0021": "Dịch thơ:",
+  "viS026-0022": "Xăm xăm cát bụi bước vào vòng,",
+  "viS026-0023": "Vàng óng đầu mi, rướn rướn trông.",
+  "viS026-0024": "Bụng ngựa rong chơi, này xóm Bắc,",
+  "viS026-0025": "Thai lừa lạc bước, nọ nhà Đông.",
+  "viS026-0026": "Trâu bùn chạy tuốt, roi vàng đuổi,",
+  "viS026-0027": "Cọp đá lôi về, dây sắt dong.",
+  "viS026-0028": "Rồi một ngày mai băng giá hết,",
+  "viS026-0029": "Trăm hoa như cũ, gió xuân nồng",
+  "viS026-0030": "Huệ Chi dịch"
+ }
+}

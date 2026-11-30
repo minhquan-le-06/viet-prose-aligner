@@ -1,0 +1,392 @@
+{
+ "book": "tbung",
+ "sec": "T093",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T12:03:15+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT093-0001"
+   ],
+   "pa": [
+    "viT093-0002"
+   ],
+   "dn": [
+    "viT093-0013"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT093-0002"
+   ],
+   "pa": [
+    "viT093-0003"
+   ],
+   "dn": [
+    "viT093-0014"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT093-0003"
+   ],
+   "pa": [
+    "viT093-0004"
+   ],
+   "dn": [
+    "viT093-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9924,
+   "dn_post": 0.9596,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT093-0004"
+   ],
+   "pa": [
+    "viT093-0005"
+   ],
+   "dn": [
+    "viT093-0016"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9412,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT093-0005"
+   ],
+   "pa": [
+    "viT093-0006"
+   ],
+   "dn": [
+    "viT093-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9337,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT093-0006"
+   ],
+   "pa": [
+    "viT093-0007"
+   ],
+   "dn": [
+    "viT093-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9347,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT093-0007"
+   ],
+   "pa": [
+    "viT093-0008"
+   ],
+   "dn": [
+    "viT093-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9497,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT093-0008"
+   ],
+   "pa": [
+    "viT093-0009"
+   ],
+   "dn": [
+    "viT093-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9564,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT093-0009"
+   ],
+   "pa": [
+    "viT093-0010"
+   ],
+   "dn": [
+    "viT093-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9537,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT093-0010"
+   ],
+   "pa": [
+    "viT093-0011"
+   ],
+   "dn": [
+    "viT093-0022"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9667,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT093-0001",
+  "viT093-0012"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT093-0001",
+       "zhT093-0002"
+      ],
+      "pa": [
+       "viT093-0002",
+       "viT093-0003"
+      ],
+      "dn": [
+       "viT093-0013",
+       "viT093-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT093-0003"
+      ],
+      "pa": [
+       "viT093-0004"
+      ],
+      "dn": [
+       "viT093-0015"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9924,
+      "dn_post": 0.9596,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT093-0004"
+      ],
+      "pa": [
+       "viT093-0005"
+      ],
+      "dn": [
+       "viT093-0016"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9412,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT093-0005"
+      ],
+      "pa": [
+       "viT093-0006"
+      ],
+      "dn": [
+       "viT093-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9337,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT093-0006"
+      ],
+      "pa": [
+       "viT093-0007"
+      ],
+      "dn": [
+       "viT093-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9347,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT093-0007"
+      ],
+      "pa": [
+       "viT093-0008"
+      ],
+      "dn": [
+       "viT093-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9497,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT093-0008"
+      ],
+      "pa": [
+       "viT093-0009"
+      ],
+      "dn": [
+       "viT093-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9564,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT093-0009"
+      ],
+      "pa": [
+       "viT093-0010"
+      ],
+      "dn": [
+       "viT093-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9537,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT093-0010"
+      ],
+      "pa": [
+       "viT093-0011"
+      ],
+      "dn": [
+       "viT093-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9667,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT093-0001",
+     "viT093-0012"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT093-0001": "立春",
+  "zhT093-0002": "光興癸未作以下",
+  "zhT093-0003": "陽律初回斗指寅",
+  "zhT093-0004": "東郊歌舞喜迎春",
+  "zhT093-0005": "土牛鞭了寒威辟",
+  "zhT093-0006": "彩燕飛來暖氣均",
+  "zhT093-0007": "氣合和同天地道",
+  "zhT093-0008": "詔施寬大帝王仁",
+  "zhT093-0009": "微臣愧乏規詞帖",
+  "zhT093-0010": "願效華封祝聖人",
+  "viT093-0001": "Phiên âm:",
+  "viT093-0002": "LẬP XUÂN",
+  "viT093-0003": "(Quang Hưng, Quý mùi tác dĩ hạ)",
+  "viT093-0004": "Dương luật sơ hồi đầu chỉ dần,",
+  "viT093-0005": "Đông giao ca vũ hỉ nghênh xuân.",
+  "viT093-0006": "Thổ ngưu tiên liễu hàn uy tích,",
+  "viT093-0007": "Thái yến phi lai noãn khí quân.",
+  "viT093-0008": "Khí hợp hòa đồng thiên địa đạo,",
+  "viT093-0009": "Chiếu thi khoan đại đế vương nhân.",
+  "viT093-0010": "Vi thần quý phạp quy từ thiếp,",
+  "viT093-0011": "Nguyện hiệu Hoa phong chúc thánh nhân.",
+  "viT093-0012": "Dịch nghĩa:",
+  "viT093-0013": "LẬP XUÂN",
+  "viT093-0014": "(Sáng tác từ năm Quý mùi, niên hiệu Quang Hưng 1583 trở về sau)",
+  "viT093-0015": "Khí dương bắt đầu trở về, sao Bắc đầu chỉ cung dần,",
+  "viT093-0016": "Vui ca múa đón xuân ở phía đông thành.",
+  "viT093-0017": "Lễ đánh roi trâu đất vừa xong, khí lạnh xua tan,",
+  "viT093-0018": "Chim yến đẹp bay về, hơi ấm điều hòa khắp chốn.",
+  "viT093-0019": "Khí hợp hòa đồng cái đạo của trời đất,",
+  "viT093-0020": "Chiếu ban ra tỏ rõ đức nhân khoan hòa rộng lớn của bậc đế vương.",
+  "viT093-0021": "Bề tôi nhỏ mọn, thẹn vì còn thiếu tờ tâu mưu kế,",
+  "viT093-0022": "Nguyện bắt chước bề tôi nơi Hoa phong cung chúc thánh nhân."
+ }
+}

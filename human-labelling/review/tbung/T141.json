@@ -1,0 +1,475 @@
+{
+ "book": "tbung",
+ "sec": "T141",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T12:03:15+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT141-0001"
+   ],
+   "pa": [
+    "viT141-0002"
+   ],
+   "dn": [
+    "viT141-0014"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT141-0002"
+   ],
+   "pa": [
+    "viT141-0003"
+   ],
+   "dn": [],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT141-0003"
+   ],
+   "pa": [
+    "viT141-0004"
+   ],
+   "dn": [],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT141-0004"
+   ],
+   "pa": [
+    "viT141-0005"
+   ],
+   "dn": [
+    "viT141-0017"
+   ],
+   "dt": [
+    "viT141-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.6383,
+   "dt_post": 0.9652,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT141-0005"
+   ],
+   "pa": [
+    "viT141-0006"
+   ],
+   "dn": [
+    "viT141-0018"
+   ],
+   "dt": [
+    "viT141-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9504,
+   "dt_post": 0.963,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT141-0006"
+   ],
+   "pa": [
+    "viT141-0007"
+   ],
+   "dn": [
+    "viT141-0019"
+   ],
+   "dt": [
+    "viT141-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9492,
+   "dt_post": 0.9597,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT141-0007"
+   ],
+   "pa": [
+    "viT141-0008"
+   ],
+   "dn": [
+    "viT141-0020"
+   ],
+   "dt": [
+    "viT141-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9546,
+   "dt_post": 0.9573,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT141-0008"
+   ],
+   "pa": [
+    "viT141-0009"
+   ],
+   "dn": [
+    "viT141-0021"
+   ],
+   "dt": [
+    "viT141-0030"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.96,
+   "dt_post": 0.9525,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT141-0009"
+   ],
+   "pa": [
+    "viT141-0010"
+   ],
+   "dn": [
+    "viT141-0022"
+   ],
+   "dt": [
+    "viT141-0031"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9661,
+   "dt_post": 0.9539,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT141-0010"
+   ],
+   "pa": [
+    "viT141-0011"
+   ],
+   "dn": [
+    "viT141-0023"
+   ],
+   "dt": [
+    "viT141-0032"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9734,
+   "dt_post": 0.9563,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT141-0011"
+   ],
+   "pa": [
+    "viT141-0012"
+   ],
+   "dn": [
+    "viT141-0024"
+   ],
+   "dt": [
+    "viT141-0033"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9742,
+   "dt_post": 0.9608,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT141-0001",
+  "viT141-0013",
+  "viT141-0016",
+  "viT141-0025",
+  "viT141-0034",
+  "viT141-0015"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT141-0001",
+       "zhT141-0002",
+       "zhT141-0003"
+      ],
+      "pa": [
+       "viT141-0002",
+       "viT141-0003",
+       "viT141-0004"
+      ],
+      "dn": [
+       "viT141-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT141-0004"
+      ],
+      "pa": [
+       "viT141-0005"
+      ],
+      "dn": [
+       "viT141-0017"
+      ],
+      "dt": [
+       "viT141-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.6383,
+      "dt_post": 0.9652,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT141-0005"
+      ],
+      "pa": [
+       "viT141-0006"
+      ],
+      "dn": [
+       "viT141-0018"
+      ],
+      "dt": [
+       "viT141-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9504,
+      "dt_post": 0.963,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT141-0006"
+      ],
+      "pa": [
+       "viT141-0007"
+      ],
+      "dn": [
+       "viT141-0019"
+      ],
+      "dt": [
+       "viT141-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9492,
+      "dt_post": 0.9597,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT141-0007"
+      ],
+      "pa": [
+       "viT141-0008"
+      ],
+      "dn": [
+       "viT141-0020"
+      ],
+      "dt": [
+       "viT141-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9546,
+      "dt_post": 0.9573,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT141-0008"
+      ],
+      "pa": [
+       "viT141-0009"
+      ],
+      "dn": [
+       "viT141-0021"
+      ],
+      "dt": [
+       "viT141-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.96,
+      "dt_post": 0.9525,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT141-0009"
+      ],
+      "pa": [
+       "viT141-0010"
+      ],
+      "dn": [
+       "viT141-0022"
+      ],
+      "dt": [
+       "viT141-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9661,
+      "dt_post": 0.9539,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT141-0010"
+      ],
+      "pa": [
+       "viT141-0011"
+      ],
+      "dn": [
+       "viT141-0023"
+      ],
+      "dt": [
+       "viT141-0032"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9734,
+      "dt_post": 0.9563,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT141-0011"
+      ],
+      "pa": [
+       "viT141-0012"
+      ],
+      "dn": [
+       "viT141-0024"
+      ],
+      "dt": [
+       "viT141-0033"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9742,
+      "dt_post": 0.9608,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT141-0001",
+     "viT141-0013",
+     "viT141-0016",
+     "viT141-0025",
+     "viT141-0034",
+     "viT141-0015"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT141-0001": "贈安南國使臣二首",
+  "zhT141-0002": "李芝峰",
+  "zhT141-0003": "其一",
+  "zhT141-0004": "萬里來從瘴癘鄉",
+  "zhT141-0005": "遠憑重譯謁君王",
+  "zhT141-0006": "提封漢代新銅柱",
+  "zhT141-0007": "貢獻周家舊越裳",
+  "zhT141-0008": "山出異形饒象骨",
+  "zhT141-0009": "地蒸靈氣產龍香",
+  "zhT141-0010": "即今中國逢神聖",
+  "zhT141-0011": "千載風恬波不揚",
+  "viT141-0001": "Phiên âm:",
+  "viT141-0002": "TẶNG AN NAM QUỐC SỨ THẦN (NHỊ THỦ)",
+  "viT141-0003": "Lý Chi Phong",
+  "viT141-0004": "NHẤT",
+  "viT141-0005": "Vạn lý lai tòng chướng lệ hương,",
+  "viT141-0006": "Viễn bằng trùng dịch yết quân vương.",
+  "viT141-0007": "Đề phong Hán đại tân đồng trụ,",
+  "viT141-0008": "Cống hiến Chu gia cựu Việt Thường.",
+  "viT141-0009": "Sơn xuất dị hình nhiêu tượng cốt,",
+  "viT141-0010": "Địa chưng linh khí sản long hương.",
+  "viT141-0011": "Tức kim Trung Quốc phùng thần thánh,",
+  "viT141-0012": "Thiên tải phong điểm ba bất dương.",
+  "viT141-0013": "Dịch nghĩa:",
+  "viT141-0014": "TẶNG SỨ THẦN NƯỚC AN NAM (HAI BÀI)",
+  "viT141-0015": "Lý Chi Phong",
+  "viT141-0016": "BÀI MỘT",
+  "viT141-0017": "Ngài từ nơi lam chướng xa xôi muôn dặm tới,",
+  "viT141-0018": "Từ xa tới yết kiến thiên tử phải nhờ ba lần phiên dịch.",
+  "viT141-0019": "Cột đồng mới dựng đời Hán để ghi rõ biên giới,",
+  "viT141-0020": "Nước Việt Thường xưa từng sang cống hiến nhà Chu.",
+  "viT141-0021": "Núi quê ngài hình dáng lạ kỳ, có nhiều ngà voi đẹp,",
+  "viT141-0022": "Đất bốc khí thiêng, sinh ra long diên hương.",
+  "viT141-0023": "Mừng nay Trung Quốc có đấng thiên tử thần thánh,",
+  "viT141-0024": "Nghìn năm gió lặng, biển không nổi ba đào.",
+  "viT141-0025": "Dịch thơ:",
+  "viT141-0026": "Sơn lam muôn dặm quạnh hiu,",
+  "viT141-0027": "Trải bao nhiêu trạm tới triều quân vương.",
+  "viT141-0028": "Cột đồng Hán dựng phong cương,",
+  "viT141-0029": "Cống nghi Chu gọi Việt Thường từ xưa.",
+  "viT141-0030": "Đất thiêng non lạ không vừa,",
+  "viT141-0031": "Non nhiều tượng cốt đất thừa long hương.",
+  "viT141-0032": "Mừng đây gặp buổi thánh vương,",
+  "viT141-0033": "Gió êm biển lặng lại càng thêm vui.",
+  "viT141-0034": "Trần Văn Giáp dịch"
+ }
+}

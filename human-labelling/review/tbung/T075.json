@@ -1,0 +1,351 @@
+{
+ "book": "tbung",
+ "sec": "T075",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T12:03:15+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT075-0001"
+   ],
+   "pa": [
+    "viT075-0002"
+   ],
+   "dn": [
+    "viT075-0009"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT075-0002"
+   ],
+   "pa": [
+    "viT075-0003"
+   ],
+   "dn": [
+    "viT075-0010"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT075-0003"
+   ],
+   "pa": [
+    "viT075-0004"
+   ],
+   "dn": [
+    "viT075-0011"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9253,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT075-0004"
+   ],
+   "pa": [
+    "viT075-0005"
+   ],
+   "dn": [
+    "viT075-0012"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9169,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT075-0005"
+   ],
+   "pa": [
+    "viT075-0006"
+   ],
+   "dn": [
+    "viT075-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9218,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT075-0006"
+   ],
+   "pa": [
+    "viT075-0007"
+   ],
+   "dn": [
+    "viT075-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9372,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT075-0001",
+  "viT075-0008"
+ ],
+ "edits": {
+  "viT075-0011": "Làm nhiều điều thiện thì nhiều phúc, làm nhiều điều ác thì bị nhiều tai ương,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT075-0001",
+       "zhT075-0002"
+      ],
+      "pa": [
+       "viT075-0002",
+       "viT075-0003"
+      ],
+      "dn": [
+       "viT075-0009",
+       "viT075-0010"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT075-0003"
+      ],
+      "pa": [
+       "viT075-0004"
+      ],
+      "dn": [
+       "viT075-0011"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9253,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT075-0004"
+      ],
+      "pa": [
+       "viT075-0005"
+      ],
+      "dn": [
+       "viT075-0012"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9169,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT075-0005"
+      ],
+      "pa": [
+       "viT075-0006"
+      ],
+      "dn": [
+       "viT075-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9218,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT075-0006"
+      ],
+      "pa": [
+       "viT075-0007"
+      ],
+      "dn": [
+       "viT075-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9372,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT075-0001",
+     "viT075-0008"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT075-0001",
+       "zhT075-0002"
+      ],
+      "pa": [
+       "viT075-0002",
+       "viT075-0003"
+      ],
+      "dn": [
+       "viT075-0009",
+       "viT075-0010"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT075-0003"
+      ],
+      "pa": [
+       "viT075-0004"
+      ],
+      "dn": [
+       "viT075-0011"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9253,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT075-0004"
+      ],
+      "pa": [
+       "viT075-0005"
+      ],
+      "dn": [
+       "viT075-0012"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9169,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT075-0005"
+      ],
+      "pa": [
+       "viT075-0006"
+      ],
+      "dn": [
+       "viT075-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9218,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT075-0006"
+      ],
+      "pa": [
+       "viT075-0007"
+      ],
+      "dn": [
+       "viT075-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9372,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT075-0001",
+     "viT075-0008"
+    ],
+    "edits": {
+     "viT075-0011": "Làm nhiều điều thiện thì nhiều phúc, làm nhiều điều ác thì bị nhiều tai ương,"
+    },
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT075-0001": "閑中偶興四首",
+  "zhT075-0002": "其二",
+  "zhT075-0003": "積善餘慶惡餘殃",
+  "zhT075-0004": "毫髮無差理是常",
+  "zhT075-0005": "陽長陰衰何世道",
+  "zhT075-0006": "蒼蒼不是古蒼蒼",
+  "viT075-0001": "Phiên âm:",
+  "viT075-0002": "NHÀN TRUNG NGẪU HỨNG (TỨ THỦ)",
+  "viT075-0003": "KỲ NHỊ",
+  "viT075-0004": "Tích thiện dư khương ác dư ương,",
+  "viT075-0005": "Hào phát vô sai lý thị thường.",
+  "viT075-0006": "Dương trưởng âm suy hà thế đạo?",
+  "viT075-0007": "Thương thương bất thị cổ thương thương.",
+  "viT075-0008": "Dịch nghĩa:",
+  "viT075-0009": "CHỢT HỨNG LÀM THƠ TRONG LÚC NHÀN (BỐN BÀI)",
+  "viT075-0010": "BÀI HAI",
+  "viT075-0011": "Làm nhiều điều thiện thì nhiều phúc, làm nhiều điều ác thì bị nhiều tai ương.",
+  "viT075-0012": "Đó là lẽ thường, chẳng sai tý nào cả.",
+  "viT075-0013": "Thế đạo gì mà lại âm trưởng dương suy?",
+  "viT075-0014": "Trời xanh (bây giờ) quả không phải là trời xanh thời xưa."
+ }
+}

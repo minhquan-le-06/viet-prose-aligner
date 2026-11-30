@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T010",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T15:57:59+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT010-0001"
+   ],
+   "pa": [
+    "viT010-0002"
+   ],
+   "dn": [
+    "viT010-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT010-0002"
+   ],
+   "pa": [
+    "viT010-0003"
+   ],
+   "dn": [
+    "viT010-0013"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9584,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT010-0003"
+   ],
+   "pa": [
+    "viT010-0004"
+   ],
+   "dn": [
+    "viT010-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9343,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT010-0004"
+   ],
+   "pa": [
+    "viT010-0005"
+   ],
+   "dn": [
+    "viT010-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9116,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT010-0005"
+   ],
+   "pa": [
+    "viT010-0006"
+   ],
+   "dn": [
+    "viT010-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9045,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT010-0006"
+   ],
+   "pa": [
+    "viT010-0007"
+   ],
+   "dn": [
+    "viT010-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9022,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT010-0007"
+   ],
+   "pa": [
+    "viT010-0008"
+   ],
+   "dn": [
+    "viT010-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9196,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT010-0008"
+   ],
+   "pa": [
+    "viT010-0009"
+   ],
+   "dn": [
+    "viT010-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9435,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT010-0009"
+   ],
+   "pa": [
+    "viT010-0010"
+   ],
+   "dn": [
+    "viT010-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9678,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT010-0001",
+  "viT010-0011"
+ ],
+ "edits": {
+  "viT010-0003": "Văn tinh cửu dĩ hiện Phùng thôn,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T15:57:59+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT010-0001"
+      ],
+      "pa": [
+       "viT010-0002"
+      ],
+      "dn": [
+       "viT010-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT010-0002"
+      ],
+      "pa": [
+       "viT010-0003"
+      ],
+      "dn": [
+       "viT010-0013"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9584,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT010-0003"
+      ],
+      "pa": [
+       "viT010-0004"
+      ],
+      "dn": [
+       "viT010-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9343,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT010-0004"
+      ],
+      "pa": [
+       "viT010-0005"
+      ],
+      "dn": [
+       "viT010-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9116,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT010-0005"
+      ],
+      "pa": [
+       "viT010-0006"
+      ],
+      "dn": [
+       "viT010-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9045,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT010-0006"
+      ],
+      "pa": [
+       "viT010-0007"
+      ],
+      "dn": [
+       "viT010-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9022,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT010-0007"
+      ],
+      "pa": [
+       "viT010-0008"
+      ],
+      "dn": [
+       "viT010-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9196,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT010-0008"
+      ],
+      "pa": [
+       "viT010-0009"
+      ],
+      "dn": [
+       "viT010-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9435,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT010-0009"
+      ],
+      "pa": [
+       "viT010-0010"
+      ],
+      "dn": [
+       "viT010-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9678,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT010-0001",
+     "viT010-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT010-0001": "其三",
+  "zhT010-0002": "文星久已現馮村",
+  "zhT010-0003": "應爲吾家耀福門",
+  "zhT010-0004": "父子相傳儒是業",
+  "zhT010-0005": "古今不變道常存",
+  "zhT010-0006": "青氈業繼家聲舊",
+  "zhT010-0007": "白日歡承綵色溫",
+  "zhT010-0008": "天意至公無厚薄",
+  "zhT010-0009": "只留福做我兒孫",
+  "viT010-0001": "Phiên âm:",
+  "viT010-0002": "KỲ TAM",
+  "viT010-0003": "Văn tinh cửu dị hiện Phùng thôn,",
+  "viT010-0004": "Ưng vị ngô gia diệu phúc môn.",
+  "viT010-0005": "Phụ tử tương truyền Nho thị nghiệp,",
+  "viT010-0006": "Cổ kim bất biến đạo thường tồn.",
+  "viT010-0007": "Thanh chiên nghiệp kế gia thanh cựu,",
+  "viT010-0008": "Bạch nhật hoan thừa thái sắc ôn.",
+  "viT010-0009": "Thiên ý chí công vô hậu bạc,",
+  "viT010-0010": "Chỉ lưu phúc tố ngã nhi tôn.",
+  "viT010-0011": "Dịch nghĩa:",
+  "viT010-0012": "BÀI BA",
+  "viT010-0013": "Văn tinh lâu nay đã hiện ở làng Bùng,",
+  "viT010-0014": "Nên vì nhà ta soi sáng cửa phúc.",
+  "viT010-0015": "Cha con nối nhau truyền nghiệp Nho gia,",
+  "viT010-0016": "Đạo còn mãi xưa nay không biến đổi.",
+  "viT010-0017": "Cái nệm lông xanh nối nghiệp cha ông, nếp nhà theo lối cũ,",
+  "viT010-0018": "Ngày sáng rõ, vui lòng cha mẹ, đượm vẻ vui tươi.",
+  "viT010-0019": "Ý trời rất công bằng, không hậu bạc với ai cả,",
+  "viT010-0020": "Chỉ để phúc lại cho con cháu làm nên mà thôi."
+ }
+}

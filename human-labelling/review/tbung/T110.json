@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T110",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:43:35+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT110-0001"
+   ],
+   "pa": [
+    "viT110-0002"
+   ],
+   "dn": [
+    "viT110-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT110-0002"
+   ],
+   "pa": [
+    "viT110-0003"
+   ],
+   "dn": [
+    "viT110-0013"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9614,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT110-0003"
+   ],
+   "pa": [
+    "viT110-0004"
+   ],
+   "dn": [
+    "viT110-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9621,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT110-0004"
+   ],
+   "pa": [
+    "viT110-0005"
+   ],
+   "dn": [
+    "viT110-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.9621,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT110-0005"
+   ],
+   "pa": [
+    "viT110-0006"
+   ],
+   "dn": [
+    "viT110-0016"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9588,
+   "dn_post": 0.9586,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT110-0006"
+   ],
+   "pa": [
+    "viT110-0007"
+   ],
+   "dn": [
+    "viT110-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9937,
+   "dn_post": 0.9577,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT110-0007"
+   ],
+   "pa": [
+    "viT110-0008"
+   ],
+   "dn": [
+    "viT110-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9603,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT110-0008"
+   ],
+   "pa": [
+    "viT110-0009"
+   ],
+   "dn": [
+    "viT110-0019"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9675,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT110-0009"
+   ],
+   "pa": [
+    "viT110-0010"
+   ],
+   "dn": [
+    "viT110-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9753,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT110-0001",
+  "viT110-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT110-0001": "騶虞",
+  "zhT110-0002": "鬣角吾知馬與牛",
+  "zhT110-0003": "獸名誰識有騶虞",
+  "zhT110-0004": "質同於虎文非虎",
+  "zhT110-0005": "形類乎貙性異貙",
+  "zhT110-0006": "近被侯邦仁徧及",
+  "zhT110-0007": "遠霑王者德旁敷",
+  "zhT110-0008": "毛蟲若論誰堪比",
+  "zhT110-0009": "惟有麒麟可並驅",
+  "viT110-0001": "Phiên âm:",
+  "viT110-0002": "SÔ NGU",
+  "viT110-0003": "Lạp giốc ngô tri mã dữ ngưu,",
+  "viT110-0004": "Thú danh thùy thức hữu sô ngu.",
+  "viT110-0005": "Chất đồng ư hổ văn phi hổ,",
+  "viT110-0006": "Hình loại hồ chu tính dị chu.",
+  "viT110-0007": "Cận bị hầu bang nhân biến cập,",
+  "viT110-0008": "Viễn chiêm vương giả đức bàng phu.",
+  "viT110-0009": "Mao trùng nhược luận thùy kham tỉ,",
+  "viT110-0010": "Duy hữu kỳ lân khả tịnh khu.",
+  "viT110-0011": "Dịch nghĩa:",
+  "viT110-0012": "CON SÔ NGU",
+  "viT110-0013": "Ta biết loài có bờm và loài có sừng là ngựa và trâu,",
+  "viT110-0014": "Tên loại thú mấy ai biết có con sô ngu.",
+  "viT110-0015": "Chất giống hổ mà vằn không phải hổ,",
+  "viT110-0016": "Hình giống báo mà tính lại khác báo.",
+  "viT110-0017": "Gần thì nhân từ thấm khắp các chư hầu,",
+  "viT110-0018": "Xa thì đức độ tỏa đến đấng vương giả.",
+  "viT110-0019": "Nếu bàn về mao trùng thì loài nào sánh được?",
+  "viT110-0020": "Chỉ có kỳ lân có thể cùng sánh bước."
+ }
+}

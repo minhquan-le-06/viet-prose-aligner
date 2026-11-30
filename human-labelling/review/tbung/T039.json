@@ -1,0 +1,326 @@
+{
+ "book": "tbung",
+ "sec": "T039",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT039-0001"
+   ],
+   "pa": [
+    "viT039-0002"
+   ],
+   "dn": [
+    "viT039-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT039-0002"
+   ],
+   "pa": [
+    "viT039-0003"
+   ],
+   "dn": [
+    "viT039-0009"
+   ],
+   "dt": [],
+   "score": 0.7692,
+   "posterior": 0.9754,
+   "dn_post": 0.9276,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT039-0003"
+   ],
+   "pa": [
+    "viT039-0004"
+   ],
+   "dn": [
+    "viT039-0010"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9939,
+   "dn_post": 0.9174,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT039-0004"
+   ],
+   "pa": [
+    "viT039-0005"
+   ],
+   "dn": [
+    "viT039-0011"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9177,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT039-0005"
+   ],
+   "pa": [
+    "viT039-0006"
+   ],
+   "dn": [
+    "viT039-0012"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9258,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT039-0001",
+  "viT039-0007"
+ ],
+ "edits": {
+  "viT039-0002": "THU THIÊN VÃN DIỂU NGẪU THÀNH",
+  "viT039-0003": "Đạm đạm trường không điểm điểm vân,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT039-0001"
+      ],
+      "pa": [
+       "viT039-0002"
+      ],
+      "dn": [
+       "viT039-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT039-0002"
+      ],
+      "pa": [
+       "viT039-0003"
+      ],
+      "dn": [
+       "viT039-0009"
+      ],
+      "dt": [],
+      "score": 0.7692,
+      "posterior": 0.9754,
+      "dn_post": 0.9276,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT039-0003"
+      ],
+      "pa": [
+       "viT039-0004"
+      ],
+      "dn": [
+       "viT039-0010"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9939,
+      "dn_post": 0.9174,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT039-0004"
+      ],
+      "pa": [
+       "viT039-0005"
+      ],
+      "dn": [
+       "viT039-0011"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9177,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT039-0005"
+      ],
+      "pa": [
+       "viT039-0006"
+      ],
+      "dn": [
+       "viT039-0012"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9258,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT039-0001",
+     "viT039-0007"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT039-0001"
+      ],
+      "pa": [
+       "viT039-0002"
+      ],
+      "dn": [
+       "viT039-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT039-0002"
+      ],
+      "pa": [
+       "viT039-0003"
+      ],
+      "dn": [
+       "viT039-0009"
+      ],
+      "dt": [],
+      "score": 0.7692,
+      "posterior": 0.9754,
+      "dn_post": 0.9276,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT039-0003"
+      ],
+      "pa": [
+       "viT039-0004"
+      ],
+      "dn": [
+       "viT039-0010"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9939,
+      "dn_post": 0.9174,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT039-0004"
+      ],
+      "pa": [
+       "viT039-0005"
+      ],
+      "dn": [
+       "viT039-0011"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9177,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT039-0005"
+      ],
+      "pa": [
+       "viT039-0006"
+      ],
+      "dn": [
+       "viT039-0012"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9258,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT039-0001",
+     "viT039-0007"
+    ],
+    "edits": {
+     "viT039-0002": "THU THIÊN VÃN DIỂU NGẪU THÀNH"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT039-0001": "秋天晚眺偶成",
+  "zhT039-0002": "淡淡長空點點雲",
+  "zhT039-0003": "鴻飛燕舞總紛繽",
+  "zhT039-0004": "望來最愛寒潭水",
+  "zhT039-0005": "徹底渾無一點塵",
+  "viT039-0001": "Phiên âm:",
+  "viT039-0002": "THU THIÊN VĂN DIỄU NGẪU THÀNH",
+  "viT039-0003": "Đạm đạm trường không điểm viện,",
+  "viT039-0004": "Hồng phi yến vũ tổng phân tân.",
+  "viT039-0005": "Vọng lai tối ái hàn đàm thủy,",
+  "viT039-0006": "Triệt để hồn vô nhất điểm trần.",
+  "viT039-0007": "Dịch nghĩa:",
+  "viT039-0008": "CHIỀU THU NGẮM CẢNH BẤT CHỢT THÀNH THƠ",
+  "viT039-0009": "Trời xa nhàn nhạt, mây từng đám từng đám lãng đãng trôi,",
+  "viT039-0010": "Chim hồng bay, chim én lượn, thật tơi bời tán loạn.",
+  "viT039-0011": "Trông lại chỗ đầm nước trong xanh thật là đáng yêu,",
+  "viT039-0012": "Trong suốt đến đáy, tuyệt nhiên không mảy bụi."
+ }
+}

@@ -1,0 +1,1665 @@
+{
+ "book": "tbung",
+ "sec": "T072",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T12:03:15+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT072-0001"
+   ],
+   "pa": [
+    "viT072-0002"
+   ],
+   "dn": [
+    "viT072-0013"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT072-0002"
+   ],
+   "pa": [
+    "viT072-0003"
+   ],
+   "dn": [
+    "viT072-0014"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT072-0003"
+   ],
+   "pa": [
+    "viT072-0004"
+   ],
+   "dn": [
+    "viT072-0015"
+   ],
+   "dt": [
+    "viT072-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9626,
+   "dt_post": 0.9776,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT072-0004"
+   ],
+   "pa": [
+    "viT072-0005"
+   ],
+   "dn": [
+    "viT072-0016"
+   ],
+   "dt": [
+    "viT072-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9619,
+   "dt_post": 0.9717,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT072-0005"
+   ],
+   "pa": [
+    "viT072-0006"
+   ],
+   "dn": [
+    "viT072-0017"
+   ],
+   "dt": [
+    "viT072-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9661,
+   "dt_post": 0.9649,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT072-0006"
+   ],
+   "pa": [
+    "viT072-0007"
+   ],
+   "dn": [
+    "viT072-0018"
+   ],
+   "dt": [
+    "viT072-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9709,
+   "dt_post": 0.9575,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT072-0007"
+   ],
+   "pa": [
+    "viT072-0008"
+   ],
+   "dn": [
+    "viT072-0019"
+   ],
+   "dt": [
+    "viT072-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9712,
+   "dt_post": 0.9522,
+   "flag": "",
+   "note": "Sách in đảo câu 5–6 ở Dịch thơ để hiệp vần; đã chỉnh khớp Hán"
+  },
+  {
+   "zh": [
+    "zhT072-0008"
+   ],
+   "pa": [
+    "viT072-0009"
+   ],
+   "dn": [
+    "viT072-0020"
+   ],
+   "dt": [
+    "viT072-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9739,
+   "dt_post": 0.9523,
+   "flag": "",
+   "note": "Sách in đảo câu 5–6 ở Dịch thơ để hiệp vần; đã chỉnh khớp Hán"
+  },
+  {
+   "zh": [
+    "zhT072-0009"
+   ],
+   "pa": [
+    "viT072-0010"
+   ],
+   "dn": [
+    "viT072-0021"
+   ],
+   "dt": [
+    "viT072-0030"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9785,
+   "dt_post": 0.9573,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT072-0010"
+   ],
+   "pa": [
+    "viT072-0011"
+   ],
+   "dn": [
+    "viT072-0022"
+   ],
+   "dt": [
+    "viT072-0031"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9801,
+   "dt_post": 0.9641,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT072-0001",
+  "viT072-0012",
+  "viT072-0023",
+  "viT072-0032"
+ ],
+ "edits": {
+  "zhT072-0001": "營中除夕",
+  "viT072-0015": "Đời cổ gọi đêm ba mươi tết là đêm trừ tịch, do đó mà thành tên,",
+  "viT072-0028": "Đầy đủ ân uy, lệnh luật nghiêm.",
+  "viT072-0029": "Sẻ chia đắng ngọt, quân tình thắm,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT072-0001",
+       "zhT072-0002"
+      ],
+      "pa": [
+       "viT072-0002",
+       "viT072-0003"
+      ],
+      "dn": [
+       "viT072-0013",
+       "viT072-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0003"
+      ],
+      "pa": [
+       "viT072-0004"
+      ],
+      "dn": [
+       "viT072-0015"
+      ],
+      "dt": [
+       "viT072-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9626,
+      "dt_post": 0.9776,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0004"
+      ],
+      "pa": [
+       "viT072-0005"
+      ],
+      "dn": [
+       "viT072-0016"
+      ],
+      "dt": [
+       "viT072-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9619,
+      "dt_post": 0.9717,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0005"
+      ],
+      "pa": [
+       "viT072-0006"
+      ],
+      "dn": [
+       "viT072-0017"
+      ],
+      "dt": [
+       "viT072-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9661,
+      "dt_post": 0.9649,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0006"
+      ],
+      "pa": [
+       "viT072-0007"
+      ],
+      "dn": [
+       "viT072-0018"
+      ],
+      "dt": [
+       "viT072-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9709,
+      "dt_post": 0.9575,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0007"
+      ],
+      "pa": [
+       "viT072-0008"
+      ],
+      "dn": [
+       "viT072-0019"
+      ],
+      "dt": [
+       "viT072-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9712,
+      "dt_post": 0.9522,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0008"
+      ],
+      "pa": [
+       "viT072-0009"
+      ],
+      "dn": [
+       "viT072-0020"
+      ],
+      "dt": [
+       "viT072-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9739,
+      "dt_post": 0.9523,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0009"
+      ],
+      "pa": [
+       "viT072-0010"
+      ],
+      "dn": [
+       "viT072-0021"
+      ],
+      "dt": [
+       "viT072-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9785,
+      "dt_post": 0.9573,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0010"
+      ],
+      "pa": [
+       "viT072-0011"
+      ],
+      "dn": [
+       "viT072-0022"
+      ],
+      "dt": [
+       "viT072-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9801,
+      "dt_post": 0.9641,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT072-0001",
+     "viT072-0012",
+     "viT072-0023",
+     "viT072-0032"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT072-0001",
+       "zhT072-0002"
+      ],
+      "pa": [
+       "viT072-0002",
+       "viT072-0003"
+      ],
+      "dn": [
+       "viT072-0013",
+       "viT072-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0003"
+      ],
+      "pa": [
+       "viT072-0004"
+      ],
+      "dn": [
+       "viT072-0015"
+      ],
+      "dt": [
+       "viT072-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9626,
+      "dt_post": 0.9776,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0004"
+      ],
+      "pa": [
+       "viT072-0005"
+      ],
+      "dn": [
+       "viT072-0016"
+      ],
+      "dt": [
+       "viT072-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9619,
+      "dt_post": 0.9717,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0005"
+      ],
+      "pa": [
+       "viT072-0006"
+      ],
+      "dn": [
+       "viT072-0017"
+      ],
+      "dt": [
+       "viT072-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9661,
+      "dt_post": 0.9649,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0006"
+      ],
+      "pa": [
+       "viT072-0007"
+      ],
+      "dn": [
+       "viT072-0018"
+      ],
+      "dt": [
+       "viT072-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9709,
+      "dt_post": 0.9575,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0007"
+      ],
+      "pa": [
+       "viT072-0008"
+      ],
+      "dn": [
+       "viT072-0019"
+      ],
+      "dt": [
+       "viT072-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9712,
+      "dt_post": 0.9522,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0008"
+      ],
+      "pa": [
+       "viT072-0009"
+      ],
+      "dn": [
+       "viT072-0020"
+      ],
+      "dt": [
+       "viT072-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9739,
+      "dt_post": 0.9523,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0009"
+      ],
+      "pa": [
+       "viT072-0010"
+      ],
+      "dn": [
+       "viT072-0021"
+      ],
+      "dt": [
+       "viT072-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9785,
+      "dt_post": 0.9573,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0010"
+      ],
+      "pa": [
+       "viT072-0011"
+      ],
+      "dn": [
+       "viT072-0022"
+      ],
+      "dt": [
+       "viT072-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9801,
+      "dt_post": 0.9641,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT072-0001",
+     "viT072-0012",
+     "viT072-0023",
+     "viT072-0032"
+    ],
+    "edits": {
+     "zhT072-0001": "營中除夕"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT072-0001",
+       "zhT072-0002"
+      ],
+      "pa": [
+       "viT072-0002",
+       "viT072-0003"
+      ],
+      "dn": [
+       "viT072-0013",
+       "viT072-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0003"
+      ],
+      "pa": [
+       "viT072-0004"
+      ],
+      "dn": [
+       "viT072-0015"
+      ],
+      "dt": [
+       "viT072-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9626,
+      "dt_post": 0.9776,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0004"
+      ],
+      "pa": [
+       "viT072-0005"
+      ],
+      "dn": [
+       "viT072-0016"
+      ],
+      "dt": [
+       "viT072-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9619,
+      "dt_post": 0.9717,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0005"
+      ],
+      "pa": [
+       "viT072-0006"
+      ],
+      "dn": [
+       "viT072-0017"
+      ],
+      "dt": [
+       "viT072-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9661,
+      "dt_post": 0.9649,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0006"
+      ],
+      "pa": [
+       "viT072-0007"
+      ],
+      "dn": [
+       "viT072-0018"
+      ],
+      "dt": [
+       "viT072-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9709,
+      "dt_post": 0.9575,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0007"
+      ],
+      "pa": [
+       "viT072-0008"
+      ],
+      "dn": [
+       "viT072-0019"
+      ],
+      "dt": [
+       "viT072-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9712,
+      "dt_post": 0.9522,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0008"
+      ],
+      "pa": [
+       "viT072-0009"
+      ],
+      "dn": [
+       "viT072-0020"
+      ],
+      "dt": [
+       "viT072-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9739,
+      "dt_post": 0.9523,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0009"
+      ],
+      "pa": [
+       "viT072-0010"
+      ],
+      "dn": [
+       "viT072-0021"
+      ],
+      "dt": [
+       "viT072-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9785,
+      "dt_post": 0.9573,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0010"
+      ],
+      "pa": [
+       "viT072-0011"
+      ],
+      "dn": [
+       "viT072-0022"
+      ],
+      "dt": [
+       "viT072-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9801,
+      "dt_post": 0.9641,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT072-0001",
+     "viT072-0012",
+     "viT072-0023",
+     "viT072-0032"
+    ],
+    "edits": {
+     "zhT072-0001": "營中除夕",
+     "viT072-0015": "Đời cổ gọi đêm ba mươi tết là đêm trừ tịch, do đó mà thành tên,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT072-0001",
+       "zhT072-0002"
+      ],
+      "pa": [
+       "viT072-0002",
+       "viT072-0003"
+      ],
+      "dn": [
+       "viT072-0013",
+       "viT072-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0003"
+      ],
+      "pa": [
+       "viT072-0004"
+      ],
+      "dn": [
+       "viT072-0015"
+      ],
+      "dt": [
+       "viT072-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9626,
+      "dt_post": 0.9776,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0004"
+      ],
+      "pa": [
+       "viT072-0005"
+      ],
+      "dn": [
+       "viT072-0016"
+      ],
+      "dt": [
+       "viT072-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9619,
+      "dt_post": 0.9717,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0005"
+      ],
+      "pa": [
+       "viT072-0006"
+      ],
+      "dn": [
+       "viT072-0017"
+      ],
+      "dt": [
+       "viT072-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9661,
+      "dt_post": 0.9649,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0006"
+      ],
+      "pa": [
+       "viT072-0007"
+      ],
+      "dn": [
+       "viT072-0018"
+      ],
+      "dt": [
+       "viT072-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9709,
+      "dt_post": 0.9575,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0007"
+      ],
+      "pa": [
+       "viT072-0008"
+      ],
+      "dn": [
+       "viT072-0019"
+      ],
+      "dt": [
+       "viT072-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9712,
+      "dt_post": 0.9522,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0008"
+      ],
+      "pa": [
+       "viT072-0009"
+      ],
+      "dn": [
+       "viT072-0020"
+      ],
+      "dt": [
+       "viT072-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9739,
+      "dt_post": 0.9523,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0009"
+      ],
+      "pa": [
+       "viT072-0010"
+      ],
+      "dn": [
+       "viT072-0021"
+      ],
+      "dt": [
+       "viT072-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9785,
+      "dt_post": 0.9573,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0010"
+      ],
+      "pa": [
+       "viT072-0011"
+      ],
+      "dn": [
+       "viT072-0022"
+      ],
+      "dt": [
+       "viT072-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9801,
+      "dt_post": 0.9641,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT072-0001",
+     "viT072-0012",
+     "viT072-0023",
+     "viT072-0032"
+    ],
+    "edits": {
+     "zhT072-0001": "營中除夕",
+     "viT072-0015": "Đời cổ gọi đêm ba mươi tết là đêm trừ tịch, do đó mà thành tên,",
+     "viT072-0028": "Đầy đủ ân uy, lệnh luật nghiêm."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "flag",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT072-0001",
+       "zhT072-0002"
+      ],
+      "pa": [
+       "viT072-0002",
+       "viT072-0003"
+      ],
+      "dn": [
+       "viT072-0013",
+       "viT072-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0003"
+      ],
+      "pa": [
+       "viT072-0004"
+      ],
+      "dn": [
+       "viT072-0015"
+      ],
+      "dt": [
+       "viT072-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9626,
+      "dt_post": 0.9776,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0004"
+      ],
+      "pa": [
+       "viT072-0005"
+      ],
+      "dn": [
+       "viT072-0016"
+      ],
+      "dt": [
+       "viT072-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9619,
+      "dt_post": 0.9717,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0005"
+      ],
+      "pa": [
+       "viT072-0006"
+      ],
+      "dn": [
+       "viT072-0017"
+      ],
+      "dt": [
+       "viT072-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9661,
+      "dt_post": 0.9649,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0006"
+      ],
+      "pa": [
+       "viT072-0007"
+      ],
+      "dn": [
+       "viT072-0018"
+      ],
+      "dt": [
+       "viT072-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9709,
+      "dt_post": 0.9575,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0007"
+      ],
+      "pa": [
+       "viT072-0008"
+      ],
+      "dn": [
+       "viT072-0019"
+      ],
+      "dt": [
+       "viT072-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9712,
+      "dt_post": 0.9522,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0008"
+      ],
+      "pa": [
+       "viT072-0009"
+      ],
+      "dn": [
+       "viT072-0020"
+      ],
+      "dt": [
+       "viT072-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9739,
+      "dt_post": 0.9523,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0009"
+      ],
+      "pa": [
+       "viT072-0010"
+      ],
+      "dn": [
+       "viT072-0021"
+      ],
+      "dt": [
+       "viT072-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9785,
+      "dt_post": 0.9573,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0010"
+      ],
+      "pa": [
+       "viT072-0011"
+      ],
+      "dn": [
+       "viT072-0022"
+      ],
+      "dt": [
+       "viT072-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9801,
+      "dt_post": 0.9641,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT072-0001",
+     "viT072-0012",
+     "viT072-0023",
+     "viT072-0032"
+    ],
+    "edits": {
+     "zhT072-0001": "營中除夕",
+     "viT072-0015": "Đời cổ gọi đêm ba mươi tết là đêm trừ tịch, do đó mà thành tên,",
+     "viT072-0028": "Đầy đủ ân uy, lệnh luật nghiêm.",
+     "viT072-0029": "Sẻ chia đắng ngọt, quân tình thắm,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "flag",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT072-0001",
+       "zhT072-0002"
+      ],
+      "pa": [
+       "viT072-0002",
+       "viT072-0003"
+      ],
+      "dn": [
+       "viT072-0013",
+       "viT072-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0003"
+      ],
+      "pa": [
+       "viT072-0004"
+      ],
+      "dn": [
+       "viT072-0015"
+      ],
+      "dt": [
+       "viT072-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9626,
+      "dt_post": 0.9776,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0004"
+      ],
+      "pa": [
+       "viT072-0005"
+      ],
+      "dn": [
+       "viT072-0016"
+      ],
+      "dt": [
+       "viT072-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9619,
+      "dt_post": 0.9717,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0005"
+      ],
+      "pa": [
+       "viT072-0006"
+      ],
+      "dn": [
+       "viT072-0017"
+      ],
+      "dt": [
+       "viT072-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9661,
+      "dt_post": 0.9649,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0006"
+      ],
+      "pa": [
+       "viT072-0007"
+      ],
+      "dn": [
+       "viT072-0018"
+      ],
+      "dt": [
+       "viT072-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9709,
+      "dt_post": 0.9575,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0007"
+      ],
+      "pa": [
+       "viT072-0008"
+      ],
+      "dn": [
+       "viT072-0019"
+      ],
+      "dt": [
+       "viT072-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9712,
+      "dt_post": 0.9522,
+      "flag": "",
+      "note": "Sách in đảo câu 5–6 ở Dịch thơ để hiệp vần; đã chỉnh khớp Hán"
+     },
+     {
+      "zh": [
+       "zhT072-0008"
+      ],
+      "pa": [
+       "viT072-0009"
+      ],
+      "dn": [
+       "viT072-0020"
+      ],
+      "dt": [
+       "viT072-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9739,
+      "dt_post": 0.9523,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0009"
+      ],
+      "pa": [
+       "viT072-0010"
+      ],
+      "dn": [
+       "viT072-0021"
+      ],
+      "dt": [
+       "viT072-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9785,
+      "dt_post": 0.9573,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0010"
+      ],
+      "pa": [
+       "viT072-0011"
+      ],
+      "dn": [
+       "viT072-0022"
+      ],
+      "dt": [
+       "viT072-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9801,
+      "dt_post": 0.9641,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT072-0001",
+     "viT072-0012",
+     "viT072-0023",
+     "viT072-0032"
+    ],
+    "edits": {
+     "zhT072-0001": "營中除夕",
+     "viT072-0015": "Đời cổ gọi đêm ba mươi tết là đêm trừ tịch, do đó mà thành tên,",
+     "viT072-0028": "Đầy đủ ân uy, lệnh luật nghiêm.",
+     "viT072-0029": "Sẻ chia đắng ngọt, quân tình thắm,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT072-0001",
+       "zhT072-0002"
+      ],
+      "pa": [
+       "viT072-0002",
+       "viT072-0003"
+      ],
+      "dn": [
+       "viT072-0013",
+       "viT072-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0003"
+      ],
+      "pa": [
+       "viT072-0004"
+      ],
+      "dn": [
+       "viT072-0015"
+      ],
+      "dt": [
+       "viT072-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9626,
+      "dt_post": 0.9776,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0004"
+      ],
+      "pa": [
+       "viT072-0005"
+      ],
+      "dn": [
+       "viT072-0016"
+      ],
+      "dt": [
+       "viT072-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9619,
+      "dt_post": 0.9717,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0005"
+      ],
+      "pa": [
+       "viT072-0006"
+      ],
+      "dn": [
+       "viT072-0017"
+      ],
+      "dt": [
+       "viT072-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9661,
+      "dt_post": 0.9649,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0006"
+      ],
+      "pa": [
+       "viT072-0007"
+      ],
+      "dn": [
+       "viT072-0018"
+      ],
+      "dt": [
+       "viT072-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9709,
+      "dt_post": 0.9575,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0007"
+      ],
+      "pa": [
+       "viT072-0008"
+      ],
+      "dn": [
+       "viT072-0019"
+      ],
+      "dt": [
+       "viT072-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9712,
+      "dt_post": 0.9522,
+      "flag": "",
+      "note": "Sách in đảo câu 5–6 ở Dịch thơ để hiệp vần; đã chỉnh khớp Hán"
+     },
+     {
+      "zh": [
+       "zhT072-0008"
+      ],
+      "pa": [
+       "viT072-0009"
+      ],
+      "dn": [
+       "viT072-0020"
+      ],
+      "dt": [
+       "viT072-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9739,
+      "dt_post": 0.9523,
+      "flag": "",
+      "note": "Sách in đảo câu 5–6 ở Dịch thơ để hiệp vần; đã chỉnh khớp Hán"
+     },
+     {
+      "zh": [
+       "zhT072-0009"
+      ],
+      "pa": [
+       "viT072-0010"
+      ],
+      "dn": [
+       "viT072-0021"
+      ],
+      "dt": [
+       "viT072-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9785,
+      "dt_post": 0.9573,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT072-0010"
+      ],
+      "pa": [
+       "viT072-0011"
+      ],
+      "dn": [
+       "viT072-0022"
+      ],
+      "dt": [
+       "viT072-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9801,
+      "dt_post": 0.9641,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT072-0001",
+     "viT072-0012",
+     "viT072-0023",
+     "viT072-0032"
+    ],
+    "edits": {
+     "zhT072-0001": "營中除夕",
+     "viT072-0015": "Đời cổ gọi đêm ba mươi tết là đêm trừ tịch, do đó mà thành tên,",
+     "viT072-0028": "Đầy đủ ân uy, lệnh luật nghiêm.",
+     "viT072-0029": "Sẻ chia đắng ngọt, quân tình thắm,"
+    },
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT072-0001": "營中夕",
+  "zhT072-0002": "時在體溪",
+  "zhT072-0003": "古云除夕此由名",
+  "zhT072-0004": "今在營中酌禮行",
+  "zhT072-0005": "肅肅轅門星布陣",
+  "zhT072-0006": "煌煌庭燎火爲城",
+  "zhT072-0007": "威和並至臧師律",
+  "zhT072-0008": "甘苦攸同識士情",
+  "zhT072-0009": "時節到來天運泰",
+  "zhT072-0010": "國家喜見久安榮",
+  "viT072-0001": "Phiên âm:",
+  "viT072-0002": "DOANH TRUNG TRỪ TỊCH",
+  "viT072-0003": "(Thời tại Thể Khê)",
+  "viT072-0004": "Cổ vân trừ tịch thử do danh,",
+  "viT072-0005": "Kim tại doanh trung chước lễ hành.",
+  "viT072-0006": "Túc túc viên môn tinh bố trận,",
+  "viT072-0007": "Hoàng hoàng đình liệu hỏa vi thành.",
+  "viT072-0008": "Uy hòa tịnh chí tang sư luật,",
+  "viT072-0009": "Cam khổ du đồng thức sĩ tình.",
+  "viT072-0010": "Thời tiết đáo lai thiên vận thái,",
+  "viT072-0011": "Quốc gia hỷ kiến cửu an vinh.",
+  "viT072-0012": "Dịch nghĩa:",
+  "viT072-0013": "ĐÊM BA MƯƠI TẾT Ở DOANH TRẠI",
+  "viT072-0014": "(Bấy giờ tôi ở Thể Khê)",
+  "viT072-0015": "Đời cổ gọi đêm ba mươi tết là đêm trừ tịch, do đó mà thành tên.",
+  "viT072-0016": "Đêm nay ở doanh trại cũng châm chước làm lễ trừ tịch.",
+  "viT072-0017": "Cửa Viên môn nghiêm trang như sao bày trận,",
+  "viT072-0018": "Cây đình liệu sáng rực tưởng lửa là thành.",
+  "viT072-0019": "Ân uy đủ cả, đúng đắn luật quân,",
+  "viT072-0020": "Cam khổ cùng nhau, biết rõ tình sĩ tốt.",
+  "viT072-0021": "Thời tiết đến rồi, vận trời đến hồi thông thuận,",
+  "viT072-0022": "Quốc gia mừng được thấy yên ổn vẻ vang lâu dài.",
+  "viT072-0023": "Dịch thơ:",
+  "viT072-0024": "Gọi là “trừ tịch”, vốn thành tên,",
+  "viT072-0025": "Doanh trại đêm nay lễ tất niên.",
+  "viT072-0026": "Sao mọc cửa viên, bày trận khắp,",
+  "viT072-0027": "Đuốc xây thành lửa, sáng trời lên.",
+  "viT072-0028": "Sẻ chia đắng ngọt, quân tình thắm,",
+  "viT072-0029": "Đầy đủ ân uy, lệnh luật nghiêm.",
+  "viT072-0030": "Đã thuận tiết trời sang hội mới,",
+  "viT072-0031": "Nước nhà mừng thấy mãi vui yên.",
+  "viT072-0032": "Sơn Nam dịch"
+ }
+}

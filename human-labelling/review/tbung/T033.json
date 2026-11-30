@@ -1,0 +1,430 @@
+{
+ "book": "tbung",
+ "sec": "T033",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT033-0001"
+   ],
+   "pa": [
+    "viT033-0002"
+   ],
+   "dn": [
+    "viT033-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT033-0002"
+   ],
+   "pa": [
+    "viT033-0003"
+   ],
+   "dn": [
+    "viT033-0009"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9449,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT033-0003"
+   ],
+   "pa": [
+    "viT033-0004"
+   ],
+   "dn": [
+    "viT033-0010"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9419,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT033-0004"
+   ],
+   "pa": [
+    "viT033-0005"
+   ],
+   "dn": [
+    "viT033-0011"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9507,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT033-0005"
+   ],
+   "pa": [
+    "viT033-0006"
+   ],
+   "dn": [
+    "viT033-0012"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9658,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT033-0001",
+  "viT033-0007"
+ ],
+ "edits": {
+  "zhT033-0001": "聞杜鵑偶成",
+  "viT033-0006": "Nhất thanh vãn đắc lục dương hanh.",
+  "viT033-0012": "Một tiếng kêu mà có thể kéo được sáu tháng dương hanh thông."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT033-0001"
+      ],
+      "pa": [
+       "viT033-0002"
+      ],
+      "dn": [
+       "viT033-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0002"
+      ],
+      "pa": [
+       "viT033-0003"
+      ],
+      "dn": [
+       "viT033-0009"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9449,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0003"
+      ],
+      "pa": [
+       "viT033-0004"
+      ],
+      "dn": [
+       "viT033-0010"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9419,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0004"
+      ],
+      "pa": [
+       "viT033-0005"
+      ],
+      "dn": [
+       "viT033-0011"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9507,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0005"
+      ],
+      "pa": [
+       "viT033-0006"
+      ],
+      "dn": [
+       "viT033-0012"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9658,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT033-0001",
+     "viT033-0007"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT033-0001"
+      ],
+      "pa": [
+       "viT033-0002"
+      ],
+      "dn": [
+       "viT033-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0002"
+      ],
+      "pa": [
+       "viT033-0003"
+      ],
+      "dn": [
+       "viT033-0009"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9449,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0003"
+      ],
+      "pa": [
+       "viT033-0004"
+      ],
+      "dn": [
+       "viT033-0010"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9419,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0004"
+      ],
+      "pa": [
+       "viT033-0005"
+      ],
+      "dn": [
+       "viT033-0011"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9507,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0005"
+      ],
+      "pa": [
+       "viT033-0006"
+      ],
+      "dn": [
+       "viT033-0012"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9658,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT033-0001",
+     "viT033-0007"
+    ],
+    "edits": {
+     "zhT033-0001": "聞杜鵑偶成"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT033-0001"
+      ],
+      "pa": [
+       "viT033-0002"
+      ],
+      "dn": [
+       "viT033-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0002"
+      ],
+      "pa": [
+       "viT033-0003"
+      ],
+      "dn": [
+       "viT033-0009"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9449,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0003"
+      ],
+      "pa": [
+       "viT033-0004"
+      ],
+      "dn": [
+       "viT033-0010"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9419,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0004"
+      ],
+      "pa": [
+       "viT033-0005"
+      ],
+      "dn": [
+       "viT033-0011"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9507,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT033-0005"
+      ],
+      "pa": [
+       "viT033-0006"
+      ],
+      "dn": [
+       "viT033-0012"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9658,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT033-0001",
+     "viT033-0007"
+    ],
+    "edits": {
+     "zhT033-0001": "聞杜鵑偶成",
+     "viT033-0006": "Nhất thanh vãn đắc lục dương hanh."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT033-0001": "聞杜鶻偶成",
+  "zhT033-0002": "四時緘默寂無聲",
+  "zhT033-0003": "纔到炎天便大鳴",
+  "zhT033-0004": "誰謂怨啼無用處",
+  "zhT033-0005": "一聲挽得六陽亨",
+  "viT033-0001": "Phiên âm:",
+  "viT033-0002": "VĂN ĐỖ QUYÊN NGẪU THÀNH",
+  "viT033-0003": "Tứ thời giam mặc tịch vô thanh,",
+  "viT033-0004": "Tài đáo viêm thiên tiện đại minh.",
+  "viT033-0005": "Thùy vị oán đề vô dụng xứ,",
+  "viT033-0006": "Nhất thanh văn đắc lục dương hanh.",
+  "viT033-0007": "Dịch nghĩa:",
+  "viT033-0008": "NGHE ĐỖ QUYÊN KÊU, BẤT CHỢT THÀNH THƠ",
+  "viT033-0009": "Suốt bốn mùa ngậm miệng lặng im không kêu tiếng nào,",
+  "viT033-0010": "Mùa hè nóng bức vừa tới liền kêu to ngay.",
+  "viT033-0011": "Ai bảo tiếng kêu ai oán ấy là vô dụng,",
+  "viT033-0012": "Một tiếng kêu mà có thể kéo được sáu tháng dương hanh."
+ }
+}

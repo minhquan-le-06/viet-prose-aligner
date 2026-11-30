@@ -1,0 +1,415 @@
+{
+ "book": "tbung",
+ "sec": "T142",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT142-0001"
+   ],
+   "pa": [
+    "viT142-0003"
+   ],
+   "dn": [
+    "viT142-0013"
+   ],
+   "dt": [
+    "viT142-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9609,
+   "dt_post": 0.9702,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT142-0002"
+   ],
+   "pa": [
+    "viT142-0004"
+   ],
+   "dn": [
+    "viT142-0014"
+   ],
+   "dt": [
+    "viT142-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9531,
+   "dt_post": 0.9653,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT142-0003"
+   ],
+   "pa": [
+    "viT142-0005"
+   ],
+   "dn": [
+    "viT142-0015"
+   ],
+   "dt": [
+    "viT142-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9514,
+   "dt_post": 0.9632,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT142-0004"
+   ],
+   "pa": [
+    "viT142-0006"
+   ],
+   "dn": [
+    "viT142-0016"
+   ],
+   "dt": [
+    "viT142-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9558,
+   "dt_post": 0.9658,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT142-0005"
+   ],
+   "pa": [
+    "viT142-0007"
+   ],
+   "dn": [
+    "viT142-0017"
+   ],
+   "dt": [
+    "viT142-0026"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9664,
+   "dt_post": 0.9691,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT142-0006"
+   ],
+   "pa": [
+    "viT142-0008"
+   ],
+   "dn": [
+    "viT142-0018"
+   ],
+   "dt": [
+    "viT142-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9669,
+   "dt_post": 0.9701,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT142-0007"
+   ],
+   "pa": [
+    "viT142-0009"
+   ],
+   "dn": [
+    "viT142-0019"
+   ],
+   "dt": [
+    "viT142-0028"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9639,
+   "dt_post": 0.9706,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT142-0008"
+   ],
+   "pa": [
+    "viT142-0010"
+   ],
+   "dn": [
+    "viT142-0020"
+   ],
+   "dt": [
+    "viT142-0029"
+   ],
+   "score": 0.8,
+   "posterior": 0.9892,
+   "dn_post": 0.9666,
+   "dt_post": 0.9738,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT142-0001",
+  "viT142-0011",
+  "viT142-0021",
+  "viT142-0030",
+  "viT142-0002",
+  "viT142-0012"
+ ],
+ "edits": {
+  "viT142-0010": "Hữu thùy trùng tác chỉ nam xư."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [],
+      "pa": [
+       "viT142-0002"
+      ],
+      "dn": [
+       "viT142-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT142-0001"
+      ],
+      "pa": [
+       "viT142-0003"
+      ],
+      "dn": [
+       "viT142-0013"
+      ],
+      "dt": [
+       "viT142-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9609,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT142-0002"
+      ],
+      "pa": [
+       "viT142-0004"
+      ],
+      "dn": [
+       "viT142-0014"
+      ],
+      "dt": [
+       "viT142-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9531,
+      "dt_post": 0.9653,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT142-0003"
+      ],
+      "pa": [
+       "viT142-0005"
+      ],
+      "dn": [
+       "viT142-0015"
+      ],
+      "dt": [
+       "viT142-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9514,
+      "dt_post": 0.9632,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT142-0004"
+      ],
+      "pa": [
+       "viT142-0006"
+      ],
+      "dn": [
+       "viT142-0016"
+      ],
+      "dt": [
+       "viT142-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9558,
+      "dt_post": 0.9658,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT142-0005"
+      ],
+      "pa": [
+       "viT142-0007"
+      ],
+      "dn": [
+       "viT142-0017"
+      ],
+      "dt": [
+       "viT142-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9664,
+      "dt_post": 0.9691,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT142-0006"
+      ],
+      "pa": [
+       "viT142-0008"
+      ],
+      "dn": [
+       "viT142-0018"
+      ],
+      "dt": [
+       "viT142-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9669,
+      "dt_post": 0.9701,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT142-0007"
+      ],
+      "pa": [
+       "viT142-0009"
+      ],
+      "dn": [
+       "viT142-0019"
+      ],
+      "dt": [
+       "viT142-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9639,
+      "dt_post": 0.9706,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT142-0008"
+      ],
+      "pa": [
+       "viT142-0010"
+      ],
+      "dn": [
+       "viT142-0020"
+      ],
+      "dt": [
+       "viT142-0029"
+      ],
+      "score": 0.8,
+      "posterior": 0.9892,
+      "dn_post": 0.9666,
+      "dt_post": 0.9738,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT142-0001",
+     "viT142-0011",
+     "viT142-0021",
+     "viT142-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT142-0001": "聞君家在九真居",
+  "zhT142-0002": "水驛山程萬里餘",
+  "zhT142-0003": "休道衣冠殊制度",
+  "zhT142-0004": "卻將文字共詩書",
+  "zhT142-0005": "來因獻雉通蠻徼",
+  "zhT142-0006": "貢爲包茅覲象輿",
+  "zhT142-0007": "回首炎州歸路遠",
+  "zhT142-0008": "有誰重作指南車",
+  "viT142-0001": "Phiên âm:",
+  "viT142-0002": "NHỊ",
+  "viT142-0003": "Văn quân gia tại Cửu Chân cư,",
+  "viT142-0004": "Thủy dịch sơn trình vạn lý dư.",
+  "viT142-0005": "Hưu đạo y quan thù chế độ,",
+  "viT142-0006": "Khước tương văn tự cộng Thi Thư.",
+  "viT142-0007": "Lai nhân hiến trĩ thông man khiếu,",
+  "viT142-0008": "Cống vị bao mao cận tượng dư.",
+  "viT142-0009": "Hồi thủ viêm châu qui lộ viễn,",
+  "viT142-0010": "Hữu thùy trùng tác chỉ nam xư (xưa).",
+  "viT142-0011": "Dịch nghĩa:",
+  "viT142-0012": "BÀI HAI",
+  "viT142-0013": "Nghe nói nhà ngài ở Cửu Chân,",
+  "viT142-0014": "Đường thủy, đường núi xa hơn vạn dặm.",
+  "viT142-0015": "Đừng nói chế độ, áo mũ chúng ta khác nhau,",
+  "viT142-0016": "Hãy đem bàn về chữ nghĩa, chúng ta cùng học Thi Thư.",
+  "viT142-0017": "Nhân dâng trĩ tới đây, đi qua biên giới cõi man,",
+  "viT142-0018": "Vì đem cống cỏ bao mao nên được vào chầu xe ngà.",
+  "viT142-0019": "Ngoảnh đầu nhìn viêm châu, đường vê xa xôi quá,",
+  "viT142-0020": "Liệu có ai lại làm xe chỉ nam cho không?",
+  "viT142-0021": "Dịch thơ:",
+  "viT142-0022": "Nghe ông nhà ở Cửu Chân,",
+  "viT142-0023": "Đường sông dặm núi muôn phần xa xa.",
+  "viT142-0024": "Kể chi áo mũ rườm rà,",
+  "viT142-0025": "Xem qua văn tự cũng là Thi Thư.",
+  "viT142-0026": "Khác nào hiến trĩ thời xưa,",
+  "viT142-0027": "Bao mao lễ cống dâng vừa tới nơi.",
+  "viT142-0028": "Viêm châu ngảnh lại xa khơi,",
+  "viT142-0029": "Chỉ nam ai chế như đời nhà Chu.",
+  "viT142-0030": "Trần Văn Giáp dịch"
+ }
+}

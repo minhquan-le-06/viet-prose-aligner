@@ -1,0 +1,120 @@
+{
+ "book": "tbung",
+ "sec": "T021",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT021-0001"
+   ],
+   "pa": [
+    "viT021-0002"
+   ],
+   "dn": [
+    "viT021-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT021-0002"
+   ],
+   "pa": [
+    "viT021-0003"
+   ],
+   "dn": [
+    "viT021-0009"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9693,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT021-0003"
+   ],
+   "pa": [
+    "viT021-0004"
+   ],
+   "dn": [
+    "viT021-0010"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9665,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT021-0004"
+   ],
+   "pa": [
+    "viT021-0005"
+   ],
+   "dn": [
+    "viT021-0011"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9649,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT021-0005"
+   ],
+   "pa": [
+    "viT021-0006"
+   ],
+   "dn": [
+    "viT021-0012"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9725,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT021-0001",
+  "viT021-0007"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT021-0001": "午坐偶成",
+  "zhT021-0002": "許大乾坤有此身",
+  "zhT021-0003": "此身許大有經綸",
+  "zhT021-0004": "凡夫肉眼那能識",
+  "zhT021-0005": "不識吾儒是貴人",
+  "viT021-0001": "Phiên âm:",
+  "viT021-0002": "NGỌ TỌA NGẪU THÀNH",
+  "viT021-0003": "Hứa đại càn khôn hữu thử thân,",
+  "viT021-0004": "Thử thân hứa đại hữu kinh luân.",
+  "viT021-0005": "Phàm phu nhục nhãn na năng thức,",
+  "viT021-0006": "Bất thức ngô nho thị quý nhân.",
+  "viT021-0007": "Dịch nghĩa:",
+  "viT021-0008": "BUỔI TRƯA NGỒI BẤT CHỢT THÀNH THƠ",
+  "viT021-0009": "Trời đất to lớn có cái thân này,",
+  "viT021-0010": "Trong cái thân to lớn này có bầu kinh luân.",
+  "viT021-0011": "Kẻ người trần mắt thịt sao có thể biết được,",
+  "viT021-0012": "Không biết được nhà nho ta là quý nhân."
+ }
+}

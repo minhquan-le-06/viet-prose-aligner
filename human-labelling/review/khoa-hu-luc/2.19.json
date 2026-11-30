@@ -1,0 +1,786 @@
+{
+ "book": "khoa-hu-luc",
+ "sec": "2.19",
+ "reviewer": "phan2",
+ "updated": "2026-11-30T03:10:34+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0001"
+   ],
+   "vi": [
+    "vi2.19-0001"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T03:10:33+00:00"
+  },
+  {
+   "b": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0002a"
+   ],
+   "vi": [
+    "vi2.19-0002"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan2",
+   "ts": "2026-11-30T03:09:42+00:00"
+  },
+  {
+   "b": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0002b"
+   ],
+   "vi": [
+    "vi2.19-0003"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan2",
+   "ts": "2026-11-30T03:09:42+00:00"
+  },
+  {
+   "b": [
+    3,
+    3,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0002c"
+   ],
+   "vi": [
+    "vi2.19-0004"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan2",
+   "ts": "2026-11-30T03:09:42+00:00"
+  },
+  {
+   "b": [
+    4,
+    4,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0003"
+   ],
+   "vi": [
+    "vi2.19-0005"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan2",
+   "ts": "2026-11-30T03:09:42+00:00"
+  },
+  {
+   "b": [
+    5,
+    5,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0004a"
+   ],
+   "vi": [
+    "vi2.19-0006a"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan2",
+   "ts": "2026-11-30T03:09:58+00:00"
+  },
+  {
+   "b": [
+    6,
+    6,
+    2,
+    1
+   ],
+   "zh": [
+    "zh2.19-0004b",
+    "zh2.19-0005"
+   ],
+   "vi": [
+    "vi2.19-0006b"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan2",
+   "ts": "2026-11-30T03:09:58+00:00"
+  },
+  {
+   "b": [
+    8,
+    7,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0006"
+   ],
+   "vi": [
+    "vi2.19-0007"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan2",
+   "ts": "2026-11-30T03:09:58+00:00"
+  },
+  {
+   "b": [
+    9,
+    8,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0007"
+   ],
+   "vi": [
+    "vi2.19-0008"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T03:10:33+00:00"
+  },
+  {
+   "b": [
+    10,
+    9,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0008"
+   ],
+   "vi": [
+    "vi2.19-0009"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T03:10:33+00:00"
+  },
+  {
+   "b": [
+    11,
+    10,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0009"
+   ],
+   "vi": [
+    "vi2.19-0010"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T03:10:33+00:00"
+  },
+  {
+   "b": [
+    12,
+    11,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0010"
+   ],
+   "vi": [
+    "vi2.19-0011"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T03:10:33+00:00"
+  },
+  {
+   "b": [
+    13,
+    12,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.19-0011"
+   ],
+   "vi": [
+    "vi2.19-0012"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T03:10:33+00:00"
+  }
+ ],
+ "edits": {
+  "zh2.19-0002a": "一願出袪邪氣亂",
+  "zh2.19-0002b": "二願納入慧香薰",
+  "zh2.19-0002c": "三願閉成無漏孔。",
+  "zh2.19-0004a": "五願驀回三寶道",
+  "zh2.19-0004b": "",
+  "vi2.19-0006a": "Năm nguyền quay về đường tam bảo",
+  "vi2.19-0006b": "Sáu nguyền hắt hơi đi cái xớm giềng tứ sinh,"
+ },
+ "splits": [
+  {
+   "id": "zh2.19-0002",
+   "parts": [
+    "zh2.19-0002a",
+    "zh2.19-0002b",
+    "zh2.19-0002c"
+   ]
+  },
+  {
+   "id": "zh2.19-0004",
+   "parts": [
+    "zh2.19-0004a",
+    "zh2.19-0004b"
+   ]
+  },
+  {
+   "id": "vi2.19-0006",
+   "parts": [
+    "vi2.19-0006a",
+    "vi2.19-0006b"
+   ]
+  }
+ ],
+ "log": [
+  {
+   "ts": "2026-11-30T03:09:42+00:00",
+   "reviewer": "phan2",
+   "op": "resplit",
+   "k": 1,
+   "args": {
+    "zh_lines": [
+     "一願出袪邪氣亂",
+     "二願納入慧香薰",
+     "三願閉成無漏孔。",
+     "四願喘散有緣塵。"
+    ],
+    "vi_lines": [
+     "Một nguyền từ sạch tà khí vẫn dục,",
+     "Hai nguyền hít vào hương tuệ nức mùi thơm.",
+     "Ba nguyền khép lại cho lỗ mũi không phiền não,",
+     "Bốn nguyền thở tan mọi cảnh trần hữu duyên."
+    ],
+    "k1": 2
+   },
+   "at": [
+    1,
+    1
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [],
+    "edits": {},
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-30T03:09:58+00:00",
+   "reviewer": "phan2",
+   "op": "resplit",
+   "k": 5,
+   "args": {
+    "zh_lines": [
+     "五願驀回三寶道",
+     "六願嚏去四生鄰。",
+     "七願息除煩惱障。"
+    ],
+    "vi_lines": [
+     "Năm nguyền quay về đường tam bảo,",
+     "Sáu nguyền hắt hơi đi cái xớm giềng tứ sinh,",
+     "Bảy nguyền hơi thở trừ hết chướng phiền não,"
+    ],
+    "k1": 6
+   },
+   "at": [
+    5,
+    5
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.19-0002a"
+      ],
+      "vi": [
+       "vi2.19-0002"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-30T03:09:42+00:00"
+     },
+     {
+      "b": [
+       2,
+       2,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.19-0002b"
+      ],
+      "vi": [
+       "vi2.19-0003"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-30T03:09:42+00:00"
+     },
+     {
+      "b": [
+       3,
+       3,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.19-0002c"
+      ],
+      "vi": [
+       "vi2.19-0004"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-30T03:09:42+00:00"
+     },
+     {
+      "b": [
+       4,
+       4,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.19-0003"
+      ],
+      "vi": [
+       "vi2.19-0005"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-30T03:09:42+00:00"
+     }
+    ],
+    "edits": {
+     "zh2.19-0002a": "一願出袪邪氣亂",
+     "zh2.19-0002b": "二願納入慧香薰",
+     "zh2.19-0002c": "三願閉成無漏孔。"
+    },
+    "splits": [
+     {
+      "id": "zh2.19-0002",
+      "parts": [
+       "zh2.19-0002a",
+       "zh2.19-0002b",
+       "zh2.19-0002c"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-30T03:10:33+00:00",
+   "reviewer": "phan2",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.19-0002a"
+      ],
+      "vi": [
+       "vi2.19-0002"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-30T03:09:42+00:00"
+     },
+     {
+      "b": [
+       2,
+       2,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.19-0002b"
+      ],
+      "vi": [
+       "vi2.19-0003"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-30T03:09:42+00:00"
+     },
+     {
+      "b": [
+       3,
+       3,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.19-0002c"
+      ],
+      "vi": [
+       "vi2.19-0004"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-30T03:09:42+00:00"
+     },
+     {
+      "b": [
+       4,
+       4,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.19-0003"
+      ],
+      "vi": [
+       "vi2.19-0005"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-30T03:09:42+00:00"
+     },
+     {
+      "b": [
+       5,
+       5,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.19-0004a"
+      ],
+      "vi": [
+       "vi2.19-0006a"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-30T03:09:58+00:00"
+     },
+     {
+      "b": [
+       6,
+       6,
+       2,
+       1
+      ],
+      "zh": [
+       "zh2.19-0004b",
+       "zh2.19-0005"
+      ],
+      "vi": [
+       "vi2.19-0006b"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-30T03:09:58+00:00"
+     },
+     {
+      "b": [
+       8,
+       7,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.19-0006"
+      ],
+      "vi": [
+       "vi2.19-0007"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan2",
+      "ts": "2026-11-30T03:09:58+00:00"
+     }
+    ],
+    "edits": {
+     "zh2.19-0002a": "一願出袪邪氣亂",
+     "zh2.19-0002b": "二願納入慧香薰",
+     "zh2.19-0002c": "三願閉成無漏孔。",
+     "zh2.19-0004a": "五願驀回三寶道",
+     "zh2.19-0004b": "",
+     "vi2.19-0006a": "Năm nguyền quay về đường tam bảo",
+     "vi2.19-0006b": "Sáu nguyền hắt hơi đi cái xớm giềng tứ sinh,"
+    },
+    "splits": [
+     {
+      "id": "zh2.19-0002",
+      "parts": [
+       "zh2.19-0002a",
+       "zh2.19-0002b",
+       "zh2.19-0002c"
+      ]
+     },
+     {
+      "id": "zh2.19-0004",
+      "parts": [
+       "zh2.19-0004a",
+       "zh2.19-0004b"
+      ]
+     },
+     {
+      "id": "vi2.19-0006",
+      "parts": [
+       "vi2.19-0006a",
+       "vi2.19-0006b"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh2.19-0001"
+   ],
+   "vi": [
+    "vi2.19-0001"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0002a"
+   ],
+   "vi": [
+    "vi2.19-0002"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0002b"
+   ],
+   "vi": [
+    "vi2.19-0003"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0002c"
+   ],
+   "vi": [
+    "vi2.19-0004"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0003"
+   ],
+   "vi": [
+    "vi2.19-0005"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0004a"
+   ],
+   "vi": [
+    "vi2.19-0006a"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0004b",
+    "zh2.19-0005"
+   ],
+   "vi": [
+    "vi2.19-0006b"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0006"
+   ],
+   "vi": [
+    "vi2.19-0007"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0007"
+   ],
+   "vi": [
+    "vi2.19-0008"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0008"
+   ],
+   "vi": [
+    "vi2.19-0009"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0009"
+   ],
+   "vi": [
+    "vi2.19-0010"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0010"
+   ],
+   "vi": [
+    "vi2.19-0011"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.19-0011"
+   ],
+   "vi": [
+    "vi2.19-0012"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}

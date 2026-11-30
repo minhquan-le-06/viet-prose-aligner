@@ -1,0 +1,204 @@
+{
+ "book": "tbung",
+ "sec": "T130",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:01:57+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT130-0001"
+   ],
+   "pa": [
+    "viT130-0002"
+   ],
+   "dn": [
+    "viT130-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT130-0002"
+   ],
+   "pa": [
+    "viT130-0003"
+   ],
+   "dn": [
+    "viT130-0013"
+   ],
+   "dt": [],
+   "score": 0.9333,
+   "posterior": 0.9964,
+   "dn_post": 0.9597,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT130-0003"
+   ],
+   "pa": [
+    "viT130-0004"
+   ],
+   "dn": [
+    "viT130-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.947,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT130-0004"
+   ],
+   "pa": [
+    "viT130-0005"
+   ],
+   "dn": [
+    "viT130-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9421,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT130-0005"
+   ],
+   "pa": [
+    "viT130-0006"
+   ],
+   "dn": [
+    "viT130-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9463,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT130-0006"
+   ],
+   "pa": [
+    "viT130-0007"
+   ],
+   "dn": [
+    "viT130-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9557,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT130-0007"
+   ],
+   "pa": [
+    "viT130-0008"
+   ],
+   "dn": [
+    "viT130-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.9663,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT130-0008"
+   ],
+   "pa": [
+    "viT130-0009"
+   ],
+   "dn": [
+    "viT130-0019"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9588,
+   "dn_post": 0.9504,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT130-0009"
+   ],
+   "pa": [
+    "viT130-0010"
+   ],
+   "dn": [
+    "viT130-0020",
+    "viT130-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9963,
+   "dn_post": 0.6604,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT130-0001",
+  "viT130-0011"
+ ],
+ "edits": {
+  "viT130-0003": "Khách tự Sơn Tây đáo Quảng Tê."
+ },
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT130-0001": "廣西留題",
+  "zhT130-0002": "客自山西到廣西",
+  "zhT130-0003": "越來行禮執璋圭",
+  "zhT130-0004": "趨堂贄謁上司漢",
+  "zhT130-0005": "夾道人迎新使黎",
+  "zhT130-0006": "禮樂衣冠千里共",
+  "zhT130-0007": "冕旒宮殿五雲低",
+  "zhT130-0008": "拜墀敬祝皇王壽",
+  "zhT130-0009": "恆北衡南高與齊",
+  "viT130-0001": "Phiên âm:",
+  "viT130-0002": "QUẢNG TÂY LƯU ĐỀ",
+  "viT130-0003": "Khách tự Sơn Tây đáo Quảng Tê (Tây).",
+  "viT130-0004": "Việt lai hành lễ chấp chương khuê.",
+  "viT130-0005": "Xu đường chí yết thượng ty Hán,",
+  "viT130-0006": "Giáp đạo nhân nghênh tân sứ Lê.",
+  "viT130-0007": "Lễ nhạc y quan thiên lý cộng,",
+  "viT130-0008": "Miện lưu cung điện ngũ vân đê.",
+  "viT130-0009": "Bài trí kính chúc hoàng vương thọ,",
+  "viT130-0010": "Hằng bắc Hành nam cao dữ tề.",
+  "viT130-0011": "Dịch nghĩa:",
+  "viT130-0012": "THƠ ĐỀ LƯU LẠI QUẢNG TÂY",
+  "viT130-0013": "Khách từ Sơn Tây đến Quảng Tây,",
+  "viT130-0014": "Cầm ngọc chương, ngọc khuê đến làm lễ triều cống.",
+  "viT130-0015": "Lên công đướng, mang lễ vật yết kiến quan trên người Hán,",
+  "viT130-0016": "Hai bên đường, dân đón chào sứ giả mới của nhà Lê.",
+  "viT130-0017": "Tuy cách ngàn dặm nhưng lễ nhạc mũ áo vẫn giống nhau,",
+  "viT130-0018": "Mũ miện, cung điện nhà vua có mây năm sắc bao trùm.",
+  "viT130-0019": "Lạy ở thềm kính chúc hoàng đế trường thọ,",
+  "viT130-0020": "Thọ ngang với Hằng Sơn phương Bắc,",
+  "viT130-0021": "Hành Sơn phương Nam."
+ }
+}

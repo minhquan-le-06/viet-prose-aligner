@@ -1,0 +1,2234 @@
+{
+ "book": "tbung",
+ "sec": "T097",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:10:28+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT097-0001"
+   ],
+   "pa": [
+    "viT097-0002"
+   ],
+   "dn": [
+    "viT097-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT097-0002"
+   ],
+   "pa": [
+    "viT097-0003"
+   ],
+   "dn": [
+    "viT097-0013"
+   ],
+   "dt": [
+    "viT097-0022"
+   ],
+   "score": 0.9333,
+   "posterior": 0.9806,
+   "dn_post": 0.9618,
+   "dt_post": 0.9628,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT097-0003"
+   ],
+   "pa": [
+    "viT097-0004"
+   ],
+   "dn": [
+    "viT097-0014"
+   ],
+   "dt": [
+    "viT097-0023"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9587,
+   "dn_post": 0.9591,
+   "dt_post": 0.9549,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT097-0004"
+   ],
+   "pa": [
+    "viT097-0005"
+   ],
+   "dn": [
+    "viT097-0015"
+   ],
+   "dt": [
+    "viT097-0024"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9584,
+   "dn_post": 0.957,
+   "dt_post": 0.9468,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT097-0005"
+   ],
+   "pa": [
+    "viT097-0006"
+   ],
+   "dn": [
+    "viT097-0016"
+   ],
+   "dt": [
+    "viT097-0025"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9584,
+   "dn_post": 0.9584,
+   "dt_post": 0.9429,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT097-0006"
+   ],
+   "pa": [
+    "viT097-0007"
+   ],
+   "dn": [
+    "viT097-0017"
+   ],
+   "dt": [
+    "viT097-0026"
+   ],
+   "score": 0.8571,
+   "posterior": 0.974,
+   "dn_post": 0.9609,
+   "dt_post": 0.9426,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT097-0007"
+   ],
+   "pa": [
+    "viT097-0008"
+   ],
+   "dn": [
+    "viT097-0018"
+   ],
+   "dt": [
+    "viT097-0027"
+   ],
+   "score": 0.8571,
+   "posterior": 0.974,
+   "dn_post": 0.9653,
+   "dt_post": 0.9461,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT097-0008"
+   ],
+   "pa": [
+    "viT097-0009"
+   ],
+   "dn": [
+    "viT097-0019"
+   ],
+   "dt": [
+    "viT097-0028"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9585,
+   "dn_post": 0.9744,
+   "dt_post": 0.9533,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT097-0009"
+   ],
+   "pa": [
+    "viT097-0010"
+   ],
+   "dn": [
+    "viT097-0020"
+   ],
+   "dt": [
+    "viT097-0029"
+   ],
+   "score": 0.9231,
+   "posterior": 0.9786,
+   "dn_post": 0.981,
+   "dt_post": 0.9642,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT097-0001",
+  "viT097-0011",
+  "viT097-0021",
+  "viT097-0030"
+ ],
+ "edits": {
+  "viT097-0003": "Tứ thời mặc vận hữu thần công,",
+  "viT097-0004": "Thu đáo kim tiêu tiết chính trung.",
+  "viT097-0005": "Ngân Hán vô vân trừng kiểu nguyệt,",
+  "viT097-0006": "Phấn Đường hữu thủy dạng thanh phong.",
+  "viT097-0007": "Hứng lai Ngưu Chử chu kham phiếm,",
+  "viT097-0008": "Nhiếp hướng Thiềm Cung lộ khả thông.",
+  "viT097-0009": "Tự hữu ngọc đường kham ngoạn thưởng,",
+  "viT097-0010": "Ngân kiều hà tất mịch La công.",
+  "viT097-0026": "Bến Ngưu thuyền dạo khi thích thú,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:08:22+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT097-0001"
+      ],
+      "pa": [
+       "viT097-0002"
+      ],
+      "dn": [
+       "viT097-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0002"
+      ],
+      "pa": [
+       "viT097-0003"
+      ],
+      "dn": [
+       "viT097-0013"
+      ],
+      "dt": [
+       "viT097-0022"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9806,
+      "dn_post": 0.9618,
+      "dt_post": 0.9628,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0003"
+      ],
+      "pa": [
+       "viT097-0004"
+      ],
+      "dn": [
+       "viT097-0014"
+      ],
+      "dt": [
+       "viT097-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9587,
+      "dn_post": 0.9591,
+      "dt_post": 0.9549,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0004"
+      ],
+      "pa": [
+       "viT097-0005"
+      ],
+      "dn": [
+       "viT097-0015"
+      ],
+      "dt": [
+       "viT097-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.957,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0005"
+      ],
+      "pa": [
+       "viT097-0006"
+      ],
+      "dn": [
+       "viT097-0016"
+      ],
+      "dt": [
+       "viT097-0025"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.9584,
+      "dt_post": 0.9429,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0006"
+      ],
+      "pa": [
+       "viT097-0007"
+      ],
+      "dn": [
+       "viT097-0017"
+      ],
+      "dt": [
+       "viT097-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9609,
+      "dt_post": 0.9426,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0007"
+      ],
+      "pa": [
+       "viT097-0008"
+      ],
+      "dn": [
+       "viT097-0018"
+      ],
+      "dt": [
+       "viT097-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9653,
+      "dt_post": 0.9461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0008"
+      ],
+      "pa": [
+       "viT097-0009"
+      ],
+      "dn": [
+       "viT097-0019"
+      ],
+      "dt": [
+       "viT097-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9585,
+      "dn_post": 0.9744,
+      "dt_post": 0.9533,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0009"
+      ],
+      "pa": [
+       "viT097-0010"
+      ],
+      "dn": [
+       "viT097-0020"
+      ],
+      "dt": [
+       "viT097-0029"
+      ],
+      "score": 0.9231,
+      "posterior": 0.9786,
+      "dn_post": 0.981,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT097-0001",
+     "viT097-0011",
+     "viT097-0021",
+     "viT097-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:08:28+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT097-0001"
+      ],
+      "pa": [
+       "viT097-0002"
+      ],
+      "dn": [
+       "viT097-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0002"
+      ],
+      "pa": [
+       "viT097-0003"
+      ],
+      "dn": [
+       "viT097-0013"
+      ],
+      "dt": [
+       "viT097-0022"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9806,
+      "dn_post": 0.9618,
+      "dt_post": 0.9628,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0003"
+      ],
+      "pa": [
+       "viT097-0004"
+      ],
+      "dn": [
+       "viT097-0014"
+      ],
+      "dt": [
+       "viT097-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9587,
+      "dn_post": 0.9591,
+      "dt_post": 0.9549,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0004"
+      ],
+      "pa": [
+       "viT097-0005"
+      ],
+      "dn": [
+       "viT097-0015"
+      ],
+      "dt": [
+       "viT097-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.957,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0005"
+      ],
+      "pa": [
+       "viT097-0006"
+      ],
+      "dn": [
+       "viT097-0016"
+      ],
+      "dt": [
+       "viT097-0025"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.9584,
+      "dt_post": 0.9429,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0006"
+      ],
+      "pa": [
+       "viT097-0007"
+      ],
+      "dn": [
+       "viT097-0017"
+      ],
+      "dt": [
+       "viT097-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9609,
+      "dt_post": 0.9426,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0007"
+      ],
+      "pa": [
+       "viT097-0008"
+      ],
+      "dn": [
+       "viT097-0018"
+      ],
+      "dt": [
+       "viT097-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9653,
+      "dt_post": 0.9461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0008"
+      ],
+      "pa": [
+       "viT097-0009"
+      ],
+      "dn": [
+       "viT097-0019"
+      ],
+      "dt": [
+       "viT097-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9585,
+      "dn_post": 0.9744,
+      "dt_post": 0.9533,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0009"
+      ],
+      "pa": [
+       "viT097-0010"
+      ],
+      "dn": [
+       "viT097-0020"
+      ],
+      "dt": [
+       "viT097-0029"
+      ],
+      "score": 0.9231,
+      "posterior": 0.9786,
+      "dn_post": 0.981,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT097-0001",
+     "viT097-0011",
+     "viT097-0021",
+     "viT097-0030"
+    ],
+    "edits": {
+     "viT097-0003": "Tứ thời mặc vận hữu thần công,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:08:33+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT097-0001"
+      ],
+      "pa": [
+       "viT097-0002"
+      ],
+      "dn": [
+       "viT097-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0002"
+      ],
+      "pa": [
+       "viT097-0003"
+      ],
+      "dn": [
+       "viT097-0013"
+      ],
+      "dt": [
+       "viT097-0022"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9806,
+      "dn_post": 0.9618,
+      "dt_post": 0.9628,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0003"
+      ],
+      "pa": [
+       "viT097-0004"
+      ],
+      "dn": [
+       "viT097-0014"
+      ],
+      "dt": [
+       "viT097-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9587,
+      "dn_post": 0.9591,
+      "dt_post": 0.9549,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0004"
+      ],
+      "pa": [
+       "viT097-0005"
+      ],
+      "dn": [
+       "viT097-0015"
+      ],
+      "dt": [
+       "viT097-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.957,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0005"
+      ],
+      "pa": [
+       "viT097-0006"
+      ],
+      "dn": [
+       "viT097-0016"
+      ],
+      "dt": [
+       "viT097-0025"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.9584,
+      "dt_post": 0.9429,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0006"
+      ],
+      "pa": [
+       "viT097-0007"
+      ],
+      "dn": [
+       "viT097-0017"
+      ],
+      "dt": [
+       "viT097-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9609,
+      "dt_post": 0.9426,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0007"
+      ],
+      "pa": [
+       "viT097-0008"
+      ],
+      "dn": [
+       "viT097-0018"
+      ],
+      "dt": [
+       "viT097-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9653,
+      "dt_post": 0.9461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0008"
+      ],
+      "pa": [
+       "viT097-0009"
+      ],
+      "dn": [
+       "viT097-0019"
+      ],
+      "dt": [
+       "viT097-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9585,
+      "dn_post": 0.9744,
+      "dt_post": 0.9533,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0009"
+      ],
+      "pa": [
+       "viT097-0010"
+      ],
+      "dn": [
+       "viT097-0020"
+      ],
+      "dt": [
+       "viT097-0029"
+      ],
+      "score": 0.9231,
+      "posterior": 0.9786,
+      "dn_post": 0.981,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT097-0001",
+     "viT097-0011",
+     "viT097-0021",
+     "viT097-0030"
+    ],
+    "edits": {
+     "viT097-0003": "Tứ thời mặc vận hữu thần công,",
+     "viT097-0004": "Thu đáo kim tiêu tiết chính trung.Ngân"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:08:42+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT097-0001"
+      ],
+      "pa": [
+       "viT097-0002"
+      ],
+      "dn": [
+       "viT097-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0002"
+      ],
+      "pa": [
+       "viT097-0003"
+      ],
+      "dn": [
+       "viT097-0013"
+      ],
+      "dt": [
+       "viT097-0022"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9806,
+      "dn_post": 0.9618,
+      "dt_post": 0.9628,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0003"
+      ],
+      "pa": [
+       "viT097-0004"
+      ],
+      "dn": [
+       "viT097-0014"
+      ],
+      "dt": [
+       "viT097-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9587,
+      "dn_post": 0.9591,
+      "dt_post": 0.9549,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0004"
+      ],
+      "pa": [
+       "viT097-0005"
+      ],
+      "dn": [
+       "viT097-0015"
+      ],
+      "dt": [
+       "viT097-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.957,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0005"
+      ],
+      "pa": [
+       "viT097-0006"
+      ],
+      "dn": [
+       "viT097-0016"
+      ],
+      "dt": [
+       "viT097-0025"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.9584,
+      "dt_post": 0.9429,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0006"
+      ],
+      "pa": [
+       "viT097-0007"
+      ],
+      "dn": [
+       "viT097-0017"
+      ],
+      "dt": [
+       "viT097-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9609,
+      "dt_post": 0.9426,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0007"
+      ],
+      "pa": [
+       "viT097-0008"
+      ],
+      "dn": [
+       "viT097-0018"
+      ],
+      "dt": [
+       "viT097-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9653,
+      "dt_post": 0.9461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0008"
+      ],
+      "pa": [
+       "viT097-0009"
+      ],
+      "dn": [
+       "viT097-0019"
+      ],
+      "dt": [
+       "viT097-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9585,
+      "dn_post": 0.9744,
+      "dt_post": 0.9533,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0009"
+      ],
+      "pa": [
+       "viT097-0010"
+      ],
+      "dn": [
+       "viT097-0020"
+      ],
+      "dt": [
+       "viT097-0029"
+      ],
+      "score": 0.9231,
+      "posterior": 0.9786,
+      "dn_post": 0.981,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT097-0001",
+     "viT097-0011",
+     "viT097-0021",
+     "viT097-0030"
+    ],
+    "edits": {
+     "viT097-0003": "Tứ thời mặc vận hữu thần công,",
+     "viT097-0004": "Thu đáo kim tiêu tiết chính trung."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:08:52+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT097-0001"
+      ],
+      "pa": [
+       "viT097-0002"
+      ],
+      "dn": [
+       "viT097-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0002"
+      ],
+      "pa": [
+       "viT097-0003"
+      ],
+      "dn": [
+       "viT097-0013"
+      ],
+      "dt": [
+       "viT097-0022"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9806,
+      "dn_post": 0.9618,
+      "dt_post": 0.9628,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0003"
+      ],
+      "pa": [
+       "viT097-0004"
+      ],
+      "dn": [
+       "viT097-0014"
+      ],
+      "dt": [
+       "viT097-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9587,
+      "dn_post": 0.9591,
+      "dt_post": 0.9549,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0004"
+      ],
+      "pa": [
+       "viT097-0005"
+      ],
+      "dn": [
+       "viT097-0015"
+      ],
+      "dt": [
+       "viT097-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.957,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0005"
+      ],
+      "pa": [
+       "viT097-0006"
+      ],
+      "dn": [
+       "viT097-0016"
+      ],
+      "dt": [
+       "viT097-0025"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.9584,
+      "dt_post": 0.9429,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0006"
+      ],
+      "pa": [
+       "viT097-0007"
+      ],
+      "dn": [
+       "viT097-0017"
+      ],
+      "dt": [
+       "viT097-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9609,
+      "dt_post": 0.9426,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0007"
+      ],
+      "pa": [
+       "viT097-0008"
+      ],
+      "dn": [
+       "viT097-0018"
+      ],
+      "dt": [
+       "viT097-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9653,
+      "dt_post": 0.9461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0008"
+      ],
+      "pa": [
+       "viT097-0009"
+      ],
+      "dn": [
+       "viT097-0019"
+      ],
+      "dt": [
+       "viT097-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9585,
+      "dn_post": 0.9744,
+      "dt_post": 0.9533,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0009"
+      ],
+      "pa": [
+       "viT097-0010"
+      ],
+      "dn": [
+       "viT097-0020"
+      ],
+      "dt": [
+       "viT097-0029"
+      ],
+      "score": 0.9231,
+      "posterior": 0.9786,
+      "dn_post": 0.981,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT097-0001",
+     "viT097-0011",
+     "viT097-0021",
+     "viT097-0030"
+    ],
+    "edits": {
+     "viT097-0003": "Tứ thời mặc vận hữu thần công,",
+     "viT097-0004": "Thu đáo kim tiêu tiết chính trung.",
+     "viT097-0005": "Ngân Hán vô vân trừng kiểu nguyệt,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:09:04+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT097-0001"
+      ],
+      "pa": [
+       "viT097-0002"
+      ],
+      "dn": [
+       "viT097-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0002"
+      ],
+      "pa": [
+       "viT097-0003"
+      ],
+      "dn": [
+       "viT097-0013"
+      ],
+      "dt": [
+       "viT097-0022"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9806,
+      "dn_post": 0.9618,
+      "dt_post": 0.9628,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0003"
+      ],
+      "pa": [
+       "viT097-0004"
+      ],
+      "dn": [
+       "viT097-0014"
+      ],
+      "dt": [
+       "viT097-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9587,
+      "dn_post": 0.9591,
+      "dt_post": 0.9549,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0004"
+      ],
+      "pa": [
+       "viT097-0005"
+      ],
+      "dn": [
+       "viT097-0015"
+      ],
+      "dt": [
+       "viT097-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.957,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0005"
+      ],
+      "pa": [
+       "viT097-0006"
+      ],
+      "dn": [
+       "viT097-0016"
+      ],
+      "dt": [
+       "viT097-0025"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.9584,
+      "dt_post": 0.9429,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0006"
+      ],
+      "pa": [
+       "viT097-0007"
+      ],
+      "dn": [
+       "viT097-0017"
+      ],
+      "dt": [
+       "viT097-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9609,
+      "dt_post": 0.9426,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0007"
+      ],
+      "pa": [
+       "viT097-0008"
+      ],
+      "dn": [
+       "viT097-0018"
+      ],
+      "dt": [
+       "viT097-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9653,
+      "dt_post": 0.9461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0008"
+      ],
+      "pa": [
+       "viT097-0009"
+      ],
+      "dn": [
+       "viT097-0019"
+      ],
+      "dt": [
+       "viT097-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9585,
+      "dn_post": 0.9744,
+      "dt_post": 0.9533,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0009"
+      ],
+      "pa": [
+       "viT097-0010"
+      ],
+      "dn": [
+       "viT097-0020"
+      ],
+      "dt": [
+       "viT097-0029"
+      ],
+      "score": 0.9231,
+      "posterior": 0.9786,
+      "dn_post": 0.981,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT097-0001",
+     "viT097-0011",
+     "viT097-0021",
+     "viT097-0030"
+    ],
+    "edits": {
+     "viT097-0003": "Tứ thời mặc vận hữu thần công,",
+     "viT097-0004": "Thu đáo kim tiêu tiết chính trung.",
+     "viT097-0005": "Ngân Hán vô vân trừng kiểu nguyệt,",
+     "viT097-0006": "Phấn Đường hữu thủy dạng thanh phong."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:09:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT097-0001"
+      ],
+      "pa": [
+       "viT097-0002"
+      ],
+      "dn": [
+       "viT097-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0002"
+      ],
+      "pa": [
+       "viT097-0003"
+      ],
+      "dn": [
+       "viT097-0013"
+      ],
+      "dt": [
+       "viT097-0022"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9806,
+      "dn_post": 0.9618,
+      "dt_post": 0.9628,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0003"
+      ],
+      "pa": [
+       "viT097-0004"
+      ],
+      "dn": [
+       "viT097-0014"
+      ],
+      "dt": [
+       "viT097-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9587,
+      "dn_post": 0.9591,
+      "dt_post": 0.9549,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0004"
+      ],
+      "pa": [
+       "viT097-0005"
+      ],
+      "dn": [
+       "viT097-0015"
+      ],
+      "dt": [
+       "viT097-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.957,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0005"
+      ],
+      "pa": [
+       "viT097-0006"
+      ],
+      "dn": [
+       "viT097-0016"
+      ],
+      "dt": [
+       "viT097-0025"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.9584,
+      "dt_post": 0.9429,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0006"
+      ],
+      "pa": [
+       "viT097-0007"
+      ],
+      "dn": [
+       "viT097-0017"
+      ],
+      "dt": [
+       "viT097-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9609,
+      "dt_post": 0.9426,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0007"
+      ],
+      "pa": [
+       "viT097-0008"
+      ],
+      "dn": [
+       "viT097-0018"
+      ],
+      "dt": [
+       "viT097-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9653,
+      "dt_post": 0.9461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0008"
+      ],
+      "pa": [
+       "viT097-0009"
+      ],
+      "dn": [
+       "viT097-0019"
+      ],
+      "dt": [
+       "viT097-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9585,
+      "dn_post": 0.9744,
+      "dt_post": 0.9533,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0009"
+      ],
+      "pa": [
+       "viT097-0010"
+      ],
+      "dn": [
+       "viT097-0020"
+      ],
+      "dt": [
+       "viT097-0029"
+      ],
+      "score": 0.9231,
+      "posterior": 0.9786,
+      "dn_post": 0.981,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT097-0001",
+     "viT097-0011",
+     "viT097-0021",
+     "viT097-0030"
+    ],
+    "edits": {
+     "viT097-0003": "Tứ thời mặc vận hữu thần công,",
+     "viT097-0004": "Thu đáo kim tiêu tiết chính trung.",
+     "viT097-0005": "Ngân Hán vô vân trừng kiểu nguyệt,",
+     "viT097-0006": "Phấn Đường hữu thủy dạng thanh phong.",
+     "viT097-0007": "Hứng lai Ngưu Chử chu kham phiếm,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:09:29+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT097-0001"
+      ],
+      "pa": [
+       "viT097-0002"
+      ],
+      "dn": [
+       "viT097-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0002"
+      ],
+      "pa": [
+       "viT097-0003"
+      ],
+      "dn": [
+       "viT097-0013"
+      ],
+      "dt": [
+       "viT097-0022"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9806,
+      "dn_post": 0.9618,
+      "dt_post": 0.9628,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0003"
+      ],
+      "pa": [
+       "viT097-0004"
+      ],
+      "dn": [
+       "viT097-0014"
+      ],
+      "dt": [
+       "viT097-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9587,
+      "dn_post": 0.9591,
+      "dt_post": 0.9549,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0004"
+      ],
+      "pa": [
+       "viT097-0005"
+      ],
+      "dn": [
+       "viT097-0015"
+      ],
+      "dt": [
+       "viT097-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.957,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0005"
+      ],
+      "pa": [
+       "viT097-0006"
+      ],
+      "dn": [
+       "viT097-0016"
+      ],
+      "dt": [
+       "viT097-0025"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.9584,
+      "dt_post": 0.9429,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0006"
+      ],
+      "pa": [
+       "viT097-0007"
+      ],
+      "dn": [
+       "viT097-0017"
+      ],
+      "dt": [
+       "viT097-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9609,
+      "dt_post": 0.9426,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0007"
+      ],
+      "pa": [
+       "viT097-0008"
+      ],
+      "dn": [
+       "viT097-0018"
+      ],
+      "dt": [
+       "viT097-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9653,
+      "dt_post": 0.9461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0008"
+      ],
+      "pa": [
+       "viT097-0009"
+      ],
+      "dn": [
+       "viT097-0019"
+      ],
+      "dt": [
+       "viT097-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9585,
+      "dn_post": 0.9744,
+      "dt_post": 0.9533,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0009"
+      ],
+      "pa": [
+       "viT097-0010"
+      ],
+      "dn": [
+       "viT097-0020"
+      ],
+      "dt": [
+       "viT097-0029"
+      ],
+      "score": 0.9231,
+      "posterior": 0.9786,
+      "dn_post": 0.981,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT097-0001",
+     "viT097-0011",
+     "viT097-0021",
+     "viT097-0030"
+    ],
+    "edits": {
+     "viT097-0003": "Tứ thời mặc vận hữu thần công,",
+     "viT097-0004": "Thu đáo kim tiêu tiết chính trung.",
+     "viT097-0005": "Ngân Hán vô vân trừng kiểu nguyệt,",
+     "viT097-0006": "Phấn Đường hữu thủy dạng thanh phong.",
+     "viT097-0007": "Hứng lai Ngưu Chử chu kham phiếm,",
+     "viT097-0008": "Nhiếp hướng Thiềm Cung lộ khả thông."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:09:47+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT097-0001"
+      ],
+      "pa": [
+       "viT097-0002"
+      ],
+      "dn": [
+       "viT097-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0002"
+      ],
+      "pa": [
+       "viT097-0003"
+      ],
+      "dn": [
+       "viT097-0013"
+      ],
+      "dt": [
+       "viT097-0022"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9806,
+      "dn_post": 0.9618,
+      "dt_post": 0.9628,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0003"
+      ],
+      "pa": [
+       "viT097-0004"
+      ],
+      "dn": [
+       "viT097-0014"
+      ],
+      "dt": [
+       "viT097-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9587,
+      "dn_post": 0.9591,
+      "dt_post": 0.9549,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0004"
+      ],
+      "pa": [
+       "viT097-0005"
+      ],
+      "dn": [
+       "viT097-0015"
+      ],
+      "dt": [
+       "viT097-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.957,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0005"
+      ],
+      "pa": [
+       "viT097-0006"
+      ],
+      "dn": [
+       "viT097-0016"
+      ],
+      "dt": [
+       "viT097-0025"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.9584,
+      "dt_post": 0.9429,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0006"
+      ],
+      "pa": [
+       "viT097-0007"
+      ],
+      "dn": [
+       "viT097-0017"
+      ],
+      "dt": [
+       "viT097-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9609,
+      "dt_post": 0.9426,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0007"
+      ],
+      "pa": [
+       "viT097-0008"
+      ],
+      "dn": [
+       "viT097-0018"
+      ],
+      "dt": [
+       "viT097-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9653,
+      "dt_post": 0.9461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0008"
+      ],
+      "pa": [
+       "viT097-0009"
+      ],
+      "dn": [
+       "viT097-0019"
+      ],
+      "dt": [
+       "viT097-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9585,
+      "dn_post": 0.9744,
+      "dt_post": 0.9533,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0009"
+      ],
+      "pa": [
+       "viT097-0010"
+      ],
+      "dn": [
+       "viT097-0020"
+      ],
+      "dt": [
+       "viT097-0029"
+      ],
+      "score": 0.9231,
+      "posterior": 0.9786,
+      "dn_post": 0.981,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT097-0001",
+     "viT097-0011",
+     "viT097-0021",
+     "viT097-0030"
+    ],
+    "edits": {
+     "viT097-0003": "Tứ thời mặc vận hữu thần công,",
+     "viT097-0004": "Thu đáo kim tiêu tiết chính trung.",
+     "viT097-0005": "Ngân Hán vô vân trừng kiểu nguyệt,",
+     "viT097-0006": "Phấn Đường hữu thủy dạng thanh phong.",
+     "viT097-0007": "Hứng lai Ngưu Chử chu kham phiếm,",
+     "viT097-0008": "Nhiếp hướng Thiềm Cung lộ khả thông.",
+     "viT097-0009": "Tự hữu ngọc đường kham ngoạn thưởng,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:10:18+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT097-0001"
+      ],
+      "pa": [
+       "viT097-0002"
+      ],
+      "dn": [
+       "viT097-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0002"
+      ],
+      "pa": [
+       "viT097-0003"
+      ],
+      "dn": [
+       "viT097-0013"
+      ],
+      "dt": [
+       "viT097-0022"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9806,
+      "dn_post": 0.9618,
+      "dt_post": 0.9628,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0003"
+      ],
+      "pa": [
+       "viT097-0004"
+      ],
+      "dn": [
+       "viT097-0014"
+      ],
+      "dt": [
+       "viT097-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9587,
+      "dn_post": 0.9591,
+      "dt_post": 0.9549,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0004"
+      ],
+      "pa": [
+       "viT097-0005"
+      ],
+      "dn": [
+       "viT097-0015"
+      ],
+      "dt": [
+       "viT097-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.957,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0005"
+      ],
+      "pa": [
+       "viT097-0006"
+      ],
+      "dn": [
+       "viT097-0016"
+      ],
+      "dt": [
+       "viT097-0025"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9584,
+      "dn_post": 0.9584,
+      "dt_post": 0.9429,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0006"
+      ],
+      "pa": [
+       "viT097-0007"
+      ],
+      "dn": [
+       "viT097-0017"
+      ],
+      "dt": [
+       "viT097-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9609,
+      "dt_post": 0.9426,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0007"
+      ],
+      "pa": [
+       "viT097-0008"
+      ],
+      "dn": [
+       "viT097-0018"
+      ],
+      "dt": [
+       "viT097-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.974,
+      "dn_post": 0.9653,
+      "dt_post": 0.9461,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0008"
+      ],
+      "pa": [
+       "viT097-0009"
+      ],
+      "dn": [
+       "viT097-0019"
+      ],
+      "dt": [
+       "viT097-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9585,
+      "dn_post": 0.9744,
+      "dt_post": 0.9533,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT097-0009"
+      ],
+      "pa": [
+       "viT097-0010"
+      ],
+      "dn": [
+       "viT097-0020"
+      ],
+      "dt": [
+       "viT097-0029"
+      ],
+      "score": 0.9231,
+      "posterior": 0.9786,
+      "dn_post": 0.981,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT097-0001",
+     "viT097-0011",
+     "viT097-0021",
+     "viT097-0030"
+    ],
+    "edits": {
+     "viT097-0003": "Tứ thời mặc vận hữu thần công,",
+     "viT097-0004": "Thu đáo kim tiêu tiết chính trung.",
+     "viT097-0005": "Ngân Hán vô vân trừng kiểu nguyệt,",
+     "viT097-0006": "Phấn Đường hữu thủy dạng thanh phong.",
+     "viT097-0007": "Hứng lai Ngưu Chử chu kham phiếm,",
+     "viT097-0008": "Nhiếp hướng Thiềm Cung lộ khả thông.",
+     "viT097-0009": "Tự hữu ngọc đường kham ngoạn thưởng,",
+     "viT097-0010": "Ngân kiều hà tất mịch La công."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT097-0001": "中秋",
+  "zhT097-0002": "四時默運有神功",
+  "zhT097-0003": "秋到今宵節正中",
+  "zhT097-0004": "銀漢無雲澄皎月",
+  "zhT097-0005": "粉塘有水漾清風",
+  "zhT097-0006": "興來牛渚舟堪泛",
+  "zhT097-0007": "躡向蟾宮路可通",
+  "zhT097-0008": "自有玉堂堪翫賞",
+  "zhT097-0009": "銀橋何必覓羅公",
+  "viT097-0001": "Phiên âm:",
+  "viT097-0002": "TRUNG THU",
+  "viT097-0003": "Tứ thời mặc vận hữu thần công,Thu",
+  "viT097-0004": "đáo kim tiêu tiết chính trung.Ngân",
+  "viT097-0005": "Hán vô vân trừng kiểu nguyệt,Phấn",
+  "viT097-0006": "Đường hữu thủy dạng thanh phong.Hứng",
+  "viT097-0007": "lai Ngưu Chử chu kham phiếm,Nhiếp",
+  "viT097-0008": "hướng Thiềm Cung lộ khả thông.Tự",
+  "viT097-0009": "hữu ngọc đường kham ngoạn thưởng,Ngân",
+  "viT097-0010": "kiều hà tất mịch La công.",
+  "viT097-0011": "Dịch nghĩa:",
+  "viT097-0012": "TRUNG THU",
+  "viT097-0013": "Bốn mùa lặng lẽ vẫn xoay như có thần,",
+  "viT097-0014": "Mùa thu đến đêm nay là chính giữa tiết thu.",
+  "viT097-0015": "Sông Ngân Hán không một gợn mây, trăng sáng vàng vặc,",
+  "viT097-0016": "Bờ Phấn Đường nước lấp lánh ánh bạc, gió mát rười rượi.",
+  "viT097-0017": "Hứng thú đến, có thể lướt thuyền tới bến Ngưu Lang.",
+  "viT097-0018": "Vui mừng khôn tả, con đường có thể thông đến Thiềm Cung.",
+  "viT097-0019": "Tự có tòa Ngọc đường đáng để thưởng ngoạn,",
+  "viT097-0020": "Hà tất phải tìm ông La bắc Ngân kiều làm gì.",
+  "viT097-0021": "Dịch thơ:",
+  "viT097-0022": "Bốn mùa đắp đổi diệu kỳ thay,",
+  "viT097-0023": "Vừa đến Trung thu chính tối nay.",
+  "viT097-0024": "Vằng vặc trăng treo trời khoáng đãng,",
+  "viT097-0025": "Hiu hiu gió thổi sóng lay lay.",
+  "viT097-0026": "Bến N gưu thuyền dạo khi thích thú,",
+  "viT097-0027": "Điện ngọc quay về lúc vui vầy.",
+  "viT097-0028": "Phú quý làm người mê thưởng ngoạn,",
+  "viT097-0029": "La công hà tất ở cầu mây.",
+  "viT097-0030": "Thái Phương dịch"
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S001",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T09:11:22+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS001-0001"
+   ],
+   "pa": [
+    "viS001-0002"
+   ],
+   "dn": [
+    "viS001-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS001-0002"
+   ],
+   "pa": [
+    "viS001-0003"
+   ],
+   "dn": [
+    "viS001-0009"
+   ],
+   "dt": [
+    "viS001-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9921,
+   "dn_post": 0.871,
+   "dt_post": 0.9606,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS001-0003"
+   ],
+   "pa": [
+    "viS001-0004"
+   ],
+   "dn": [
+    "viS001-0010"
+   ],
+   "dt": [
+    "viS001-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9885,
+   "dn_post": 0.8533,
+   "dt_post": 0.9629,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS001-0004"
+   ],
+   "pa": [
+    "viS001-0005"
+   ],
+   "dn": [
+    "viS001-0011"
+   ],
+   "dt": [
+    "viS001-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9885,
+   "dn_post": 0.8526,
+   "dt_post": 0.9706,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS001-0005"
+   ],
+   "pa": [
+    "viS001-0006"
+   ],
+   "dn": [
+    "viS001-0012"
+   ],
+   "dt": [
+    "viS001-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9921,
+   "dn_post": 0.8694,
+   "dt_post": 0.9804,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS001-0001",
+  "viS001-0007",
+  "viS001-0013",
+  "viS001-0018",
+  "viS001-0019"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS001-0001": "見解",
+  "zhS001-0002": "見解呈見解",
+  "zhS001-0003": "自捏目作怪",
+  "zhS001-0004": "捏目作怪了",
+  "zhS001-0005": "明明常自在",
+  "viS001-0001": "Phiên âm:",
+  "viS001-0002": "KIẾN GIẢI",
+  "viS001-0003": "Kiến giải trình kiến giải,",
+  "viS001-0004": "Tự niết mục tác quái.",
+  "viS001-0005": "Niết mục tác quái liễu,",
+  "viS001-0006": "Minh minh thường tự tại.",
+  "viS001-0007": "Dịch nghĩa:",
+  "viS001-0008": "KIẾN GIẢI",
+  "viS001-0009": "Trình bày rõ ràng những điều trông thấy,",
+  "viS001-0010": "Là tự mình ấn tay vào mắt, làm cho mắt nhìn thành kỳ quái.",
+  "viS001-0011": "Ấn tay vào mắt làm chuyện kỳ quái xong.",
+  "viS001-0012": "Sự sáng suốt lại trở lại trường tồn tự tại.",
+  "viS001-0013": "Dịch thơ:",
+  "viS001-0014": "Kiến giải bày kiến giải",
+  "viS001-0015": "Như dụi mắt làm quái.",
+  "viS001-0016": "Dụi mắt làm quái rồi,",
+  "viS001-0017": "Sáng sủa thường tự tại.",
+  "viS001-0018": "Đồ Nam Tử dịch",
+  "viS001-0019": "Tập san Đuốc tuệ"
+ }
+}

@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T086",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT086-0001"
+   ],
+   "pa": [
+    "viT086-0002"
+   ],
+   "dn": [
+    "viT086-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT086-0002"
+   ],
+   "pa": [
+    "viT086-0003"
+   ],
+   "dn": [
+    "viT086-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9861,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT086-0003"
+   ],
+   "pa": [
+    "viT086-0004"
+   ],
+   "dn": [
+    "viT086-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9848,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT086-0004"
+   ],
+   "pa": [
+    "viT086-0005"
+   ],
+   "dn": [
+    "viT086-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9819,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT086-0005"
+   ],
+   "pa": [
+    "viT086-0006"
+   ],
+   "dn": [
+    "viT086-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9693,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT086-0006"
+   ],
+   "pa": [
+    "viT086-0007"
+   ],
+   "dn": [
+    "viT086-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9656,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT086-0007"
+   ],
+   "pa": [
+    "viT086-0008"
+   ],
+   "dn": [
+    "viT086-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9685,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT086-0008"
+   ],
+   "pa": [
+    "viT086-0009"
+   ],
+   "dn": [
+    "viT086-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9787,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT086-0009"
+   ],
+   "pa": [
+    "viT086-0010"
+   ],
+   "dn": [
+    "viT086-0020"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9819,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT086-0001",
+  "viT086-0011"
+ ],
+ "edits": {
+  "viT086-0005": "Lượng thăng đẩu dụng gia vô giảm,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT086-0001"
+      ],
+      "pa": [
+       "viT086-0002"
+      ],
+      "dn": [
+       "viT086-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT086-0002"
+      ],
+      "pa": [
+       "viT086-0003"
+      ],
+      "dn": [
+       "viT086-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9861,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT086-0003"
+      ],
+      "pa": [
+       "viT086-0004"
+      ],
+      "dn": [
+       "viT086-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9848,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT086-0004"
+      ],
+      "pa": [
+       "viT086-0005"
+      ],
+      "dn": [
+       "viT086-0015"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9819,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT086-0005"
+      ],
+      "pa": [
+       "viT086-0006"
+      ],
+      "dn": [
+       "viT086-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9693,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT086-0006"
+      ],
+      "pa": [
+       "viT086-0007"
+      ],
+      "dn": [
+       "viT086-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9656,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT086-0007"
+      ],
+      "pa": [
+       "viT086-0008"
+      ],
+      "dn": [
+       "viT086-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9685,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT086-0008"
+      ],
+      "pa": [
+       "viT086-0009"
+      ],
+      "dn": [
+       "viT086-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9787,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT086-0009"
+      ],
+      "pa": [
+       "viT086-0010"
+      ],
+      "dn": [
+       "viT086-0020"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9819,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT086-0001",
+     "viT086-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT086-0001": "乞長生藥",
+  "zhT086-0002": "見說仙家藥品靈",
+  "zhT086-0003": "客來意以道長生",
+  "zhT086-0004": "量升斗用加無減",
+  "zhT086-0005": "等兩錢分重勿輕",
+  "zhT086-0006": "味合不拘通口服",
+  "zhT086-0007": "心安可驗養身榮",
+  "zhT086-0008": "十全功在四君子",
+  "zhT086-0009": "文武調和大效成",
+  "viT086-0001": "Phiên âm:",
+  "viT086-0002": "KHẤT TRƯỜNG SINH DƯỢC",
+  "viT086-0003": "Kiến thuyết tiên gia dược phẩm linh,",
+  "viT086-0004": "Khách lai ý dĩ đạo trường sinh.",
+  "viT086-0005": "Lượng thăng đầu dụng gia vô giảm,",
+  "viT086-0006": "Đẳng lạng tiền phân trọng vật khinh.",
+  "viT086-0007": "Vị hợp bất câu thông khẩu phục,",
+  "viT086-0008": "Tâm an khả nghiệm dưỡng thân vinh.",
+  "viT086-0009": "Thập toàn công tại tứ quân tử,",
+  "viT086-0010": "Văn vũ điều hòa đại hiệu thành.",
+  "viT086-0011": "Dịch nghĩa:",
+  "viT086-0012": "XIN THUỐC TRƯỜNG SINH",
+  "viT086-0013": "Nghe nói tiên gia có thứ thuốc thần diệu,",
+  "viT086-0014": "Khách đến, ý muốn xin thuốc trường sinh.",
+  "viT086-0015": "Lượng dùng từng đấu từng thăng, có gia không giảm,",
+  "viT086-0016": "Cân tính từng đồng từng lạng, nên trọng chớ khinh.",
+  "viT086-0017": "Vị thuốc ưa có thể uống luôn miệng,",
+  "viT086-0018": "Tâm an tĩnh có thể làm mạnh thân một cách hiệu nghiệm.",
+  "viT086-0019": "Công thập toàn cốt ở tứ quân tử,",
+  "viT086-0020": "Thuốc này khi sắc, lửa văn lửa vũ điều hòa sẽ có công hiệu lớn..."
+ }
+}

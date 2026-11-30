@@ -1,0 +1,717 @@
+{
+ "book": "tbung",
+ "sec": "T131",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT131-0001"
+   ],
+   "pa": [
+    "viT131-0002"
+   ],
+   "dn": [
+    "viT131-0014"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT131-0002j"
+   ],
+   "pa": [
+    "viT131-0003j"
+   ],
+   "dn": [
+    "viT131-0015j"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT131-0004"
+   ],
+   "pa": [
+    "viT131-0005"
+   ],
+   "dn": [
+    "viT131-0017"
+   ],
+   "dt": [
+    "viT131-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9605,
+   "dt_post": 0.9613,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT131-0005"
+   ],
+   "pa": [
+    "viT131-0006"
+   ],
+   "dn": [
+    "viT131-0018"
+   ],
+   "dt": [
+    "viT131-0030"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.956,
+   "dt_post": 0.9578,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT131-0006"
+   ],
+   "pa": [
+    "viT131-0007"
+   ],
+   "dn": [
+    "viT131-0019"
+   ],
+   "dt": [
+    "viT131-0031"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9523,
+   "dt_post": 0.9582,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT131-0007"
+   ],
+   "pa": [
+    "viT131-0008"
+   ],
+   "dn": [
+    "viT131-0020"
+   ],
+   "dt": [
+    "viT131-0032"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9513,
+   "dt_post": 0.9585,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT131-0008"
+   ],
+   "pa": [
+    "viT131-0009"
+   ],
+   "dn": [
+    "viT131-0021"
+   ],
+   "dt": [
+    "viT131-0033"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9541,
+   "dt_post": 0.9573,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT131-0009"
+   ],
+   "pa": [
+    "viT131-0010"
+   ],
+   "dn": [
+    "viT131-0022"
+   ],
+   "dt": [
+    "viT131-0034"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9646,
+   "dt_post": 0.9599,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT131-0010"
+   ],
+   "pa": [
+    "viT131-0011"
+   ],
+   "dn": [
+    "viT131-0023"
+   ],
+   "dt": [
+    "viT131-0035"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9718,
+   "dt_post": 0.9707,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT131-0011"
+   ],
+   "pa": [
+    "viT131-0012"
+   ],
+   "dn": [
+    "viT131-0024"
+   ],
+   "dt": [
+    "viT131-0036"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9691,
+   "dt_post": 0.9805,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT131-0001",
+  "viT131-0013",
+  "viT131-0028",
+  "viT131-0037",
+  "viT131-0025",
+  "viT131-0026",
+  "viT131-0027"
+ ],
+ "edits": {},
+ "made": {
+  "zhT131-0002j": {
+   "text": "嶽北有古梅六七株英州司寇所植三十株",
+   "from": [
+    "zhT131-0002",
+    "zhT131-0003"
+   ],
+   "order": [
+    1
+   ]
+  },
+  "viT131-0003j": {
+   "text": "(Nhạc bắc hữu cổ mai lục thất chu. Anh Châu Tư khấu sở thực tam thập chu)",
+   "from": [
+    "viT131-0003",
+    "viT131-0004"
+   ],
+   "order": [
+    2
+   ]
+  },
+  "viT131-0015j": {
+   "text": "(Phía bắc Sấu Lĩnh có sáu, bảy cây mai già, quan Tư khấu Anh Châu trước có trồng ba mươi cây ở đây)",
+   "from": [
+    "viT131-0015",
+    "viT131-0016"
+   ],
+   "order": [
+    14
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT131-0001",
+       "zhT131-0002",
+       "zhT131-0003"
+      ],
+      "pa": [
+       "viT131-0002",
+       "viT131-0003",
+       "viT131-0004"
+      ],
+      "dn": [
+       "viT131-0014",
+       "viT131-0015",
+       "viT131-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0004"
+      ],
+      "pa": [
+       "viT131-0005"
+      ],
+      "dn": [
+       "viT131-0017"
+      ],
+      "dt": [
+       "viT131-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9605,
+      "dt_post": 0.9613,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0005"
+      ],
+      "pa": [
+       "viT131-0006"
+      ],
+      "dn": [
+       "viT131-0018"
+      ],
+      "dt": [
+       "viT131-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.956,
+      "dt_post": 0.9578,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0006"
+      ],
+      "pa": [
+       "viT131-0007"
+      ],
+      "dn": [
+       "viT131-0019"
+      ],
+      "dt": [
+       "viT131-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9523,
+      "dt_post": 0.9582,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0007"
+      ],
+      "pa": [
+       "viT131-0008"
+      ],
+      "dn": [
+       "viT131-0020"
+      ],
+      "dt": [
+       "viT131-0032"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9513,
+      "dt_post": 0.9585,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0008"
+      ],
+      "pa": [
+       "viT131-0009"
+      ],
+      "dn": [
+       "viT131-0021"
+      ],
+      "dt": [
+       "viT131-0033"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9541,
+      "dt_post": 0.9573,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0009"
+      ],
+      "pa": [
+       "viT131-0010"
+      ],
+      "dn": [
+       "viT131-0022"
+      ],
+      "dt": [
+       "viT131-0034"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9646,
+      "dt_post": 0.9599,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0010"
+      ],
+      "pa": [
+       "viT131-0011"
+      ],
+      "dn": [
+       "viT131-0023"
+      ],
+      "dt": [
+       "viT131-0035"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9718,
+      "dt_post": 0.9707,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0011"
+      ],
+      "pa": [
+       "viT131-0012"
+      ],
+      "dn": [
+       "viT131-0024"
+      ],
+      "dt": [
+       "viT131-0036"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9691,
+      "dt_post": 0.9805,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT131-0001",
+     "viT131-0013",
+     "viT131-0028",
+     "viT131-0037",
+     "viT131-0025",
+     "viT131-0026",
+     "viT131-0027"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  },
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT131-0001"
+      ],
+      "pa": [
+       "viT131-0002"
+      ],
+      "dn": [
+       "viT131-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0002",
+       "zhT131-0003"
+      ],
+      "pa": [
+       "viT131-0003",
+       "viT131-0004"
+      ],
+      "dn": [
+       "viT131-0015",
+       "viT131-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0004"
+      ],
+      "pa": [
+       "viT131-0005"
+      ],
+      "dn": [
+       "viT131-0017"
+      ],
+      "dt": [
+       "viT131-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9605,
+      "dt_post": 0.9613,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0005"
+      ],
+      "pa": [
+       "viT131-0006"
+      ],
+      "dn": [
+       "viT131-0018"
+      ],
+      "dt": [
+       "viT131-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.956,
+      "dt_post": 0.9578,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0006"
+      ],
+      "pa": [
+       "viT131-0007"
+      ],
+      "dn": [
+       "viT131-0019"
+      ],
+      "dt": [
+       "viT131-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9523,
+      "dt_post": 0.9582,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0007"
+      ],
+      "pa": [
+       "viT131-0008"
+      ],
+      "dn": [
+       "viT131-0020"
+      ],
+      "dt": [
+       "viT131-0032"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9513,
+      "dt_post": 0.9585,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0008"
+      ],
+      "pa": [
+       "viT131-0009"
+      ],
+      "dn": [
+       "viT131-0021"
+      ],
+      "dt": [
+       "viT131-0033"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9541,
+      "dt_post": 0.9573,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0009"
+      ],
+      "pa": [
+       "viT131-0010"
+      ],
+      "dn": [
+       "viT131-0022"
+      ],
+      "dt": [
+       "viT131-0034"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9646,
+      "dt_post": 0.9599,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0010"
+      ],
+      "pa": [
+       "viT131-0011"
+      ],
+      "dn": [
+       "viT131-0023"
+      ],
+      "dt": [
+       "viT131-0035"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9718,
+      "dt_post": 0.9707,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT131-0011"
+      ],
+      "pa": [
+       "viT131-0012"
+      ],
+      "dn": [
+       "viT131-0024"
+      ],
+      "dt": [
+       "viT131-0036"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9691,
+      "dt_post": 0.9805,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT131-0001",
+     "viT131-0013",
+     "viT131-0028",
+     "viT131-0037",
+     "viT131-0025",
+     "viT131-0026",
+     "viT131-0027"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT131-0001": "瘦嶺梅",
+  "zhT131-0002": "嶽北有古梅六七株",
+  "zhT131-0003": "英州司寇所植三十株",
+  "zhT131-0004": "我是梅巖試問梅",
+  "zhT131-0005": "今逢大瘦嶺頭來",
+  "zhT131-0006": "霜前霜後經年耐",
+  "zhT131-0007": "枝北枝南幾度開",
+  "zhT131-0008": "疏影暗香風月客",
+  "zhT131-0009": "芳名佳實廟堂材",
+  "zhT131-0010": "調羹相有調羹子",
+  "zhT131-0011": "不負花中第一魁",
+  "viT131-0001": "Phiên âm:",
+  "viT131-0002": "SẤU LĨNH MAI",
+  "viT131-0003": "(Nhạc bắc hữu cổ mai lục thất chu. Anh",
+  "viT131-0004": "Châu Tư khấu sở thực tam thập chu)",
+  "viT131-0005": "Ngã thị Mai Nham thí vấn mai,",
+  "viT131-0006": "Kim phùng đại Sấu Lĩnh đầu lai.",
+  "viT131-0007": "Sương tiền sương hậu kinh niên nại,",
+  "viT131-0008": "Chi bắc chi nam kỷ độ khai.",
+  "viT131-0009": "Sơ ảnh ám hương phong nguyệt khách,",
+  "viT131-0010": "Phương danh giai thực miếu đường tài.",
+  "viT131-0011": "Điều canh tương hữu điều canh tử,",
+  "viT131-0012": "Bất phụ hoa trung đệ nhất khôi.",
+  "viT131-0013": "Dịch nghĩa:",
+  "viT131-0014": "CÂY MAI Ở SẤU LĨNH",
+  "viT131-0015": "(Phía bắc Sấu Lĩnh có sáu, bảy cây mai già, quan Tư khấu",
+  "viT131-0016": "Anh Châu trước có trồng ba mươi cây ở đây)",
+  "viT131-0017": "Ta hiệu là Mai Nham, thử hỏi mai,",
+  "viT131-0018": "Nay lại đây được gặp mai ở đầu núi Sấu Lĩnh.",
+  "viT131-0019": "Sương năm trước, sương năm sau, mai đã qua bao năm chịu đựng.",
+  "viT131-0020": "Cành phía nam, cành phía bắc, đã ba lần nở hoa?",
+  "viT131-0021": "Bóng thưa, hương thoảng, mai là khách trăng gió,",
+  "viT131-0022": "Danh thơm, quả tốt, lại là vật dụng nơi miếu đường.",
+  "viT131-0023": "Mai dùng điều hòa canh, lại có tay điều canh,",
+  "viT131-0024": "Mai thật không phụ là hoa nở sớm nhất trong muôn loài hoa.",
+  "viT131-0025": "Điều hòa canh: quả mơ dùng để điều hòa vị chua ngọt trong canh.",
+  "viT131-0026": "Thiên",
+  "viT131-0027": "Duyệt mệnh Kinh Thư, vua Cao Tông có bảo Phó Duyệt rằng “Nhược tác điều canh, nhữ duy diêm mai” (Nếu như điều hòa canh, người làm mơ và muối), về sau thành điển cố chỉ tài tế tướng giúp vua điều hành mọi công việc.",
+  "viT131-0028": "Dịch thơ:",
+  "viT131-0029": "Núi Sấu ngàn mai gặp buổi nay,",
+  "viT131-0030": "Mai Nham ta hỏi thử mai đây.",
+  "viT131-0031": "Sương sau, sương trước thân quen rét,",
+  "viT131-0032": "Cành Bắc, cành Nam hoa trổ đầy.",
+  "viT131-0033": "Thực tốt, danh thơm tài tế thế,",
+  "viT131-0034": "Bóng thưa, hương thoảng khách trăng mây.",
+  "viT131-0035": "Điều canh lại có tay điều giỏi,",
+  "viT131-0036": "Chẳng phụ hoa khôi đệ nhất này.",
+  "viT131-0037": "Bùi Duy Tân dịch"
+ }
+}

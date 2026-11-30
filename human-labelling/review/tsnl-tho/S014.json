@@ -1,0 +1,387 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S014",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T05:02:33+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS014-0001"
+   ],
+   "pa": [
+    "viS014-0002"
+   ],
+   "dn": [
+    "viS014-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS014-0002"
+   ],
+   "pa": [
+    "viS014-0003"
+   ],
+   "dn": [
+    "viS014-0009"
+   ],
+   "dt": [
+    "viS014-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9651,
+   "dt_post": 0.9837,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS014-0003"
+   ],
+   "pa": [
+    "viS014-0004"
+   ],
+   "dn": [
+    "viS014-0010"
+   ],
+   "dt": [
+    "viS014-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9377,
+   "dt_post": 0.9816,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS014-0004"
+   ],
+   "pa": [
+    "viS014-0005"
+   ],
+   "dn": [
+    "viS014-0011"
+   ],
+   "dt": [
+    "viS014-0017"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.6302,
+   "dt_post": 0.9807,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS014-0005"
+   ],
+   "pa": [
+    "viS014-0006"
+   ],
+   "dn": [
+    "viS014-0012j"
+   ],
+   "dt": [
+    "viS014-0018"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.5728,
+   "dt_post": 0.9823,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS014-0001",
+  "viS014-0007",
+  "viS014-0014",
+  "viS014-0019"
+ ],
+ "edits": {
+  "zhS014-0004": "欲識這般眞面目"
+ },
+ "made": {
+  "viS014-0012j": {
+   "text": "A ha! Giữa trưa cứ ngủ thẳng tới canh ba.",
+   "from": [
+    "viS014-0012",
+    "viS014-0013"
+   ],
+   "order": [
+    11
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T05:01:42+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS014-0001"
+      ],
+      "pa": [
+       "viS014-0002"
+      ],
+      "dn": [
+       "viS014-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS014-0002"
+      ],
+      "pa": [
+       "viS014-0003"
+      ],
+      "dn": [
+       "viS014-0009"
+      ],
+      "dt": [
+       "viS014-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9651,
+      "dt_post": 0.9837,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS014-0003"
+      ],
+      "pa": [
+       "viS014-0004"
+      ],
+      "dn": [
+       "viS014-0010"
+      ],
+      "dt": [
+       "viS014-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9377,
+      "dt_post": 0.9816,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS014-0004"
+      ],
+      "pa": [
+       "viS014-0005"
+      ],
+      "dn": [
+       "viS014-0011"
+      ],
+      "dt": [
+       "viS014-0017"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.6302,
+      "dt_post": 0.9807,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS014-0005"
+      ],
+      "pa": [
+       "viS014-0006"
+      ],
+      "dn": [
+       "viS014-0012",
+       "viS014-0013"
+      ],
+      "dt": [
+       "viS014-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.5728,
+      "dt_post": 0.9823,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS014-0001",
+     "viS014-0007",
+     "viS014-0014",
+     "viS014-0019"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "join",
+   "ts": "2026-11-27T05:02:12+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS014-0001"
+      ],
+      "pa": [
+       "viS014-0002"
+      ],
+      "dn": [
+       "viS014-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS014-0002"
+      ],
+      "pa": [
+       "viS014-0003"
+      ],
+      "dn": [
+       "viS014-0009"
+      ],
+      "dt": [
+       "viS014-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9651,
+      "dt_post": 0.9837,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS014-0003"
+      ],
+      "pa": [
+       "viS014-0004"
+      ],
+      "dn": [
+       "viS014-0010"
+      ],
+      "dt": [
+       "viS014-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9377,
+      "dt_post": 0.9816,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS014-0004"
+      ],
+      "pa": [
+       "viS014-0005"
+      ],
+      "dn": [
+       "viS014-0011"
+      ],
+      "dt": [
+       "viS014-0017"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.6302,
+      "dt_post": 0.9807,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS014-0005"
+      ],
+      "pa": [
+       "viS014-0006"
+      ],
+      "dn": [
+       "viS014-0012",
+       "viS014-0013"
+      ],
+      "dt": [
+       "viS014-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.5728,
+      "dt_post": 0.9823,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS014-0001",
+     "viS014-0007",
+     "viS014-0014",
+     "viS014-0019"
+    ],
+    "edits": {
+     "zhS014-0004": "欲識這般眞面目"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS014-0001": "心王",
+  "zhS014-0002": "心王無相亦無形",
+  "zhS014-0003": "眼似驪珠也不明",
+  "zhS014-0004": "欲識這般目面目",
+  "zhS014-0005": "呵呵日午打三更",
+  "viS014-0001": "Phiên âm:",
+  "viS014-0002": "TÂM VƯƠNG",
+  "viS014-0003": "Tâm vương vô tướng diệc vô hình,",
+  "viS014-0004": "Nhãn tự ly châu dã bất minh.",
+  "viS014-0005": "Dục thức giá ban chân diện mục,",
+  "viS014-0006": "Ha ha nhật ngọ đả tam canh.",
+  "viS014-0007": "Dịch nghĩa:",
+  "viS014-0008": "VUA TÂM",
+  "viS014-0009": "Vua tâm không tướng cũng không hình,",
+  "viS014-0010": "Dù mắt sáng như hạt châu dưới cằm con rồng cũng không thấy được.",
+  "viS014-0011": "Muốn biết được “khuôn mặt thực” của nó,",
+  "viS014-0012": "A ha!",
+  "viS014-0013": "Giữa trưa cứ ngủ thẳng tới canh ba.",
+  "viS014-0014": "Dịch thơ:",
+  "viS014-0015": "Không hình, không tướng “chúa tâm” ta,",
+  "viS014-0016": "Mắt dẫu ly châu đố nhận ra.",
+  "viS014-0017": "Muốn biết đâu là “khuôn mặt thực”,",
+  "viS014-0018": "Giữa trưa ngủ tít đến canh ba.",
+  "viS014-0019": "Huệ Chi dịch"
+ }
+}

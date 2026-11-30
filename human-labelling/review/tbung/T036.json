@@ -1,0 +1,202 @@
+{
+ "book": "tbung",
+ "sec": "T036",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT036-0001"
+   ],
+   "pa": [
+    "viT036-0002"
+   ],
+   "dn": [
+    "viT036-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT036-0002"
+   ],
+   "pa": [
+    "viT036-0003"
+   ],
+   "dn": [
+    "viT036-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9613,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT036-0003"
+   ],
+   "pa": [
+    "viT036-0004"
+   ],
+   "dn": [
+    "viT036-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9545,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT036-0004"
+   ],
+   "pa": [
+    "viT036-0005"
+   ],
+   "dn": [
+    "viT036-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9486,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT036-0005"
+   ],
+   "pa": [
+    "viT036-0006"
+   ],
+   "dn": [
+    "viT036-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9494,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT036-0006"
+   ],
+   "pa": [
+    "viT036-0007"
+   ],
+   "dn": [
+    "viT036-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9535,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT036-0007"
+   ],
+   "pa": [
+    "viT036-0008"
+   ],
+   "dn": [
+    "viT036-0018"
+   ],
+   "dt": [],
+   "score": 0.8,
+   "posterior": 0.9868,
+   "dn_post": 0.9582,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT036-0008"
+   ],
+   "pa": [
+    "viT036-0009"
+   ],
+   "dn": [
+    "viT036-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9672,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT036-0009"
+   ],
+   "pa": [
+    "viT036-0010"
+   ],
+   "dn": [
+    "viT036-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9767,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT036-0001",
+  "viT036-0011"
+ ],
+ "edits": {
+  "viT036-0008": "Lâu ngoại thời văn Tử Tấn sinh."
+ },
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT036-0001": "其二",
+  "zhT036-0002": "紛紜百感逐時生",
+  "zhT036-0003": "何況秋宵不動情",
+  "zhT036-0004": "憂國心懷千萬狀",
+  "zhT036-0005": "愛親夢繞二三更",
+  "zhT036-0006": "榻頭屢覺溫公枕",
+  "zhT036-0007": "樓外時聞子晉笙",
+  "zhT036-0008": "自古男兒俱有志",
+  "zhT036-0009": "勉將事業企前程",
+  "viT036-0001": "Phiên âm:",
+  "viT036-0002": "KỲ NHỊ",
+  "viT036-0003": "Phân vân bách cảm trục thời sinh,",
+  "viT036-0004": "Hà huống thu tiêu bất động tình.",
+  "viT036-0005": "Ưu quốc tâm hoài thiên vạn trạng,",
+  "viT036-0006": "Ái thân mộng nhiễu nhị tam canh.",
+  "viT036-0007": "Tháp đầu lũ giác Ôn công chẩm,",
+  "viT036-0008": "Lâu ngoại thời văn Tử Tấn sinh (sênh).",
+  "viT036-0009": "Tự cổ nam nhi câu hữu chí,",
+  "viT036-0010": "Miễn tương sự nghiệp xí tiền trình.",
+  "viT036-0011": "Dịch nghĩa:",
+  "viT036-0012": "BÀI HAI",
+  "viT036-0013": "Ngổn ngang trăm mối cứ theo thời gian trôi qua mãi,",
+  "viT036-0014": "Huống chi lại là đêm thu, làm sao không xúc động.",
+  "viT036-0015": "Tấm lòng lo việc nước có ngàn vạn dáng vẻ,",
+  "viT036-0016": "Lòng thương yêu cha mẹ quẩn quanh trong mộng lúc canh hai canh ba.",
+  "viT036-0017": "Trước giường thường tỉnh thức vì gối Ôn công,",
+  "viT036-0018": "Ngoài lầu thoảng nghe thấy tiếng sênh của Tử Tấn.",
+  "viT036-0019": "Xưa nay nam nhi đều có chí cả,",
+  "viT036-0020": "Cố gắng sức theo đuổi sự nghiệp ở phía trước."
+ }
+}

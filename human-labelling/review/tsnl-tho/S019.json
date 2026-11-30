@@ -1,0 +1,140 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S019",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T06:07:27+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS019-0001"
+   ],
+   "pa": [
+    "viS019-0002"
+   ],
+   "dn": [
+    "viS019-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS019-0002"
+   ],
+   "pa": [
+    "viS019-0003"
+   ],
+   "dn": [
+    "viS019-0009"
+   ],
+   "dt": [
+    "viS019-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9323,
+   "dt_post": 0.9847,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS019-0003"
+   ],
+   "pa": [
+    "viS019-0004"
+   ],
+   "dn": [
+    "viS019-0010"
+   ],
+   "dt": [
+    "viS019-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.929,
+   "dt_post": 0.9836,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS019-0004"
+   ],
+   "pa": [
+    "viS019-0005"
+   ],
+   "dn": [
+    "viS019-0011"
+   ],
+   "dt": [
+    "viS019-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9314,
+   "dt_post": 0.9833,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS019-0005"
+   ],
+   "pa": [
+    "viS019-0006"
+   ],
+   "dn": [
+    "viS019-0012"
+   ],
+   "dt": [
+    "viS019-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9529,
+   "dt_post": 0.986,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS019-0001",
+  "viS019-0007",
+  "viS019-0013",
+  "viS019-0018"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS019-0001": "自在",
+  "zhS019-0002": "藤鼠無端漸漸侵",
+  "zhS019-0003": "歸來終老寄山林",
+  "zhS019-0004": "柴門茅屋居瀟灑",
+  "zhS019-0005": "無是無非自在心",
+  "viS019-0001": "Phiên âm:",
+  "viS019-0002": "TỰ TẠI",
+  "viS019-0003": "Đằng thử vô đoan tiệm tiệm xâm,",
+  "viS019-0004": "Quy lai chung lão ký sơn lâm.",
+  "viS019-0005": "Sài môn mao ốc cư tiêu sái,",
+  "viS019-0006": "Vô thị vô phi tự tại tâm.",
+  "viS019-0007": "Dịch nghĩa:",
+  "viS019-0008": "TỰ TẠI",
+  "viS019-0009": "Dây leo và loài chuột không dưng dần dần lấn tới,",
+  "viS019-0010": "Trở về gửi thân nơi núi rừng đến trọn tuổi già.",
+  "viS019-0011": "Cửa liếp nhà tranh, ăn ở thảnh thơi,",
+  "viS019-0012": "Không “thị” không “phi”, lòng ung dung tự tại.",
+  "viS019-0013": "Dịch thơ:",
+  "viS019-0014": "Nanh chuột dây bìm cứ lấn xâm,",
+  "viS019-0015": "Về thôi, già gửi chốn sơn lâm.",
+  "viS019-0016": "Nhà tranh cửa liếp phong quang chán,",
+  "viS019-0017": "Phải trái đều không, tự tại tâm.",
+  "viS019-0018": "Đào Phương Bình dịch"
+ }
+}

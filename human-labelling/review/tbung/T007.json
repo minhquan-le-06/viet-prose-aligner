@@ -1,0 +1,1536 @@
+{
+ "book": "tbung",
+ "sec": "T007",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT007-0001"
+   ],
+   "pa": [
+    "viT007-0002"
+   ],
+   "dn": [
+    "viT007-0015"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT007-0002j"
+   ],
+   "pa": [
+    "viT007-0003j"
+   ],
+   "dn": [
+    "viT007-0016j"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT007-0004"
+   ],
+   "pa": [
+    "viT007-0006"
+   ],
+   "dn": [
+    "viT007-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9963,
+   "dn_post": 0.9506,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT007-0005"
+   ],
+   "pa": [
+    "viT007-0007"
+   ],
+   "dn": [
+    "viT007-0020"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9588,
+   "dn_post": 0.9373,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT007-0006"
+   ],
+   "pa": [
+    "viT007-0008"
+   ],
+   "dn": [
+    "viT007-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.9349,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT007-0007"
+   ],
+   "pa": [
+    "viT007-0009"
+   ],
+   "dn": [
+    "viT007-0022"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9356,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT007-0008"
+   ],
+   "pa": [
+    "viT007-0010"
+   ],
+   "dn": [
+    "viT007-0023"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9376,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT007-0009"
+   ],
+   "pa": [
+    "viT007-0011"
+   ],
+   "dn": [
+    "viT007-0024"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9389,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT007-0010"
+   ],
+   "pa": [
+    "viT007-0012"
+   ],
+   "dn": [
+    "viT007-0025"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9457,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT007-0011"
+   ],
+   "pa": [
+    "viT007-0013"
+   ],
+   "dn": [
+    "viT007-0026"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.957,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT007-0001",
+  "viT007-0014"
+ ],
+ "edits": {
+  "viT007-0010": "Tiêu hồi tinh đẩu thời hành Hạ,",
+  "viT007-0023": "Chuôi sao Bắc đẩu xoay dần, thời tiết theo lịch nhà Hạ,",
+  "viT007-0003j": "(Thời cái Bính ngọ, thập cửu tuế dã. Thị tuế lục nguyệt, phụ để thụ Đông Lan huyện Tri huyện, dư dữ đệ Khắc Tráng tòng chí nhậm sở)",
+  "viT007-0016j": "(Bấy giờ năm Bính ngọ [1546], tôi 19 tuổi. Tháng 6 năm ấy, cha tôi đi nhậm chức Tri huyện huyện Đông Lan, tôi và em tôi là Khắc Tráng theo cha tôi đến chỗ nhậm sở)"
+ },
+ "made": {
+  "zhT007-0002j": {
+   "text": "時蓋丙午十九歲也是歲六月父抵受東闌縣知縣余與弟克壯從至任所",
+   "from": [
+    "zhT007-0002",
+    "zhT007-0003"
+   ],
+   "order": [
+    1
+   ]
+  },
+  "viT007-0003j": {
+   "text": "(Thời cái Bính ngọ, thập cửu tuế dã. Thị tuế lục nguyệt, phụ để thụ Đông Lan huyện Tri huyện, dư dữ đệ Khắc Tráng tòng chí nhậm sở)",
+   "from": [
+    "viT007-0003",
+    "viT007-0004",
+    "viT007-0005"
+   ],
+   "order": [
+    2
+   ]
+  },
+  "viT007-0016j": {
+   "text": "(Bấy giờ năm Bính ngọ [1546], tôi 19 tuổi. Tháng 6 năm ấy, cha tôi đi nhậm chức Tri huyện huyện Đông Lan, tôi và em tôi là Khắc Tráng theo cha tôi đến chỗ nhậm sở)",
+   "from": [
+    "viT007-0016",
+    "viT007-0017",
+    "viT007-0018"
+   ],
+   "order": [
+    15
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T15:57:59+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT007-0001",
+       "zhT007-0002",
+       "zhT007-0003"
+      ],
+      "pa": [
+       "viT007-0002",
+       "viT007-0003",
+       "viT007-0004",
+       "viT007-0005"
+      ],
+      "dn": [
+       "viT007-0015",
+       "viT007-0016",
+       "viT007-0017",
+       "viT007-0018"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0004"
+      ],
+      "pa": [
+       "viT007-0006"
+      ],
+      "dn": [
+       "viT007-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9963,
+      "dn_post": 0.9506,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0005"
+      ],
+      "pa": [
+       "viT007-0007"
+      ],
+      "dn": [
+       "viT007-0020"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9373,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0006"
+      ],
+      "pa": [
+       "viT007-0008"
+      ],
+      "dn": [
+       "viT007-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9349,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0007"
+      ],
+      "pa": [
+       "viT007-0009"
+      ],
+      "dn": [
+       "viT007-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9356,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0008"
+      ],
+      "pa": [
+       "viT007-0010"
+      ],
+      "dn": [
+       "viT007-0023"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9376,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0009"
+      ],
+      "pa": [
+       "viT007-0011"
+      ],
+      "dn": [
+       "viT007-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9389,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0010"
+      ],
+      "pa": [
+       "viT007-0012"
+      ],
+      "dn": [
+       "viT007-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9457,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0011"
+      ],
+      "pa": [
+       "viT007-0013"
+      ],
+      "dn": [
+       "viT007-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.957,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT007-0001",
+     "viT007-0014"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T15:57:59+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT007-0001",
+       "zhT007-0002",
+       "zhT007-0003"
+      ],
+      "pa": [
+       "viT007-0002",
+       "viT007-0003",
+       "viT007-0004",
+       "viT007-0005"
+      ],
+      "dn": [
+       "viT007-0015",
+       "viT007-0016",
+       "viT007-0017",
+       "viT007-0018"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0004"
+      ],
+      "pa": [
+       "viT007-0006"
+      ],
+      "dn": [
+       "viT007-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9963,
+      "dn_post": 0.9506,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0005"
+      ],
+      "pa": [
+       "viT007-0007"
+      ],
+      "dn": [
+       "viT007-0020"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9373,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0006"
+      ],
+      "pa": [
+       "viT007-0008"
+      ],
+      "dn": [
+       "viT007-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9349,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0007"
+      ],
+      "pa": [
+       "viT007-0009"
+      ],
+      "dn": [
+       "viT007-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9356,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0008"
+      ],
+      "pa": [
+       "viT007-0010"
+      ],
+      "dn": [
+       "viT007-0023"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9376,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0009"
+      ],
+      "pa": [
+       "viT007-0011"
+      ],
+      "dn": [
+       "viT007-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9389,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0010"
+      ],
+      "pa": [
+       "viT007-0012"
+      ],
+      "dn": [
+       "viT007-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9457,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0011"
+      ],
+      "pa": [
+       "viT007-0013"
+      ],
+      "dn": [
+       "viT007-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.957,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT007-0001",
+     "viT007-0014"
+    ],
+    "edits": {
+     "viT007-0003": "(Thời cái Bính ngọ, thập cửu tuế dã. Thị tuế lục"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T15:57:59+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT007-0001",
+       "zhT007-0002",
+       "zhT007-0003"
+      ],
+      "pa": [
+       "viT007-0002",
+       "viT007-0003",
+       "viT007-0004",
+       "viT007-0005"
+      ],
+      "dn": [
+       "viT007-0015",
+       "viT007-0016",
+       "viT007-0017",
+       "viT007-0018"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0004"
+      ],
+      "pa": [
+       "viT007-0006"
+      ],
+      "dn": [
+       "viT007-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9963,
+      "dn_post": 0.9506,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0005"
+      ],
+      "pa": [
+       "viT007-0007"
+      ],
+      "dn": [
+       "viT007-0020"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9373,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0006"
+      ],
+      "pa": [
+       "viT007-0008"
+      ],
+      "dn": [
+       "viT007-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9349,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0007"
+      ],
+      "pa": [
+       "viT007-0009"
+      ],
+      "dn": [
+       "viT007-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9356,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0008"
+      ],
+      "pa": [
+       "viT007-0010"
+      ],
+      "dn": [
+       "viT007-0023"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9376,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0009"
+      ],
+      "pa": [
+       "viT007-0011"
+      ],
+      "dn": [
+       "viT007-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9389,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0010"
+      ],
+      "pa": [
+       "viT007-0012"
+      ],
+      "dn": [
+       "viT007-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9457,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0011"
+      ],
+      "pa": [
+       "viT007-0013"
+      ],
+      "dn": [
+       "viT007-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.957,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT007-0001",
+     "viT007-0014"
+    ],
+    "edits": {
+     "viT007-0003": "(Thời cái Bính ngọ, thập cửu tuế dã. Thị tuế lục",
+     "viT007-0004": "nguyệt, phụ để thụ Đông Lan huyện Tri huyện, dư dữ đệ"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T15:57:59+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT007-0001",
+       "zhT007-0002",
+       "zhT007-0003"
+      ],
+      "pa": [
+       "viT007-0002",
+       "viT007-0003",
+       "viT007-0004",
+       "viT007-0005"
+      ],
+      "dn": [
+       "viT007-0015",
+       "viT007-0016",
+       "viT007-0017",
+       "viT007-0018"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0004"
+      ],
+      "pa": [
+       "viT007-0006"
+      ],
+      "dn": [
+       "viT007-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9963,
+      "dn_post": 0.9506,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0005"
+      ],
+      "pa": [
+       "viT007-0007"
+      ],
+      "dn": [
+       "viT007-0020"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9373,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0006"
+      ],
+      "pa": [
+       "viT007-0008"
+      ],
+      "dn": [
+       "viT007-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9349,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0007"
+      ],
+      "pa": [
+       "viT007-0009"
+      ],
+      "dn": [
+       "viT007-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9356,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0008"
+      ],
+      "pa": [
+       "viT007-0010"
+      ],
+      "dn": [
+       "viT007-0023"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9376,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0009"
+      ],
+      "pa": [
+       "viT007-0011"
+      ],
+      "dn": [
+       "viT007-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9389,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0010"
+      ],
+      "pa": [
+       "viT007-0012"
+      ],
+      "dn": [
+       "viT007-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9457,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0011"
+      ],
+      "pa": [
+       "viT007-0013"
+      ],
+      "dn": [
+       "viT007-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.957,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT007-0001",
+     "viT007-0014"
+    ],
+    "edits": {
+     "viT007-0003": "(Thời cái Bính ngọ, thập cửu tuế dã. Thị tuế lục",
+     "viT007-0004": "nguyệt, phụ để thụ Đông Lan huyện Tri huyện, dư dữ đệ",
+     "viT007-0016": "(Bấy giờ năm Bính ngọ [1546], tôi 19 tuổi. Tháng 6 năm"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T15:57:59+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT007-0001",
+       "zhT007-0002",
+       "zhT007-0003"
+      ],
+      "pa": [
+       "viT007-0002",
+       "viT007-0003",
+       "viT007-0004",
+       "viT007-0005"
+      ],
+      "dn": [
+       "viT007-0015",
+       "viT007-0016",
+       "viT007-0017",
+       "viT007-0018"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0004"
+      ],
+      "pa": [
+       "viT007-0006"
+      ],
+      "dn": [
+       "viT007-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9963,
+      "dn_post": 0.9506,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0005"
+      ],
+      "pa": [
+       "viT007-0007"
+      ],
+      "dn": [
+       "viT007-0020"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9373,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0006"
+      ],
+      "pa": [
+       "viT007-0008"
+      ],
+      "dn": [
+       "viT007-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9349,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0007"
+      ],
+      "pa": [
+       "viT007-0009"
+      ],
+      "dn": [
+       "viT007-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9356,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0008"
+      ],
+      "pa": [
+       "viT007-0010"
+      ],
+      "dn": [
+       "viT007-0023"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9376,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0009"
+      ],
+      "pa": [
+       "viT007-0011"
+      ],
+      "dn": [
+       "viT007-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9389,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0010"
+      ],
+      "pa": [
+       "viT007-0012"
+      ],
+      "dn": [
+       "viT007-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9457,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0011"
+      ],
+      "pa": [
+       "viT007-0013"
+      ],
+      "dn": [
+       "viT007-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.957,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT007-0001",
+     "viT007-0014"
+    ],
+    "edits": {
+     "viT007-0003": "(Thời cái Bính ngọ, thập cửu tuế dã. Thị tuế lục",
+     "viT007-0004": "nguyệt, phụ để thụ Đông Lan huyện Tri huyện, dư dữ đệ",
+     "viT007-0016": "(Bấy giờ năm Bính ngọ [1546], tôi 19 tuổi. Tháng 6 năm",
+     "viT007-0010": "Tiêu hồi tinh đẩu thời hành Hạ,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:14+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT007-0001",
+       "zhT007-0002",
+       "zhT007-0003"
+      ],
+      "pa": [
+       "viT007-0002",
+       "viT007-0003",
+       "viT007-0004",
+       "viT007-0005"
+      ],
+      "dn": [
+       "viT007-0015",
+       "viT007-0016",
+       "viT007-0017",
+       "viT007-0018"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0004"
+      ],
+      "pa": [
+       "viT007-0006"
+      ],
+      "dn": [
+       "viT007-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9963,
+      "dn_post": 0.9506,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0005"
+      ],
+      "pa": [
+       "viT007-0007"
+      ],
+      "dn": [
+       "viT007-0020"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9373,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0006"
+      ],
+      "pa": [
+       "viT007-0008"
+      ],
+      "dn": [
+       "viT007-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9349,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0007"
+      ],
+      "pa": [
+       "viT007-0009"
+      ],
+      "dn": [
+       "viT007-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9356,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0008"
+      ],
+      "pa": [
+       "viT007-0010"
+      ],
+      "dn": [
+       "viT007-0023"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9376,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0009"
+      ],
+      "pa": [
+       "viT007-0011"
+      ],
+      "dn": [
+       "viT007-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9389,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0010"
+      ],
+      "pa": [
+       "viT007-0012"
+      ],
+      "dn": [
+       "viT007-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9457,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0011"
+      ],
+      "pa": [
+       "viT007-0013"
+      ],
+      "dn": [
+       "viT007-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.957,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT007-0001",
+     "viT007-0014"
+    ],
+    "edits": {
+     "viT007-0003": "(Thời cái Bính ngọ, thập cửu tuế dã. Thị tuế lục",
+     "viT007-0004": "nguyệt, phụ để thụ Đông Lan huyện Tri huyện, dư dữ đệ",
+     "viT007-0016": "(Bấy giờ năm Bính ngọ [1546], tôi 19 tuổi. Tháng 6 năm",
+     "viT007-0010": "Tiêu hồi tinh đẩu thời hành Hạ,",
+     "viT007-0023": "Chuôi sao Bắc đẩu xoay dần, thời tiết theo lịch nhà Hạ,"
+    },
+    "made": {},
+    "reviewed": true
+   }
+  },
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT007-0001"
+      ],
+      "pa": [
+       "viT007-0002"
+      ],
+      "dn": [
+       "viT007-0015"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0002",
+       "zhT007-0003"
+      ],
+      "pa": [
+       "viT007-0003",
+       "viT007-0004",
+       "viT007-0005"
+      ],
+      "dn": [
+       "viT007-0016",
+       "viT007-0017",
+       "viT007-0018"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0004"
+      ],
+      "pa": [
+       "viT007-0006"
+      ],
+      "dn": [
+       "viT007-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9963,
+      "dn_post": 0.9506,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0005"
+      ],
+      "pa": [
+       "viT007-0007"
+      ],
+      "dn": [
+       "viT007-0020"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9373,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0006"
+      ],
+      "pa": [
+       "viT007-0008"
+      ],
+      "dn": [
+       "viT007-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9349,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0007"
+      ],
+      "pa": [
+       "viT007-0009"
+      ],
+      "dn": [
+       "viT007-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9356,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0008"
+      ],
+      "pa": [
+       "viT007-0010"
+      ],
+      "dn": [
+       "viT007-0023"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9376,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0009"
+      ],
+      "pa": [
+       "viT007-0011"
+      ],
+      "dn": [
+       "viT007-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9389,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0010"
+      ],
+      "pa": [
+       "viT007-0012"
+      ],
+      "dn": [
+       "viT007-0025"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9457,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT007-0011"
+      ],
+      "pa": [
+       "viT007-0013"
+      ],
+      "dn": [
+       "viT007-0026"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.957,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT007-0001",
+     "viT007-0014"
+    ],
+    "edits": {
+     "viT007-0003": "(Thời cái Bính ngọ, thập cửu tuế dã. Thị tuế lục",
+     "viT007-0004": "nguyệt, phụ để thụ Đông Lan huyện Tri huyện, dư dữ đệ",
+     "viT007-0016": "(Bấy giờ năm Bính ngọ [1546], tôi 19 tuổi. Tháng 6 năm",
+     "viT007-0010": "Tiêu hồi tinh đẩu thời hành Hạ,",
+     "viT007-0023": "Chuôi sao Bắc đẩu xoay dần, thời tiết theo lịch nhà Hạ,"
+    },
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT007-0001": "元日",
+  "zhT007-0002": "時蓋丙午十九歲也是歲六月父抵受",
+  "zhT007-0003": "東闌縣知縣余與弟克壯從至任所",
+  "zhT007-0004": "自從一氣轉洪鈞",
+  "zhT007-0005": "剩喜年來節侯新",
+  "zhT007-0006": "柏酒祛寒迎令旦",
+  "zhT007-0007": "椒盤獻頌樂芳辰",
+  "zhT007-0008": "杓回星斗時行夏",
+  "zhT007-0009": "案積圖書日有春",
+  "zhT007-0010": "酌了屠蘇無些事",
+  "zhT007-0011": "肅將五福祝靈椿",
+  "viT007-0001": "Phiên âm:",
+  "viT007-0002": "NGUYÊN NHẬT",
+  "viT007-0003": "(Thời cái Bính ngọ, thập cửu tuế dã. Thị",
+  "viT007-0004": "nguyệt, phụ để thụ Đông Lan huyện Tri huyđệ",
+  "viT007-0005": "Khắc Tráng tòng chí nhậm sở)",
+  "viT007-0006": "Tự tòng nhất khí chuyển hồng quân,",
+  "viT007-0007": "Thặng hỉ niên lai tiết hậu tân.",
+  "viT007-0008": "Bách tửu khư hàn nghênh lệnh đán,",
+  "viT007-0009": "Tiêu bàn hiến tụng lạc phương thần.",
+  "viT007-0010": "Tiêu hồi tinh đầu thời hành Hạ,",
+  "viT007-0011": "Án tích đồ thư nhật hữu xuân.",
+  "viT007-0012": "Chước liễu đồ tô vô tá sự,",
+  "viT007-0013": "Túc tương ngũ phúc chúc linh xuân.",
+  "viT007-0014": "Dịch nghĩa:",
+  "viT007-0015": "NGÀY ĐẦU NĂM",
+  "viT007-0016": "(Bấy giờ năm Bính ngọ 1546, tôi 19 tuổi. Tháng 6 năm",
+  "viT007-0017": "ấy, cha tôi đi nhậm chức Tri huyện huyện Đông Lan, tôi",
+  "viT007-0018": "và em tôi là Khắc Tráng theo cha tôi đến chỗ nhậm sở)",
+  "viT007-0019": "Từ khi khí trời chuyển bàn xoay vần của tạo hóa,",
+  "viT007-0020": "Lại mừng sang năm mới tiết trời đổi mới.",
+  "viT007-0021": "Uống rượu ngâm lá bách trừ tà khí, đón ngày đầu xuân,",
+  "viT007-0022": "Dâng tụng hoa tiêu chúc thọ, vui buổi lương thần.",
+  "viT007-0023": "Chuôi sao Bắc đầu xoay dân, thời tiết theo lịch nhà Hạ,",
+  "viT007-0024": "Bàn xếp sách vở đầy cả, tháng này vui cảnh xuân.",
+  "viT007-0025": "Rót rượu đồ tô chúc nhau xong, không có việc gì nữa,",
+  "viT007-0026": "Chỉ có việc là đem ngũ phúc chúc thọ phụ thân."
+ }
+}

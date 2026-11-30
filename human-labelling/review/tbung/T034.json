@@ -1,0 +1,715 @@
+{
+ "book": "tbung",
+ "sec": "T034",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT034-0001"
+   ],
+   "pa": [
+    "viT034-0002"
+   ],
+   "dn": [
+    "viT034-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT034-0002"
+   ],
+   "pa": [
+    "viT034-0003"
+   ],
+   "dn": [
+    "viT034-0013"
+   ],
+   "dt": [],
+   "score": 0.9333,
+   "posterior": 0.9964,
+   "dn_post": 0.9878,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT034-0003"
+   ],
+   "pa": [
+    "viT034-0004"
+   ],
+   "dn": [
+    "viT034-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9825,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT034-0004"
+   ],
+   "pa": [
+    "viT034-0005"
+   ],
+   "dn": [
+    "viT034-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.9793,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT034-0005"
+   ],
+   "pa": [
+    "viT034-0006"
+   ],
+   "dn": [
+    "viT034-0016"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9588,
+   "dn_post": 0.9775,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT034-0006"
+   ],
+   "pa": [
+    "viT034-0007"
+   ],
+   "dn": [
+    "viT034-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.9781,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT034-0007"
+   ],
+   "pa": [
+    "viT034-0008"
+   ],
+   "dn": [
+    "viT034-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9595,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT034-0008"
+   ],
+   "pa": [
+    "viT034-0009"
+   ],
+   "dn": [
+    "viT034-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9462,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT034-0009"
+   ],
+   "pa": [
+    "viT034-0010"
+   ],
+   "dn": [
+    "viT034-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9476,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT034-0001",
+  "viT034-0011"
+ ],
+ "edits": {
+  "viT034-0006": "Lăng lăng tố tiết bão trinh kiên.",
+  "viT034-0017": "Hoa mai nở đầu ba xuân, có chí chiếm khôi nguyên,",
+  "viT034-0018": "Quả mai điều hòa vị canh trong năm đỉnh, quyền như tể tướng.",
+  "viT034-0003": "Sinh thành khí chất tự thiên tuyền,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT034-0001"
+      ],
+      "pa": [
+       "viT034-0002"
+      ],
+      "dn": [
+       "viT034-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0002"
+      ],
+      "pa": [
+       "viT034-0003"
+      ],
+      "dn": [
+       "viT034-0013"
+      ],
+      "dt": [],
+      "score": 0.9333,
+      "posterior": 0.9964,
+      "dn_post": 0.9878,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0003"
+      ],
+      "pa": [
+       "viT034-0004"
+      ],
+      "dn": [
+       "viT034-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9825,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0004"
+      ],
+      "pa": [
+       "viT034-0005"
+      ],
+      "dn": [
+       "viT034-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9793,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0005"
+      ],
+      "pa": [
+       "viT034-0006"
+      ],
+      "dn": [
+       "viT034-0016"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9775,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0006"
+      ],
+      "pa": [
+       "viT034-0007"
+      ],
+      "dn": [
+       "viT034-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9781,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0007"
+      ],
+      "pa": [
+       "viT034-0008"
+      ],
+      "dn": [
+       "viT034-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9595,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0008"
+      ],
+      "pa": [
+       "viT034-0009"
+      ],
+      "dn": [
+       "viT034-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9462,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0009"
+      ],
+      "pa": [
+       "viT034-0010"
+      ],
+      "dn": [
+       "viT034-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9476,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT034-0001",
+     "viT034-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT034-0001"
+      ],
+      "pa": [
+       "viT034-0002"
+      ],
+      "dn": [
+       "viT034-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0002"
+      ],
+      "pa": [
+       "viT034-0003"
+      ],
+      "dn": [
+       "viT034-0013"
+      ],
+      "dt": [],
+      "score": 0.9333,
+      "posterior": 0.9964,
+      "dn_post": 0.9878,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0003"
+      ],
+      "pa": [
+       "viT034-0004"
+      ],
+      "dn": [
+       "viT034-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9825,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0004"
+      ],
+      "pa": [
+       "viT034-0005"
+      ],
+      "dn": [
+       "viT034-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9793,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0005"
+      ],
+      "pa": [
+       "viT034-0006"
+      ],
+      "dn": [
+       "viT034-0016"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9775,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0006"
+      ],
+      "pa": [
+       "viT034-0007"
+      ],
+      "dn": [
+       "viT034-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9781,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0007"
+      ],
+      "pa": [
+       "viT034-0008"
+      ],
+      "dn": [
+       "viT034-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9595,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0008"
+      ],
+      "pa": [
+       "viT034-0009"
+      ],
+      "dn": [
+       "viT034-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9462,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0009"
+      ],
+      "pa": [
+       "viT034-0010"
+      ],
+      "dn": [
+       "viT034-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9476,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT034-0001",
+     "viT034-0011"
+    ],
+    "edits": {
+     "viT034-0006": "Lăng lăng tố tiết bão trinh kiên."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT034-0001"
+      ],
+      "pa": [
+       "viT034-0002"
+      ],
+      "dn": [
+       "viT034-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0002"
+      ],
+      "pa": [
+       "viT034-0003"
+      ],
+      "dn": [
+       "viT034-0013"
+      ],
+      "dt": [],
+      "score": 0.9333,
+      "posterior": 0.9964,
+      "dn_post": 0.9878,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0003"
+      ],
+      "pa": [
+       "viT034-0004"
+      ],
+      "dn": [
+       "viT034-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9825,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0004"
+      ],
+      "pa": [
+       "viT034-0005"
+      ],
+      "dn": [
+       "viT034-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9793,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0005"
+      ],
+      "pa": [
+       "viT034-0006"
+      ],
+      "dn": [
+       "viT034-0016"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9775,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0006"
+      ],
+      "pa": [
+       "viT034-0007"
+      ],
+      "dn": [
+       "viT034-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9781,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0007"
+      ],
+      "pa": [
+       "viT034-0008"
+      ],
+      "dn": [
+       "viT034-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9595,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0008"
+      ],
+      "pa": [
+       "viT034-0009"
+      ],
+      "dn": [
+       "viT034-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9462,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT034-0009"
+      ],
+      "pa": [
+       "viT034-0010"
+      ],
+      "dn": [
+       "viT034-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9476,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT034-0001",
+     "viT034-0011"
+    ],
+    "edits": {
+     "viT034-0006": "Lăng lăng tố tiết bão trinh kiên.",
+     "viT034-0017": "Hoa mai nở đầu ba xuân, có chí chiếm khôi nguyên,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT034-0001": "咏嫩梅",
+  "zhT034-0002": "生成氣質自天全",
+  "zhT034-0003": "骨格清癯顏色鮮",
+  "zhT034-0004": "挺挺豐姿鍾秀異",
+  "zhT034-0005": "凌凌素節抱貞堅",
+  "zhT034-0006": "三春占榜魁元志",
+  "zhT034-0007": "五鼎調羹宰相權",
+  "zhT034-0008": "顧我早知功用大",
+  "zhT034-0009": "肯教凡卉混芳妍",
+  "viT034-0001": "Phiên âm:",
+  "viT034-0002": "VỊNH NỘN MAI",
+  "viT034-0003": "Sinh thành khí chất tự thiên tuyền (toàn),",
+  "viT034-0004": "Cốt cách thanh cù, nhan sắc tiên.",
+  "viT034-0005": "Đĩnh đĩnh phong tư chung tú dị,",
+  "viT034-0006": "Lãng lãng tố tiết bão trinh kiên.",
+  "viT034-0007": "Tam xuân chiếm bảng khôi nguyên chí,",
+  "viT034-0008": "Ngũ đỉnh điều canh tể tướng quyền.",
+  "viT034-0009": "Cố ngã tảo tri công dụng đại,",
+  "viT034-0010": "Khẳng giao phàm hủy hỗn phương nghiên.",
+  "viT034-0011": "Dịch nghĩa:",
+  "viT034-0012": "VỊNH CÂY MAI NON",
+  "viT034-0013": "Cây mai sinh ra đã được trời phú cho khí chất toàn vẹn,",
+  "viT034-0014": "Cốt cách thanh mảnh, nhan sắc thì tươi.",
+  "viT034-0015": "Phong tư đĩnh đạc, chung đúc những khí tốt lạ,",
+  "viT034-0016": "Khí tiết tố chất bền vững, ấp ủ nết kiên trinh.",
+  "viT034-0017": "Hoa mai nở đầu ba xuân, có chí chiếm khôi nguyên.",
+  "viT034-0018": "Quá mai điều hòa vị canh trong năm đỉnh, quyền như tể tướng.",
+  "viT034-0019": "Riêng ta sớm biết công dụng cây mai rất lớn,",
+  "viT034-0020": "Chẳng chịu để cho cây cỏ tầm thường hỗn tạp với cây mai thơm tươi."
+ }
+}

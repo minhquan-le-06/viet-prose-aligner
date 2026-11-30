@@ -1,0 +1,689 @@
+{
+ "book": "thien-uyen-tap-anh",
+ "sec": "1.49",
+ "reviewer": "phan3",
+ "updated": "2026-11-28T10:13:10+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "zh": [],
+   "vi": [
+    "vi1.49-0001"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "zh": [],
+   "vi": [
+    "vi1.49-0002"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    0,
+    2,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.49-0001",
+    "zh1.49-0002"
+   ],
+   "vi": [
+    "vi1.49-0003"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    2,
+    3,
+    5,
+    1
+   ],
+   "zh": [
+    "zh1.49-0003",
+    "zh1.49-0004",
+    "zh1.49-0005",
+    "zh1.49-0006",
+    "zh1.49-0007"
+   ],
+   "vi": [
+    "vi1.49-0004"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    7,
+    4,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.49-0008",
+    "zh1.49-0009"
+   ],
+   "vi": [
+    "vi1.49-0005"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    9,
+    5,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.49-0010"
+   ],
+   "vi": [
+    "vi1.49-0006"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    10,
+    6,
+    6,
+    1
+   ],
+   "zh": [
+    "zh1.49-0011",
+    "zh1.49-0012",
+    "zh1.49-0013",
+    "zh1.49-0014",
+    "zh1.49-0015",
+    "zh1.49-0016"
+   ],
+   "vi": [
+    "vi1.49-0007"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    16,
+    7,
+    4,
+    1
+   ],
+   "zh": [
+    "zh1.49-0017",
+    "zh1.49-0018",
+    "zh1.49-0019",
+    "zh1.49-0020"
+   ],
+   "vi": [
+    "vi1.49-0008"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    20,
+    8,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.49-0021"
+   ],
+   "vi": [
+    "vi1.49-0009"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    21,
+    9,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.49-0022"
+   ],
+   "vi": [
+    "vi1.49-0010"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    22,
+    10,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.49-0023"
+   ],
+   "vi": [
+    "vi1.49-0011"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    23,
+    11,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.49-0024"
+   ],
+   "vi": [
+    "vi1.49-0012"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    24,
+    12,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.49-0025"
+   ],
+   "vi": [
+    "vi1.49-0013"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:09+00:00"
+  },
+  {
+   "b": [
+    25,
+    13,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.49-0026",
+    "zh1.49-0027a"
+   ],
+   "vi": [
+    "vi1.49-0014"
+   ],
+   "tag": null,
+   "op": "edit",
+   "by": "phan3",
+   "ts": "2026-11-28T10:13:05+00:00"
+  },
+  {
+   "b": [
+    27,
+    14,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.49-0027b"
+   ],
+   "vi": [
+    "vi1.49-0015"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan3",
+   "ts": "2026-11-28T10:12:55+00:00"
+  }
+ ],
+ "edits": {
+  "zh1.49-0027a": "建塔。",
+  "zh1.49-0027b": "第十三老上大人鑰錄",
+  "zh1.49-0026": "輔國太保高公最主茶維事"
+ },
+ "splits": [
+  {
+   "id": "zh1.49-0027",
+   "parts": [
+    "zh1.49-0027a",
+    "zh1.49-0027b"
+   ]
+  }
+ ],
+ "log": [
+  {
+   "ts": "2026-11-28T10:12:55+00:00",
+   "reviewer": "phan3",
+   "op": "resplit",
+   "k": 13,
+   "args": {
+    "zh_lines": [
+     "輔國太保高公最主茶維事。建塔",
+     "第十三老上大人鑰錄"
+    ],
+    "vi_lines": null,
+    "k1": 14
+   },
+   "at": [
+    25,
+    13
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [],
+    "edits": {},
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-28T10:13:05+00:00",
+   "reviewer": "phan3",
+   "op": "edit",
+   "k": 13,
+   "args": {
+    "zh": "輔國太保高公最主茶維事建塔。",
+    "vi": "Phụ quốc thái báo họ Cao chủ trì lễ hỏa táng, xây tháp phụng thờ."
+   },
+   "at": [
+    25,
+    13
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       25,
+       13,
+       2,
+       1
+      ],
+      "zh": [
+       "zh1.49-0026",
+       "zh1.49-0027a"
+      ],
+      "vi": [
+       "vi1.49-0014"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:12:55+00:00"
+     },
+     {
+      "b": [
+       27,
+       14,
+       1,
+       1
+      ],
+      "zh": [
+       "zh1.49-0027b"
+      ],
+      "vi": [
+       "vi1.49-0015"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:12:55+00:00"
+     }
+    ],
+    "edits": {
+     "zh1.49-0027a": "建塔",
+     "zh1.49-0027b": "第十三老上大人鑰錄"
+    },
+    "splits": [
+     {
+      "id": "zh1.49-0027",
+      "parts": [
+       "zh1.49-0027a",
+       "zh1.49-0027b"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-28T10:13:09+00:00",
+   "reviewer": "phan3",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       25,
+       13,
+       2,
+       1
+      ],
+      "zh": [
+       "zh1.49-0026",
+       "zh1.49-0027a"
+      ],
+      "vi": [
+       "vi1.49-0014"
+      ],
+      "tag": null,
+      "op": "edit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:13:05+00:00"
+     },
+     {
+      "b": [
+       27,
+       14,
+       1,
+       1
+      ],
+      "zh": [
+       "zh1.49-0027b"
+      ],
+      "vi": [
+       "vi1.49-0015"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:12:55+00:00"
+     }
+    ],
+    "edits": {
+     "zh1.49-0027a": "建塔。",
+     "zh1.49-0027b": "第十三老上大人鑰錄",
+     "zh1.49-0026": "輔國太保高公最主茶維事"
+    },
+    "splits": [
+     {
+      "id": "zh1.49-0027",
+      "parts": [
+       "zh1.49-0027a",
+       "zh1.49-0027b"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [],
+   "vi": [
+    "vi1.49-0001"
+   ],
+   "type": "0-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.49-0002"
+   ],
+   "type": "0-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0001",
+    "zh1.49-0002"
+   ],
+   "vi": [
+    "vi1.49-0003"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0003",
+    "zh1.49-0004",
+    "zh1.49-0005",
+    "zh1.49-0006",
+    "zh1.49-0007"
+   ],
+   "vi": [
+    "vi1.49-0004"
+   ],
+   "type": "5-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0008",
+    "zh1.49-0009"
+   ],
+   "vi": [
+    "vi1.49-0005"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0010"
+   ],
+   "vi": [
+    "vi1.49-0006"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0011",
+    "zh1.49-0012",
+    "zh1.49-0013",
+    "zh1.49-0014",
+    "zh1.49-0015",
+    "zh1.49-0016"
+   ],
+   "vi": [
+    "vi1.49-0007"
+   ],
+   "type": "6-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0017",
+    "zh1.49-0018",
+    "zh1.49-0019",
+    "zh1.49-0020"
+   ],
+   "vi": [
+    "vi1.49-0008"
+   ],
+   "type": "4-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0021"
+   ],
+   "vi": [
+    "vi1.49-0009"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0022"
+   ],
+   "vi": [
+    "vi1.49-0010"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0023"
+   ],
+   "vi": [
+    "vi1.49-0011"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0024"
+   ],
+   "vi": [
+    "vi1.49-0012"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0025"
+   ],
+   "vi": [
+    "vi1.49-0013"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0026",
+    "zh1.49-0027a"
+   ],
+   "vi": [
+    "vi1.49-0014"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.49-0027b"
+   ],
+   "vi": [
+    "vi1.49-0015"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}

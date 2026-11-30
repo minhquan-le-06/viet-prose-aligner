@@ -1,0 +1,257 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S010",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T08:56:21+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS010-0001"
+   ],
+   "pa": [
+    "viS010-0002"
+   ],
+   "dn": [
+    "viS010-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS010-0002"
+   ],
+   "pa": [
+    "viS010-0003"
+   ],
+   "dn": [
+    "viS010-0009"
+   ],
+   "dt": [
+    "viS010-0014"
+   ],
+   "score": 0.9333,
+   "posterior": 0.9963,
+   "dn_post": 0.9539,
+   "dt_post": 0.982,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS010-0003"
+   ],
+   "pa": [
+    "viS010-0004"
+   ],
+   "dn": [
+    "viS010-0010"
+   ],
+   "dt": [
+    "viS010-0015"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9457,
+   "dt_post": 0.9814,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS010-0004"
+   ],
+   "pa": [
+    "viS010-0005"
+   ],
+   "dn": [
+    "viS010-0011"
+   ],
+   "dt": [
+    "viS010-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9531,
+   "dt_post": 0.983,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS010-0005"
+   ],
+   "pa": [
+    "viS010-0006"
+   ],
+   "dn": [
+    "viS010-0012"
+   ],
+   "dt": [
+    "viS010-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9683,
+   "dt_post": 0.9856,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS010-0001",
+  "viS010-0007",
+  "viS010-0013",
+  "viS010-0018"
+ ],
+ "edits": {
+  "viS010-0014": "Giữa nhà không nói, chỉ ngồi yên,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:56:02+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS010-0001"
+      ],
+      "pa": [
+       "viS010-0002"
+      ],
+      "dn": [
+       "viS010-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS010-0002"
+      ],
+      "pa": [
+       "viS010-0003"
+      ],
+      "dn": [
+       "viS010-0009"
+      ],
+      "dt": [
+       "viS010-0014"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9963,
+      "dn_post": 0.9539,
+      "dt_post": 0.982,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS010-0003"
+      ],
+      "pa": [
+       "viS010-0004"
+      ],
+      "dn": [
+       "viS010-0010"
+      ],
+      "dt": [
+       "viS010-0015"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9457,
+      "dt_post": 0.9814,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS010-0004"
+      ],
+      "pa": [
+       "viS010-0005"
+      ],
+      "dn": [
+       "viS010-0011"
+      ],
+      "dt": [
+       "viS010-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9531,
+      "dt_post": 0.983,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS010-0005"
+      ],
+      "pa": [
+       "viS010-0006"
+      ],
+      "dn": [
+       "viS010-0012"
+      ],
+      "dt": [
+       "viS010-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9683,
+      "dt_post": 0.9856,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS010-0001",
+     "viS010-0007",
+     "viS010-0013",
+     "viS010-0018"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS010-0001": "偶作",
+  "zhS010-0002": "堂中端坐寂無言",
+  "zhS010-0003": "閑看崑崙一縷煙",
+  "zhS010-0004": "自是倦時心自息",
+  "zhS010-0005": "不關攝念不關禪",
+  "viS010-0001": "Phiên âm:",
+  "viS010-0002": "NGẪU TÁC",
+  "viS010-0003": "Đường trung đoan tọa tịch vô nghiên (ngôn),",
+  "viS010-0004": "Nhàn khán Côn Luân nhất lũ yên.",
+  "viS010-0005": "Tự thị quyện thời tâm tự tức,",
+  "viS010-0006": "Bất quan nhiếp niệm bất quan thiền.",
+  "viS010-0007": "Dịch nghĩa:",
+  "viS010-0008": "CHỢT HỨNG LÀM THƠ",
+  "viS010-0009": "Ngồi ngay ngắn giữa nhà, lặng lẽ không nói,",
+  "viS010-0010": "Thảnh thơi nhìn một tia khói trên núi Côn Luân",
+  "viS010-0011": "Khi nào mỏi mệt thì tâm tự tắt,",
+  "viS010-0012": "Chẳng cần niệm Phật, chẳng cần thiền.",
+  "viS010-0013": "Dịch thơ:",
+  "viS010-0014": "Giữa nhà không nói, chữ ngồi yên,",
+  "viS010-0015": "Nhân ngắm Côn Luân sợi khói lên.",
+  "viS010-0016": "Lúc mệt mỏi rồi tâm tự tắt,",
+  "viS010-0017": "Cần chi niệm Phật với cầu thiền.",
+  "viS010-0018": "Huệ Chi dịch"
+ }
+}

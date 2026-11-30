@@ -1,0 +1,293 @@
+{
+ "book": "tbung",
+ "sec": "T076",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T12:03:15+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT076-0001"
+   ],
+   "pa": [
+    "viT076-0002"
+   ],
+   "dn": [
+    "viT076-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT076-0002"
+   ],
+   "pa": [
+    "viT076-0003"
+   ],
+   "dn": [
+    "viT076-0009"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT076-0003"
+   ],
+   "pa": [
+    "viT076-0004"
+   ],
+   "dn": [
+    "viT076-0010"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.5237,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT076-0004"
+   ],
+   "pa": [
+    "viT076-0005"
+   ],
+   "dn": [
+    "viT076-0011"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.7223,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT076-0005"
+   ],
+   "pa": [
+    "viT076-0006"
+   ],
+   "dn": [
+    "viT076-0012"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.7884,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT076-0001",
+  "viT076-0007"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [
+  {
+   "op": "move_lane",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT076-0001",
+       "zhT076-0002"
+      ],
+      "pa": [
+       "viT076-0002",
+       "viT076-0003"
+      ],
+      "dn": [
+       "viT076-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT076-0003"
+      ],
+      "pa": [
+       "viT076-0004"
+      ],
+      "dn": [
+       "viT076-0010"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.5237,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT076-0004"
+      ],
+      "pa": [
+       "viT076-0005"
+      ],
+      "dn": [
+       "viT076-0011"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7223,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT076-0005"
+      ],
+      "pa": [
+       "viT076-0006"
+      ],
+      "dn": [
+       "viT076-0012"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.7884,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT076-0001",
+     "viT076-0007",
+     "viT076-0009"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT076-0001",
+       "zhT076-0002"
+      ],
+      "pa": [
+       "viT076-0002",
+       "viT076-0003"
+      ],
+      "dn": [
+       "viT076-0008",
+       "viT076-0009"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT076-0003"
+      ],
+      "pa": [
+       "viT076-0004"
+      ],
+      "dn": [
+       "viT076-0010"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.5237,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT076-0004"
+      ],
+      "pa": [
+       "viT076-0005"
+      ],
+      "dn": [
+       "viT076-0011"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7223,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT076-0005"
+      ],
+      "pa": [
+       "viT076-0006"
+      ],
+      "dn": [
+       "viT076-0012"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.7884,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT076-0001",
+     "viT076-0007"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT076-0001": "其四",
+  "zhT076-0002": "貧吾樂窮吾堅",
+  "zhT076-0003": "貧富窮通坦自然",
+  "zhT076-0004": "俗事肯縈衷曲裏",
+  "zhT076-0005": "時乎未遇則丘園",
+  "viT076-0001": "Phiên âm:",
+  "viT076-0002": "KỲ TỨ",
+  "viT076-0003": "Bần ngô lạc, cùng ngô kiên,",
+  "viT076-0004": "Bần phú cùng thông thản tự nhiên.",
+  "viT076-0005": "Tục sự khẳng oanh trung khúc lý,",
+  "viT076-0006": "Thời hồ vị ngộ tắc khâu viên.",
+  "viT076-0007": "Dịch nghĩa:",
+  "viT076-0008": "BÀI BỐN",
+  "viT076-0009": "Nghèo ta lạc đạo, cùng ta bền chí,",
+  "viT076-0010": "Nghèo hay giầu, cùng hay đạt thản nhiên như không.",
+  "viT076-0011": "Sao chịu để cho việc trần tục làm vướng bận lòng ta,",
+  "viT076-0012": "Còn chưa gặp thời thì ta hãy ở ẩn cư nơi vườn ruộng."
+ }
+}

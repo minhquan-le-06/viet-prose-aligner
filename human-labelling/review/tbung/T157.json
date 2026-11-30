@@ -1,0 +1,724 @@
+{
+ "book": "tbung",
+ "sec": "T157",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT157-0001"
+   ],
+   "pa": [
+    "viT157-0002j"
+   ],
+   "dn": [
+    "viT157-0015j"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT157-0002"
+   ],
+   "pa": [
+    "viT157-0004"
+   ],
+   "dn": [],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT157-0003"
+   ],
+   "pa": [
+    "viT157-0005"
+   ],
+   "dn": [],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT157-0004"
+   ],
+   "pa": [
+    "viT157-0006"
+   ],
+   "dn": [
+    "viT157-0019"
+   ],
+   "dt": [
+    "viT157-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.6609,
+   "dt_post": 0.9932,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT157-0005"
+   ],
+   "pa": [
+    "viT157-0007"
+   ],
+   "dn": [
+    "viT157-0020"
+   ],
+   "dt": [
+    "viT157-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9854,
+   "dt_post": 0.9928,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT157-0006"
+   ],
+   "pa": [
+    "viT157-0008"
+   ],
+   "dn": [
+    "viT157-0021"
+   ],
+   "dt": [
+    "viT157-0030"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.981,
+   "dt_post": 0.9925,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT157-0007"
+   ],
+   "pa": [
+    "viT157-0009"
+   ],
+   "dn": [
+    "viT157-0022"
+   ],
+   "dt": [
+    "viT157-0031"
+   ],
+   "score": 1.0,
+   "posterior": 0.9937,
+   "dn_post": 0.9611,
+   "dt_post": 0.9899,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT157-0008"
+   ],
+   "pa": [
+    "viT157-0010"
+   ],
+   "dn": [
+    "viT157-0023"
+   ],
+   "dt": [
+    "viT157-0032"
+   ],
+   "score": 0.7143,
+   "posterior": 0.9588,
+   "dn_post": 0.9425,
+   "dt_post": 0.9859,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT157-0009"
+   ],
+   "pa": [
+    "viT157-0011"
+   ],
+   "dn": [
+    "viT157-0024"
+   ],
+   "dt": [
+    "viT157-0033"
+   ],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.943,
+   "dt_post": 0.9854,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT157-0010"
+   ],
+   "pa": [
+    "viT157-0012"
+   ],
+   "dn": [
+    "viT157-0025"
+   ],
+   "dt": [
+    "viT157-0034"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9585,
+   "dt_post": 0.9859,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT157-0011"
+   ],
+   "pa": [
+    "viT157-0013"
+   ],
+   "dn": [
+    "viT157-0026"
+   ],
+   "dt": [
+    "viT157-0035"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9778,
+   "dt_post": 0.9872,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT157-0001",
+  "viT157-0014",
+  "viT157-0018",
+  "viT157-0027",
+  "viT157-0017"
+ ],
+ "edits": {},
+ "made": {
+  "viT157-0002j": {
+   "text": "ĐÁP THỨ HẢI ĐÔNG SỨ KIM DƯƠNG DẬT SĨ THI VẬN (NHỊ THỦ)",
+   "from": [
+    "viT157-0002",
+    "viT157-0003"
+   ],
+   "order": [
+    1
+   ]
+  },
+  "viT157-0015j": {
+   "text": "HỌA LẠI THƠ CỦA KIM DƯƠNG DẬT SĨ, SỨ Ở HẢI ĐÔNG (HAI BÀI)",
+   "from": [
+    "viT157-0015",
+    "viT157-0016"
+   ],
+   "order": [
+    14
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT157-0001",
+       "zhT157-0002",
+       "zhT157-0003"
+      ],
+      "pa": [
+       "viT157-0002",
+       "viT157-0003",
+       "viT157-0004",
+       "viT157-0005"
+      ],
+      "dn": [
+       "viT157-0015",
+       "viT157-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0004"
+      ],
+      "pa": [
+       "viT157-0006"
+      ],
+      "dn": [
+       "viT157-0019"
+      ],
+      "dt": [
+       "viT157-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.6609,
+      "dt_post": 0.9932,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0005"
+      ],
+      "pa": [
+       "viT157-0007"
+      ],
+      "dn": [
+       "viT157-0020"
+      ],
+      "dt": [
+       "viT157-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9854,
+      "dt_post": 0.9928,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0006"
+      ],
+      "pa": [
+       "viT157-0008"
+      ],
+      "dn": [
+       "viT157-0021"
+      ],
+      "dt": [
+       "viT157-0030"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.981,
+      "dt_post": 0.9925,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0007"
+      ],
+      "pa": [
+       "viT157-0009"
+      ],
+      "dn": [
+       "viT157-0022"
+      ],
+      "dt": [
+       "viT157-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9937,
+      "dn_post": 0.9611,
+      "dt_post": 0.9899,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0008"
+      ],
+      "pa": [
+       "viT157-0010"
+      ],
+      "dn": [
+       "viT157-0023"
+      ],
+      "dt": [
+       "viT157-0032"
+      ],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9425,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0009"
+      ],
+      "pa": [
+       "viT157-0011"
+      ],
+      "dn": [
+       "viT157-0024"
+      ],
+      "dt": [
+       "viT157-0033"
+      ],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.943,
+      "dt_post": 0.9854,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0010"
+      ],
+      "pa": [
+       "viT157-0012"
+      ],
+      "dn": [
+       "viT157-0025"
+      ],
+      "dt": [
+       "viT157-0034"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9585,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0011"
+      ],
+      "pa": [
+       "viT157-0013"
+      ],
+      "dn": [
+       "viT157-0026"
+      ],
+      "dt": [
+       "viT157-0035"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9778,
+      "dt_post": 0.9872,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT157-0001",
+     "viT157-0014",
+     "viT157-0018",
+     "viT157-0027",
+     "viT157-0017"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  },
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT157-0001"
+      ],
+      "pa": [
+       "viT157-0002",
+       "viT157-0003"
+      ],
+      "dn": [
+       "viT157-0015",
+       "viT157-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0002"
+      ],
+      "pa": [
+       "viT157-0004"
+      ],
+      "dn": [],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0003"
+      ],
+      "pa": [
+       "viT157-0005"
+      ],
+      "dn": [],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0004"
+      ],
+      "pa": [
+       "viT157-0006"
+      ],
+      "dn": [
+       "viT157-0019"
+      ],
+      "dt": [
+       "viT157-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.6609,
+      "dt_post": 0.9932,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0005"
+      ],
+      "pa": [
+       "viT157-0007"
+      ],
+      "dn": [
+       "viT157-0020"
+      ],
+      "dt": [
+       "viT157-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9854,
+      "dt_post": 0.9928,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0006"
+      ],
+      "pa": [
+       "viT157-0008"
+      ],
+      "dn": [
+       "viT157-0021"
+      ],
+      "dt": [
+       "viT157-0030"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.981,
+      "dt_post": 0.9925,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0007"
+      ],
+      "pa": [
+       "viT157-0009"
+      ],
+      "dn": [
+       "viT157-0022"
+      ],
+      "dt": [
+       "viT157-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9937,
+      "dn_post": 0.9611,
+      "dt_post": 0.9899,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0008"
+      ],
+      "pa": [
+       "viT157-0010"
+      ],
+      "dn": [
+       "viT157-0023"
+      ],
+      "dt": [
+       "viT157-0032"
+      ],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9425,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0009"
+      ],
+      "pa": [
+       "viT157-0011"
+      ],
+      "dn": [
+       "viT157-0024"
+      ],
+      "dt": [
+       "viT157-0033"
+      ],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.943,
+      "dt_post": 0.9854,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0010"
+      ],
+      "pa": [
+       "viT157-0012"
+      ],
+      "dn": [
+       "viT157-0025"
+      ],
+      "dt": [
+       "viT157-0034"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9585,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT157-0011"
+      ],
+      "pa": [
+       "viT157-0013"
+      ],
+      "dn": [
+       "viT157-0026"
+      ],
+      "dt": [
+       "viT157-0035"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9778,
+      "dt_post": 0.9872,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT157-0001",
+     "viT157-0014",
+     "viT157-0018",
+     "viT157-0027",
+     "viT157-0017"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT157-0001": "答次海東使金羊逸士詩韻二首",
+  "zhT157-0002": "馮克寬",
+  "zhT157-0003": "其一",
+  "zhT157-0004": "海東舊是浴龍鄉",
+  "zhT157-0005": "秀發英才可佐王",
+  "zhT157-0006": "八斗高名曹子建",
+  "zhT157-0007": "一篇正論杜黃裳",
+  "zhT157-0008": "駸駸車驟行軺肅",
+  "zhT157-0009": "馥馥衣熏坐席香",
+  "zhT157-0010": "客館暫時相解逅",
+  "zhT157-0011": "蜚聲萬古共傳揚",
+  "viT157-0001": "Phiên âm:",
+  "viT157-0002": "ĐÁP THỨ HẢI ĐÔNG SỨ",
+  "viT157-0003": "KIM DƯƠNG DẬT SĨ THI VẬN (NHỊ THỦ)",
+  "viT157-0004": "Phùng Khắc Khoan",
+  "viT157-0005": "KỲ NHẤT",
+  "viT157-0006": "Hải Đông cựu thị Dục Long hương,",
+  "viT157-0007": "Tú phát anh tài khả tá vương.",
+  "viT157-0008": "Bát đầu cao danh Tào Tử Kiến,",
+  "viT157-0009": "Nhất thiên chính luận Đỗ Hoàng Thường.",
+  "viT157-0010": "Xâm xâm xạ sậu hành thiều túc,",
+  "viT157-0011": "Phức phức y huân tọa tịch hương.",
+  "viT157-0012": "Khách quán tạm thời tương giải cấu,",
+  "viT157-0013": "Phi thanh vạn cổ cộng truyền dương.",
+  "viT157-0014": "Dịch nghĩa:",
+  "viT157-0015": "HỌA LẠI THƠ CỦA KIM DƯƠNG DẬT SĨ,",
+  "viT157-0016": "SỨ Ở HẢI ĐÔNG (HAI BÀI)",
+  "viT157-0017": "Phùng Khắc Khoan",
+  "viT157-0018": "BÀI MỘT",
+  "viT157-0019": "Hải đông xưa vốn là nước Dục Long,",
+  "viT157-0020": "Tú khí sinh anh tài, có thể giúp vua.",
+  "viT157-0021": "Tấm đầu cao danh như Tào Từ Kiên,",
+  "viT157-0022": "Một bài chính luận giống Đỗ Hoàng Thường.",
+  "viT157-0023": "Ngựa chạy nhanh, xe đi nghiêm trang,",
+  "viT157-0024": "Áo xông hương, chỗ ngồi thơm phức.",
+  "viT157-0025": "Nơi khách quán tạm được cùng nhau gặp gỡ,",
+  "viT157-0026": "Thanh danh sẽ cùng được lưu truyền muôn thuở.",
+  "viT157-0027": "Dịch thơ:",
+  "viT157-0028": "Hải Đông đất cũ Dục Long hương,",
+  "viT157-0029": "Tú khí anh tài giúp đế vương.",
+  "viT157-0030": "Tám đấu tài cao Tào Tử Kiến,",
+  "viT157-0031": "Một thiên chính luận Đỗ Hoàng Thường.",
+  "viT157-0032": "Bon bon ngựa chạy, xe tề chỉnh,",
+  "viT157-0033": "Phưng phức chiếu ngồi, áo nức hương.",
+  "viT157-0034": "Khách quán được cùng nhau gặp gỡ,",
+  "viT157-0035": "Thanh danh muôn thuở sẽ truyền dương."
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T114",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:44:19+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT114-0001"
+   ],
+   "pa": [
+    "viT114-0002"
+   ],
+   "dn": [
+    "viT114-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT114-0002"
+   ],
+   "pa": [
+    "viT114-0003"
+   ],
+   "dn": [
+    "viT114-0013"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9559,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT114-0003"
+   ],
+   "pa": [
+    "viT114-0004"
+   ],
+   "dn": [
+    "viT114-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9216,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT114-0004"
+   ],
+   "pa": [
+    "viT114-0005"
+   ],
+   "dn": [
+    "viT114-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9087,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT114-0005"
+   ],
+   "pa": [
+    "viT114-0006"
+   ],
+   "dn": [
+    "viT114-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9116,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT114-0006"
+   ],
+   "pa": [
+    "viT114-0007"
+   ],
+   "dn": [
+    "viT114-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9266,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT114-0007"
+   ],
+   "pa": [
+    "viT114-0008"
+   ],
+   "dn": [
+    "viT114-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9458,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT114-0008"
+   ],
+   "pa": [
+    "viT114-0009"
+   ],
+   "dn": [
+    "viT114-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9578,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT114-0009"
+   ],
+   "pa": [
+    "viT114-0010"
+   ],
+   "dn": [
+    "viT114-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9609,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT114-0001",
+  "viT114-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT114-0001": "黍",
+  "zhT114-0002": "粵自神農初藝時",
+  "zhT114-0003": "穀名有黍土咸宜",
+  "zhT114-0004": "嘉苗得雨芃芃秀",
+  "zhT114-0005": "好穗如雲累累垂",
+  "zhT114-0006": "后稷教民勤降種",
+  "zhT114-0007": "周公愛主寓陳詩",
+  "zhT114-0008": "蒸民乃粒功爲大",
+  "zhT114-0009": "但願皇王稼穡知",
+  "viT114-0001": "Phiên âm:",
+  "viT114-0002": "THỬ",
+  "viT114-0003": "Việt tự Thần Nông sơ nghệ thì,",
+  "viT114-0004": "Cốc danh hữu thử thổ hàm nghi.",
+  "viT114-0005": "Gia miếu đắc vũ bồng bồng tú,",
+  "viT114-0006": "Hảo tuệ như vân lũy lũy thùy.",
+  "viT114-0007": "Hậu Tác giáo dân cần giáng chủng,",
+  "viT114-0008": "Chu Công ái chủ ngụ Trần thi.",
+  "viT114-0009": "Chưng dân nãi lạp công vi đại,",
+  "viT114-0010": "Đãn nguyện hoàng vương giá sắc tri.",
+  "viT114-0011": "Dịch nghĩa:",
+  "viT114-0012": "LÚA NẾP",
+  "viT114-0013": "Từ khi vua Thần Nông bắt đầu trồng lúa,",
+  "viT114-0014": "Lúa có tên là lúa nếp thích nghi với mọi vùng đất.",
+  "viT114-0015": "Mạ đẹp được mưa, tốt lên mượt mà,",
+  "viT114-0016": "Bông tốt như mây, rủ xuống nặng trĩu.",
+  "viT114-0017": "Hậu Tác dạy dân siêng năng đặt giống,",
+  "viT114-0018": "Chu Công yêu chúa, gửi gắm khi trình bày bài thơ.",
+  "viT114-0019": "Dân chúng được hạt gạo ăn, công lao lớn lắm,",
+  "viT114-0020": "Chỉ mong đấng quân vương biết đến công việc cấy cày."
+ }
+}

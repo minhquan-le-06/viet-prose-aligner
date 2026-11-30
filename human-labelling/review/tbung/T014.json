@@ -1,0 +1,546 @@
+{
+ "book": "tbung",
+ "sec": "T014",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT014-0001"
+   ],
+   "pa": [
+    "viT014-0002"
+   ],
+   "dn": [
+    "viT014-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT014-0002"
+   ],
+   "pa": [
+    "viT014-0003"
+   ],
+   "dn": [
+    "viT014-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9493,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT014-0003"
+   ],
+   "pa": [
+    "viT014-0004"
+   ],
+   "dn": [
+    "viT014-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9462,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT014-0004"
+   ],
+   "pa": [
+    "viT014-0005"
+   ],
+   "dn": [
+    "viT014-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9558,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT014-0005"
+   ],
+   "pa": [
+    "viT014-0006"
+   ],
+   "dn": [
+    "viT014-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9653,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT014-0006"
+   ],
+   "pa": [
+    "viT014-0007"
+   ],
+   "dn": [
+    "viT014-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9663,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT014-0007"
+   ],
+   "pa": [
+    "viT014-0008"
+   ],
+   "dn": [
+    "viT014-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9604,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT014-0008"
+   ],
+   "pa": [
+    "viT014-0009"
+   ],
+   "dn": [
+    "viT014-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9521,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT014-0009"
+   ],
+   "pa": [
+    "viT014-0010"
+   ],
+   "dn": [
+    "viT014-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9559,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT014-0001",
+  "viT014-0011",
+  "viT014-0019"
+ ],
+ "edits": {
+  "zhT014-0006": "到頭頓與凡塵夐",
+  "viT014-0020": "Sau này đường mây nếu như được nhẹ bước,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT014-0001"
+      ],
+      "pa": [
+       "viT014-0002"
+      ],
+      "dn": [
+       "viT014-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0002"
+      ],
+      "pa": [
+       "viT014-0003"
+      ],
+      "dn": [
+       "viT014-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9493,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0003"
+      ],
+      "pa": [
+       "viT014-0004"
+      ],
+      "dn": [
+       "viT014-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9462,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0004"
+      ],
+      "pa": [
+       "viT014-0005"
+      ],
+      "dn": [
+       "viT014-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9558,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0005"
+      ],
+      "pa": [
+       "viT014-0006"
+      ],
+      "dn": [
+       "viT014-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9653,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0006"
+      ],
+      "pa": [
+       "viT014-0007"
+      ],
+      "dn": [
+       "viT014-0017"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9663,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0007"
+      ],
+      "pa": [
+       "viT014-0008"
+      ],
+      "dn": [
+       "viT014-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9604,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0008"
+      ],
+      "pa": [
+       "viT014-0009"
+      ],
+      "dn": [
+       "viT014-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9521,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0009"
+      ],
+      "pa": [
+       "viT014-0010"
+      ],
+      "dn": [
+       "viT014-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9559,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT014-0001",
+     "viT014-0011",
+     "viT014-0019"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT014-0001"
+      ],
+      "pa": [
+       "viT014-0002"
+      ],
+      "dn": [
+       "viT014-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0002"
+      ],
+      "pa": [
+       "viT014-0003"
+      ],
+      "dn": [
+       "viT014-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9493,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0003"
+      ],
+      "pa": [
+       "viT014-0004"
+      ],
+      "dn": [
+       "viT014-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9462,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0004"
+      ],
+      "pa": [
+       "viT014-0005"
+      ],
+      "dn": [
+       "viT014-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9558,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0005"
+      ],
+      "pa": [
+       "viT014-0006"
+      ],
+      "dn": [
+       "viT014-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9653,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0006"
+      ],
+      "pa": [
+       "viT014-0007"
+      ],
+      "dn": [
+       "viT014-0017"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9663,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0007"
+      ],
+      "pa": [
+       "viT014-0008"
+      ],
+      "dn": [
+       "viT014-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9604,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0008"
+      ],
+      "pa": [
+       "viT014-0009"
+      ],
+      "dn": [
+       "viT014-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9521,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT014-0009"
+      ],
+      "pa": [
+       "viT014-0010"
+      ],
+      "dn": [
+       "viT014-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9559,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT014-0001",
+     "viT014-0011",
+     "viT014-0019"
+    ],
+    "edits": {
+     "zhT014-0006": "到頭頓與凡塵夐"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT014-0001": "夢覺偶成",
+  "zhT014-0002": "長宵臥對小齋東",
+  "zhT014-0003": "夢到君門第九重",
+  "zhT014-0004": "面對龍顏纔密邇",
+  "zhT014-0005": "親承天語好雍容",
+  "zhT014-0006": "到頭頓與凡塵夏",
+  "zhT014-0007": "拭目頻添喜氣濃",
+  "zhT014-0008": "來日青雲如得路",
+  "zhT014-0009": "定知天意已先從",
+  "viT014-0001": "Phiên âm:",
+  "viT014-0002": "MỘNG GIÁC NGẪU THÀNH",
+  "viT014-0003": "Trường tiêu ngọa đối tiểu trai đông,",
+  "viT014-0004": "Mộng đáo quân môn đệ cửu trùng.",
+  "viT014-0005": "Diện đối long nhan tài mật nhĩ,",
+  "viT014-0006": "Thân thừa thiên ngữ hảo ung dung.",
+  "viT014-0007": "Đáo đầu đốn dữ phàm trần quýnh,",
+  "viT014-0008": "Thức mục tần thiêm hỷ khí nùng.",
+  "viT014-0009": "Lai nhật thanh vân như đắc lộ,",
+  "viT014-0010": "Định tri thiên ý dĩ tiên tùng.",
+  "viT014-0011": "Dịch nghĩa:",
+  "viT014-0012": "TỈNH MỘNG BẤT CHỢT THÀNH THƠ",
+  "viT014-0013": "Đêm dài nằm quay mặt về phía đông ngôi nhà học nhỏ.",
+  "viT014-0014": "Chiêm bao đi tới lần cửa thứ chín trong cung vua.",
+  "viT014-0015": "Được đối diện với long nhan, thật là sát gần,",
+  "viT014-0016": "Thân tiếp lời vua thật là ung dung.",
+  "viT014-0017": "Quay đầu nhìn lại, thấy rõ là xa cách phàm trần,",
+  "viT014-0018": "Giụi mắt trông lên khí vui thêm nồng nàn.",
+  "viT014-0019": "Lần cửa thứ chín: chỉ nơi vua ở thâm nghiêm, cũng là ý chỉ hoàng quyền, chốn cung đình nói chung.",
+  "viT014-0020": "Sau này đường mây nêu như được nhẹ bước,",
+  "viT014-0021": "Thật biết rõ ý trời đã sớm định theo lòng người."
+ }
+}

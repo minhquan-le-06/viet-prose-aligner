@@ -1,0 +1,561 @@
+{
+ "book": "thien-uyen-tap-anh",
+ "sec": "1.57",
+ "reviewer": "phan3",
+ "updated": "2026-11-28T15:57:07+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    0,
+    2
+   ],
+   "zh": [],
+   "vi": [
+    "vi1.57-0001",
+    "vi1.57-0002"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan3",
+   "ts": "2026-11-28T10:28:16+00:00"
+  },
+  {
+   "b": [
+    0,
+    2,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.57-0001a"
+   ],
+   "vi": [
+    "vi1.57-0003"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan3",
+   "ts": "2026-11-28T10:28:16+00:00"
+  },
+  {
+   "b": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "zh": [
+    "zh1.57-0001b",
+    "zh1.57-0002",
+    "zh1.57-0003"
+   ],
+   "vi": [
+    "vi1.57-0004"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan3",
+   "ts": "2026-11-28T10:28:16+00:00"
+  },
+  {
+   "b": [
+    4,
+    4,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.57-0004",
+    "zh1.57-0005"
+   ],
+   "vi": [
+    "vi1.57-0005"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan3",
+   "ts": "2026-11-28T10:28:16+00:00"
+  },
+  {
+   "b": [
+    6,
+    5,
+    3,
+    1
+   ],
+   "zh": [
+    "zh1.57-0006",
+    "zh1.57-0007",
+    "zh1.57-0008"
+   ],
+   "vi": [
+    "vi1.57-0006"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan3",
+   "ts": "2026-11-28T10:28:16+00:00"
+  },
+  {
+   "b": [
+    9,
+    6,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.57-0009",
+    "zh1.57-0010"
+   ],
+   "vi": [
+    "vi1.57-0007"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan3",
+   "ts": "2026-11-28T10:28:16+00:00"
+  },
+  {
+   "b": [
+    11,
+    7,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.57-0011",
+    "zh1.57-0012"
+   ],
+   "vi": [
+    "vi1.57-0008"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan3",
+   "ts": "2026-11-28T10:28:16+00:00"
+  },
+  {
+   "b": [
+    13,
+    8,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.57-0013",
+    "zh1.57-0014"
+   ],
+   "vi": [
+    "vi1.57-0009"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan3",
+   "ts": "2026-11-28T10:28:16+00:00"
+  },
+  {
+   "b": [
+    15,
+    9,
+    0,
+    1
+   ],
+   "zh": [],
+   "vi": [
+    "vi1.57-0010"
+   ],
+   "tag": null,
+   "op": "resplit",
+   "by": "phan3",
+   "ts": "2026-11-28T10:28:16+00:00"
+  }
+ ],
+ "edits": {
+  "zh1.57-0001a": "龍福超類鄉竜雲寺道林禪師",
+  "zh1.57-0001b": "朱鳶。"
+ },
+ "splits": [
+  {
+   "id": "zh1.57-0001",
+   "parts": [
+    "zh1.57-0001a",
+    "zh1.57-0001b"
+   ]
+  }
+ ],
+ "log": [
+  {
+   "ts": "2026-11-28T10:28:16+00:00",
+   "reviewer": "phan3",
+   "op": "resplit",
+   "k": 0,
+   "args": {
+    "k1": 9,
+    "zh_lines": [
+     "",
+     "龍福超類鄉竜雲寺道林禪師",
+     "朱鳶。九皐人也。姓曽氏。",
+     "蚤慕空宗。志行純潔。",
+     "初依香嚴法融受業。不踰数年。宻受心印。",
+     "乃親付祖燄。隨處續明。",
+     "觸物應機。利人不少。",
+     "以天嘉宝祐二年癸亥五月。跏跌而逝。",
+     ""
+    ],
+    "vi_lines": [
+     "Thiền sư Đạo Lâm (?-1203)",
+     "Chùa Long Vân hương Siêu Loại, huyện Long Phúc.",
+     "Thiền sư người hương Cửu Cao quận Chu Diên, họ Tăng.",
+     "Từ nhỏ mến chuộng Không tông, chí khí cao cả, đức hạnh thuần khiết.",
+     "Lúc đầu sư thụ nghiệp với thiền sư Pháp Dung ở chùa Hương Nghiêm, chưa được vài năm đã được thầy mật truyền tâm ấn.",
+     "Sau, sư đi giảng hóa, đem lửa Tổ thắp sáng nhiều nơi.",
+     "Khi tiếp xúc công việc, sư làm lợi cho mọi người không ít.",
+     "Tháng năm năm Quý Hợi niên hiệu Thiên Gia Bảo Hựu thứ 2 (1203) sư ngồi kiết già quy tịch.",
+     "Thế hệ thứ mười bảy: 4 người, chép thiếu người"
+    ]
+   },
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [],
+    "edits": {},
+    "splits": []
+   }
+  },
+  {
+   "ts": "2026-11-28T15:57:06+00:00",
+   "reviewer": "phan3",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       0,
+       2
+      ],
+      "zh": [],
+      "vi": [
+       "vi1.57-0001",
+       "vi1.57-0002"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:28:16+00:00"
+     },
+     {
+      "b": [
+       0,
+       2,
+       1,
+       1
+      ],
+      "zh": [
+       "zh1.57-0001a"
+      ],
+      "vi": [
+       "vi1.57-0003"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:28:16+00:00"
+     },
+     {
+      "b": [
+       1,
+       3,
+       3,
+       1
+      ],
+      "zh": [
+       "zh1.57-0001b",
+       "zh1.57-0002",
+       "zh1.57-0003"
+      ],
+      "vi": [
+       "vi1.57-0004"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:28:16+00:00"
+     },
+     {
+      "b": [
+       4,
+       4,
+       2,
+       1
+      ],
+      "zh": [
+       "zh1.57-0004",
+       "zh1.57-0005"
+      ],
+      "vi": [
+       "vi1.57-0005"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:28:16+00:00"
+     },
+     {
+      "b": [
+       6,
+       5,
+       3,
+       1
+      ],
+      "zh": [
+       "zh1.57-0006",
+       "zh1.57-0007",
+       "zh1.57-0008"
+      ],
+      "vi": [
+       "vi1.57-0006"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:28:16+00:00"
+     },
+     {
+      "b": [
+       9,
+       6,
+       2,
+       1
+      ],
+      "zh": [
+       "zh1.57-0009",
+       "zh1.57-0010"
+      ],
+      "vi": [
+       "vi1.57-0007"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:28:16+00:00"
+     },
+     {
+      "b": [
+       11,
+       7,
+       2,
+       1
+      ],
+      "zh": [
+       "zh1.57-0011",
+       "zh1.57-0012"
+      ],
+      "vi": [
+       "vi1.57-0008"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:28:16+00:00"
+     },
+     {
+      "b": [
+       13,
+       8,
+       2,
+       1
+      ],
+      "zh": [
+       "zh1.57-0013",
+       "zh1.57-0014"
+      ],
+      "vi": [
+       "vi1.57-0009"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:28:16+00:00"
+     },
+     {
+      "b": [
+       15,
+       9,
+       0,
+       1
+      ],
+      "zh": [],
+      "vi": [
+       "vi1.57-0010"
+      ],
+      "tag": null,
+      "op": "resplit",
+      "by": "phan3",
+      "ts": "2026-11-28T10:28:16+00:00"
+     }
+    ],
+    "edits": {
+     "zh1.57-0001a": "龍福超類鄉竜雲寺道林禪師",
+     "zh1.57-0001b": "朱鳶。"
+    },
+    "splits": [
+     {
+      "id": "zh1.57-0001",
+      "parts": [
+       "zh1.57-0001a",
+       "zh1.57-0001b"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [],
+   "vi": [
+    "vi1.57-0001",
+    "vi1.57-0002"
+   ],
+   "type": "0-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.57-0001a"
+   ],
+   "vi": [
+    "vi1.57-0003"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.57-0001b",
+    "zh1.57-0002",
+    "zh1.57-0003"
+   ],
+   "vi": [
+    "vi1.57-0004"
+   ],
+   "type": "3-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.57-0004",
+    "zh1.57-0005"
+   ],
+   "vi": [
+    "vi1.57-0005"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.57-0006",
+    "zh1.57-0007",
+    "zh1.57-0008"
+   ],
+   "vi": [
+    "vi1.57-0006"
+   ],
+   "type": "3-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.57-0009",
+    "zh1.57-0010"
+   ],
+   "vi": [
+    "vi1.57-0007"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.57-0011",
+    "zh1.57-0012"
+   ],
+   "vi": [
+    "vi1.57-0008"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.57-0013",
+    "zh1.57-0014"
+   ],
+   "vi": [
+    "vi1.57-0009"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [],
+   "vi": [
+    "vi1.57-0010"
+   ],
+   "type": "0-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}

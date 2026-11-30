@@ -1,0 +1,372 @@
+{
+ "book": "tbung",
+ "sec": "T113",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:43:58+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT113-0001"
+   ],
+   "pa": [
+    "viT113-0002"
+   ],
+   "dn": [
+    "viT113-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT113-0002"
+   ],
+   "pa": [
+    "viT113-0003"
+   ],
+   "dn": [
+    "viT113-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9377,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT113-0003"
+   ],
+   "pa": [
+    "viT113-0004"
+   ],
+   "dn": [
+    "viT113-0014"
+   ],
+   "dt": [],
+   "score": 0.9333,
+   "posterior": 0.9939,
+   "dn_post": 0.928,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT113-0004"
+   ],
+   "pa": [
+    "viT113-0005"
+   ],
+   "dn": [
+    "viT113-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9267,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT113-0005"
+   ],
+   "pa": [
+    "viT113-0006"
+   ],
+   "dn": [
+    "viT113-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9324,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT113-0006"
+   ],
+   "pa": [
+    "viT113-0007"
+   ],
+   "dn": [
+    "viT113-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9388,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT113-0007"
+   ],
+   "pa": [
+    "viT113-0008"
+   ],
+   "dn": [
+    "viT113-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.9403,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT113-0008"
+   ],
+   "pa": [
+    "viT113-0009"
+   ],
+   "dn": [
+    "viT113-0019"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9588,
+   "dn_post": 0.9495,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT113-0009"
+   ],
+   "pa": [
+    "viT113-0010"
+   ],
+   "dn": [
+    "viT113-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9963,
+   "dn_post": 0.9656,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT113-0001",
+  "viT113-0011"
+ ],
+ "edits": {
+  "viT113-0009": "Thẩn kim thiên khải hưng vương thụy,",
+  "viT113-0004": "Bồng bồng kỳ mạch đắc toàn sanh."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:37:14+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT113-0001"
+      ],
+      "pa": [
+       "viT113-0002"
+      ],
+      "dn": [
+       "viT113-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT113-0002"
+      ],
+      "pa": [
+       "viT113-0003"
+      ],
+      "dn": [
+       "viT113-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9377,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT113-0003"
+      ],
+      "pa": [
+       "viT113-0004"
+      ],
+      "dn": [
+       "viT113-0014"
+      ],
+      "dt": [],
+      "score": 0.9333,
+      "posterior": 0.9939,
+      "dn_post": 0.928,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT113-0004"
+      ],
+      "pa": [
+       "viT113-0005"
+      ],
+      "dn": [
+       "viT113-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9267,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT113-0005"
+      ],
+      "pa": [
+       "viT113-0006"
+      ],
+      "dn": [
+       "viT113-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9324,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT113-0006"
+      ],
+      "pa": [
+       "viT113-0007"
+      ],
+      "dn": [
+       "viT113-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9388,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT113-0007"
+      ],
+      "pa": [
+       "viT113-0008"
+      ],
+      "dn": [
+       "viT113-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9403,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT113-0008"
+      ],
+      "pa": [
+       "viT113-0009"
+      ],
+      "dn": [
+       "viT113-0019"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9495,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT113-0009"
+      ],
+      "pa": [
+       "viT113-0010"
+      ],
+      "dn": [
+       "viT113-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9963,
+      "dn_post": 0.9656,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT113-0001",
+     "viT113-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT113-0001": "麥",
+  "zhT113-0002": "百穀原來不一名",
+  "zhT113-0003": "芃芃其麥得全生",
+  "zhT113-0004": "頃浮翠浪當秋茂",
+  "zhT113-0005": "隴覆黃雲正夏成",
+  "zhT113-0006": "兆應兩歧歌屢播",
+  "zhT113-0007": "收來百室喜皆盈",
+  "zhT113-0008": "矧天今啓興王瑞",
+  "zhT113-0009": "願效周臣頌載賡",
+  "viT113-0001": "Phiên âm:",
+  "viT113-0002": "MẠCH",
+  "viT113-0003": "Bách cốc nguyên lai bất nhất danh,",
+  "viT113-0004": "Bồng bồng kỳ mạch đắc toàn sanh (sinh).",
+  "viT113-0005": "Khoảnh phù thúy lãng đương thu mậu,",
+  "viT113-0006": "Lũng phúc hoàng vân chính hạ thành.",
+  "viT113-0007": "Triệu ứng lưỡng kỳ ca lũ bá,",
+  "viT113-0008": "Thu lai bách thất hỷ giai doanh.",
+  "viT113-0009": "Thần kim thiên khải hưng vương thụy,",
+  "viT113-0010": "Nguyện hiệu Chu thần tụng tái canh.",
+  "viT113-0011": "Dịch nghĩa:",
+  "viT113-0012": "LÚA MẠCH",
+  "viT113-0013": "Trăm giống lúa không phải chỉ có một tên,",
+  "viT113-0014": "Lúa mạch rườm rà được sống trọn vẹn.",
+  "viT113-0015": "Khoảnh ruộng nổi làn sóng biếc, xanh tốt trong mùa thu,",
+  "viT113-0016": "Cánh đồng có đám mây vàng phủ lên, thành thục vào mùa hạ.",
+  "viT113-0017": "Điềm ứng hai nhánh, lời ca luôn vang dội,",
+  "viT113-0018": "Thu hoạch về trăm nhà, mừng đều đầy ních.",
+  "viT113-0019": "Huống chi nay trời mở điềm lành hưng vượng,",
+  "viT113-0020": "Nguyện bất chước bề tôi nhà Chu vừa tụng vừa họa lại."
+ }
+}

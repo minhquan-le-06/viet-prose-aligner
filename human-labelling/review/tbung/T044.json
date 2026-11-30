@@ -1,0 +1,257 @@
+{
+ "book": "tbung",
+ "sec": "T044",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT044-0001"
+   ],
+   "pa": [
+    "viT044-0002"
+   ],
+   "dn": [
+    "viT044-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT044-0002"
+   ],
+   "pa": [
+    "viT044-0003"
+   ],
+   "dn": [
+    "viT044-0009"
+   ],
+   "dt": [
+    "viT044-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9538,
+   "dt_post": 0.9795,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT044-0003"
+   ],
+   "pa": [
+    "viT044-0004"
+   ],
+   "dn": [
+    "viT044-0010"
+   ],
+   "dt": [
+    "viT044-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9293,
+   "dt_post": 0.9776,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT044-0004"
+   ],
+   "pa": [
+    "viT044-0005"
+   ],
+   "dn": [
+    "viT044-0011"
+   ],
+   "dt": [
+    "viT044-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9196,
+   "dt_post": 0.9774,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT044-0005"
+   ],
+   "pa": [
+    "viT044-0006"
+   ],
+   "dn": [
+    "viT044-0012"
+   ],
+   "dt": [
+    "viT044-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.922,
+   "dt_post": 0.9804,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT044-0001",
+  "viT044-0007",
+  "viT044-0013",
+  "viT044-0018"
+ ],
+ "edits": {
+  "viT044-0017": "Tài cao há dấu mãi thân danh."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT044-0001"
+      ],
+      "pa": [
+       "viT044-0002"
+      ],
+      "dn": [
+       "viT044-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT044-0002"
+      ],
+      "pa": [
+       "viT044-0003"
+      ],
+      "dn": [
+       "viT044-0009"
+      ],
+      "dt": [
+       "viT044-0014"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9538,
+      "dt_post": 0.9795,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT044-0003"
+      ],
+      "pa": [
+       "viT044-0004"
+      ],
+      "dn": [
+       "viT044-0010"
+      ],
+      "dt": [
+       "viT044-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9293,
+      "dt_post": 0.9776,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT044-0004"
+      ],
+      "pa": [
+       "viT044-0005"
+      ],
+      "dn": [
+       "viT044-0011"
+      ],
+      "dt": [
+       "viT044-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9196,
+      "dt_post": 0.9774,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT044-0005"
+      ],
+      "pa": [
+       "viT044-0006"
+      ],
+      "dn": [
+       "viT044-0012"
+      ],
+      "dt": [
+       "viT044-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.922,
+      "dt_post": 0.9804,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT044-0001",
+     "viT044-0007",
+     "viT044-0013",
+     "viT044-0018"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT044-0001": "過鐵樹林",
+  "zhT044-0002": "擎天枝幹鬱森森",
+  "zhT044-0003": "傲雪凌霜鐵石心",
+  "zhT044-0004": "廊廟今求梁棟用",
+  "zhT044-0005": "大材夫豈久山林",
+  "viT044-0001": "Phiên âm:",
+  "viT044-0002": "QUÁ THIẾT THỤ LÂM",
+  "viT044-0003": "Kình thiên chi cán uất sâm sâm.",
+  "viT044-0004": "Ngạo tuyết lăng sương thiết thạch tâm.",
+  "viT044-0005": "Lang miếu kim cầu lương đống dụng,",
+  "viT044-0006": "Đại tài phù khởi cửu sơn lâm.",
+  "viT044-0007": "Dịch nghĩa:",
+  "viT044-0008": "QUA RỪNG LIM",
+  "viT044-0009": "Rừng lim um tùm, thân cành như cột chống trời,",
+  "viT044-0010": "Ngạo nghễ với tuyết sương, lòng thật sắt đá,",
+  "viT044-0011": "Nay triều đình đang tìm làm rường cột,",
+  "viT044-0012": "Thứ gỗ tốt như lim này sao lại ở lâu mãi nơi rừng sâu.",
+  "viT044-0013": "Dịch thơ:",
+  "viT044-0014": "Um tùm cành lá chống trời xanh,",
+  "viT044-0015": "Sắt đá bền lòng sương tuyết khinh.",
+  "viT044-0016": "Rường cột bao giờ phò xã tắc,",
+  "viT044-0017": "Tài cao hát dấu mãi thân danh.",
+  "viT044-0018": "Trần Lê Sáng dịch"
+ }
+}

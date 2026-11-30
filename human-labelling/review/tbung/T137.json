@@ -1,0 +1,427 @@
+{
+ "book": "tbung",
+ "sec": "T137",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:19:05+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT137-0001"
+   ],
+   "pa": [
+    "viT137-0001"
+   ],
+   "dn": [
+    "viT137-0011"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT137-0002"
+   ],
+   "pa": [
+    "viT137-0002"
+   ],
+   "dn": [
+    "viT137-0012"
+   ],
+   "dt": [
+    "viT137-0021"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.986,
+   "dt_post": 0.9617,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT137-0003"
+   ],
+   "pa": [
+    "viT137-0003"
+   ],
+   "dn": [
+    "viT137-0013"
+   ],
+   "dt": [
+    "viT137-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9781,
+   "dt_post": 0.9483,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT137-0004"
+   ],
+   "pa": [
+    "viT137-0004"
+   ],
+   "dn": [
+    "viT137-0014"
+   ],
+   "dt": [
+    "viT137-0023"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9762,
+   "dt_post": 0.9406,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT137-0005"
+   ],
+   "pa": [
+    "viT137-0005"
+   ],
+   "dn": [
+    "viT137-0015"
+   ],
+   "dt": [
+    "viT137-0024"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9752,
+   "dt_post": 0.9409,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT137-0006"
+   ],
+   "pa": [
+    "viT137-0006"
+   ],
+   "dn": [
+    "viT137-0016"
+   ],
+   "dt": [
+    "viT137-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9732,
+   "dt_post": 0.9514,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT137-0007"
+   ],
+   "pa": [
+    "viT137-0007"
+   ],
+   "dn": [
+    "viT137-0017"
+   ],
+   "dt": [
+    "viT137-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9735,
+   "dt_post": 0.9577,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT137-0008"
+   ],
+   "pa": [
+    "viT137-0008"
+   ],
+   "dn": [
+    "viT137-0018"
+   ],
+   "dt": [
+    "viT137-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9729,
+   "dt_post": 0.9628,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT137-0009"
+   ],
+   "pa": [
+    "viT137-0009"
+   ],
+   "dn": [
+    "viT137-0019"
+   ],
+   "dt": [
+    "viT137-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9745,
+   "dt_post": 0.9671,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT137-0010",
+  "viT137-0020"
+ ],
+ "edits": {
+  "viT137-0028": "Để cho trời, đất, thần, người dựa nương."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:19:02+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT137-0001"
+      ],
+      "pa": [
+       "viT137-0001"
+      ],
+      "dn": [
+       "viT137-0011"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT137-0002"
+      ],
+      "pa": [
+       "viT137-0002"
+      ],
+      "dn": [
+       "viT137-0012"
+      ],
+      "dt": [
+       "viT137-0021"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.986,
+      "dt_post": 0.9617,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT137-0003"
+      ],
+      "pa": [
+       "viT137-0003"
+      ],
+      "dn": [
+       "viT137-0013"
+      ],
+      "dt": [
+       "viT137-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9781,
+      "dt_post": 0.9483,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT137-0004"
+      ],
+      "pa": [
+       "viT137-0004"
+      ],
+      "dn": [
+       "viT137-0014"
+      ],
+      "dt": [
+       "viT137-0023"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9762,
+      "dt_post": 0.9406,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT137-0005"
+      ],
+      "pa": [
+       "viT137-0005"
+      ],
+      "dn": [
+       "viT137-0015"
+      ],
+      "dt": [
+       "viT137-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9752,
+      "dt_post": 0.9409,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT137-0006"
+      ],
+      "pa": [
+       "viT137-0006"
+      ],
+      "dn": [
+       "viT137-0016"
+      ],
+      "dt": [
+       "viT137-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9732,
+      "dt_post": 0.9514,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT137-0007"
+      ],
+      "pa": [
+       "viT137-0007"
+      ],
+      "dn": [
+       "viT137-0017"
+      ],
+      "dt": [
+       "viT137-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9735,
+      "dt_post": 0.9577,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT137-0008"
+      ],
+      "pa": [
+       "viT137-0008"
+      ],
+      "dn": [
+       "viT137-0018"
+      ],
+      "dt": [
+       "viT137-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9729,
+      "dt_post": 0.9628,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT137-0009"
+      ],
+      "pa": [
+       "viT137-0009"
+      ],
+      "dn": [
+       "viT137-0019"
+      ],
+      "dt": [
+       "viT137-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9745,
+      "dt_post": 0.9671,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT137-0010",
+     "viT137-0020"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT137-0001": "其六",
+  "zhT137-0002": "一朵祥光照紫微",
+  "zhT137-0003": "歡聲喜氣溢堯畿",
+  "zhT137-0004": "金鐘雅奏韶謨樂",
+  "zhT137-0005": "寶鼎香凝黼袞衣",
+  "zhT137-0006": "太極殿前長日暖",
+  "zhT137-0007": "蓬萊宮裏壽星輝",
+  "zhT137-0008": "願將敬德爲基本",
+  "zhT137-0009": "天地神人永有依",
+  "viT137-0001": "KỲ LỤC",
+  "viT137-0002": "Nhất đóa tường quang chiếu Tử Vi,",
+  "viT137-0003": "Hoan thanh hỷ khí dật Nghiêu kỳ.",
+  "viT137-0004": "Kim chung nhã tấu Thiều Anh nhạc,",
+  "viT137-0005": "Bảo đỉnh hương ngưng phủ cồn y.",
+  "viT137-0006": "Thái Cực điện tiền trường nhật noãn,",
+  "viT137-0007": "Bồng Lai cung lý thọ tinh huy.",
+  "viT137-0008": "Nguyện tương kính đức vị cơ bản,",
+  "viT137-0009": "Thiên địa thần nhân vĩnh hữu y.",
+  "viT137-0010": "Dịch nghĩa:",
+  "viT137-0011": "BÀI SÁU",
+  "viT137-0012": "Một đóa mây lành chiếu cung Tử Vi,",
+  "viT137-0013": "Tiếng vui, vẻ mừng tràn ngập Nghiêu kỳ.",
+  "viT137-0014": "Chuông vàng tấu nhạc Thiều, nhạc Anh,",
+  "viT137-0015": "Đỉnh báu tỏa hương đượm áo long cổn.",
+  "viT137-0016": "Trước điện Thái Cực, ngày dài ấm áp,",
+  "viT137-0017": "Trong cung Bồng Lai, sao thọ rạng soi.",
+  "viT137-0018": "Mong thiên tử lấy đức kính làm căn bản,",
+  "viT137-0019": "Để trời, đất, thần, người mãi có chỗ nhờ.",
+  "viT137-0020": "Dịch thơ:",
+  "viT137-0021": "Tử Vi, ánh đẹp rọi về,",
+  "viT137-0022": "Vẻ mừng vui khắp tràn trề cõi Nghiêu.",
+  "viT137-0023": "Đỉnh trầm hương đượm áo thêu,",
+  "viT137-0024": "Chuông vàng dìu đặt nhạc Thiều, nhạc Anh.",
+  "viT137-0025": "Đền Thái Cực diễn ngày lành,",
+  "viT137-0026": "Cung Bồng Lai bóng thọ tinh rạng ngời.",
+  "viT137-0027": "Mong dem đức kính tài bồi,",
+  "viT137-0028": "Để cho trời, dất, thần, người dựa nương."
+ }
+}

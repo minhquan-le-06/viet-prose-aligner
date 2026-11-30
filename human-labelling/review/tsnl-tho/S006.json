@@ -1,0 +1,144 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S006",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T09:07:27+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS006-0001"
+   ],
+   "pa": [
+    "viS006-0002",
+    "viS006-0003"
+   ],
+   "dn": [
+    "viS006-0009",
+    "viS006-0010"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS006-0002"
+   ],
+   "pa": [
+    "viS006-0004"
+   ],
+   "dn": [
+    "viS006-0011"
+   ],
+   "dt": [
+    "viS006-0016"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9591,
+   "dt_post": 0.9824,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS006-0003"
+   ],
+   "pa": [
+    "viS006-0005"
+   ],
+   "dn": [
+    "viS006-0012"
+   ],
+   "dt": [
+    "viS006-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9574,
+   "dt_post": 0.9801,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS006-0004"
+   ],
+   "pa": [
+    "viS006-0006"
+   ],
+   "dn": [
+    "viS006-0013"
+   ],
+   "dt": [
+    "viS006-0018"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9593,
+   "dt_post": 0.9798,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS006-0005"
+   ],
+   "pa": [
+    "viS006-0007"
+   ],
+   "dn": [
+    "viS006-0014"
+   ],
+   "dt": [
+    "viS006-0019"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9591,
+   "dt_post": 0.9809,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS006-0001",
+  "viS006-0008",
+  "viS006-0015",
+  "viS006-0020"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS006-0001": "戲智遠禪師看經寫義",
+  "zhS006-0002": "墨為香餌筆為竿",
+  "zhS006-0003": "學海風波理釣船",
+  "zhS006-0004": "珍重遠公頻下釣",
+  "zhS006-0005": "會獰龍上是驢年",
+  "viS006-0001": "Phiên âm:",
+  "viS006-0002": "HÝ TRÍ VIỄN THIỀN SƯ",
+  "viS006-0003": "KHÁN KINH TẢ NGHĨA",
+  "viS006-0004": "Mặc vi hương nhĩ bút vi can,",
+  "viS006-0005": "Học hải phong ba lý điếu thuyền.",
+  "viS006-0006": "Trân trọng Viễn công tần hạ điếu,",
+  "viS006-0007": "Hội nanh long thượng thị lư niên.",
+  "viS006-0008": "Dịch nghĩa:",
+  "viS006-0009": "ĐÙA THIỀN SƯ TRÍ VIỄN",
+  "viS006-0010": "XEM KINH GIẢNG NGHĨA",
+  "viS006-0011": "Mực làm mồi thơm, bút làm cần,",
+  "viS006-0012": "Bể học sóng gió nên phải lái thuyền câu.",
+  "viS006-0013": "Thật đáng trọng Viễn công bao nhiêu lần buông câu không nản,",
+  "viS006-0014": "Gặp con rồng dữ bay lên, đúng là năm lừa.",
+  "viS006-0015": "Dịch thơ:",
+  "viS006-0016": "Mồi thơm là mực, bút cần câu,",
+  "viS006-0017": "Biển học quay cuồng, trở lái mau,",
+  "viS006-0018": "Vũng trí buông cần khen cụ Viễn,",
+  "viS006-0019": "Năm lừa, rồng dữ lượn trên đầu.",
+  "viS006-0020": "Huệ Chi dịch"
+ }
+}

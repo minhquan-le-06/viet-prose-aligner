@@ -1,0 +1,1221 @@
+{
+ "book": "tbung",
+ "sec": "T069",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT069-0001"
+   ],
+   "pa": [
+    "viT069-0002"
+   ],
+   "dn": [
+    "viT069-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT069-0002"
+   ],
+   "pa": [
+    "viT069-0003"
+   ],
+   "dn": [
+    "viT069-0013"
+   ],
+   "dt": [
+    "viT069-0022"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9691,
+   "dt_post": 0.9885,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT069-0003"
+   ],
+   "pa": [
+    "viT069-0004"
+   ],
+   "dn": [
+    "viT069-0014"
+   ],
+   "dt": [
+    "viT069-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9587,
+   "dt_post": 0.9877,
+   "flag": "",
+   "note": "Bản in trang 205 (PDF 210) in nhầm đầu câu 2 thành 勢誇天隴; giữ đúng bản văn 今日經過此地行"
+  },
+  {
+   "zh": [
+    "zhT069-0004"
+   ],
+   "pa": [
+    "viT069-0005"
+   ],
+   "dn": [
+    "viT069-0015"
+   ],
+   "dt": [
+    "viT069-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.96,
+   "dt_post": 0.9882,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT069-0005"
+   ],
+   "pa": [
+    "viT069-0006"
+   ],
+   "dn": [
+    "viT069-0016"
+   ],
+   "dt": [
+    "viT069-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9713,
+   "dt_post": 0.9878,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT069-0006"
+   ],
+   "pa": [
+    "viT069-0007"
+   ],
+   "dn": [
+    "viT069-0017"
+   ],
+   "dt": [
+    "viT069-0026"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.975,
+   "dt_post": 0.9859,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT069-0007"
+   ],
+   "pa": [
+    "viT069-0008"
+   ],
+   "dn": [
+    "viT069-0018"
+   ],
+   "dt": [
+    "viT069-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9791,
+   "dt_post": 0.9859,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT069-0008"
+   ],
+   "pa": [
+    "viT069-0009"
+   ],
+   "dn": [
+    "viT069-0019"
+   ],
+   "dt": [
+    "viT069-0028"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9777,
+   "dt_post": 0.986,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT069-0009"
+   ],
+   "pa": [
+    "viT069-0010"
+   ],
+   "dn": [
+    "viT069-0020"
+   ],
+   "dt": [
+    "viT069-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9773,
+   "dt_post": 0.9861,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT069-0001",
+  "viT069-0011",
+  "viT069-0021",
+  "viT069-0030"
+ ],
+ "edits": {
+  "zhT069-0006": "馬馳草徑晝無事",
+  "viT069-0026": "Ngựa bon trên cỏ, ngày vô sự,",
+  "viT069-0027": "Chim nói trong hoa, xuân hữu tình.",
+  "viT069-0021": "Dịch thơ:"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "flag",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT069-0001"
+      ],
+      "pa": [
+       "viT069-0002"
+      ],
+      "dn": [
+       "viT069-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0002"
+      ],
+      "pa": [
+       "viT069-0003"
+      ],
+      "dn": [
+       "viT069-0013"
+      ],
+      "dt": [
+       "viT069-0022"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9691,
+      "dt_post": 0.9885,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0003"
+      ],
+      "pa": [
+       "viT069-0004"
+      ],
+      "dn": [
+       "viT069-0014"
+      ],
+      "dt": [
+       "viT069-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9587,
+      "dt_post": 0.9877,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0004"
+      ],
+      "pa": [
+       "viT069-0005"
+      ],
+      "dn": [
+       "viT069-0015"
+      ],
+      "dt": [
+       "viT069-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.96,
+      "dt_post": 0.9882,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0005"
+      ],
+      "pa": [
+       "viT069-0006"
+      ],
+      "dn": [
+       "viT069-0016"
+      ],
+      "dt": [
+       "viT069-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9713,
+      "dt_post": 0.9878,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0006"
+      ],
+      "pa": [
+       "viT069-0007"
+      ],
+      "dn": [
+       "viT069-0017"
+      ],
+      "dt": [
+       "viT069-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.975,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0007"
+      ],
+      "pa": [
+       "viT069-0008"
+      ],
+      "dn": [
+       "viT069-0018"
+      ],
+      "dt": [
+       "viT069-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9791,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0008"
+      ],
+      "pa": [
+       "viT069-0009"
+      ],
+      "dn": [
+       "viT069-0019"
+      ],
+      "dt": [
+       "viT069-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9777,
+      "dt_post": 0.986,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0009"
+      ],
+      "pa": [
+       "viT069-0010"
+      ],
+      "dn": [
+       "viT069-0020"
+      ],
+      "dt": [
+       "viT069-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9773,
+      "dt_post": 0.9861,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT069-0001",
+     "viT069-0011",
+     "viT069-0021",
+     "viT069-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT069-0001"
+      ],
+      "pa": [
+       "viT069-0002"
+      ],
+      "dn": [
+       "viT069-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0002"
+      ],
+      "pa": [
+       "viT069-0003"
+      ],
+      "dn": [
+       "viT069-0013"
+      ],
+      "dt": [
+       "viT069-0022"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9691,
+      "dt_post": 0.9885,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0003"
+      ],
+      "pa": [
+       "viT069-0004"
+      ],
+      "dn": [
+       "viT069-0014"
+      ],
+      "dt": [
+       "viT069-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9587,
+      "dt_post": 0.9877,
+      "flag": "",
+      "note": "Bản in trang 205 (PDF 210) in nhầm đầu câu 2 thành 勢誇天隴; giữ đúng bản văn 今日經過此地行"
+     },
+     {
+      "zh": [
+       "zhT069-0004"
+      ],
+      "pa": [
+       "viT069-0005"
+      ],
+      "dn": [
+       "viT069-0015"
+      ],
+      "dt": [
+       "viT069-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.96,
+      "dt_post": 0.9882,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0005"
+      ],
+      "pa": [
+       "viT069-0006"
+      ],
+      "dn": [
+       "viT069-0016"
+      ],
+      "dt": [
+       "viT069-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9713,
+      "dt_post": 0.9878,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0006"
+      ],
+      "pa": [
+       "viT069-0007"
+      ],
+      "dn": [
+       "viT069-0017"
+      ],
+      "dt": [
+       "viT069-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.975,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0007"
+      ],
+      "pa": [
+       "viT069-0008"
+      ],
+      "dn": [
+       "viT069-0018"
+      ],
+      "dt": [
+       "viT069-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9791,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0008"
+      ],
+      "pa": [
+       "viT069-0009"
+      ],
+      "dn": [
+       "viT069-0019"
+      ],
+      "dt": [
+       "viT069-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9777,
+      "dt_post": 0.986,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0009"
+      ],
+      "pa": [
+       "viT069-0010"
+      ],
+      "dn": [
+       "viT069-0020"
+      ],
+      "dt": [
+       "viT069-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9773,
+      "dt_post": 0.9861,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT069-0001",
+     "viT069-0011",
+     "viT069-0021",
+     "viT069-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT069-0001"
+      ],
+      "pa": [
+       "viT069-0002"
+      ],
+      "dn": [
+       "viT069-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0002"
+      ],
+      "pa": [
+       "viT069-0003"
+      ],
+      "dn": [
+       "viT069-0013"
+      ],
+      "dt": [
+       "viT069-0022"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9691,
+      "dt_post": 0.9885,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0003"
+      ],
+      "pa": [
+       "viT069-0004"
+      ],
+      "dn": [
+       "viT069-0014"
+      ],
+      "dt": [
+       "viT069-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9587,
+      "dt_post": 0.9877,
+      "flag": "",
+      "note": "Bản in trang 205 (PDF 210) in nhầm đầu câu 2 thành 勢誇天隴; giữ đúng bản văn 今日經過此地行"
+     },
+     {
+      "zh": [
+       "zhT069-0004"
+      ],
+      "pa": [
+       "viT069-0005"
+      ],
+      "dn": [
+       "viT069-0015"
+      ],
+      "dt": [
+       "viT069-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.96,
+      "dt_post": 0.9882,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0005"
+      ],
+      "pa": [
+       "viT069-0006"
+      ],
+      "dn": [
+       "viT069-0016"
+      ],
+      "dt": [
+       "viT069-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9713,
+      "dt_post": 0.9878,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0006"
+      ],
+      "pa": [
+       "viT069-0007"
+      ],
+      "dn": [
+       "viT069-0017"
+      ],
+      "dt": [
+       "viT069-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.975,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0007"
+      ],
+      "pa": [
+       "viT069-0008"
+      ],
+      "dn": [
+       "viT069-0018"
+      ],
+      "dt": [
+       "viT069-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9791,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0008"
+      ],
+      "pa": [
+       "viT069-0009"
+      ],
+      "dn": [
+       "viT069-0019"
+      ],
+      "dt": [
+       "viT069-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9777,
+      "dt_post": 0.986,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0009"
+      ],
+      "pa": [
+       "viT069-0010"
+      ],
+      "dn": [
+       "viT069-0020"
+      ],
+      "dt": [
+       "viT069-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9773,
+      "dt_post": 0.9861,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT069-0001",
+     "viT069-0011",
+     "viT069-0021",
+     "viT069-0030"
+    ],
+    "edits": {
+     "zhT069-0006": "馬馳草徑晝無事"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT069-0001"
+      ],
+      "pa": [
+       "viT069-0002"
+      ],
+      "dn": [
+       "viT069-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0002"
+      ],
+      "pa": [
+       "viT069-0003"
+      ],
+      "dn": [
+       "viT069-0013"
+      ],
+      "dt": [
+       "viT069-0022"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9691,
+      "dt_post": 0.9885,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0003"
+      ],
+      "pa": [
+       "viT069-0004"
+      ],
+      "dn": [
+       "viT069-0014"
+      ],
+      "dt": [
+       "viT069-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9587,
+      "dt_post": 0.9877,
+      "flag": "",
+      "note": "Bản in trang 205 (PDF 210) in nhầm đầu câu 2 thành 勢誇天隴; giữ đúng bản văn 今日經過此地行"
+     },
+     {
+      "zh": [
+       "zhT069-0004"
+      ],
+      "pa": [
+       "viT069-0005"
+      ],
+      "dn": [
+       "viT069-0015"
+      ],
+      "dt": [
+       "viT069-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.96,
+      "dt_post": 0.9882,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0005"
+      ],
+      "pa": [
+       "viT069-0006"
+      ],
+      "dn": [
+       "viT069-0016"
+      ],
+      "dt": [
+       "viT069-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9713,
+      "dt_post": 0.9878,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0006"
+      ],
+      "pa": [
+       "viT069-0007"
+      ],
+      "dn": [
+       "viT069-0017"
+      ],
+      "dt": [
+       "viT069-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.975,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0007"
+      ],
+      "pa": [
+       "viT069-0008"
+      ],
+      "dn": [
+       "viT069-0018"
+      ],
+      "dt": [
+       "viT069-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9791,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0008"
+      ],
+      "pa": [
+       "viT069-0009"
+      ],
+      "dn": [
+       "viT069-0019"
+      ],
+      "dt": [
+       "viT069-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9777,
+      "dt_post": 0.986,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0009"
+      ],
+      "pa": [
+       "viT069-0010"
+      ],
+      "dn": [
+       "viT069-0020"
+      ],
+      "dt": [
+       "viT069-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9773,
+      "dt_post": 0.9861,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT069-0001",
+     "viT069-0011",
+     "viT069-0021",
+     "viT069-0030"
+    ],
+    "edits": {
+     "zhT069-0006": "馬馳草徑晝無事",
+     "viT069-0026": "Ngựa bon trên cỏ, ngày vô sự,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT069-0001"
+      ],
+      "pa": [
+       "viT069-0002"
+      ],
+      "dn": [
+       "viT069-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0002"
+      ],
+      "pa": [
+       "viT069-0003"
+      ],
+      "dn": [
+       "viT069-0013"
+      ],
+      "dt": [
+       "viT069-0022"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9691,
+      "dt_post": 0.9885,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0003"
+      ],
+      "pa": [
+       "viT069-0004"
+      ],
+      "dn": [
+       "viT069-0014"
+      ],
+      "dt": [
+       "viT069-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9587,
+      "dt_post": 0.9877,
+      "flag": "",
+      "note": "Bản in trang 205 (PDF 210) in nhầm đầu câu 2 thành 勢誇天隴; giữ đúng bản văn 今日經過此地行"
+     },
+     {
+      "zh": [
+       "zhT069-0004"
+      ],
+      "pa": [
+       "viT069-0005"
+      ],
+      "dn": [
+       "viT069-0015"
+      ],
+      "dt": [
+       "viT069-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.96,
+      "dt_post": 0.9882,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0005"
+      ],
+      "pa": [
+       "viT069-0006"
+      ],
+      "dn": [
+       "viT069-0016"
+      ],
+      "dt": [
+       "viT069-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9713,
+      "dt_post": 0.9878,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0006"
+      ],
+      "pa": [
+       "viT069-0007"
+      ],
+      "dn": [
+       "viT069-0017"
+      ],
+      "dt": [
+       "viT069-0026"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.975,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0007"
+      ],
+      "pa": [
+       "viT069-0008"
+      ],
+      "dn": [
+       "viT069-0018"
+      ],
+      "dt": [
+       "viT069-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9791,
+      "dt_post": 0.9859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0008"
+      ],
+      "pa": [
+       "viT069-0009"
+      ],
+      "dn": [
+       "viT069-0019"
+      ],
+      "dt": [
+       "viT069-0028"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9777,
+      "dt_post": 0.986,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT069-0009"
+      ],
+      "pa": [
+       "viT069-0010"
+      ],
+      "dn": [
+       "viT069-0020"
+      ],
+      "dt": [
+       "viT069-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9773,
+      "dt_post": 0.9861,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT069-0001",
+     "viT069-0011",
+     "viT069-0021",
+     "viT069-0030"
+    ],
+    "edits": {
+     "zhT069-0006": "馬馳草徑晝無事",
+     "viT069-0026": "Ngựa bon trên cỏ, ngày vô sự,",
+     "viT069-0027": "Chim nói trong hoa, xuân hữu tình."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT069-0001": "午過隴偶成",
+  "zhT069-0002": "勢誇天隴古曾名",
+  "zhT069-0003": "今日經過此地行",
+  "zhT069-0004": "錦水右來通碧水",
+  "zhT069-0005": "石城左控壯金城",
+  "zhT069-0006": "馬馳草徑畫無事",
+  "zhT069-0007": "鳥語花枝春有情",
+  "zhT069-0008": "風景許多收筆底",
+  "zhT069-0009": "此回人世侈爲榮",
+  "viT069-0001": "Phiên âm:",
+  "viT069-0002": "NGỌ QUÁ LŨNG NGẪU THÀNH",
+  "viT069-0003": "Thế khoa Thiên Lũng cổ tầng danh,",
+  "viT069-0004": "Kim nhật kinh qua thử địa hành.",
+  "viT069-0005": "Cẩm Thủy hữu lai thông bích thủy,",
+  "viT069-0006": "Thạch Thành tả khống tráng kim thành.",
+  "viT069-0007": "Mã trì thảo kính trú vô sự,",
+  "viT069-0008": "Điểu ngữ hoa chi xuân hữu tình.",
+  "viT069-0009": "Phong cảnh hứa đa thâu bút để,",
+  "viT069-0010": "Thử hồi nhân thế xỉ vi vinh.",
+  "viT069-0011": "Dịch nghĩa:",
+  "viT069-0012": "GIỮA TRƯA QUA ĐẤT LŨNG BẤT CHỢT THÀNH THƠ",
+  "viT069-0013": "Địa thế Thiên Lũng từng nổi tiếng từ xưa,",
+  "viT069-0014": "Hôm nay mới đi qua nơi đây.",
+  "viT069-0015": "Sông Cẩm Thủy chảy qua phía phải thông dòng nước biếc,",
+  "viT069-0016": "Thành Thạch Thành ngăn chặn phía trái vững như thành sắt.",
+  "viT069-0017": "Ngựa chạy theo đường cỏ, ban ngày vô sự,",
+  "viT069-0018": "Chim hót trên cành cây hoa, trời xuân hữu tình.",
+  "viT069-0019": "Bao nhiêu phong cảnh thu dồn cả vào nơi ngòi bút,",
+  "viT069-0020": "Phen này người đời bao người được vinh quang.",
+  "viT069-0021": "- Dịch thơ:",
+  "viT069-0022": "Vùng cao Thiên Lũng sẵn lừng danh,",
+  "viT069-0023": "Qua đó ta nay khách viễn hành.",
+  "viT069-0024": "Cẩm Thủy kia tuôn dòng bích thủy,",
+  "viT069-0025": "Thạch Thành đây nổi bức kim thành.",
+  "viT069-0026": "N giưa bon trên cỏ, ngày vô sự,",
+  "viT069-0027": "Chim nói trong hoa, xuân hĩu tình.",
+  "viT069-0028": "Phong cảnh khắp thu vào ngọn bút,",
+  "viT069-0029": "Phen này, ai nấy chẳng quang vinh.",
+  "viT069-0030": "Tham Tuyền dịch"
+ }
+}

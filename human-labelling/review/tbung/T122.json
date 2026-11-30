@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T122",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:15:08+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT122-0001"
+   ],
+   "pa": [
+    "viT122-0002"
+   ],
+   "dn": [
+    "viT122-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT122-0002"
+   ],
+   "pa": [
+    "viT122-0003"
+   ],
+   "dn": [
+    "viT122-0013"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9669,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT122-0003"
+   ],
+   "pa": [
+    "viT122-0004"
+   ],
+   "dn": [
+    "viT122-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9557,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT122-0004"
+   ],
+   "pa": [
+    "viT122-0005"
+   ],
+   "dn": [
+    "viT122-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9523,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT122-0005"
+   ],
+   "pa": [
+    "viT122-0006"
+   ],
+   "dn": [
+    "viT122-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.953,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT122-0006"
+   ],
+   "pa": [
+    "viT122-0007"
+   ],
+   "dn": [
+    "viT122-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9649,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT122-0007"
+   ],
+   "pa": [
+    "viT122-0008"
+   ],
+   "dn": [
+    "viT122-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9786,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT122-0008"
+   ],
+   "pa": [
+    "viT122-0009"
+   ],
+   "dn": [
+    "viT122-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9728,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT122-0009"
+   ],
+   "pa": [
+    "viT122-0010"
+   ],
+   "dn": [
+    "viT122-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9737,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT122-0001",
+  "viT122-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT122-0001": "梅",
+  "zhT122-0002": "大庾山頭得地名",
+  "zhT122-0003": "芳標人仰聖之清",
+  "zhT122-0004": "冰霜不改孤高操",
+  "zhT122-0005": "風月相知耐久情",
+  "zhT122-0006": "肯向西湖誇逸節",
+  "zhT122-0007": "好來東閣掇奇英",
+  "zhT122-0008": "占春調鼎孚時用",
+  "zhT122-0009": "不負花中宰相名",
+  "viT122-0001": "Phiên âm:",
+  "viT122-0002": "MAI",
+  "viT122-0003": "Đại Dữ sơn đầu đắc địa danh,",
+  "viT122-0004": "Phương tiêu nhân ngưỡng thánh chi thanh.",
+  "viT122-0005": "Băng sương bất cải cô cao tháo,",
+  "viT122-0006": "Phong nguyệt tương tri nại cửu tình.",
+  "viT122-0007": "Khẳng hướng Tây Hồ khoa dật tiết,",
+  "viT122-0008": "Hảo lai Đông Các xuyết kỳ anh.",
+  "viT122-0009": "Chiếm xuân điều đỉnh phu thời dụng,",
+  "viT122-0010": "Bất phụ hoa trung tể tướng danh.",
+  "viT122-0011": "Dịch nghĩa:",
+  "viT122-0012": "CÂY MAI",
+  "viT122-0013": "Ở đầu núi Đại Dữu được đặt làm địa danh,",
+  "viT122-0014": "Hương thơm nổi bật làm người ta ngưỡng mộ phẩm giá thanh cao của bậc thánh.",
+  "viT122-0015": "Băng sương chẳng thay đổi tiết tháo cao cả riêng biệt ấy,",
+  "viT122-0016": "Gió trăng còn hiểu biết tâm tình lâu bền nhẫn nại ấy.",
+  "viT122-0017": "Đâu chịu hướng về Tây Hồ mà khoe tiết tháo kẻ ẩn dật,",
+  "viT122-0018": "Thích đến nơi Đông Các để biểu hiện phẩm chất bậc kỳ anh.",
+  "viT122-0019": "Chiếm bảng xuân, điều hòa đỉnh vạc, được đời tin tưởng sử dụng.",
+  "viT122-0020": "Chẳng phụ cái danh tế tướng trong làng hoa."
+ }
+}

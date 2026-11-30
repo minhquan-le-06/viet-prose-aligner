@@ -1,0 +1,375 @@
+{
+ "book": "tbung",
+ "sec": "T106",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T08:59:41+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT106-0001"
+   ],
+   "pa": [
+    "viT106-0002"
+   ],
+   "dn": [
+    "viT106-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT106-0002"
+   ],
+   "pa": [
+    "viT106-0003"
+   ],
+   "dn": [
+    "viT106-0013"
+   ],
+   "dt": [],
+   "score": 0.9333,
+   "posterior": 0.9964,
+   "dn_post": 0.9439,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT106-0003"
+   ],
+   "pa": [
+    "viT106-0004"
+   ],
+   "dn": [
+    "viT106-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9157,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT106-0004"
+   ],
+   "pa": [
+    "viT106-0005"
+   ],
+   "dn": [
+    "viT106-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9126,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT106-0005"
+   ],
+   "pa": [
+    "viT106-0006"
+   ],
+   "dn": [
+    "viT106-0016"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9893,
+   "dn_post": 0.9179,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT106-0006"
+   ],
+   "pa": [
+    "viT106-0007"
+   ],
+   "dn": [
+    "viT106-0017",
+    "viT106-0018"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9586,
+   "dn_post": 0.6998,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT106-0007"
+   ],
+   "pa": [
+    "viT106-0008"
+   ],
+   "dn": [
+    "viT106-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.7496,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT106-0008"
+   ],
+   "pa": [
+    "viT106-0009"
+   ],
+   "dn": [
+    "viT106-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9604,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT106-0009"
+   ],
+   "pa": [
+    "viT106-0010"
+   ],
+   "dn": [
+    "viT106-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9679,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT106-0001",
+  "viT106-0011"
+ ],
+ "edits": {
+  "viT106-0007": "Di noãn tằng trình Thương Tiết thụy,",
+  "viT106-0003": "Thiên nữ danh xưng thuyết đáo câm,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:58:10+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT106-0001"
+      ],
+      "pa": [
+       "viT106-0002"
+      ],
+      "dn": [
+       "viT106-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT106-0002"
+      ],
+      "pa": [
+       "viT106-0003"
+      ],
+      "dn": [
+       "viT106-0013"
+      ],
+      "dt": [],
+      "score": 0.9333,
+      "posterior": 0.9964,
+      "dn_post": 0.9439,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT106-0003"
+      ],
+      "pa": [
+       "viT106-0004"
+      ],
+      "dn": [
+       "viT106-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9157,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT106-0004"
+      ],
+      "pa": [
+       "viT106-0005"
+      ],
+      "dn": [
+       "viT106-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9126,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT106-0005"
+      ],
+      "pa": [
+       "viT106-0006"
+      ],
+      "dn": [
+       "viT106-0016"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9893,
+      "dn_post": 0.9179,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT106-0006"
+      ],
+      "pa": [
+       "viT106-0007"
+      ],
+      "dn": [
+       "viT106-0017",
+       "viT106-0018"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9586,
+      "dn_post": 0.6998,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT106-0007"
+      ],
+      "pa": [
+       "viT106-0008"
+      ],
+      "dn": [
+       "viT106-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.7496,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT106-0008"
+      ],
+      "pa": [
+       "viT106-0009"
+      ],
+      "dn": [
+       "viT106-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9604,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT106-0009"
+      ],
+      "pa": [
+       "viT106-0010"
+      ],
+      "dn": [
+       "viT106-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9679,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT106-0001",
+     "viT106-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT106-0001": "燕",
+  "zhT106-0002": "天女名稱說到今",
+  "zhT106-0003": "禽中惟爾異諸禽",
+  "zhT106-0004": "于飛日弄差池羽",
+  "zhT106-0005": "學語時聞上下音",
+  "zhT106-0006": "遺卵曾呈商契瑞",
+  "zhT106-0007": "述懷易起衛姜吟",
+  "zhT106-0008": "高堂自有安身處",
+  "zhT106-0009": "鷹隼無勞搏擊心",
+  "viT106-0001": "Phiên âm:",
+  "viT106-0002": "YẾN",
+  "viT106-0003": "Thiên nữ danh xưng thuyết đáo câm (kim),",
+  "viT106-0004": "Cầm trung duy nhĩ dị chư cầm.",
+  "viT106-0005": "Vu phi nhật lộng si trì vũ,",
+  "viT106-0006": "Học ngữ thời văn thướng há âm.",
+  "viT106-0007": "Di noãn tàng trình Thương Tiết thụy,",
+  "viT106-0008": "Thuật hoài dị khởi Vệ Khương ngâm.",
+  "viT106-0009": "Cao đường tự hữu an thân xứ,",
+  "viT106-0010": "Ưng chuẩn vô lao bác kích tâm.",
+  "viT106-0011": "Dịch nghĩa:",
+  "viT106-0012": "CHIM ÉN",
+  "viT106-0013": "Tên gọi là thiên nữ, thuyết ấy truyền đến ngày nay,",
+  "viT106-0014": "Trong loài chim chỉ có mi là khác với loài chim khác.",
+  "viT106-0015": "Bay lên hằng ngày múa đôi cánh xập xòe,",
+  "viT106-0016": "Học nói có lúc nghe thấy tiếng lên xuống bổng chìm.",
+  "viT106-0017": "Quả trứng bỏ sót lại, từng biểu hiện điểm sinh ông Tiết nhà",
+  "viT106-0018": "Thương,",
+  "viT106-0019": "Nói nỗi lòng dễ nổi lên giọng ngâm của nàng Vệ Khương.",
+  "viT106-0020": "Trên nhà cao tự có chỗ yên thân,",
+  "viT106-0021": "Bọn chim ưng, chim cắt không phải nhọc lòng vồ bắt."
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T116",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:44:50+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT116-0001"
+   ],
+   "pa": [
+    "viT116-0002"
+   ],
+   "dn": [
+    "viT116-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT116-0002"
+   ],
+   "pa": [
+    "viT116-0003"
+   ],
+   "dn": [
+    "viT116-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9303,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT116-0003"
+   ],
+   "pa": [
+    "viT116-0004"
+   ],
+   "dn": [
+    "viT116-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8768,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT116-0004"
+   ],
+   "pa": [
+    "viT116-0005"
+   ],
+   "dn": [
+    "viT116-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8529,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT116-0005"
+   ],
+   "pa": [
+    "viT116-0006"
+   ],
+   "dn": [
+    "viT116-0016"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.8566,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT116-0006"
+   ],
+   "pa": [
+    "viT116-0007"
+   ],
+   "dn": [
+    "viT116-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8795,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT116-0007"
+   ],
+   "pa": [
+    "viT116-0008"
+   ],
+   "dn": [
+    "viT116-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.9072,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT116-0008"
+   ],
+   "pa": [
+    "viT116-0009"
+   ],
+   "dn": [
+    "viT116-0019"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9588,
+   "dn_post": 0.9369,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT116-0009"
+   ],
+   "pa": [
+    "viT116-0010"
+   ],
+   "dn": [
+    "viT116-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9963,
+   "dn_post": 0.9569,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT116-0001",
+  "viT116-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT116-0001": "芹菜",
+  "zhT116-0002": "說見葩經號接余",
+  "zhT116-0003": "根生水底異園蔬",
+  "zhT116-0004": "參差葉向波中泛",
+  "zhT116-0005": "肥嫩莖常釵股如",
+  "zhT116-0006": "柔順有同文后德",
+  "zhT116-0007": "潔芳可爲廟庭葅",
+  "zhT116-0008": "况如脆美偏空酒",
+  "zhT116-0009": "風味誰知更有餘",
+  "viT116-0001": "Phiên âm:",
+  "viT116-0002": "HẠNH THÁI",
+  "viT116-0003": "Thuyết kiến ba kinh hiệu tiếp dư,",
+  "viT116-0004": "Căn sinh thủy để dị viên sơ.",
+  "viT116-0005": "Sâm si diệp hướng ba trung phiếm,",
+  "viT116-0006": "Phì nộn kinh thường thoa cổ như.",
+  "viT116-0007": "Nhu thuận hữu đồng Văn Hậu đức,",
+  "viT116-0008": "Khiết phương khả vị miếu đình thư.",
+  "viT116-0009": "Huống như xuệ mĩ thiên không tửu,",
+  "viT116-0010": "Phong vị thùy tri cánh hữu dư.",
+  "viT116-0011": "Dịch nghĩa:",
+  "viT116-0012": "RAU HẠNH",
+  "viT116-0013": "Thấy ở Kinh Thi loại này gọi là rau “tiếp dư”,",
+  "viT116-0014": "Rễ mọc ở đáy nước, không giống loài rau dưa trong vườn.",
+  "viT116-0015": "Lá nhấp nhô, lênh đênh trong sóng,",
+  "viT116-0016": "Nhánh mập mạp, giống cành thoa cài đầu.",
+  "viT116-0017": "Mềm mại, thuần hòa như đức bà Hậu Phi,",
+  "viT116-0018": "Thơm, sạch có thể làm rau tiến cúng nơi miếu đình.",
+  "viT116-0019": "Huống chi lại rất ngon, dễ làm vơi chén rượu,",
+  "viT116-0020": "Ai đã nếm phong vị của nó, càng thấy dạt dào."
+ }
+}

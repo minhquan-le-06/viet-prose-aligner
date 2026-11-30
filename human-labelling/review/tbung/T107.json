@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T107",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:14:27+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT107-0001"
+   ],
+   "pa": [
+    "viT107-0002"
+   ],
+   "dn": [
+    "viT107-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT107-0002"
+   ],
+   "pa": [
+    "viT107-0003"
+   ],
+   "dn": [
+    "viT107-0013"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9707,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT107-0003"
+   ],
+   "pa": [
+    "viT107-0004"
+   ],
+   "dn": [
+    "viT107-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9504,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT107-0004"
+   ],
+   "pa": [
+    "viT107-0005"
+   ],
+   "dn": [
+    "viT107-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9442,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT107-0005"
+   ],
+   "pa": [
+    "viT107-0006"
+   ],
+   "dn": [
+    "viT107-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9467,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT107-0006"
+   ],
+   "pa": [
+    "viT107-0007"
+   ],
+   "dn": [
+    "viT107-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9636,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT107-0007"
+   ],
+   "pa": [
+    "viT107-0008"
+   ],
+   "dn": [
+    "viT107-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9805,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT107-0008"
+   ],
+   "pa": [
+    "viT107-0009"
+   ],
+   "dn": [
+    "viT107-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9782,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT107-0009"
+   ],
+   "pa": [
+    "viT107-0010"
+   ],
+   "dn": [
+    "viT107-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9794,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT107-0001",
+  "viT107-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT107-0001": "雁",
+  "zhT107-0002": "受天正氣得陽生",
+  "zhT107-0003": "北國南人共識名",
+  "zhT107-0004": "肅肅飛時輕健翮",
+  "zhT107-0005": "雝雝鳴處響和聲",
+  "zhT107-0006": "泮冰禮重新婚贄",
+  "zhT107-0007": "帶雪書通故國情",
+  "zhT107-0008": "識序向同兄弟義",
+  "zhT107-0009": "人而格物要當明",
+  "viT107-0001": "Phiên âm:",
+  "viT107-0002": "NHẠN",
+  "viT107-0003": "Thụ thiên chính khí đắc dương sinh,",
+  "viT107-0004": "Bắc quốc Nam nhân cộng thức danh.",
+  "viT107-0005": "Túc túc phi thời khinh kiện cách,",
+  "viT107-0006": "Ung ung minh xứ hưởng hòa thanh.",
+  "viT107-0007": "Phán băng lễ trọng tân hôn chí,",
+  "viT107-0008": "Đới tuyết thư thông cố quốc tình.",
+  "viT107-0009": "Thức tự hướng đồng huynh đệ nghĩa,",
+  "viT107-0010": "Nhân nhi cách vật yếu đương minh.",
+  "viT107-0011": "Dịch nghĩa:",
+  "viT107-0012": "CHIM NHẠN",
+  "viT107-0013": "Bẩm thụ chính khí của trời, được khí dương sinh trưởng,",
+  "viT107-0014": "Nước phía Bắc, người phương Nam đều biết tên.",
+  "viT107-0015": "Khi bay chăm chắm, nhẹ đôi cánh khỏe,",
+  "viT107-0016": "Chỗ kêu lanh lảnh vang tiếng hài hòa.",
+  "viT107-0017": "Tan băng giá trọng lê tình tân hôn,",
+  "viT107-0018": "Mang theo tuyết, lá thư thông mối tình cố quốc.",
+  "viT107-0019": "Hiểu biết thứ tự, giống như nghĩa tình anh em,",
+  "viT107-0020": "Người “cách vật” cần phải hiểu rõ lẽ ấy."
+ }
+}

@@ -1,0 +1,444 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S029",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T06:00:51+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS029-0001"
+   ],
+   "pa": [
+    "viS029-0002"
+   ],
+   "dn": [
+    "viS029-0012j"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS029-0002"
+   ],
+   "pa": [
+    "viS029-0003"
+   ],
+   "dn": [
+    "viS029-0014"
+   ],
+   "dt": [
+    "viS029-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9748,
+   "dt_post": 0.983,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS029-0003"
+   ],
+   "pa": [
+    "viS029-0004"
+   ],
+   "dn": [
+    "viS029-0015"
+   ],
+   "dt": [
+    "viS029-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9747,
+   "dt_post": 0.9818,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS029-0004"
+   ],
+   "pa": [
+    "viS029-0005"
+   ],
+   "dn": [
+    "viS029-0016"
+   ],
+   "dt": [
+    "viS029-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9724,
+   "dt_post": 0.9797,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS029-0005"
+   ],
+   "pa": [
+    "viS029-0006"
+   ],
+   "dn": [
+    "viS029-0017"
+   ],
+   "dt": [
+    "viS029-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9698,
+   "dt_post": 0.9773,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS029-0006"
+   ],
+   "pa": [
+    "viS029-0007"
+   ],
+   "dn": [
+    "viS029-0018"
+   ],
+   "dt": [
+    "viS029-0027"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9667,
+   "dt_post": 0.9745,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS029-0007"
+   ],
+   "pa": [
+    "viS029-0008"
+   ],
+   "dn": [
+    "viS029-0019"
+   ],
+   "dt": [
+    "viS029-0028"
+   ],
+   "score": 0.8,
+   "posterior": 0.9867,
+   "dn_post": 0.9682,
+   "dt_post": 0.9749,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS029-0008"
+   ],
+   "pa": [
+    "viS029-0009"
+   ],
+   "dn": [
+    "viS029-0020"
+   ],
+   "dt": [
+    "viS029-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9791,
+   "dt_post": 0.9786,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS029-0009"
+   ],
+   "pa": [
+    "viS029-0010"
+   ],
+   "dn": [
+    "viS029-0021"
+   ],
+   "dt": [
+    "viS029-0030"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9876,
+   "dt_post": 0.9821,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS029-0001",
+  "viS029-0011",
+  "viS029-0022",
+  "viS029-0031"
+ ],
+ "edits": {},
+ "made": {
+  "viS029-0012j": {
+   "text": "HỌA THƠ HƯNG TRÍ THƯỢNG VỊ HẦU",
+   "from": [
+    "viS029-0012",
+    "viS029-0013"
+   ],
+   "order": [
+    11
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "join",
+   "ts": "2026-11-27T05:58:34+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS029-0001"
+      ],
+      "pa": [
+       "viS029-0002"
+      ],
+      "dn": [
+       "viS029-0012",
+       "viS029-0013"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS029-0002"
+      ],
+      "pa": [
+       "viS029-0003"
+      ],
+      "dn": [
+       "viS029-0014"
+      ],
+      "dt": [
+       "viS029-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9748,
+      "dt_post": 0.983,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS029-0003"
+      ],
+      "pa": [
+       "viS029-0004"
+      ],
+      "dn": [
+       "viS029-0015"
+      ],
+      "dt": [
+       "viS029-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9747,
+      "dt_post": 0.9818,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS029-0004"
+      ],
+      "pa": [
+       "viS029-0005"
+      ],
+      "dn": [
+       "viS029-0016"
+      ],
+      "dt": [
+       "viS029-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9724,
+      "dt_post": 0.9797,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS029-0005"
+      ],
+      "pa": [
+       "viS029-0006"
+      ],
+      "dn": [
+       "viS029-0017"
+      ],
+      "dt": [
+       "viS029-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9698,
+      "dt_post": 0.9773,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS029-0006"
+      ],
+      "pa": [
+       "viS029-0007"
+      ],
+      "dn": [
+       "viS029-0018"
+      ],
+      "dt": [
+       "viS029-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9667,
+      "dt_post": 0.9745,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS029-0007"
+      ],
+      "pa": [
+       "viS029-0008"
+      ],
+      "dn": [
+       "viS029-0019"
+      ],
+      "dt": [
+       "viS029-0028"
+      ],
+      "score": 0.8,
+      "posterior": 0.9867,
+      "dn_post": 0.9682,
+      "dt_post": 0.9749,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS029-0008"
+      ],
+      "pa": [
+       "viS029-0009"
+      ],
+      "dn": [
+       "viS029-0020"
+      ],
+      "dt": [
+       "viS029-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9791,
+      "dt_post": 0.9786,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS029-0009"
+      ],
+      "pa": [
+       "viS029-0010"
+      ],
+      "dn": [
+       "viS029-0021"
+      ],
+      "dt": [
+       "viS029-0030"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9876,
+      "dt_post": 0.9821,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS029-0001",
+     "viS029-0011",
+     "viS029-0022",
+     "viS029-0031"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS029-0001": "和興智上位侯",
+  "zhS029-0002": "禪風無後亦無前",
+  "zhS029-0003": "本體如如只自然",
+  "zhS029-0004": "少室九年無一語",
+  "zhS029-0005": "黃梅半夜假單傳",
+  "zhS029-0006": "心機不掛絲毫念",
+  "zhS029-0007": "口業何勞揀擇言",
+  "zhS029-0008": "爲報元君陳處士",
+  "zhS029-0009": "一聲冷雁度霜天",
+  "viS029-0001": "Phiên âm:",
+  "viS029-0002": "HỌA HƯNG TRÍ THƯỢNG VỊ HẦU",
+  "viS029-0003": "Thiền phong vô hậu diệc vô tiền,",
+  "viS029-0004": "Bản thể như như chỉ tự nhiên.",
+  "viS029-0005": "Thiếu thất cửu niên vô nhất ngữ,",
+  "viS029-0006": "Hoàng Mai bán dạ giả đơn truyền.",
+  "viS029-0007": "Tâm cơ bất quải ti hào niệm,",
+  "viS029-0008": "Khẩu nghiệp hà lao gián trạch nghiên (ngôn).",
+  "viS029-0009": "Vị báo nguyên quân Trần xử sĩ,",
+  "viS029-0010": "Nhất thanh lãnh nhạn độ sương thiên.",
+  "viS029-0011": "Dịch nghĩa:",
+  "viS029-0012": "HỌA THƠ",
+  "viS029-0013": "HƯNG TRÍ THƯỢNG VỊ HẦU",
+  "viS029-0014": "Phong độ Thiền không trước, cũng không sau,",
+  "viS029-0015": "Bản thể tròn đầy mãi mãi là điều tự nhiên.",
+  "viS029-0016": "Chín năm ở Thiếu thất không nói một lời,",
+  "viS029-0017": "Nửa đêm ở Hoàng Mai lập kế truyền đạo cho một người.",
+  "viS029-0018": "Tâm cơ không vướng một mảy may ý nghĩ,",
+  "viS029-0019": "Nghiệp miệng cần gì phải chọn lời cho mệt.",
+  "viS029-0020": "Xin báo cho nguyên quân Trần xử sĩ.",
+  "viS029-0021": "Một tiếng nhạn lạnh lùng bay qua trời sương.",
+  "viS029-0022": "Dịch thơ:",
+  "viS029-0023": "Không trước không sau ngọn gió thiền,",
+  "viS029-0024": "Muôn đời bản thể cứ hồn nhiên.",
+  "viS029-0025": "Chín năm Thiếu thất, im không nói,",
+  "viS029-0026": "Một tối Hoàng Mai, bỗng mật truyền.",
+  "viS029-0027": "Một mảy suy tư, lòng chẳng vướng,",
+  "viS029-0028": "So đo lời chữ, miệng nào quen.",
+  "viS029-0029": "Báo cho xử sĩ Trần quân biết,",
+  "viS029-0030": "Nhạn lạnh sương khuya, một tiếng rền.",
+  "viS029-0031": "Huệ Chi dịch"
+ }
+}

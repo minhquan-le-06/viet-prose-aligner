@@ -1,0 +1,433 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S035",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T05:50:42+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS035-0001"
+   ],
+   "pa": [
+    "viS035-0002"
+   ],
+   "dn": [
+    "viS035-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS035-0002"
+   ],
+   "pa": [
+    "viS035-0003"
+   ],
+   "dn": [
+    "viS035-0013"
+   ],
+   "dt": [
+    "viS035-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9759,
+   "dt_post": 0.9806,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS035-0003"
+   ],
+   "pa": [
+    "viS035-0004"
+   ],
+   "dn": [
+    "viS035-0014"
+   ],
+   "dt": [
+    "viS035-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9561,
+   "dt_post": 0.9767,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS035-0004"
+   ],
+   "pa": [
+    "viS035-0005"
+   ],
+   "dn": [
+    "viS035-0015"
+   ],
+   "dt": [
+    "viS035-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9406,
+   "dt_post": 0.9738,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS035-0005"
+   ],
+   "pa": [
+    "viS035-0006"
+   ],
+   "dn": [
+    "viS035-0016"
+   ],
+   "dt": [
+    "viS035-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9387,
+   "dt_post": 0.9739,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS035-0006"
+   ],
+   "pa": [
+    "viS035-0007"
+   ],
+   "dn": [
+    "viS035-0017"
+   ],
+   "dt": [
+    "viS035-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9402,
+   "dt_post": 0.9757,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS035-0007"
+   ],
+   "pa": [
+    "viS035-0008"
+   ],
+   "dn": [
+    "viS035-0018"
+   ],
+   "dt": [
+    "viS035-0027"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.938,
+   "dt_post": 0.974,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS035-0008"
+   ],
+   "pa": [
+    "viS035-0009"
+   ],
+   "dn": [
+    "viS035-0019"
+   ],
+   "dt": [
+    "viS035-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9491,
+   "dt_post": 0.9742,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS035-0009"
+   ],
+   "pa": [
+    "viS035-0010"
+   ],
+   "dn": [
+    "viS035-0020"
+   ],
+   "dt": [
+    "viS035-0029"
+   ],
+   "score": 0.9333,
+   "posterior": 0.9964,
+   "dn_post": 0.9789,
+   "dt_post": 0.9759,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS035-0001",
+  "viS035-0011",
+  "viS035-0021",
+  "viS035-0030"
+ ],
+ "edits": {
+  "viS035-0017": "Ánh sáng mùa thu lúc đen lúc trắng, tùy theo duyên sắc,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T05:49:58+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS035-0001"
+      ],
+      "pa": [
+       "viS035-0002"
+      ],
+      "dn": [
+       "viS035-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS035-0002"
+      ],
+      "pa": [
+       "viS035-0003"
+      ],
+      "dn": [
+       "viS035-0013"
+      ],
+      "dt": [
+       "viS035-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9759,
+      "dt_post": 0.9806,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS035-0003"
+      ],
+      "pa": [
+       "viS035-0004"
+      ],
+      "dn": [
+       "viS035-0014"
+      ],
+      "dt": [
+       "viS035-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9561,
+      "dt_post": 0.9767,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS035-0004"
+      ],
+      "pa": [
+       "viS035-0005"
+      ],
+      "dn": [
+       "viS035-0015"
+      ],
+      "dt": [
+       "viS035-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9406,
+      "dt_post": 0.9738,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS035-0005"
+      ],
+      "pa": [
+       "viS035-0006"
+      ],
+      "dn": [
+       "viS035-0016"
+      ],
+      "dt": [
+       "viS035-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9387,
+      "dt_post": 0.9739,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS035-0006"
+      ],
+      "pa": [
+       "viS035-0007"
+      ],
+      "dn": [
+       "viS035-0017"
+      ],
+      "dt": [
+       "viS035-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9402,
+      "dt_post": 0.9757,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS035-0007"
+      ],
+      "pa": [
+       "viS035-0008"
+      ],
+      "dn": [
+       "viS035-0018"
+      ],
+      "dt": [
+       "viS035-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.938,
+      "dt_post": 0.974,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS035-0008"
+      ],
+      "pa": [
+       "viS035-0009"
+      ],
+      "dn": [
+       "viS035-0019"
+      ],
+      "dt": [
+       "viS035-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9491,
+      "dt_post": 0.9742,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS035-0009"
+      ],
+      "pa": [
+       "viS035-0010"
+      ],
+      "dn": [
+       "viS035-0020"
+      ],
+      "dt": [
+       "viS035-0029"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9964,
+      "dn_post": 0.9789,
+      "dt_post": 0.9759,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS035-0001",
+     "viS035-0011",
+     "viS035-0021",
+     "viS035-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS035-0001": "示眾",
+  "zhS035-0002": "休尋少室與曹溪",
+  "zhS035-0003": "體性明明未有迷",
+  "zhS035-0004": "古月照非關遠近",
+  "zhS035-0005": "天風吹不揀高低",
+  "zhS035-0006": "秋光黑白隨緣色",
+  "zhS035-0007": "蓮蕊紅香不著泥",
+  "zhS035-0008": "妙曲本來須舉唱",
+  "zhS035-0009": "莫尋南北與東西",
+  "viS035-0001": "Phiên âm:",
+  "viS035-0002": "THỊ CHÚNG",
+  "viS035-0003": "Hưu tầm Thiếu Thất dữ Tào Khê,",
+  "viS035-0004": "Thể tính minh minh vị hữu mê.",
+  "viS035-0005": "Cổ nguyệt chiếu phi quan viễn cận,",
+  "viS035-0006": "Thiên phong xuy bất giản cao đê.",
+  "viS035-0007": "Thu quang hắc bạch tùy duyên sắc,",
+  "viS035-0008": "Liên nhị hồng hương bất trước nê.",
+  "viS035-0009": "Diệu khúc bản lai tu cử xướng,",
+  "viS035-0010": "Mạc tầm Nam Bắc dữ Đông Tê (Tây).",
+  "viS035-0011": "Dịch nghĩa:",
+  "viS035-0012": "GỢI BẢO MỌI NGƯỜI",
+  "viS035-0013": "Đừng có tìm Thiếu Thất với Tào Khê.",
+  "viS035-0014": "Thể tính vằng vặc, chưa có mê lầm.",
+  "viS035-0015": "Mặt trăng xưa soi nào kể gì xa hay gần,",
+  "viS035-0016": "Gió trời thổi nào chọn nơi cao hay thấp.",
+  "viS035-0017": "Ánh sáng mùa thu lúc đen lúc trắng, tùy theo duvên sắc,",
+  "viS035-0018": "Nhị sen đỏ thơm, chẳng nhuốm bùn.",
+  "viS035-0019": "Khúc kỳ diệu “bản lai” nên cất giọng hát,",
+  "viS035-0020": "Chẳng phải tìm ở Nam Bắc với Đông Tây.",
+  "viS035-0021": "Dịch thơ:",
+  "viS035-0022": "Thôi tìm núi Thiếu với khe Tào,",
+  "viS035-0023": "Tính sáng, chưa mê lẫn chút nào,",
+  "viS035-0024": "Há quản gần xa, trăng cứ dọi,",
+  "viS035-0025": "Lo gì cao thấp, gió đều xao.",
+  "viS035-0026": "Thu trong, biết hẳn tùy duyên sắc,",
+  "viS035-0027": "Sen ngát, hồng đâu bởi nước ao.",
+  "viS035-0028": "Khúc diệu “góc nguồn” xin cứ hát,",
+  "viS035-0029": "Bốn phương thôi chớ hỏi nơi nào.",
+  "viS035-0030": "Huệ Chi dịch"
+ }
+}

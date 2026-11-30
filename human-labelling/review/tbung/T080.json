@@ -1,0 +1,686 @@
+{
+ "book": "tbung",
+ "sec": "T080",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT080-0001"
+   ],
+   "pa": [
+    "viT080-0001"
+   ],
+   "dn": [
+    "viT080-0026"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT080-0002"
+   ],
+   "pa": [
+    "viT080-0002"
+   ],
+   "dn": [
+    "viT080-0027"
+   ],
+   "dt": [
+    "viT080-0036"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9478,
+   "dt_post": 0.9869,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT080-0003"
+   ],
+   "pa": [
+    "viT080-0003"
+   ],
+   "dn": [
+    "viT080-0028"
+   ],
+   "dt": [
+    "viT080-0037"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9438,
+   "dt_post": 0.9835,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT080-0004"
+   ],
+   "pa": [
+    "viT080-0004"
+   ],
+   "dn": [
+    "viT080-0029"
+   ],
+   "dt": [
+    "viT080-0038"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9445,
+   "dt_post": 0.9814,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT080-0005"
+   ],
+   "pa": [
+    "viT080-0005"
+   ],
+   "dn": [
+    "viT080-0030"
+   ],
+   "dt": [
+    "viT080-0039"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9463,
+   "dt_post": 0.98,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT080-0006"
+   ],
+   "pa": [
+    "viT080-0006"
+   ],
+   "dn": [
+    "viT080-0031"
+   ],
+   "dt": [
+    "viT080-0040"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9353,
+   "dt_post": 0.9796,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT080-0007"
+   ],
+   "pa": [
+    "viT080-0007"
+   ],
+   "dn": [
+    "viT080-0032"
+   ],
+   "dt": [
+    "viT080-0041"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9343,
+   "dt_post": 0.9805,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT080-0008"
+   ],
+   "pa": [
+    "viT080-0008"
+   ],
+   "dn": [
+    "viT080-0033"
+   ],
+   "dt": [
+    "viT080-0042"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9407,
+   "dt_post": 0.9837,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT080-0009"
+   ],
+   "pa": [
+    "viT080-0009"
+   ],
+   "dn": [
+    "viT080-0034"
+   ],
+   "dt": [
+    "viT080-0043"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9512,
+   "dt_post": 0.9855,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT080-0010",
+  "viT080-0011",
+  "viT080-0012",
+  "viT080-0013",
+  "viT080-0014",
+  "viT080-0015",
+  "viT080-0016",
+  "viT080-0017",
+  "viT080-0018",
+  "viT080-0019",
+  "viT080-0020",
+  "viT080-0021",
+  "viT080-0022",
+  "viT080-0023",
+  "viT080-0024",
+  "viT080-0025",
+  "viT080-0035",
+  "viT080-0044"
+ ],
+ "edits": {
+  "viT080-0039": "“Vững chí” là “thang thuận khí” đây.",
+  "viT080-0025": "Dịch nghĩa:"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT080-0001"
+      ],
+      "pa": [
+       "viT080-0001"
+      ],
+      "dn": [
+       "viT080-0026"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0002"
+      ],
+      "pa": [
+       "viT080-0002"
+      ],
+      "dn": [
+       "viT080-0027"
+      ],
+      "dt": [
+       "viT080-0036"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9478,
+      "dt_post": 0.9869,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0003"
+      ],
+      "pa": [
+       "viT080-0003"
+      ],
+      "dn": [
+       "viT080-0028"
+      ],
+      "dt": [
+       "viT080-0037"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9438,
+      "dt_post": 0.9835,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0004"
+      ],
+      "pa": [
+       "viT080-0004"
+      ],
+      "dn": [
+       "viT080-0029"
+      ],
+      "dt": [
+       "viT080-0038"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9445,
+      "dt_post": 0.9814,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0005"
+      ],
+      "pa": [
+       "viT080-0005"
+      ],
+      "dn": [
+       "viT080-0030"
+      ],
+      "dt": [
+       "viT080-0039"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9463,
+      "dt_post": 0.98,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0006"
+      ],
+      "pa": [
+       "viT080-0006"
+      ],
+      "dn": [
+       "viT080-0031"
+      ],
+      "dt": [
+       "viT080-0040"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9353,
+      "dt_post": 0.9796,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0007"
+      ],
+      "pa": [
+       "viT080-0007"
+      ],
+      "dn": [
+       "viT080-0032"
+      ],
+      "dt": [
+       "viT080-0041"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9343,
+      "dt_post": 0.9805,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0008"
+      ],
+      "pa": [
+       "viT080-0008"
+      ],
+      "dn": [
+       "viT080-0033"
+      ],
+      "dt": [
+       "viT080-0042"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9407,
+      "dt_post": 0.9837,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0009"
+      ],
+      "pa": [
+       "viT080-0009"
+      ],
+      "dn": [
+       "viT080-0034"
+      ],
+      "dt": [
+       "viT080-0043"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9512,
+      "dt_post": 0.9855,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT080-0010",
+     "viT080-0011",
+     "viT080-0012",
+     "viT080-0013",
+     "viT080-0014",
+     "viT080-0015",
+     "viT080-0016",
+     "viT080-0017",
+     "viT080-0018",
+     "viT080-0019",
+     "viT080-0020",
+     "viT080-0021",
+     "viT080-0022",
+     "viT080-0023",
+     "viT080-0024",
+     "viT080-0025",
+     "viT080-0035",
+     "viT080-0044"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT080-0001"
+      ],
+      "pa": [
+       "viT080-0001"
+      ],
+      "dn": [
+       "viT080-0026"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0002"
+      ],
+      "pa": [
+       "viT080-0002"
+      ],
+      "dn": [
+       "viT080-0027"
+      ],
+      "dt": [
+       "viT080-0036"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9478,
+      "dt_post": 0.9869,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0003"
+      ],
+      "pa": [
+       "viT080-0003"
+      ],
+      "dn": [
+       "viT080-0028"
+      ],
+      "dt": [
+       "viT080-0037"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9438,
+      "dt_post": 0.9835,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0004"
+      ],
+      "pa": [
+       "viT080-0004"
+      ],
+      "dn": [
+       "viT080-0029"
+      ],
+      "dt": [
+       "viT080-0038"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9445,
+      "dt_post": 0.9814,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0005"
+      ],
+      "pa": [
+       "viT080-0005"
+      ],
+      "dn": [
+       "viT080-0030"
+      ],
+      "dt": [
+       "viT080-0039"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9463,
+      "dt_post": 0.98,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0006"
+      ],
+      "pa": [
+       "viT080-0006"
+      ],
+      "dn": [
+       "viT080-0031"
+      ],
+      "dt": [
+       "viT080-0040"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9353,
+      "dt_post": 0.9796,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0007"
+      ],
+      "pa": [
+       "viT080-0007"
+      ],
+      "dn": [
+       "viT080-0032"
+      ],
+      "dt": [
+       "viT080-0041"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9343,
+      "dt_post": 0.9805,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0008"
+      ],
+      "pa": [
+       "viT080-0008"
+      ],
+      "dn": [
+       "viT080-0033"
+      ],
+      "dt": [
+       "viT080-0042"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9407,
+      "dt_post": 0.9837,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT080-0009"
+      ],
+      "pa": [
+       "viT080-0009"
+      ],
+      "dn": [
+       "viT080-0034"
+      ],
+      "dt": [
+       "viT080-0043"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9512,
+      "dt_post": 0.9855,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT080-0010",
+     "viT080-0011",
+     "viT080-0012",
+     "viT080-0013",
+     "viT080-0014",
+     "viT080-0015",
+     "viT080-0016",
+     "viT080-0017",
+     "viT080-0018",
+     "viT080-0019",
+     "viT080-0020",
+     "viT080-0021",
+     "viT080-0022",
+     "viT080-0023",
+     "viT080-0024",
+     "viT080-0025",
+     "viT080-0035",
+     "viT080-0044"
+    ],
+    "edits": {
+     "viT080-0039": "“Vững chí” là “thang thuận khí” đây."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT080-0001": "端午藥",
+  "zhT080-0002": "端午人求藥味良",
+  "zhT080-0003": "惟余自治有神方",
+  "zhT080-0004": "謹身自是消風劑",
+  "zhT080-0005": "持志斯爲順氣湯",
+  "zhT080-0006": "但把箇心存燮理",
+  "zhT080-0007": "定知四體保康強",
+  "zhT080-0008": "若言醫國醫民手",
+  "zhT080-0009": "仁義爲丹上聖皇",
+  "viT080-0001": "ĐOAN NGỌ DƯỢC",
+  "viT080-0002": "Đoan ngọ nhân cầu dược vị lương,",
+  "viT080-0003": "Duy dư tự trị hữu thuần phương.",
+  "viT080-0004": "Cẩn thân tự thị tiêu phong tễ,",
+  "viT080-0005": "Trì chí tư vi thuận khí thang.",
+  "viT080-0006": "Đãn bả cá tâm tồn tiếp lý,",
+  "viT080-0007": "Định tri tứ thể bảo khang cường.",
+  "viT080-0008": "Nhược ngôn y quốc y dân thủ,",
+  "viT080-0009": "Nhân nghĩa vi đan thướng thánh hoàng.",
+  "viT080-0010": "THUỐC HÁI NGÀY ĐOAN NGỌ ông",
+  "viT080-0011": "năm tháng năm, người ta đi tìm vị thó",
+  "viT080-0012": "phương thuốc thần hiệu tự chữa cho mìn",
+  "viT080-0013": "cẩn thận, đó là tể thuốc trừ phong,cho",
+  "viT080-0014": "vững vàng, ấy là thang thuốc thuận kđem",
+  "viT080-0015": "cái tâm giữ cho điều hòa,định",
+  "viT080-0016": "tứ chi sẽ được khỏe mạnh. i",
+  "viT080-0017": "tới phương thuốc chữa bệnh cho nước,g",
+  "viT080-0018": "cho nhà vua thứ linh đan nhân nghĩa.",
+  "viT080-0019": "Đoan ngọ người cầu vị thuốc hay,Thần",
+  "viT080-0020": "phương ta tự chữa ta nay.",
+  "viT080-0021": "“Gìn mình” ấy “tễ tiêu phong” đó,",
+  "viT080-0022": "“Vững chỉ” là “thang thuận khí” đây.",
+  "viT080-0023": "Trước giữ tâm hồn bình tĩnh hẳn,",
+  "viT080-0024": "Liền xem thân thể vững vàng ngay.",
+  "viT080-0025": "- Dịch nghia:",
+  "viT080-0026": "THUỐC HÁI NGÀY ĐOAN NGỌ",
+  "viT080-0027": "Ngày mồng năm tháng năm, người ta đi tìm vị thuốc tốt,",
+  "viT080-0028": "Chỉ ta có phương thuốc thần hiệu tự chữa cho mình.",
+  "viT080-0029": "Giữ thân cẩn thận, đó là tễ thuốc trừ phong,",
+  "viT080-0030": "Giữ chí cho vững vàng, ấy là thang thuốc thuận khí.",
+  "viT080-0031": "Chỉ cần đem cái tâm giữ cho điều hòa,",
+  "viT080-0032": "Thì nhất định tứ chi sẽ được khỏe mạnh.",
+  "viT080-0033": "Còn nói tới phương thuốc chữa bệnh cho nước khỏi loạn, cho dân khỏi khổ,",
+  "viT080-0034": "Xin dâng cho nhà vua thứ linh đan nhân nghĩa.",
+  "viT080-0035": "Dịch thơ:",
+  "viT080-0036": "Đoan ngọ người cầu vị thuốc hay,",
+  "viT080-0037": "Thần phương ta tự chữa ta nay.",
+  "viT080-0038": "“Gìn mình” ấy “tễ tiêu phong” đó,",
+  "viT080-0039": "“Vững chĩ” là “thang thuận khí” đây.",
+  "viT080-0040": "Trước giữ tâm hồn bình tĩnh hẳn,",
+  "viT080-0041": "Liền xem thân thể vững vàng ngay.",
+  "viT080-0042": "Ví bàn y quốc, y dân nữa,",
+  "viT080-0043": "Nhân nghĩa dâng đơn bách luyện này.",
+  "viT080-0044": "Tham Tuyền dịch"
+ }
+}

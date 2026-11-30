@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T115",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:00:27+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT115-0001"
+   ],
+   "pa": [
+    "viT115-0002"
+   ],
+   "dn": [
+    "viT115-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT115-0002"
+   ],
+   "pa": [
+    "viT115-0003"
+   ],
+   "dn": [
+    "viT115-0013"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9617,
+   "dn_post": 0.7525,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT115-0003"
+   ],
+   "pa": [
+    "viT115-0004"
+   ],
+   "dn": [
+    "viT115-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.7784,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT115-0004"
+   ],
+   "pa": [
+    "viT115-0005"
+   ],
+   "dn": [
+    "viT115-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.806,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT115-0005"
+   ],
+   "pa": [
+    "viT115-0006"
+   ],
+   "dn": [
+    "viT115-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8255,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT115-0006"
+   ],
+   "pa": [
+    "viT115-0007"
+   ],
+   "dn": [
+    "viT115-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8394,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT115-0007"
+   ],
+   "pa": [
+    "viT115-0008"
+   ],
+   "dn": [
+    "viT115-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8673,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT115-0008"
+   ],
+   "pa": [
+    "viT115-0009"
+   ],
+   "dn": [
+    "viT115-0019"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9279,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT115-0009"
+   ],
+   "pa": [
+    "viT115-0010"
+   ],
+   "dn": [
+    "viT115-0020"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9924,
+   "dn_post": 0.9732,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT115-0001",
+  "viT115-0011"
+ ],
+ "edits": {
+  "viT115-0003": "Đạo truật cô lương chủng chủng sinh,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:59:57+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT115-0001"
+      ],
+      "pa": [
+       "viT115-0002"
+      ],
+      "dn": [
+       "viT115-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT115-0002"
+      ],
+      "pa": [
+       "viT115-0003"
+      ],
+      "dn": [
+       "viT115-0013"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9617,
+      "dn_post": 0.7525,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT115-0003"
+      ],
+      "pa": [
+       "viT115-0004"
+      ],
+      "dn": [
+       "viT115-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.7784,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT115-0004"
+      ],
+      "pa": [
+       "viT115-0005"
+      ],
+      "dn": [
+       "viT115-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.806,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT115-0005"
+      ],
+      "pa": [
+       "viT115-0006"
+      ],
+      "dn": [
+       "viT115-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8255,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT115-0006"
+      ],
+      "pa": [
+       "viT115-0007"
+      ],
+      "dn": [
+       "viT115-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8394,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT115-0007"
+      ],
+      "pa": [
+       "viT115-0008"
+      ],
+      "dn": [
+       "viT115-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8673,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT115-0008"
+      ],
+      "pa": [
+       "viT115-0009"
+      ],
+      "dn": [
+       "viT115-0019"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9279,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT115-0009"
+      ],
+      "pa": [
+       "viT115-0010"
+      ],
+      "dn": [
+       "viT115-0020"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9924,
+      "dn_post": 0.9732,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT115-0001",
+     "viT115-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT115-0001": "稷",
+  "zhT115-0002": "稻秫菰梁種種生",
+  "zhT115-0003": "穀中亦有稷爲名",
+  "zhT115-0004": "春來穟穟苗誇好",
+  "zhT115-0005": "秋到穰穰穗競榮",
+  "zhT115-0006": "狼戾倉盈多委積",
+  "zhT115-0007": "馨香廟薦備粢盛",
+  "zhT115-0008": "年豐是正農夫慶",
+  "zhT115-0009": "喜起歌賡樂太平",
+  "viT115-0001": "Phiên âm:",
+  "viT115-0002": "TẮC",
+  "viT115-0003": "Đạo truật cô lương chủng chủ sinh,",
+  "viT115-0004": "Cốc trung diệc hữu tắc vi danh.",
+  "viT115-0005": "Xuân lai toại toại miêu khoa hảo,",
+  "viT115-0006": "Thu đáo nhương nhương tuệ cạnh vinh.",
+  "viT115-0007": "Lang lệ thương doanh đa ủy tích,",
+  "viT115-0008": "Hinh hương miếu tiến bị tư thình.",
+  "viT115-0009": "Niên phong chính thị nông phu khánh,",
+  "viT115-0010": "Hỉ khởi ca canh lạc thái bình.",
+  "viT115-0011": "Dịch nghĩa:",
+  "viT115-0012": "LÚA TẮC",
+  "viT115-0013": "Sinh các giống lúa: đạo, truật, cô, lương,",
+  "viT115-0014": "Trong các giống lúa cũng có lúa tắc.",
+  "viT115-0015": "Xuân đến, mạ non khoe mầu xanh mượt,",
+  "viT115-0016": "Thu sang, bông lúa đua tốt ùn ùn.",
+  "viT115-0017": "Kho đầy ăm ấp chứa chất được nhiều,",
+  "viT115-0018": "Tiến cúng thơm tho, sắm sửa cơm xôi đầy đủ.",
+  "viT115-0019": "Năm được mùa chính là phúc lành cho nông phu,",
+  "viT115-0020": "Mừng rỡ hát ca, vui đời thái bình."
+ }
+}

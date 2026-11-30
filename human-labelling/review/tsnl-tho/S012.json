@@ -1,0 +1,374 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S012",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T08:54:47+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS012-0001"
+   ],
+   "pa": [
+    "viS012-0002"
+   ],
+   "dn": [
+    "viS012-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS012-0002"
+   ],
+   "pa": [
+    "viS012-0003"
+   ],
+   "dn": [
+    "viS012-0009"
+   ],
+   "dt": [
+    "viS012-0014"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9924,
+   "dn_post": 0.9746,
+   "dt_post": 0.9524,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS012-0003"
+   ],
+   "pa": [
+    "viS012-0004"
+   ],
+   "dn": [
+    "viS012-0010"
+   ],
+   "dt": [
+    "viS012-0015"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9893,
+   "dn_post": 0.9616,
+   "dt_post": 0.9568,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS012-0004"
+   ],
+   "pa": [
+    "viS012-0005"
+   ],
+   "dn": [
+    "viS012-0011"
+   ],
+   "dt": [
+    "viS012-0016"
+   ],
+   "score": 0.7143,
+   "posterior": 0.9585,
+   "dn_post": 0.9568,
+   "dt_post": 0.9681,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS012-0005"
+   ],
+   "pa": [
+    "viS012-0006"
+   ],
+   "dn": [
+    "viS012-0012"
+   ],
+   "dt": [
+    "viS012-0017"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9919,
+   "dn_post": 0.9585,
+   "dt_post": 0.9782,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS012-0001",
+  "viS012-0007",
+  "viS012-0013",
+  "viS012-0018"
+ ],
+ "edits": {
+  "viS012-0003": "Tằng vi vật dục dịch lao khu,",
+  "viS012-0006": "Nhất hồi đẩu tẩu nhất hồi hưu."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:53:28+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS012-0001"
+      ],
+      "pa": [
+       "viS012-0002"
+      ],
+      "dn": [
+       "viS012-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS012-0002"
+      ],
+      "pa": [
+       "viS012-0003"
+      ],
+      "dn": [
+       "viS012-0009"
+      ],
+      "dt": [
+       "viS012-0014"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9924,
+      "dn_post": 0.9746,
+      "dt_post": 0.9524,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS012-0003"
+      ],
+      "pa": [
+       "viS012-0004"
+      ],
+      "dn": [
+       "viS012-0010"
+      ],
+      "dt": [
+       "viS012-0015"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9893,
+      "dn_post": 0.9616,
+      "dt_post": 0.9568,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS012-0004"
+      ],
+      "pa": [
+       "viS012-0005"
+      ],
+      "dn": [
+       "viS012-0011"
+      ],
+      "dt": [
+       "viS012-0016"
+      ],
+      "score": 0.7143,
+      "posterior": 0.9585,
+      "dn_post": 0.9568,
+      "dt_post": 0.9681,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS012-0005"
+      ],
+      "pa": [
+       "viS012-0006"
+      ],
+      "dn": [
+       "viS012-0012"
+      ],
+      "dt": [
+       "viS012-0017"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9919,
+      "dn_post": 0.9585,
+      "dt_post": 0.9782,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS012-0001",
+     "viS012-0007",
+     "viS012-0013",
+     "viS012-0018"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:54:12+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS012-0001"
+      ],
+      "pa": [
+       "viS012-0002"
+      ],
+      "dn": [
+       "viS012-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS012-0002"
+      ],
+      "pa": [
+       "viS012-0003"
+      ],
+      "dn": [
+       "viS012-0009"
+      ],
+      "dt": [
+       "viS012-0014"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9924,
+      "dn_post": 0.9746,
+      "dt_post": 0.9524,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS012-0003"
+      ],
+      "pa": [
+       "viS012-0004"
+      ],
+      "dn": [
+       "viS012-0010"
+      ],
+      "dt": [
+       "viS012-0015"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9893,
+      "dn_post": 0.9616,
+      "dt_post": 0.9568,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS012-0004"
+      ],
+      "pa": [
+       "viS012-0005"
+      ],
+      "dn": [
+       "viS012-0011"
+      ],
+      "dt": [
+       "viS012-0016"
+      ],
+      "score": 0.7143,
+      "posterior": 0.9585,
+      "dn_post": 0.9568,
+      "dt_post": 0.9681,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS012-0005"
+      ],
+      "pa": [
+       "viS012-0006"
+      ],
+      "dn": [
+       "viS012-0012"
+      ],
+      "dt": [
+       "viS012-0017"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9919,
+      "dn_post": 0.9585,
+      "dt_post": 0.9782,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS012-0001",
+     "viS012-0007",
+     "viS012-0013",
+     "viS012-0018"
+    ],
+    "edits": {
+     "viS012-0003": "Tằng vi vật dục dịch lao khu,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS012-0001": "出塵",
+  "zhS012-0002": "曾爲物慾役勞軀",
+  "zhS012-0003": "擺落塵囂世外遊",
+  "zhS012-0004": "撒手那邊超佛祖",
+  "zhS012-0005": "一回抖擻一回休",
+  "viS012-0001": "Phiên âm:",
+  "viS012-0002": "XUẤT TRẦN",
+  "viS012-0003": "Tầng vi vật dục dịch lao khu,",
+  "viS012-0004": "Bãi lạc trần hiêu thế ngoại du.",
+  "viS012-0005": "Tán thủ ná biên siêu Phật tổ,",
+  "viS012-0006": "Nhất hồi đầu tẩu nhất hồi hưu.",
+  "viS012-0007": "Dịch nghĩa:",
+  "viS012-0008": "RA KHỎI BỤI TRẦN",
+  "viS012-0009": "Từng bị vật dục sai khiến làm mệt cái thân,",
+  "viS012-0010": "Thoát khỏi bụi trần ồn ào mà rong chơi ngoài cõi thế.",
+  "viS012-0011": "Buông tay sang bên kia, vượt qua Phật tổ,",
+  "viS012-0012": "Mỗi lần gột rửa là mỗi lần nghỉ ngơi.",
+  "viS012-0013": "Dịch thơ:",
+  "viS012-0014": "Vật dục hành cho xác mệt nhoài",
+  "viS012-0015": "Ruổi rong thoát quách chốn trần ai.",
+  "viS012-0016": "Buông tay sang đấy ta siêu Phật,",
+  "viS012-0017": "Gột rửa bao hồi, bấy nghỉ ngơi.",
+  "viS012-0018": "Huệ Chi dịch"
+ }
+}

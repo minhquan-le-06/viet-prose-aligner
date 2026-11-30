@@ -1,0 +1,408 @@
+{
+ "book": "tbung",
+ "sec": "T084",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT084-0001"
+   ],
+   "pa": [
+    "viT084-0002"
+   ],
+   "dn": [
+    "viT084-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT084-0002"
+   ],
+   "pa": [
+    "viT084-0003"
+   ],
+   "dn": [
+    "viT084-0013"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.8027,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT084-0003"
+   ],
+   "pa": [
+    "viT084-0004"
+   ],
+   "dn": [
+    "viT084-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.7815,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT084-0004"
+   ],
+   "pa": [
+    "viT084-0005"
+   ],
+   "dn": [
+    "viT084-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.7571,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT084-0005"
+   ],
+   "pa": [
+    "viT084-0006"
+   ],
+   "dn": [
+    "viT084-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.7278,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT084-0006"
+   ],
+   "pa": [
+    "viT084-0007"
+   ],
+   "dn": [
+    "viT084-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.6998,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT084-0007"
+   ],
+   "pa": [
+    "viT084-0008"
+   ],
+   "dn": [
+    "viT084-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.6611,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT084-0008"
+   ],
+   "pa": [
+    "viT084-0009"
+   ],
+   "dn": [
+    "viT084-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.5743,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT084-0009"
+   ],
+   "pa": [
+    "viT084-0010"
+   ],
+   "dn": [
+    "viT084-0020"
+   ],
+   "dt": [],
+   "score": 0.9333,
+   "posterior": 0.9964,
+   "dn_post": 0.5176,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT084-0001",
+  "viT084-0011",
+  "viT084-0025",
+  "viT084-0021",
+  "viT084-0022",
+  "viT084-0023",
+  "viT084-0024",
+  "viT084-0026",
+  "viT084-0027",
+  "viT084-0028",
+  "viT084-0029",
+  "viT084-0030",
+  "viT084-0031",
+  "viT084-0032"
+ ],
+ "edits": {
+  "viT084-0003": "Thùy thị can thành dữ hảo cừu,",
+  "viT084-0010": "Vạn cổ sơn hà vạn cổ thâu."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT084-0001"
+      ],
+      "pa": [
+       "viT084-0002"
+      ],
+      "dn": [
+       "viT084-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT084-0002"
+      ],
+      "pa": [
+       "viT084-0003"
+      ],
+      "dn": [
+       "viT084-0013"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.8027,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT084-0003"
+      ],
+      "pa": [
+       "viT084-0004"
+      ],
+      "dn": [
+       "viT084-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.7815,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT084-0004"
+      ],
+      "pa": [
+       "viT084-0005"
+      ],
+      "dn": [
+       "viT084-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7571,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT084-0005"
+      ],
+      "pa": [
+       "viT084-0006"
+      ],
+      "dn": [
+       "viT084-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.7278,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT084-0006"
+      ],
+      "pa": [
+       "viT084-0007"
+      ],
+      "dn": [
+       "viT084-0017"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.6998,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT084-0007"
+      ],
+      "pa": [
+       "viT084-0008"
+      ],
+      "dn": [
+       "viT084-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.6611,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT084-0008"
+      ],
+      "pa": [
+       "viT084-0009"
+      ],
+      "dn": [
+       "viT084-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.5743,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT084-0009"
+      ],
+      "pa": [
+       "viT084-0010"
+      ],
+      "dn": [
+       "viT084-0020"
+      ],
+      "dt": [],
+      "score": 0.9333,
+      "posterior": 0.9964,
+      "dn_post": 0.5176,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT084-0001",
+     "viT084-0011",
+     "viT084-0025",
+     "viT084-0021",
+     "viT084-0022",
+     "viT084-0023",
+     "viT084-0024",
+     "viT084-0026",
+     "viT084-0027",
+     "viT084-0028",
+     "viT084-0029",
+     "viT084-0030",
+     "viT084-0031",
+     "viT084-0032"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT084-0001": "西都懷古",
+  "zhT084-0002": "誰是干城與好仇",
+  "zhT084-0003": "不知土國爲胡謀",
+  "zhT084-0004": "苔斑石壁怨猶築",
+  "zhT084-0005": "樹老花街恨未休",
+  "zhT084-0006": "舊跡厭看秦麗物",
+  "zhT084-0007": "新亭浪說晉清流",
+  "zhT084-0008": "惟餘民聚初無改",
+  "zhT084-0009": "萬古山河萬古秋",
+  "viT084-0001": "Phiên âm:",
+  "viT084-0002": "TÂY ĐÔ HOÀI CỔ",
+  "viT084-0003": "Thùy thị can thành dữ hảo cìnu,",
+  "viT084-0004": "Bất tri thổ quốc vị Hồ mưu.",
+  "viT084-0005": "Đài ban thạch bích oán do trúc,",
+  "viT084-0006": "Thụ lão hoa nhai hận vị hưu.",
+  "viT084-0007": "Cựu tích yếm khan Tần lệ vật,",
+  "viT084-0008": "Tân Đình lãng thuyết Tấn thanh lưu.",
+  "viT084-0009": "Duy dư dân tụ sơ vô cải,",
+  "viT084-0010": "Vạn cổ sơn hà vạn cổ thâu (thu).",
+  "viT084-0011": "Dịch nghĩa:",
+  "viT084-0012": "TÂY ĐÔ HOÀI CỔ",
+  "viT084-0013": "Ai là người cản ngoài giữ trong, ai là bạn tốt bảo vệ cho nhau?",
+  "viT084-0014": "Không biết đất nước, lại đi mưu việc cho họ Hồ.",
+  "viT084-0015": "Vách đá rêu mọc lan, vẫn còn đắp oán hận,",
+  "viT084-0016": "Phố hoa cây già cỗi, chưa hả hết căm hờn.",
+  "viT084-0017": "Chán không xem việc nhà Tần qua dư vết cũ,",
+  "viT084-0018": "Nói chi đến những danh sĩ đời Tấn họp ở Tân Đình.",
+  "viT084-0019": "Nơi đây chỉ còn nhân dân sum họp như xưa, không gì thay đổi,",
+  "viT084-0020": "Muôn thuở vẫn non sông ấy, muôn thuở vẫn mùa thu này.",
+  "viT084-0021": "Tây đô: kinh đô phía Tây, cũng có tên là thành Tây Giai, hoặc thành An Tôn, dân gian thường gọi là Thành Nhà Hồ.",
+  "viT084-0022": "Tây Đô do Hồ Quý Ly xây dựng năm 1397 ở An Tôn, nay thuộc Tây Giai,",
+  "viT084-0023": "Vĩnh Lộc,",
+  "viT084-0024": "Thanh Hóa.",
+  "viT084-0025": "2",
+  "viT084-0026": "Dịch nghĩa hai từ can thành và hảo cừu, đều là những từ dùng trong Kinh",
+  "viT084-0027": "Thi.",
+  "viT084-0028": "Can thành là cái mộc và cái thành.",
+  "viT084-0029": "Mộc để đỡ giáo mác, thành để chống giặc, đều là những thứ để chống ngoại xâm, bảo vệ đất nước.",
+  "viT084-0030": "Hảo cừu là người bạn tốt để bảo vệ cho nhau.",
+  "viT084-0031": "Họ Hồ: trước hết là chỉ Hồ Quý Ly.",
+  "viT084-0032": "Câu này có ý chê trách những kẻ đã không nhận thức rõ nguy cơ của đất nước chống giặc ngoại xâm, lại còn mưu tính phục vụ cha con họ Hồ."
+ }
+}

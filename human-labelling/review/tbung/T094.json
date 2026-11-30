@@ -1,0 +1,236 @@
+{
+ "book": "tbung",
+ "sec": "T094",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:37:45+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT094-0001"
+   ],
+   "pa": [
+    "viT094-0002"
+   ],
+   "dn": [
+    "viT094-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT094-0002"
+   ],
+   "pa": [
+    "viT094-0003"
+   ],
+   "dn": [
+    "viT094-0013"
+   ],
+   "dt": [
+    "viT094-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9651,
+   "dt_post": 0.9698,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT094-0003"
+   ],
+   "pa": [
+    "viT094-0004"
+   ],
+   "dn": [
+    "viT094-0014"
+   ],
+   "dt": [
+    "viT094-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9624,
+   "dt_post": 0.9661,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT094-0004"
+   ],
+   "pa": [
+    "viT094-0005"
+   ],
+   "dn": [
+    "viT094-0015"
+   ],
+   "dt": [
+    "viT094-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9667,
+   "dt_post": 0.9651,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT094-0005"
+   ],
+   "pa": [
+    "viT094-0006"
+   ],
+   "dn": [
+    "viT094-0016"
+   ],
+   "dt": [
+    "viT094-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9692,
+   "dt_post": 0.9637,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT094-0006"
+   ],
+   "pa": [
+    "viT094-0007"
+   ],
+   "dn": [
+    "viT094-0017"
+   ],
+   "dt": [
+    "viT094-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9622,
+   "dt_post": 0.9636,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT094-0007"
+   ],
+   "pa": [
+    "viT094-0008"
+   ],
+   "dn": [
+    "viT094-0018"
+   ],
+   "dt": [
+    "viT094-0027"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9893,
+   "dn_post": 0.9423,
+   "dt_post": 0.9646,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT094-0008"
+   ],
+   "pa": [
+    "viT094-0009"
+   ],
+   "dn": [
+    "viT094-0019"
+   ],
+   "dt": [
+    "viT094-0028"
+   ],
+   "score": 0.7143,
+   "posterior": 0.9586,
+   "dn_post": 0.9388,
+   "dt_post": 0.967,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT094-0009"
+   ],
+   "pa": [
+    "viT094-0010"
+   ],
+   "dn": [
+    "viT094-0020"
+   ],
+   "dt": [
+    "viT094-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9963,
+   "dn_post": 0.9491,
+   "dt_post": 0.971,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT094-0001",
+  "viT094-0011",
+  "viT094-0021",
+  "viT094-0030"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT094-0001": "三月",
+  "zhT094-0002": "天時有四迭周旋",
+  "zhT094-0003": "最好其惟三月天",
+  "zhT094-0004": "桃雨洒殘紅杏火",
+  "zhT094-0005": "蕙風吹起綠楊煙",
+  "zhT094-0006": "舞雩壇下襟何爽",
+  "zhT094-0007": "修禊亭前昔謾傳",
+  "zhT094-0008": "樹綠蔭濃天向午",
+  "zhT094-0009": "一聲何處奏新蟬",
+  "viT094-0001": "Phiên ám:",
+  "viT094-0002": "TAM NGUYỆT",
+  "viT094-0003": "Thiên thời hữu tứ điệt chu tuyền,",
+  "viT094-0004": "Tối hảo kỳ duy tam nguyệt thiên.",
+  "viT094-0005": "Đào vũ sái tàn hồng hạnh hỏa,",
+  "viT094-0006": "Huệ phong xuy khởi lục dương yên.",
+  "viT094-0007": "Vũ Vu đàn hạ khâm hà sảng,",
+  "viT094-0008": "Tu Hệ đình tiền tích mạn truyền.",
+  "viT094-0009": "Thu lục ấm nùng thiên hướng ngọ,",
+  "viT094-0010": "Nhất thanh hà xứ tấu tân thiền.",
+  "viT094-0011": "Dịch nghĩa:",
+  "viT094-0012": "THÁNG BA",
+  "viT094-0013": "Thời tiết có bốn mùa đắp đổi qua lại,",
+  "viT094-0014": "Đẹp nhất có lẽ chỉ có trời tháng ba.",
+  "viT094-0015": "Mưa rẩy đào tàn, hồng hạnh đỏ như lửa,",
+  "viT094-0016": "Gió thổi huệ lên, dương liễu xanh tựa khói.",
+  "viT094-0017": "Dưới đàn Vũ Vu, lòng dạ biết bao sảng khoái,",
+  "viT094-0018": "Trước đình Tu Hệ, tục xưa bày đặt ngoa truyền.",
+  "viT094-0019": "Cây xanh bóng rợp. trời sắp trưa,",
+  "viT094-0020": "Một tiếng ve ở đâu tấu lên khúc nhạc mới.",
+  "viT094-0021": "- Dịch thơ:",
+  "viT094-0022": "Bốn mùa qua lại cuộc vần xoay,",
+  "viT094-0023": "Trời tháng ba, thích nhất tháng này.",
+  "viT094-0024": "Tàn hết mưa đào, hạnh đỏ lửa,",
+  "viT094-0025": "Nổi luồng gió huệ, liễu xanh mây.",
+  "viT094-0026": "Dưới chân dàn Vũ, lòng thư thái,",
+  "viT094-0027": "Trước cửa đình Tu, tục đặt bày,",
+  "viT094-0028": "Cây biếc bóng râm, trời đúng ngọ,",
+  "viT094-0029": "Tiếng ve, nhạc mới dạo dâu đây!",
+  "viT094-0030": "Sơn Nam dịch"
+ }
+}

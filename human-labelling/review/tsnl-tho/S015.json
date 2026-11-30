@@ -1,0 +1,377 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S015",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T06:10:25+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS015-0001"
+   ],
+   "pa": [
+    "viS015-0002"
+   ],
+   "dn": [
+    "viS015-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS015-0002"
+   ],
+   "pa": [
+    "viS015-0003"
+   ],
+   "dn": [
+    "viS015-0009"
+   ],
+   "dt": [
+    "viS015-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9395,
+   "dt_post": 0.9789,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS015-0003"
+   ],
+   "pa": [
+    "viS015-0004"
+   ],
+   "dn": [
+    "viS015-0011"
+   ],
+   "dt": [
+    "viS015-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9414,
+   "dt_post": 0.968,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS015-0004"
+   ],
+   "pa": [
+    "viS015-0005"
+   ],
+   "dn": [
+    "viS015-0012"
+   ],
+   "dt": [
+    "viS015-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9522,
+   "dt_post": 0.9545,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS015-0005"
+   ],
+   "pa": [
+    "viS015-0006"
+   ],
+   "dn": [
+    "viS015-0013"
+   ],
+   "dt": [
+    "viS015-0018"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9664,
+   "dt_post": 0.9468,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS015-0001",
+  "viS015-0007",
+  "viS015-0010",
+  "viS015-0014",
+  "viS015-0019"
+ ],
+ "edits": {
+  "viS015-0009": "Tình cờ hướng về làng xóm của Quy Sơn mà tìm được mái nhà,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T06:09:49+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS015-0001"
+      ],
+      "pa": [
+       "viS015-0002"
+      ],
+      "dn": [
+       "viS015-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS015-0002"
+      ],
+      "pa": [
+       "viS015-0003"
+      ],
+      "dn": [
+       "viS015-0009"
+      ],
+      "dt": [
+       "viS015-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9395,
+      "dt_post": 0.9789,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS015-0003"
+      ],
+      "pa": [
+       "viS015-0004"
+      ],
+      "dn": [
+       "viS015-0011"
+      ],
+      "dt": [
+       "viS015-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9414,
+      "dt_post": 0.968,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS015-0004"
+      ],
+      "pa": [
+       "viS015-0005"
+      ],
+      "dn": [
+       "viS015-0012"
+      ],
+      "dt": [
+       "viS015-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9522,
+      "dt_post": 0.9545,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS015-0005"
+      ],
+      "pa": [
+       "viS015-0006"
+      ],
+      "dn": [
+       "viS015-0013"
+      ],
+      "dt": [
+       "viS015-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9664,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS015-0001",
+     "viS015-0007",
+     "viS015-0010",
+     "viS015-0014",
+     "viS015-0019"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T06:09:52+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS015-0001"
+      ],
+      "pa": [
+       "viS015-0002"
+      ],
+      "dn": [
+       "viS015-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS015-0002"
+      ],
+      "pa": [
+       "viS015-0003"
+      ],
+      "dn": [
+       "viS015-0009"
+      ],
+      "dt": [
+       "viS015-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9395,
+      "dt_post": 0.9789,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS015-0003"
+      ],
+      "pa": [
+       "viS015-0004"
+      ],
+      "dn": [
+       "viS015-0011"
+      ],
+      "dt": [
+       "viS015-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9414,
+      "dt_post": 0.968,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS015-0004"
+      ],
+      "pa": [
+       "viS015-0005"
+      ],
+      "dn": [
+       "viS015-0012"
+      ],
+      "dt": [
+       "viS015-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9522,
+      "dt_post": 0.9545,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS015-0005"
+      ],
+      "pa": [
+       "viS015-0006"
+      ],
+      "dn": [
+       "viS015-0013"
+      ],
+      "dt": [
+       "viS015-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9664,
+      "dt_post": 0.9468,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS015-0001",
+     "viS015-0007",
+     "viS015-0010",
+     "viS015-0014",
+     "viS015-0019"
+    ],
+    "edits": {
+     "viS015-0009": "Tình cờ hướng về làng xóm của Quy Sơn mà tìm được mái nhà"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS015-0001": "放牛",
+  "zhS015-0002": "偶向溈山得弟鄰",
+  "zhS015-0003": "荒蕪甘作放牛人",
+  "zhS015-0004": "國王德澤寬如海",
+  "zhS015-0005": "隨分些些水草春",
+  "viS015-0001": "Phiên âm:",
+  "viS015-0002": "PHÓNG NGƯU",
+  "viS015-0003": "Ngẫu hướng Quy Sơn đắc đệ lân,",
+  "viS015-0004": "Hoang vu cam tác phóng ngưu nhân.",
+  "viS015-0005": "Quốc vương đức trạch khoan như hải,",
+  "viS015-0006": "Tùy phận ta ta thủy thảo xuân.",
+  "viS015-0007": "Dịch nghĩa:",
+  "viS015-0008": "THẢ TRÂU",
+  "viS015-0009": "Tình cờ hướng về làng xóm của Quy Sơn mà tìm được",
+  "viS015-0010": "mái nhà,",
+  "viS015-0011": "Cam làm người chăn trâu trong chốn hoang vu.",
+  "viS015-0012": "Ơn đức quốc vương rộng như bể,",
+  "viS015-0013": "Nhưng xin cứ tùy phận với chút ít cỏ nước mùa xuân.",
+  "viS015-0014": "Dịch thơ:",
+  "viS015-0015": "Quy Sơn xóm nọ bỗng quay sang,",
+  "viS015-0016": "Cam nhận chăn trâu chốn nội hoang.",
+  "viS015-0017": "Ơn đức quốc vương như biển cả,",
+  "viS015-0018": "Riêng vui cỏ suối với hoa ngàn",
+  "viS015-0019": "Đỗ Văn Hỷ dịch"
+ }
+}

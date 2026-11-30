@@ -1,0 +1,236 @@
+{
+ "book": "tbung",
+ "sec": "T133",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:06:38+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT133-0001"
+   ],
+   "pa": [
+    "viT133-0002"
+   ],
+   "dn": [
+    "viT133-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT133-0002"
+   ],
+   "pa": [
+    "viT133-0003"
+   ],
+   "dn": [
+    "viT133-0013"
+   ],
+   "dt": [
+    "viT133-0022"
+   ],
+   "score": 0.5714,
+   "posterior": 0.7823,
+   "dn_post": 0.9645,
+   "dt_post": 0.9799,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT133-0003"
+   ],
+   "pa": [
+    "viT133-0004"
+   ],
+   "dn": [
+    "viT133-0014"
+   ],
+   "dt": [
+    "viT133-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.991,
+   "dn_post": 0.9541,
+   "dt_post": 0.9751,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT133-0004"
+   ],
+   "pa": [
+    "viT133-0005"
+   ],
+   "dn": [
+    "viT133-0015"
+   ],
+   "dt": [
+    "viT133-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9448,
+   "dt_post": 0.9713,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT133-0005"
+   ],
+   "pa": [
+    "viT133-0006"
+   ],
+   "dn": [
+    "viT133-0016"
+   ],
+   "dt": [
+    "viT133-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9405,
+   "dt_post": 0.9712,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT133-0006"
+   ],
+   "pa": [
+    "viT133-0007"
+   ],
+   "dn": [
+    "viT133-0017"
+   ],
+   "dt": [
+    "viT133-0026"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9394,
+   "dt_post": 0.971,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT133-0007"
+   ],
+   "pa": [
+    "viT133-0008"
+   ],
+   "dn": [
+    "viT133-0018"
+   ],
+   "dt": [
+    "viT133-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9302,
+   "dt_post": 0.9702,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT133-0008"
+   ],
+   "pa": [
+    "viT133-0009"
+   ],
+   "dn": [
+    "viT133-0019"
+   ],
+   "dt": [
+    "viT133-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9248,
+   "dt_post": 0.97,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT133-0009"
+   ],
+   "pa": [
+    "viT133-0010"
+   ],
+   "dn": [
+    "viT133-0020"
+   ],
+   "dt": [
+    "viT133-0029"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9295,
+   "dt_post": 0.9724,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT133-0001",
+  "viT133-0011",
+  "viT133-0021",
+  "viT133-0030"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT133-0001": "過鄱陽湖",
+  "zhT133-0002": "望外廬山山又山",
+  "zhT133-0003": "鄱陽湖上到觀瀾",
+  "zhT133-0004": "接天水照芙蓉鏡",
+  "zhT133-0005": "逐浪花開芍藥盤",
+  "zhT133-0006": "范子從來鳧兩棹",
+  "zhT133-0007": "呂翁飛過鶴雙翰",
+  "zhT133-0008": "汪洋量本無涯涘",
+  "zhT133-0009": "蠡側何人漫淺看",
+  "viT133-0001": "Phiên âm:",
+  "viT133-0002": "QUÁ BÀ DƯƠNG HỒ",
+  "viT133-0003": "Vọng ngoại Lư San san hựu san,",
+  "viT133-0004": "Bà Dương hồ thượng đáo quan lan.",
+  "viT133-0005": "Tiếp thiên thủy chiếu phù dung kính,",
+  "viT133-0006": "Trục lãng hoa khai thược dược bàn.",
+  "viT133-0007": "Phạm tử tòng lai phù lưỡng trạo,",
+  "viT133-0008": "Lã ông phi quá hạc song hàn.",
+  "viT133-0009": "Uông dương lượng bản vô nhai sĩ,",
+  "viT133-0010": "Lãi trắc hà nhân mạn thiển khan.",
+  "viT133-0011": "Dịch nghĩa:",
+  "viT133-0012": "QUA HỒ BÀ DƯƠNG",
+  "viT133-0013": "Trông ra phía ngoài núi Lư Sơn thấy những núi là núi,",
+  "viT133-0014": "Nay đến hồ Bà Dương thấy sóng cuộn to.",
+  "viT133-0015": "Tiếp giáp với trời, nước chiếu sáng hoa sen,",
+  "viT133-0016": "Sóng nối nhau thành bông như thược dược.",
+  "viT133-0017": "Ông họ Phạm đi lại, chèo hai mái chân mòng,",
+  "viT133-0018": "Ông họ Lã bay qua, thân cưỡi đôi cánh hạc.",
+  "viT133-0019": "Lượng bể mênh mang vốn không bến bờ,",
+  "viT133-0020": "Người nào cứ lấy con mắt thiển cận mà xem thì thật là hồ đồ.",
+  "viT133-0021": "Dịch thơ:",
+  "viT133-0022": "Ngoài núi Lư Sơn núi trập trùng,",
+  "viT133-0023": "Phiên Dương Hồ Khẩu sóng mênh mông.",
+  "viT133-0024": "Liền trời soi bóng hoa sen nở,",
+  "viT133-0025": "Khua nước khoe mình thược dược bông.",
+  "viT133-0026": "Phạm Tử bơi thuyền kìa đôi nhạn,",
+  "viT133-0027": "Lã Công bay đến nọ hạc lồng.",
+  "viT133-0028": "Bao la hồ chứa không bờ bến,",
+  "viT133-0029": "Đo-thử xem ai bảo cạn nông.",
+  "viT133-0030": "Trần Lê Sáng dịch"
+ }
+}

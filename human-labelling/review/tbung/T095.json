@@ -1,0 +1,464 @@
+{
+ "book": "tbung",
+ "sec": "T095",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T08:57:05+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT095-0001"
+   ],
+   "pa": [
+    "viT095-0002"
+   ],
+   "dn": [
+    "viT095-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT095-0002"
+   ],
+   "pa": [
+    "viT095-0003"
+   ],
+   "dn": [
+    "viT095-0013"
+   ],
+   "dt": [
+    "viT095-0032"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9768,
+   "dt_post": 0.9712,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT095-0003"
+   ],
+   "pa": [
+    "viT095-0004"
+   ],
+   "dn": [
+    "viT095-0014"
+   ],
+   "dt": [
+    "viT095-0033"
+   ],
+   "score": 0.9333,
+   "posterior": 0.9939,
+   "dn_post": 0.974,
+   "dt_post": 0.9659,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT095-0004"
+   ],
+   "pa": [
+    "viT095-0005"
+   ],
+   "dn": [
+    "viT095-0015"
+   ],
+   "dt": [
+    "viT095-0034"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9751,
+   "dt_post": 0.9639,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT095-0005"
+   ],
+   "pa": [
+    "viT095-0006"
+   ],
+   "dn": [
+    "viT095-0016"
+   ],
+   "dt": [
+    "viT095-0035"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9712,
+   "dt_post": 0.9623,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT095-0006"
+   ],
+   "pa": [
+    "viT095-0007"
+   ],
+   "dn": [
+    "viT095-0017"
+   ],
+   "dt": [
+    "viT095-0036"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9409,
+   "dt_post": 0.9624,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT095-0007"
+   ],
+   "pa": [
+    "viT095-0008"
+   ],
+   "dn": [
+    "viT095-0018"
+   ],
+   "dt": [
+    "viT095-0037"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9209,
+   "dt_post": 0.9618,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT095-0008"
+   ],
+   "pa": [
+    "viT095-0009"
+   ],
+   "dn": [
+    "viT095-0029"
+   ],
+   "dt": [
+    "viT095-0038"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8483,
+   "dt_post": 0.9639,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT095-0009"
+   ],
+   "pa": [
+    "viT095-0010"
+   ],
+   "dn": [
+    "viT095-0030"
+   ],
+   "dt": [
+    "viT095-0039"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.8661,
+   "dt_post": 0.9678,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT095-0001",
+  "viT095-0011",
+  "viT095-0021",
+  "viT095-0031",
+  "viT095-0040",
+  "viT095-0019",
+  "viT095-0020",
+  "viT095-0022",
+  "viT095-0023",
+  "viT095-0024",
+  "viT095-0025",
+  "viT095-0026",
+  "viT095-0027",
+  "viT095-0028"
+ ],
+ "edits": {
+  "viT095-0029": "Sự khéo vụng há lại quan hệ đến việc đêm nay,",
+  "viT095-0004": "Thiên thượng nhân gian thử tịch thâu."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:56:54+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT095-0001"
+      ],
+      "pa": [
+       "viT095-0002"
+      ],
+      "dn": [
+       "viT095-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT095-0002"
+      ],
+      "pa": [
+       "viT095-0003"
+      ],
+      "dn": [
+       "viT095-0013"
+      ],
+      "dt": [
+       "viT095-0032"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9768,
+      "dt_post": 0.9712,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT095-0003"
+      ],
+      "pa": [
+       "viT095-0004"
+      ],
+      "dn": [
+       "viT095-0014"
+      ],
+      "dt": [
+       "viT095-0033"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9939,
+      "dn_post": 0.974,
+      "dt_post": 0.9659,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT095-0004"
+      ],
+      "pa": [
+       "viT095-0005"
+      ],
+      "dn": [
+       "viT095-0015"
+      ],
+      "dt": [
+       "viT095-0034"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9751,
+      "dt_post": 0.9639,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT095-0005"
+      ],
+      "pa": [
+       "viT095-0006"
+      ],
+      "dn": [
+       "viT095-0016"
+      ],
+      "dt": [
+       "viT095-0035"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9712,
+      "dt_post": 0.9623,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT095-0006"
+      ],
+      "pa": [
+       "viT095-0007"
+      ],
+      "dn": [
+       "viT095-0017"
+      ],
+      "dt": [
+       "viT095-0036"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9409,
+      "dt_post": 0.9624,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT095-0007"
+      ],
+      "pa": [
+       "viT095-0008"
+      ],
+      "dn": [
+       "viT095-0018"
+      ],
+      "dt": [
+       "viT095-0037"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9209,
+      "dt_post": 0.9618,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT095-0008"
+      ],
+      "pa": [
+       "viT095-0009"
+      ],
+      "dn": [
+       "viT095-0029"
+      ],
+      "dt": [
+       "viT095-0038"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8483,
+      "dt_post": 0.9639,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT095-0009"
+      ],
+      "pa": [
+       "viT095-0010"
+      ],
+      "dn": [
+       "viT095-0030"
+      ],
+      "dt": [
+       "viT095-0039"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8661,
+      "dt_post": 0.9678,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT095-0001",
+     "viT095-0011",
+     "viT095-0021",
+     "viT095-0031",
+     "viT095-0040",
+     "viT095-0019",
+     "viT095-0020",
+     "viT095-0022",
+     "viT095-0023",
+     "viT095-0024",
+     "viT095-0025",
+     "viT095-0026",
+     "viT095-0027",
+     "viT095-0028"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT095-0001": "七夕",
+  "zhT095-0002": "節逢蘭月火西流",
+  "zhT095-0003": "天上人間此夕秋",
+  "zhT095-0004": "橋渡銀河官役鵲",
+  "zhT095-0005": "帳開雲母女逢牛",
+  "zhT095-0006": "合歡好上長生殿",
+  "zhT095-0007": "乞巧爭趨結綵樓",
+  "zhT095-0008": "工拙豈關今夕事",
+  "zhT095-0009": "作文誰復效其尤",
+  "viT095-0001": "Phiên âm:",
+  "viT095-0002": "THẤT TỊCH",
+  "viT095-0003": "Tiết phùng lan nguyệt hỏa tây lưu;",
+  "viT095-0004": "Thiên thượng nhân gian thử tịch thâu (thu).",
+  "viT095-0005": "Kiều độ Ngân Hà quan dịch thước,",
+  "viT095-0006": "Trướng khai vân mẫu Nữ phùng Ngưu.",
+  "viT095-0007": "Hợp hoan háo thướng Trường Sinh điện,",
+  "viT095-0008": "Khất xảo tranh xu Kết Thái lâu.",
+  "viT095-0009": "Công chuyết khởi quan kim tịch sự,",
+  "viT095-0010": "Tác văn thùy phục hiệu kỳ vưu.",
+  "viT095-0011": "Dịch nghĩa:",
+  "viT095-0012": "THẤT TỊCH",
+  "viT095-0013": "Gặp tiết thất tịch, sao hỏa lặn về phía tây.",
+  "viT095-0014": "Đêm thu này như hòa đồng cả trời đất nhân gian.",
+  "viT095-0015": "Bắc cầu qua sông Ngân Hà có chim thước làm việc công.",
+  "viT095-0016": "Mở màn vân mẫu cho Chức Nữ gặp Ngưu Lang.",
+  "viT095-0017": "(Người ước) hợp hoan muốn lên điện Trường Sinh.",
+  "viT095-0018": "(Kẻ mong) xin khéo đua nhau tới lầu Kết Thái.",
+  "viT095-0019": "Thất tịch: đêm mồng 7 tháng 7 âm lịch, tục truyền đêm ấy Ngưu Lang và",
+  "viT095-0020": "Chức Nữ nhờ có chim khách (ô thước) bắc cầu qua sông Ngân Hà mà được gặp nhau.",
+  "viT095-0021": "2",
+  "viT095-0022": "Ngân Hà: còn gọi là Thiên Hà hay Ngân Hán, nơi tụ họp vô số vì sao.",
+  "viT095-0023": "Sông",
+  "viT095-0024": "Ngân trong dân gian, gắn liền với truyền thuyết về Ngưu Lang,",
+  "viT095-0025": "Chức Nữ.",
+  "viT095-0026": "Vân mẫu: một thứ khoáng sản, còn gọi là đá hoa cương, có thể tách ra từng lá như giấy.",
+  "viT095-0027": "Thứ vân mẫu màu trắng, ánh sáng thấu qua được, tựa như pha lê.",
+  "viT095-0028": "Ở đây vân mẫu được dùng như một hình ảnh đẹp ví như bức màn nơi gặp nhau của Ngưu Lang Chức Nữ.",
+  "viT095-0029": "Sự khéo vụng hà lại quan hệ đến việc đêm nay,",
+  "viT095-0030": "Làm văn ai lại bắt chước sự nổi trội của người khác.",
+  "viT095-0031": "- Dịch thơ:",
+  "viT095-0032": "Đêm nay thất tịch Hỏa xuôi tây,",
+  "viT095-0033": "Trời dâi vui chung một tối này.",
+  "viT095-0034": "Cầu bắc N gân Hà chim thước rộn,",
+  "viT095-0035": "Bóng lồng N gửu Nữ chốn màn mây.",
+  "viT095-0036": "Dắt tay cùng đến Trường Sinh điện,",
+  "viT095-0037": "Rỉ rả quây quần việc vá may.",
+  "viT095-0038": "Khéo vụng há đâu thất tịch tỏ,",
+  "viT095-0039": "Vì vui thi thố chút hoa tay.",
+  "viT095-0040": "Thái Phương dịch"
+ }
+}

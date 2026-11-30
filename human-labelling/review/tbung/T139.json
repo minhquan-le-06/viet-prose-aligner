@@ -1,0 +1,208 @@
+{
+ "book": "tbung",
+ "sec": "T139",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T08:32:50+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT139-0001"
+   ],
+   "pa": [
+    "viT139-0002"
+   ],
+   "dn": [
+    "viT139-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT139-0002"
+   ],
+   "pa": [
+    "viT139-0003"
+   ],
+   "dn": [
+    "viT139-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.979,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT139-0003"
+   ],
+   "pa": [
+    "viT139-0004"
+   ],
+   "dn": [
+    "viT139-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9742,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT139-0004"
+   ],
+   "pa": [
+    "viT139-0005"
+   ],
+   "dn": [
+    "viT139-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9751,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT139-0005"
+   ],
+   "pa": [
+    "viT139-0006"
+   ],
+   "dn": [
+    "viT139-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9661,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT139-0006"
+   ],
+   "pa": [
+    "viT139-0007"
+   ],
+   "dn": [
+    "viT139-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9485,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT139-0007"
+   ],
+   "pa": [
+    "viT139-0008"
+   ],
+   "dn": [
+    "viT139-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9107,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT139-0008"
+   ],
+   "pa": [
+    "viT139-0009"
+   ],
+   "dn": [
+    "viT139-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8729,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT139-0009"
+   ],
+   "pa": [
+    "viT139-0010"
+   ],
+   "dn": [
+    "viT139-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.5063,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT139-0001",
+  "viT139-0011",
+  "viT139-0022",
+  "viT139-0023",
+  "viT139-0021",
+  "viT139-0024"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT139-0001": "其二十九",
+  "zhT139-0002": "聖御中區澤普覃",
+  "zhT139-0003": "騰騰瑞氣滿輿堪",
+  "zhT139-0004": "帝星台月輝辰北",
+  "zhT139-0005": "教雨仁風暨日南",
+  "zhT139-0006": "廷入九州歸轍一",
+  "zhT139-0007": "殿呼萬歲祝嵩三",
+  "zhT139-0008": "財成天地人之道",
+  "zhT139-0009": "所望皇王心與參",
+  "viT139-0001": "Phiên âm:",
+  "viT139-0002": "KỲ NHỊ THẬP CỬU",
+  "viT139-0003": "Thánh ngự trung khu trạch phổ đàm",
+  "viT139-0004": "Đằng đằng thụy khí mãn dư kham.",
+  "viT139-0005": "Đế tinh thai nguyệt huy thần bắc,",
+  "viT139-0006": "Giáo vũ nhân phong kỵ Nhật Nam.",
+  "viT139-0007": "Đình nhập cửu châu qui triệt nhất,",
+  "viT139-0008": "Điện hô vạn tuế chúc tụng tam.",
+  "viT139-0009": "Tài thành thiên địa nhân chi đạo,",
+  "viT139-0010": "Sở vọng hoàng vương tâm dự tham.",
+  "viT139-0011": "Dịch nghĩa:",
+  "viT139-0012": "BÀI HAI MUƠI CHÍN",
+  "viT139-0013": "Thánh đế ngự ở trung ương, ân huệ ban khắp,",
+  "viT139-0014": "Khí tốt lành ngùn ngụt tràn ngập đất trời.",
+  "viT139-0015": "Đế tinh, thai nguyệt sáng rực bắc thần,",
+  "viT139-0016": "Mưa giáo hóa, gió nhân từ đến cả Nhật Nam.",
+  "viT139-0017": "Chín châu qui phục triều đình, theo một khuôn phép,",
+  "viT139-0018": "Trên cung điện tung hô vạn tuế ba lần.",
+  "viT139-0019": "Đạo của người là sửa sang, giúp đỡ trời đất,",
+  "viT139-0020": "Trông mong nhà vua luôn để tâm ở việc tham dự vào sự hóa dục của đất trời.",
+  "viT139-0021": "Phụ tuyển:",
+  "viT139-0022": "ĐOẠN VĂN CHÉP VIỆC TRƯƠNG VỊ DÂNG TẬP THƠ",
+  "viT139-0023": "“VẠN THỌ” LÊN VUA MINH",
+  "viT139-0024": "Văn bản chữ Hán:"
+ }
+}

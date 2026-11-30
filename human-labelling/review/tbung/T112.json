@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T112",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:43:49+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT112-0001"
+   ],
+   "pa": [
+    "viT112-0002"
+   ],
+   "dn": [
+    "viT112-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT112-0002"
+   ],
+   "pa": [
+    "viT112-0003"
+   ],
+   "dn": [
+    "viT112-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9963,
+   "dn_post": 0.9425,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT112-0003"
+   ],
+   "pa": [
+    "viT112-0004"
+   ],
+   "dn": [
+    "viT112-0014"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9588,
+   "dn_post": 0.9176,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT112-0004"
+   ],
+   "pa": [
+    "viT112-0005"
+   ],
+   "dn": [
+    "viT112-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.8983,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT112-0005"
+   ],
+   "pa": [
+    "viT112-0006"
+   ],
+   "dn": [
+    "viT112-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8888,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT112-0006"
+   ],
+   "pa": [
+    "viT112-0007"
+   ],
+   "dn": [
+    "viT112-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8868,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT112-0007"
+   ],
+   "pa": [
+    "viT112-0008"
+   ],
+   "dn": [
+    "viT112-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8913,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT112-0008"
+   ],
+   "pa": [
+    "viT112-0009"
+   ],
+   "dn": [
+    "viT112-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9102,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT112-0009"
+   ],
+   "pa": [
+    "viT112-0010"
+   ],
+   "dn": [
+    "viT112-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9413,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT112-0001",
+  "viT112-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT112-0001": "蝤蠐",
+  "zhT112-0002": "高下洪纖物不齊",
+  "zhT112-0003": "小蟲見說有蝤蠐",
+  "zhT112-0004": "脂凝於粉難施粉",
+  "zhT112-0005": "身出于泥不染泥",
+  "zhT112-0006": "伸屈無非天理者",
+  "zhT112-0007": "清揚可譬美人兮",
+  "zhT112-0008": "誰知一箇無知物",
+  "zhT112-0009": "千古騷人有品題",
+  "viT112-0001": "Phiên âm:",
+  "viT112-0002": "THÙ TÊ",
+  "viT112-0003": "Cao hạ hồng tiêm vật bất tề,",
+  "viT112-0004": "Tiểu trùng kiến thuyết hữu thù tê.",
+  "viT112-0005": "Chi ngưng ư phấn nan thi phấn,",
+  "viT112-0006": "Thân xuất vu nê bất nhiễm nê.",
+  "viT112-0007": "Thân khuất vô phi thiên lý giả,",
+  "viT112-0008": "Thanh dương khả thí mỹ nhân hề.",
+  "viT112-0009": "Thùy tri nhất cá vô tri vật,",
+  "viT112-0010": "Thiên cổ tao nhân hữu phẩm đề.",
+  "viT112-0011": "- Dịch nghĩa:",
+  "viT112-0012": "CON SÂU DÂU",
+  "viT112-0013": "Vật có cao thấp lớn nhỏ, chẳng hệt nhau,",
+  "viT112-0014": "Thấy người ta nói con sâu dâu là loài bé nhỏ.",
+  "viT112-0015": "Mỡ đọng như phấn, khó bôi thêm phấn,",
+  "viT112-0016": "Thân sinh nơi bùn, chẳng bị nhuộm bùn.",
+  "viT112-0017": "Duỗi ra co vào, không gì không hợp lẽ trời,",
+  "viT112-0018": "Trong sáng rõ ràng, có thể ví như người đẹp.",
+  "viT112-0019": "Ai ngờ một loài vật vô tri,",
+  "viT112-0020": "Mà nhà thơ nghìn xưa đã đề vịnh đến."
+ }
+}

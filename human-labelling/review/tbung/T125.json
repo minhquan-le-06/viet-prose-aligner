@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T125",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:46:38+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT125-0001"
+   ],
+   "pa": [
+    "viT125-0002"
+   ],
+   "dn": [
+    "viT125-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT125-0002"
+   ],
+   "pa": [
+    "viT125-0003"
+   ],
+   "dn": [
+    "viT125-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9561,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT125-0003"
+   ],
+   "pa": [
+    "viT125-0004"
+   ],
+   "dn": [
+    "viT125-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9414,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT125-0004"
+   ],
+   "pa": [
+    "viT125-0005"
+   ],
+   "dn": [
+    "viT125-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9256,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT125-0005"
+   ],
+   "pa": [
+    "viT125-0006"
+   ],
+   "dn": [
+    "viT125-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9223,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT125-0006"
+   ],
+   "pa": [
+    "viT125-0007"
+   ],
+   "dn": [
+    "viT125-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9215,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT125-0007"
+   ],
+   "pa": [
+    "viT125-0008"
+   ],
+   "dn": [
+    "viT125-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.936,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT125-0008"
+   ],
+   "pa": [
+    "viT125-0009"
+   ],
+   "dn": [
+    "viT125-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9492,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT125-0009"
+   ],
+   "pa": [
+    "viT125-0010"
+   ],
+   "dn": [
+    "viT125-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9612,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT125-0001",
+  "viT125-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT125-0001": "桐",
+  "zhT125-0002": "氣得於天物物同",
+  "zhT125-0003": "誰將四種別梧桐",
+  "zhT125-0004": "高岡夜照千枝月",
+  "zhT125-0005": "金井秋傳萬葉風",
+  "zhT125-0006": "恩厚剪珪周令主",
+  "zhT125-0007": "歌形伐瑟衛文公",
+  "zhT125-0008": "有詩引得鳴朝鳳",
+  "zhT125-0009": "壓倒園林百萬叢",
+  "viT125-0001": "Phiên ám:",
+  "viT125-0002": "ĐỒNG",
+  "viT125-0003": "Khí đắc ư thiên vật vật đồng,",
+  "viT125-0004": "Thùy tương tứ chủng biệt ngô đồng.",
+  "viT125-0005": "Cao cương dạ chiếu thiên chi nguyệt,",
+  "viT125-0006": "Kim tỉnh thu truyền vạn diệp phong.",
+  "viT125-0007": "Tứ hậu tiễn khuê Chu lệnh chủ,",
+  "viT125-0008": "Ca hình phạt sắt Vệ Văn công.",
+  "viT125-0009": "Hữu thi dẫn đắc minh triêu phượng,",
+  "viT125-0010": "Áp đảo viên lâm bách vạn tùng.",
+  "viT125-0011": "Dịch nghĩa:",
+  "viT125-0012": "CÂY NGÔ ĐỒNG",
+  "viT125-0013": "Bẩm thụ khí trời, mọi vật đều giống nhau,",
+  "viT125-0014": "Ai đã đem ngô đồng để chia ra làm bốn loại?",
+  "viT125-0015": "Trên gò cao trăng đêm soi thấu nghìn cành,",
+  "viT125-0016": "Bên giếng vàng gió thu truyền khắp muôn lá.",
+  "viT125-0017": "Bậc vua hiền nhà Chu ý tứ đôn hậu, khi cắt làm hình cái khuê.",
+  "viT125-0018": "Văn công nước Vệ lời ca biểu hiện khi chém gỗ làm đàn sắt.",
+  "viT125-0019": "Có lời thơ dẫn được tiếng chim phượng kêu lúc sớm mai,",
+  "viT125-0020": "Áp đảo cả trăm vạn khóm cỏ cây trong vườn rừng."
+ }
+}

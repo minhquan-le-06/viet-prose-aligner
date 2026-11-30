@@ -1,0 +1,140 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S005",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T05:04:24+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS005-0001"
+   ],
+   "pa": [
+    "viS005-0002"
+   ],
+   "dn": [
+    "viS005-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS005-0002"
+   ],
+   "pa": [
+    "viS005-0003"
+   ],
+   "dn": [
+    "viS005-0009"
+   ],
+   "dt": [
+    "viS005-0014"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9924,
+   "dn_post": 0.9444,
+   "dt_post": 0.8795,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS005-0003"
+   ],
+   "pa": [
+    "viS005-0004"
+   ],
+   "dn": [
+    "viS005-0010"
+   ],
+   "dt": [
+    "viS005-0015"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9405,
+   "dt_post": 0.7932,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS005-0004"
+   ],
+   "pa": [
+    "viS005-0005"
+   ],
+   "dn": [
+    "viS005-0011"
+   ],
+   "dt": [
+    "viS005-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9425,
+   "dt_post": 0.7794,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS005-0005"
+   ],
+   "pa": [
+    "viS005-0006"
+   ],
+   "dn": [
+    "viS005-0012"
+   ],
+   "dt": [
+    "viS005-0017"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9563,
+   "dt_post": 0.7496,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS005-0001",
+  "viS005-0007",
+  "viS005-0013",
+  "viS005-0018"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS005-0001": "問福堂大師疾",
+  "zhS005-0002": "風水到時波忽動",
+  "zhS005-0003": "火薪交處燄纔生",
+  "zhS005-0004": "方知四大元無際",
+  "zhS005-0005": "一任沿流劍閣行",
+  "viS005-0001": "Phiên âm:",
+  "viS005-0002": "VẤN PHÚC ĐƯỜNG ĐẠI SƯ TẬT",
+  "viS005-0003": "Phong thủy đáo thì ba hốt động,",
+  "viS005-0004": "Hỏa tân giao xứ diệm tài sinh.",
+  "viS005-0005": "Phương tri tứ đại nguyên vô tế,",
+  "viS005-0006": "Nhất nhậm duyên lưu Kiếm Các hành.",
+  "viS005-0007": "Dịch nghĩa:",
+  "viS005-0008": "THĂM BỆNH ĐẠI SƯ PHÚC ĐƯỜNG",
+  "viS005-0009": "Khi nước gặp gió thì sóng bỗng nổi dậy,",
+  "viS005-0010": "Nơi củi gặp lửa thì sự cháy bùng lên.",
+  "viS005-0011": "Thế mới biết tứ đại vốn là hư ảo,",
+  "viS005-0012": "Hãy phó mặc cho nó men theo đường Kiếm Các mà đi.",
+  "viS005-0013": "Dịch thơ:",
+  "viS005-0014": "Gió cuốn trên sông, sóng nổi liền,",
+  "viS005-0015": "Củi vừa bắt lửa, sáng bùng lên",
+  "viS005-0016": "Mới hay tứ đại là hư ảo,",
+  "viS005-0017": "Núi Kiếm cheo leo mặc sức men.",
+  "viS005-0018": "Đỗ Văn Hỷ – Huệ Chi dịch"
+ }
+}

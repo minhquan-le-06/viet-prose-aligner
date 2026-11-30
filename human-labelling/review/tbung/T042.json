@@ -1,0 +1,1224 @@
+{
+ "book": "tbung",
+ "sec": "T042",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT042-0001"
+   ],
+   "pa": [
+    "viT042-0002"
+   ],
+   "dn": [
+    "viT042-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT042-0002"
+   ],
+   "pa": [
+    "viT042-0003"
+   ],
+   "dn": [
+    "viT042-0013"
+   ],
+   "dt": [
+    "viT042-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9258,
+   "dt_post": 0.9419,
+   "flag": "",
+   "note": "Sách in đảo câu 1–2 ở Dịch thơ để hiệp vần lục bát; đã chỉnh khớp Hán"
+  },
+  {
+   "zh": [
+    "zhT042-0003"
+   ],
+   "pa": [
+    "viT042-0004"
+   ],
+   "dn": [
+    "viT042-0014"
+   ],
+   "dt": [
+    "viT042-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8982,
+   "dt_post": 0.9317,
+   "flag": "",
+   "note": "Sách in đảo câu 1–2 ở Dịch thơ để hiệp vần lục bát; đã chỉnh khớp Hán"
+  },
+  {
+   "zh": [
+    "zhT042-0004"
+   ],
+   "pa": [
+    "viT042-0005"
+   ],
+   "dn": [
+    "viT042-0015"
+   ],
+   "dt": [
+    "viT042-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8836,
+   "dt_post": 0.9262,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT042-0005"
+   ],
+   "pa": [
+    "viT042-0006"
+   ],
+   "dn": [
+    "viT042-0016"
+   ],
+   "dt": [
+    "viT042-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8792,
+   "dt_post": 0.9242,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT042-0006"
+   ],
+   "pa": [
+    "viT042-0007"
+   ],
+   "dn": [
+    "viT042-0017"
+   ],
+   "dt": [
+    "viT042-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8791,
+   "dt_post": 0.924,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT042-0007"
+   ],
+   "pa": [
+    "viT042-0008"
+   ],
+   "dn": [
+    "viT042-0018"
+   ],
+   "dt": [
+    "viT042-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8937,
+   "dt_post": 0.9287,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT042-0008"
+   ],
+   "pa": [
+    "viT042-0009"
+   ],
+   "dn": [
+    "viT042-0019"
+   ],
+   "dt": [
+    "viT042-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.925,
+   "dt_post": 0.9393,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT042-0009"
+   ],
+   "pa": [
+    "viT042-0010"
+   ],
+   "dn": [
+    "viT042-0020"
+   ],
+   "dt": [
+    "viT042-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9488,
+   "dt_post": 0.9474,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT042-0001",
+  "viT042-0011",
+  "viT042-0021",
+  "viT042-0030"
+ ],
+ "edits": {
+  "viT042-0020": "Cho nên có quản gì gian lao vượt vách hiểm khe sâu.",
+  "viT042-0022": "Trĩ kêu trong nội, ô bừng ngoài khơi.",
+  "viT042-0023": "Trèo leo sớm sớm chân rừng,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT042-0001"
+      ],
+      "pa": [
+       "viT042-0002"
+      ],
+      "dn": [
+       "viT042-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0002"
+      ],
+      "pa": [
+       "viT042-0003"
+      ],
+      "dn": [
+       "viT042-0013"
+      ],
+      "dt": [
+       "viT042-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9258,
+      "dt_post": 0.9419,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0003"
+      ],
+      "pa": [
+       "viT042-0004"
+      ],
+      "dn": [
+       "viT042-0014"
+      ],
+      "dt": [
+       "viT042-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8982,
+      "dt_post": 0.9317,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0004"
+      ],
+      "pa": [
+       "viT042-0005"
+      ],
+      "dn": [
+       "viT042-0015"
+      ],
+      "dt": [
+       "viT042-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8836,
+      "dt_post": 0.9262,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0005"
+      ],
+      "pa": [
+       "viT042-0006"
+      ],
+      "dn": [
+       "viT042-0016"
+      ],
+      "dt": [
+       "viT042-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8792,
+      "dt_post": 0.9242,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0006"
+      ],
+      "pa": [
+       "viT042-0007"
+      ],
+      "dn": [
+       "viT042-0017"
+      ],
+      "dt": [
+       "viT042-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8791,
+      "dt_post": 0.924,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0007"
+      ],
+      "pa": [
+       "viT042-0008"
+      ],
+      "dn": [
+       "viT042-0018"
+      ],
+      "dt": [
+       "viT042-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8937,
+      "dt_post": 0.9287,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0008"
+      ],
+      "pa": [
+       "viT042-0009"
+      ],
+      "dn": [
+       "viT042-0019"
+      ],
+      "dt": [
+       "viT042-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.925,
+      "dt_post": 0.9393,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0009"
+      ],
+      "pa": [
+       "viT042-0010"
+      ],
+      "dn": [
+       "viT042-0020"
+      ],
+      "dt": [
+       "viT042-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9488,
+      "dt_post": 0.9474,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT042-0001",
+     "viT042-0011",
+     "viT042-0021",
+     "viT042-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT042-0001"
+      ],
+      "pa": [
+       "viT042-0002"
+      ],
+      "dn": [
+       "viT042-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0002"
+      ],
+      "pa": [
+       "viT042-0003"
+      ],
+      "dn": [
+       "viT042-0013"
+      ],
+      "dt": [
+       "viT042-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9258,
+      "dt_post": 0.9419,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0003"
+      ],
+      "pa": [
+       "viT042-0004"
+      ],
+      "dn": [
+       "viT042-0014"
+      ],
+      "dt": [
+       "viT042-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8982,
+      "dt_post": 0.9317,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0004"
+      ],
+      "pa": [
+       "viT042-0005"
+      ],
+      "dn": [
+       "viT042-0015"
+      ],
+      "dt": [
+       "viT042-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8836,
+      "dt_post": 0.9262,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0005"
+      ],
+      "pa": [
+       "viT042-0006"
+      ],
+      "dn": [
+       "viT042-0016"
+      ],
+      "dt": [
+       "viT042-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8792,
+      "dt_post": 0.9242,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0006"
+      ],
+      "pa": [
+       "viT042-0007"
+      ],
+      "dn": [
+       "viT042-0017"
+      ],
+      "dt": [
+       "viT042-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8791,
+      "dt_post": 0.924,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0007"
+      ],
+      "pa": [
+       "viT042-0008"
+      ],
+      "dn": [
+       "viT042-0018"
+      ],
+      "dt": [
+       "viT042-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8937,
+      "dt_post": 0.9287,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0008"
+      ],
+      "pa": [
+       "viT042-0009"
+      ],
+      "dn": [
+       "viT042-0019"
+      ],
+      "dt": [
+       "viT042-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.925,
+      "dt_post": 0.9393,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0009"
+      ],
+      "pa": [
+       "viT042-0010"
+      ],
+      "dn": [
+       "viT042-0020"
+      ],
+      "dt": [
+       "viT042-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9488,
+      "dt_post": 0.9474,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT042-0001",
+     "viT042-0011",
+     "viT042-0021",
+     "viT042-0030"
+    ],
+    "edits": {
+     "viT042-0020": "Cho nên có quản gì gian lao vượt vách hiểm khe sâu."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT042-0001"
+      ],
+      "pa": [
+       "viT042-0002"
+      ],
+      "dn": [
+       "viT042-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0002"
+      ],
+      "pa": [
+       "viT042-0003"
+      ],
+      "dn": [
+       "viT042-0013"
+      ],
+      "dt": [
+       "viT042-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9258,
+      "dt_post": 0.9419,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0003"
+      ],
+      "pa": [
+       "viT042-0004"
+      ],
+      "dn": [
+       "viT042-0014"
+      ],
+      "dt": [
+       "viT042-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8982,
+      "dt_post": 0.9317,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0004"
+      ],
+      "pa": [
+       "viT042-0005"
+      ],
+      "dn": [
+       "viT042-0015"
+      ],
+      "dt": [
+       "viT042-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8836,
+      "dt_post": 0.9262,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0005"
+      ],
+      "pa": [
+       "viT042-0006"
+      ],
+      "dn": [
+       "viT042-0016"
+      ],
+      "dt": [
+       "viT042-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8792,
+      "dt_post": 0.9242,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0006"
+      ],
+      "pa": [
+       "viT042-0007"
+      ],
+      "dn": [
+       "viT042-0017"
+      ],
+      "dt": [
+       "viT042-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8791,
+      "dt_post": 0.924,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0007"
+      ],
+      "pa": [
+       "viT042-0008"
+      ],
+      "dn": [
+       "viT042-0018"
+      ],
+      "dt": [
+       "viT042-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8937,
+      "dt_post": 0.9287,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0008"
+      ],
+      "pa": [
+       "viT042-0009"
+      ],
+      "dn": [
+       "viT042-0019"
+      ],
+      "dt": [
+       "viT042-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.925,
+      "dt_post": 0.9393,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0009"
+      ],
+      "pa": [
+       "viT042-0010"
+      ],
+      "dn": [
+       "viT042-0020"
+      ],
+      "dt": [
+       "viT042-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9488,
+      "dt_post": 0.9474,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT042-0001",
+     "viT042-0011",
+     "viT042-0021",
+     "viT042-0030"
+    ],
+    "edits": {
+     "viT042-0020": "Cho nên có quản gì gian lao vượt vách hiểm khe sâu.",
+     "viT042-0022": "Trĩ kêu trong nội, ô bừng ngoài khơi."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "flag",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT042-0001"
+      ],
+      "pa": [
+       "viT042-0002"
+      ],
+      "dn": [
+       "viT042-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0002"
+      ],
+      "pa": [
+       "viT042-0003"
+      ],
+      "dn": [
+       "viT042-0013"
+      ],
+      "dt": [
+       "viT042-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9258,
+      "dt_post": 0.9419,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0003"
+      ],
+      "pa": [
+       "viT042-0004"
+      ],
+      "dn": [
+       "viT042-0014"
+      ],
+      "dt": [
+       "viT042-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8982,
+      "dt_post": 0.9317,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0004"
+      ],
+      "pa": [
+       "viT042-0005"
+      ],
+      "dn": [
+       "viT042-0015"
+      ],
+      "dt": [
+       "viT042-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8836,
+      "dt_post": 0.9262,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0005"
+      ],
+      "pa": [
+       "viT042-0006"
+      ],
+      "dn": [
+       "viT042-0016"
+      ],
+      "dt": [
+       "viT042-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8792,
+      "dt_post": 0.9242,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0006"
+      ],
+      "pa": [
+       "viT042-0007"
+      ],
+      "dn": [
+       "viT042-0017"
+      ],
+      "dt": [
+       "viT042-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8791,
+      "dt_post": 0.924,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0007"
+      ],
+      "pa": [
+       "viT042-0008"
+      ],
+      "dn": [
+       "viT042-0018"
+      ],
+      "dt": [
+       "viT042-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8937,
+      "dt_post": 0.9287,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0008"
+      ],
+      "pa": [
+       "viT042-0009"
+      ],
+      "dn": [
+       "viT042-0019"
+      ],
+      "dt": [
+       "viT042-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.925,
+      "dt_post": 0.9393,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0009"
+      ],
+      "pa": [
+       "viT042-0010"
+      ],
+      "dn": [
+       "viT042-0020"
+      ],
+      "dt": [
+       "viT042-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9488,
+      "dt_post": 0.9474,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT042-0001",
+     "viT042-0011",
+     "viT042-0021",
+     "viT042-0030"
+    ],
+    "edits": {
+     "viT042-0020": "Cho nên có quản gì gian lao vượt vách hiểm khe sâu.",
+     "viT042-0022": "Trĩ kêu trong nội, ô bừng ngoài khơi.",
+     "viT042-0023": "Trèo leo sớm sớm chân rừng,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "flag",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT042-0001"
+      ],
+      "pa": [
+       "viT042-0002"
+      ],
+      "dn": [
+       "viT042-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0002"
+      ],
+      "pa": [
+       "viT042-0003"
+      ],
+      "dn": [
+       "viT042-0013"
+      ],
+      "dt": [
+       "viT042-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9258,
+      "dt_post": 0.9419,
+      "flag": "",
+      "note": "Sách in đảo câu 1–2 ở Dịch thơ để hiệp vần lục bát; đã chỉnh khớp Hán"
+     },
+     {
+      "zh": [
+       "zhT042-0003"
+      ],
+      "pa": [
+       "viT042-0004"
+      ],
+      "dn": [
+       "viT042-0014"
+      ],
+      "dt": [
+       "viT042-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8982,
+      "dt_post": 0.9317,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0004"
+      ],
+      "pa": [
+       "viT042-0005"
+      ],
+      "dn": [
+       "viT042-0015"
+      ],
+      "dt": [
+       "viT042-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8836,
+      "dt_post": 0.9262,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0005"
+      ],
+      "pa": [
+       "viT042-0006"
+      ],
+      "dn": [
+       "viT042-0016"
+      ],
+      "dt": [
+       "viT042-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8792,
+      "dt_post": 0.9242,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0006"
+      ],
+      "pa": [
+       "viT042-0007"
+      ],
+      "dn": [
+       "viT042-0017"
+      ],
+      "dt": [
+       "viT042-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8791,
+      "dt_post": 0.924,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0007"
+      ],
+      "pa": [
+       "viT042-0008"
+      ],
+      "dn": [
+       "viT042-0018"
+      ],
+      "dt": [
+       "viT042-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8937,
+      "dt_post": 0.9287,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0008"
+      ],
+      "pa": [
+       "viT042-0009"
+      ],
+      "dn": [
+       "viT042-0019"
+      ],
+      "dt": [
+       "viT042-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.925,
+      "dt_post": 0.9393,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT042-0009"
+      ],
+      "pa": [
+       "viT042-0010"
+      ],
+      "dn": [
+       "viT042-0020"
+      ],
+      "dt": [
+       "viT042-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9488,
+      "dt_post": 0.9474,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT042-0001",
+     "viT042-0011",
+     "viT042-0021",
+     "viT042-0030"
+    ],
+    "edits": {
+     "viT042-0020": "Cho nên có quản gì gian lao vượt vách hiểm khe sâu.",
+     "viT042-0022": "Trĩ kêu trong nội, ô bừng ngoài khơi.",
+     "viT042-0023": "Trèo leo sớm sớm chân rừng,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT042-0001": "林麓早行",
+  "zhT042-0002": "滄海烏升野雉號",
+  "zhT042-0003": "林間早早快登高",
+  "zhT042-0004": "迎人花臉含唇笑",
+  "zhT042-0005": "排岸蘆旗望日高",
+  "zhT042-0006": "草木知名生喜色",
+  "zhT042-0007": "風雲入思動吟豪",
+  "zhT042-0008": "些行志在顯揚遂",
+  "zhT042-0009": "岩險溪深豈憚勞",
+  "viT042-0001": "Phiên âm:",
+  "viT042-0002": "LÂM LỘC TẢO HÀNH",
+  "viT042-0003": "Thương hải ô thăng dã trĩ hào,",
+  "viT042-0004": "Lâm gian tảo tảo khoái đăng cao.",
+  "viT042-0005": "Nghênh nhân hoa kiểm hàm thần tiếu,",
+  "viT042-0006": "Bài ngạn lô kỳ vọng nhật cao.",
+  "viT042-0007": "Thảo mộc tri danh sinh hỷ sắc,",
+  "viT042-0008": "Phong vân nhập tứ động ngâm hào.",
+  "viT042-0009": "Ta hành chí tại hiển dương toại,",
+  "viT042-0010": "Nham hiểm khê thâm khởi đạn lao.",
+  "viT042-0011": "Dịch nghĩa:",
+  "viT042-0012": "SÁNG SỚM ĐI Ở CHÂN RỪNG",
+  "viT042-0013": "Mặt trời nhô lên trên biển xanh, chim trĩ đồng kêu hót,",
+  "viT042-0014": "Trong rừng buổi sớm ta nhanh bước lên cao.",
+  "viT042-0015": "Hoa đón chào người, ngậm môi cười nụ,",
+  "viT042-0016": "Cờ lau sắp hàng bên núi, trông mặt trời lên.",
+  "viT042-0017": "Cỏ cây như biết tên ta, tỏ vẻ mừng,",
+  "viT042-0018": "Gió mây đi vào tâm tưởng, gợi hứng ngâm vịnh.",
+  "viT042-0019": "Chuyến đi này, ta mong thỏa chí dương danh, hiển thân,",
+  "viT042-0020": "Cho nên có quản gì gian lao vượt vách hiểm khc sâu.",
+  "viT042-0021": "Dịch thơ:",
+  "viT042-0022": "Trèo leo sớm sớm chân rừng,",
+  "viT042-0023": "Trĩ kêu trong nội, ô bừng ngoài khơi.",
+  "viT042-0024": "Đón ai hoa mỉm nụ cười,",
+  "viT042-0025": "Cờ lau thẳng hướng mặt trời, bày ra.",
+  "viT042-0026": "Cỏ cây thuộc tiếng mừng ta,",
+  "viT042-0027": "Gió mây gợi tứ, bút hoa nảy vần!",
+  "viT042-0028": "Chuyến này “dương hiển danh thân”",
+  "viT042-0029": "Đèo heo suối thẳm, gian truân xá nào!",
+  "viT042-0030": "Tham Tuyền dịch"
+ }
+}

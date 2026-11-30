@@ -1,0 +1,887 @@
+{
+ "book": "tbung",
+ "sec": "T082",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT082-0001"
+   ],
+   "pa": [
+    "viT082-0002"
+   ],
+   "dn": [
+    "viT082-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT082-0002"
+   ],
+   "pa": [
+    "viT082-0003"
+   ],
+   "dn": [
+    "viT082-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9501,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT082-0003"
+   ],
+   "pa": [
+    "viT082-0004"
+   ],
+   "dn": [
+    "viT082-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9431,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT082-0004"
+   ],
+   "pa": [
+    "viT082-0005"
+   ],
+   "dn": [
+    "viT082-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9419,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT082-0005"
+   ],
+   "pa": [
+    "viT082-0006"
+   ],
+   "dn": [
+    "viT082-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9503,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT082-0006"
+   ],
+   "pa": [
+    "viT082-0007"
+   ],
+   "dn": [
+    "viT082-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.964,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT082-0007"
+   ],
+   "pa": [
+    "viT082-0008"
+   ],
+   "dn": [
+    "viT082-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9778,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT082-0008"
+   ],
+   "pa": [
+    "viT082-0009"
+   ],
+   "dn": [
+    "viT082-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9814,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT082-0009"
+   ],
+   "pa": [
+    "viT082-0010"
+   ],
+   "dn": [
+    "viT082-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.982,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT082-0001",
+  "viT082-0011"
+ ],
+ "edits": {
+  "viT082-0002": "XÍCH THỔ TRÚ DOANH TRỪ TỊCH",
+  "viT082-0012": "BA MƯƠI TẾT ĐÓNG Ở DOANH XÍCH THỔ",
+  "viT082-0005": "Đẩu Ngưu quang xạ thiên sơn tuyết,",
+  "viT082-0015": "Ánh sáng sao Đẩu sao Ngưu, tỏa tới tuyết trên ngàn núi,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT082-0001"
+      ],
+      "pa": [
+       "viT082-0002"
+      ],
+      "dn": [
+       "viT082-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0002"
+      ],
+      "pa": [
+       "viT082-0003"
+      ],
+      "dn": [
+       "viT082-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9501,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0003"
+      ],
+      "pa": [
+       "viT082-0004"
+      ],
+      "dn": [
+       "viT082-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9431,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0004"
+      ],
+      "pa": [
+       "viT082-0005"
+      ],
+      "dn": [
+       "viT082-0015"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9419,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0005"
+      ],
+      "pa": [
+       "viT082-0006"
+      ],
+      "dn": [
+       "viT082-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9503,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0006"
+      ],
+      "pa": [
+       "viT082-0007"
+      ],
+      "dn": [
+       "viT082-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.964,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0007"
+      ],
+      "pa": [
+       "viT082-0008"
+      ],
+      "dn": [
+       "viT082-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9778,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0008"
+      ],
+      "pa": [
+       "viT082-0009"
+      ],
+      "dn": [
+       "viT082-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9814,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0009"
+      ],
+      "pa": [
+       "viT082-0010"
+      ],
+      "dn": [
+       "viT082-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.982,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT082-0001",
+     "viT082-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT082-0001"
+      ],
+      "pa": [
+       "viT082-0002"
+      ],
+      "dn": [
+       "viT082-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0002"
+      ],
+      "pa": [
+       "viT082-0003"
+      ],
+      "dn": [
+       "viT082-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9501,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0003"
+      ],
+      "pa": [
+       "viT082-0004"
+      ],
+      "dn": [
+       "viT082-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9431,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0004"
+      ],
+      "pa": [
+       "viT082-0005"
+      ],
+      "dn": [
+       "viT082-0015"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9419,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0005"
+      ],
+      "pa": [
+       "viT082-0006"
+      ],
+      "dn": [
+       "viT082-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9503,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0006"
+      ],
+      "pa": [
+       "viT082-0007"
+      ],
+      "dn": [
+       "viT082-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.964,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0007"
+      ],
+      "pa": [
+       "viT082-0008"
+      ],
+      "dn": [
+       "viT082-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9778,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0008"
+      ],
+      "pa": [
+       "viT082-0009"
+      ],
+      "dn": [
+       "viT082-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9814,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0009"
+      ],
+      "pa": [
+       "viT082-0010"
+      ],
+      "dn": [
+       "viT082-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.982,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT082-0001",
+     "viT082-0011"
+    ],
+    "edits": {
+     "viT082-0002": "XÍCH THỔ TRÚ DOANH TRỪ TỊCH"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT082-0001"
+      ],
+      "pa": [
+       "viT082-0002"
+      ],
+      "dn": [
+       "viT082-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0002"
+      ],
+      "pa": [
+       "viT082-0003"
+      ],
+      "dn": [
+       "viT082-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9501,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0003"
+      ],
+      "pa": [
+       "viT082-0004"
+      ],
+      "dn": [
+       "viT082-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9431,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0004"
+      ],
+      "pa": [
+       "viT082-0005"
+      ],
+      "dn": [
+       "viT082-0015"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9419,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0005"
+      ],
+      "pa": [
+       "viT082-0006"
+      ],
+      "dn": [
+       "viT082-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9503,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0006"
+      ],
+      "pa": [
+       "viT082-0007"
+      ],
+      "dn": [
+       "viT082-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.964,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0007"
+      ],
+      "pa": [
+       "viT082-0008"
+      ],
+      "dn": [
+       "viT082-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9778,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0008"
+      ],
+      "pa": [
+       "viT082-0009"
+      ],
+      "dn": [
+       "viT082-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9814,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0009"
+      ],
+      "pa": [
+       "viT082-0010"
+      ],
+      "dn": [
+       "viT082-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.982,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT082-0001",
+     "viT082-0011"
+    ],
+    "edits": {
+     "viT082-0002": "XÍCH THỔ TRÚ DOANH TRỪ TỊCH",
+     "viT082-0012": "BA MƯƠI TẾT ĐÓNG Ở DOANH XÍCH THỔ"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT082-0001"
+      ],
+      "pa": [
+       "viT082-0002"
+      ],
+      "dn": [
+       "viT082-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0002"
+      ],
+      "pa": [
+       "viT082-0003"
+      ],
+      "dn": [
+       "viT082-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9501,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0003"
+      ],
+      "pa": [
+       "viT082-0004"
+      ],
+      "dn": [
+       "viT082-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9431,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0004"
+      ],
+      "pa": [
+       "viT082-0005"
+      ],
+      "dn": [
+       "viT082-0015"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9419,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0005"
+      ],
+      "pa": [
+       "viT082-0006"
+      ],
+      "dn": [
+       "viT082-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9503,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0006"
+      ],
+      "pa": [
+       "viT082-0007"
+      ],
+      "dn": [
+       "viT082-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.964,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0007"
+      ],
+      "pa": [
+       "viT082-0008"
+      ],
+      "dn": [
+       "viT082-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9778,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0008"
+      ],
+      "pa": [
+       "viT082-0009"
+      ],
+      "dn": [
+       "viT082-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9814,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT082-0009"
+      ],
+      "pa": [
+       "viT082-0010"
+      ],
+      "dn": [
+       "viT082-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.982,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT082-0001",
+     "viT082-0011"
+    ],
+    "edits": {
+     "viT082-0002": "XÍCH THỔ TRÚ DOANH TRỪ TỊCH",
+     "viT082-0012": "BA MƯƠI TẾT ĐÓNG Ở DOANH XÍCH THỔ",
+     "viT082-0005": "Đẩu Ngưu quang xạ thiên sơn tuyết,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT082-0001": "赤土駐營除夕",
+  "zhT082-0002": "古往今來此夕同",
+  "zhT082-0003": "些回聊寓柳營中",
+  "zhT082-0004": "斗牛光射千山雪",
+  "zhT082-0005": "鼓角聲傳萬壑風",
+  "zhT082-0006": "冬後生春天道妙",
+  "zhT082-0007": "威中布德聖心公",
+  "zhT082-0008": "晨興密祝求如願",
+  "zhT082-0009": "所願兼全孝與忠",
+  "viT082-0001": "Phiên âm:",
+  "viT082-0002": "XÍCH THỔ TRÚ DOANH TRÙ TỊCH",
+  "viT082-0003": "Cổ vãng kim lai thử tịch đồng,",
+  "viT082-0004": "Ta hồi liêu ngụ Liễu doanh trung.",
+  "viT082-0005": "Đầu Ngưu quang xạ thiên sơn tuyết,",
+  "viT082-0006": "Cổ giác thanh truyền vạn hác phong.",
+  "viT082-0007": "Đông hậu sinh xuân thiên đạo diệu,",
+  "viT082-0008": "Uy trung bố đức thánh tâm công.",
+  "viT082-0009": "Thần hưng mật chúc cầu như nguyện,",
+  "viT082-0010": "Sở nguyện kiêm toàn hiếu dữ trung.",
+  "viT082-0011": "Dịch nghĩa:",
+  "viT082-0012": "BA MUỚI TẾT ĐÓNG Ở DOANH XÍCH THỔ",
+  "viT082-0013": "Xưa qua, nay lại, buổi trừ tịch này như nhau,",
+  "viT082-0014": "Lúc này hãy tạm ở trong doanh Tế Liễu.",
+  "viT082-0015": "Ánh sáng sao Đầu sao Ngưu, tỏa tới tuyết trên ngàn núi,",
+  "viT082-0016": "Tiếng vang cái còi, cái trống, truyền theo gió ở muôn hang.",
+  "viT082-0017": "Sau mùa đông, nảy ra mùa xuân, đạo trời màu nhiệm,",
+  "viT082-0018": "Trong oai nghiêm, ban bố ân đức, lòng thánh công minh.",
+  "viT082-0019": "Sáng sớm dậy khấn thần, cầu được như nguyện,",
+  "viT082-0020": "Nguyện rằng trung hiếu trọn vẹn được cả hai."
+ }
+}

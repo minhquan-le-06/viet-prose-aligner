@@ -1,0 +1,844 @@
+{"id": "zh1.1-0001", "side": "zh", "sec": "1.1", "para": 0, "kind": "prose", "text": "工對機。", "src": [[912, 3, 0, 4]], "semi": []}
+{"id": "zh1.1-0002", "side": "zh", "sec": "1.1", "para": 1, "kind": "prose", "text": "一日師燕居。", "src": [[912, 4, 0, 6]], "semi": []}
+{"id": "zh1.1-0003", "side": "zh", "sec": "1.1", "para": 1, "kind": "prose", "text": "次門僧侍立。", "src": [[912, 4, 6, 12]], "semi": []}
+{"id": "zh1.1-0004", "side": "zh", "sec": "1.1", "para": 1, "kind": "prose", "text": "時有僧問。", "src": [[912, 4, 12, 17]], "semi": []}
+{"id": "zh1.1-0005", "side": "zh", "sec": "1.1", "para": 2, "kind": "prose", "text": "唘杏上士。", "src": [[912, 5, 0, 5]], "semi": []}
+{"id": "zh1.1-0006", "side": "zh", "sec": "1.1", "para": 2, "kind": "prose", "text": "某。", "src": [[912, 5, 5, 7]], "semi": []}
+{"id": "zh1.1-0007", "side": "zh", "sec": "1.1", "para": 2, "kind": "prose", "text": "為生死事大。", "src": [[912, 5, 7, 13]], "semi": []}
+{"id": "zh1.1-0008", "side": "zh", "sec": "1.1", "para": 2, "kind": "prose", "text": "無常迅速。", "src": [[912, 5, 13, 18]], "semi": []}
+{"id": "zh1.1-0009", "side": "zh", "sec": "1.1", "para": 3, "kind": "prose", "text": "未審此身。", "src": [[912, 6, 0, 5]], "semi": []}
+{"id": "zh1.1-0010", "side": "zh", "sec": "1.1", "para": 3, "kind": "prose", "text": "生從何來。", "src": [[912, 6, 5, 10]], "semi": []}
+{"id": "zh1.1-0011", "side": "zh", "sec": "1.1", "para": 3, "kind": "prose", "text": "死從何去。", "src": [[912, 6, 10, 15]], "semi": []}
+{"id": "zh1.1-0012", "side": "zh", "sec": "1.1", "para": 3, "kind": "prose", "text": "師云。", "src": [[912, 6, 15, 18]], "semi": []}
+{"id": "zh1.1-0013", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "長空縱使雙飛轂。", "src": [[912, 7, 0, 8]], "semi": []}
+{"id": "zh1.1-0014", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "巨海何妨一點漚。", "src": [[912, 7, 8, 16]], "semi": []}
+{"id": "zh1.1-0015", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "進云如何是道師云道不在問問不在道。", "src": [[913, 1, 0, 14], [913, 2, 0, 3]], "semi": []}
+{"id": "zh1.1-0016", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "進云。", "src": [[913, 2, 3, 6]], "semi": []}
+{"id": "zh1.1-0017", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "古德云。", "src": [[913, 2, 6, 10]], "semi": []}
+{"id": "zh1.1-0018", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "無心是道。", "src": [[913, 2, 10, 15]], "semi": []}
+{"id": "zh1.1-0019", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "是否師云。", "src": [[913, 2, 15, 18], [913, 3, 0, 2]], "semi": []}
+{"id": "zh1.1-0020", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "無心不是道。", "src": [[913, 3, 2, 8]], "semi": []}
+{"id": "zh1.1-0021", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "無道亦無心。", "src": [[913, 3, 8, 14]], "semi": []}
+{"id": "zh1.1-0022", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "又云。", "src": [[913, 3, 14, 17]], "semi": []}
+{"id": "zh1.1-0023", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "若他說無心是道。", "src": [[913, 3, 17, 18], [913, 4, 0, 7]], "semi": []}
+{"id": "zh1.1-0024", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "卽一切草木皆是道。", "src": [[913, 4, 7, 16]], "semi": []}
+{"id": "zh1.1-0025", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "若卻說無心不是道。", "src": [[913, 5, 0, 9]], "semi": []}
+{"id": "zh1.1-0026", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "何假說有無聽吾偈曰。", "src": [[913, 5, 9, 15], [913, 6, 0, 4]], "semi": []}
+{"id": "zh1.1-0027", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "本無心無道有道不無心心道元虚寂何處更追尋。", "src": [[913, 7, 0, 5], [913, 8, 0, 5], [913, 9, 0, 5], [913, 10, 0, 6]], "semi": []}
+{"id": "zh1.1-0028", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "僧豁然頒旨。", "src": [[914, 1, 0, 6]], "semi": []}
+{"id": "zh1.1-0029", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "禮拜退。", "src": [[914, 1, 6, 10]], "semi": []}
+{"id": "zh1.1-0030", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "問啓答上士如何是佛法大意師云鰲頭打浪蟭螟眼。", "src": [[914, 1, 10, 13], [914, 2, 0, 14], [914, 3, 0, 5]], "semi": []}
+{"id": "zh1.1-0031", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "鵬翼搏風螻蟻腸。", "src": [[914, 3, 5, 13]], "semi": []}
+{"id": "zh1.1-0032", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "進云。", "src": [[914, 3, 13, 16]], "semi": []}
+{"id": "zh1.1-0033", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "恁麼則學人得入頭處。", "src": [[914, 3, 16, 17], [914, 4, 0, 9]], "semi": []}
+{"id": "zh1.1-0034", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "師曰。", "src": [[914, 4, 9, 12]], "semi": []}
+{"id": "zh1.1-0035", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "爬疥非他疥饑飡只汝飡進云如何是清淨法身。", "src": [[914, 4, 12, 16], [914, 5, 0, 14], [914, 6, 0, 2]], "semi": []}
+{"id": "zh1.1-0036", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "師日。", "src": [[914, 6, 2, 5]], "semi": []}
+{"id": "zh1.1-0037", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "出入牛洩內。", "src": [[914, 6, 5, 11]], "semi": []}
+{"id": "zh1.1-0038", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "鑽研馬糞中。", "src": [[914, 6, 11, 17]], "semi": []}
+{"id": "zh1.1-0039", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "進云。", "src": [[914, 6, 17, 18], [914, 7, 0, 2]], "semi": []}
+{"id": "zh1.1-0040", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "恁麼則證入去也師云。", "src": [[914, 7, 2, 12]], "semi": []}
+{"id": "zh1.1-0041", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "無穢垢念是清淨身。", "src": [[914, 7, 12, 16], [914, 8, 0, 5]], "semi": []}
+{"id": "zh1.1-0042", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "聽吾偈曰。", "src": [[914, 8, 5, 10]], "semi": []}
+{"id": "zh1.1-0043", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "本來無垢淨。", "src": [[915, 9, 0, 6]], "semi": []}
+{"id": "zh1.1-0044", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "垢淨總虛名。", "src": [[915, 10, 0, 6]], "semi": []}
+{"id": "zh1.1-0045", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "法身無𦊱礙。", "src": [[915, 0, 0, 6]], "semi": []}
+{"id": "zh1.1-0046", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "何濁復何清。", "src": [[915, 1, 0, 6]], "semi": []}
+{"id": "zh1.1-0047", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "又問。", "src": [[915, 2, 0, 3]], "semi": []}
+{"id": "zh1.1-0048", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "潙山道。", "src": [[915, 2, 3, 7]], "semi": []}
+{"id": "zh1.1-0049", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "老僧百年後。", "src": [[915, 2, 7, 13]], "semi": []}
+{"id": "zh1.1-0050", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "向山下作一頭水牯牛。", "src": [[915, 2, 13, 17], [915, 3, 0, 6]], "semi": []}
+{"id": "zh1.1-0051", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "意旨如何。", "src": [[915, 3, 6, 11]], "semi": []}
+{"id": "zh1.1-0052", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "師云。", "src": [[915, 3, 11, 14]], "semi": []}
+{"id": "zh1.1-0053", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "紅稻咏殘鸚鵡粒。", "src": [[915, 3, 14, 17], [915, 4, 0, 5]], "semi": []}
+{"id": "zh1.1-0054", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "碧梧棲老鳳凰枝。", "src": [[915, 4, 5, 13]], "semi": []}
+{"id": "zh1.1-0055", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "進云。", "src": [[915, 4, 13, 16]], "semi": []}
+{"id": "zh1.1-0056", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "昔悉達太子入天神廟神像拜足其事如何師云開拳元是掌捏目又千差問南泉賣身意旨如何師云正未賣命。", "src": [[915, 4, 16, 17], [915, 5, 0, 14], [915, 6, 0, 14], [915, 7, 0, 14], [916, 0, 0, 2]], "semi": []}
+{"id": "zh1.1-0057", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "意旨如何。", "src": [[916, 0, 2, 7]], "semi": []}
+{"id": "zh1.1-0058", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "僧無語。", "src": [[916, 0, 7, 11]], "semi": []}
+{"id": "zh1.1-0059", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "師喝出。", "src": [[916, 0, 11, 15]], "semi": []}
+{"id": "zh1.1-0060", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "問水潦和尙。", "src": [[916, 0, 15, 18], [916, 1, 0, 3]], "semi": []}
+{"id": "zh1.1-0061", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "初參馬祖。", "src": [[916, 1, 3, 8]], "semi": []}
+{"id": "zh1.1-0062", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "問西來意。", "src": [[916, 1, 8, 13]], "semi": []}
+{"id": "zh1.1-0063", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "祖一蹬蹋倒潦起來大悟拊掌呵呵大笑意作麽生。", "src": [[916, 1, 13, 17], [916, 2, 0, 14], [916, 3, 0, 3]], "semi": []}
+{"id": "zh1.1-0064", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "師云。", "src": [[916, 3, 3, 6]], "semi": []}
+{"id": "zh1.1-0065", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "龍象蹴蹬。", "src": [[916, 3, 6, 11]], "semi": []}
+{"id": "zh1.1-0066", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "非驢所堪。", "src": [[916, 3, 11, 16]], "semi": []}
+{"id": "zh1.1-0067", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "進云。", "src": [[916, 3, 16, 19]], "semi": []}
+{"id": "zh1.1-0068", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "後示眾道。", "src": [[916, 4, 0, 5]], "semi": []}
+{"id": "zh1.1-0069", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "自從一喫馬師蹬直到如今笑不休。", "src": [[916, 4, 5, 15], [916, 5, 0, 5]], "semi": []}
+{"id": "zh1.1-0070", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "又作麽生。", "src": [[916, 5, 5, 10]], "semi": []}
+{"id": "zh1.1-0071", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "師云眞獅子之哮吼非野犴之號鳴進云學人不會師以偈示之。", "src": [[916, 5, 10, 16], [916, 6, 0, 14], [916, 7, 0, 6]], "semi": []}
+{"id": "zh1.1-0072", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "一踏躋倒。", "src": [[917, 10, 0, 5]], "semi": []}
+{"id": "zh1.1-0073", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "誰解尋討。", "src": [[917, 8, 0, 5]], "semi": []}
+{"id": "zh1.1-0074", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "大笑起來。", "src": [[917, 9, 0, 5]], "semi": []}
+{"id": "zh1.1-0075", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "增生懊惱。", "src": [[917, 13, 0, 5]], "semi": []}
+{"id": "zh1.1-0076", "side": "zh", "sec": "1.1", "para": 4, "kind": "prose", "text": "要識西來馬駒喫草", "src": [[917, 12, 0, 4], [917, 11, 0, 4]], "semi": []}
+{"id": "zh1.1-0077", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "僧禮退。", "src": [[917, 0, 0, 4]], "semi": []}
+{"id": "zh1.1-0078", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "問啓咨上士。", "src": [[917, 1, 0, 6]], "semi": []}
+{"id": "zh1.1-0079", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "靑靑翠竹總是法身。", "src": [[917, 1, 6, 15]], "semi": []}
+{"id": "zh1.1-0080", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "是否師云沙彌昨日飱溪笋莫是如今汝法身進云鬱鬱黃花無非般若意作麽生。", "src": [[917, 1, 15, 16], [917, 2, 0, 14], [917, 3, 0, 14], [917, 4, 0, 4]], "semi": []}
+{"id": "zh1.1-0081", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[917, 4, 4, 7]], "semi": []}
+{"id": "zh1.1-0082", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "桃花不是菩提樹。", "src": [[917, 4, 7, 15]], "semi": []}
+{"id": "zh1.1-0083", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "何事靈雲入道場進云有三酋阿師行腳大路逢一虎各從虎邊過時如何師云。", "src": [[917, 4, 15, 17], [917, 5, 0, 14], [918, 0, 0, 14], [918, 1, 0, 2]], "semi": []}
+{"id": "zh1.1-0084", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "風吹不礙花閒密。", "src": [[918, 1, 2, 10]], "semi": []}
+{"id": "zh1.1-0085", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "月落無妨澗底深。", "src": [[918, 1, 10, 16], [918, 2, 0, 2]], "semi": []}
+{"id": "zh1.1-0086", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[918, 2, 2, 5]], "semi": []}
+{"id": "zh1.1-0087", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "歸宗道大似猫兒。", "src": [[918, 2, 5, 13]], "semi": []}
+{"id": "zh1.1-0088", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "意作麽生。", "src": [[918, 2, 13, 18]], "semi": []}
+{"id": "zh1.1-0089", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[918, 3, 0, 3]], "semi": []}
+{"id": "zh1.1-0090", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "口說不是身逢。", "src": [[918, 3, 3, 10]], "semi": []}
+{"id": "zh1.1-0091", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[918, 3, 10, 13]], "semi": []}
+{"id": "zh1.1-0092", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "智堅道。", "src": [[918, 3, 13, 17]], "semi": []}
+{"id": "zh1.1-0093", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "大似狗子意旨如何師云這老漢用得捏聚掃蕩之機然可惜許進云師作麽生。", "src": [[918, 3, 17, 18], [918, 4, 0, 14], [918, 5, 0, 14], [918, 6, 0, 3]], "semi": []}
+{"id": "zh1.1-0094", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[918, 6, 3, 6]], "semi": []}
+{"id": "zh1.1-0095", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "狗子。", "src": [[918, 6, 6, 9]], "semi": []}
+{"id": "zh1.1-0096", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[918, 6, 9, 12]], "semi": []}
+{"id": "zh1.1-0097", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "南泉道。", "src": [[918, 6, 12, 16]], "semi": []}
+{"id": "zh1.1-0098", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "是箇大蟲意旨如何師云腳跟不點地問香嚴通三藏敎為什麽事不現前師云長房持竹杖。", "src": [[918, 6, 16, 19], [918, 7, 0, 14], [919, 1, 0, 14], [919, 2, 0, 6]], "semi": []}
+{"id": "zh1.1-0099", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[919, 2, 6, 9]], "semi": []}
+{"id": "zh1.1-0100", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "擊竹志所知。", "src": [[919, 2, 9, 15]], "semi": []}
+{"id": "zh1.1-0101", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "意作麽生。", "src": [[919, 2, 15, 17], [919, 3, 0, 3]], "semi": []}
+{"id": "zh1.1-0102", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[919, 3, 3, 6]], "semi": []}
+{"id": "zh1.1-0103", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "漁父失金梭進云。", "src": [[919, 3, 6, 14]], "semi": []}
+{"id": "zh1.1-0104", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "如何是法身。", "src": [[919, 3, 14, 17], [919, 4, 0, 3]], "semi": []}
+{"id": "zh1.1-0105", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[919, 4, 3, 6]], "semi": []}
+{"id": "zh1.1-0106", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "池邊看兩箇。", "src": [[919, 4, 6, 12]], "semi": []}
+{"id": "zh1.1-0107", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "月下喜三人。", "src": [[919, 4, 12, 18]], "semi": []}
+{"id": "zh1.1-0108", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[919, 5, 0, 3]], "semi": []}
+{"id": "zh1.1-0109", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "法身與色身。", "src": [[919, 5, 3, 9]], "semi": []}
+{"id": "zh1.1-0110", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "是同是別。", "src": [[919, 5, 9, 14]], "semi": []}
+{"id": "zh1.1-0111", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[919, 5, 14, 17]], "semi": []}
+{"id": "zh1.1-0112", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "劒著龍泉號。", "src": [[919, 5, 17, 18], [919, 6, 0, 5]], "semi": []}
+{"id": "zh1.1-0113", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "珠稱琥珀天。", "src": [[919, 6, 5, 11]], "semi": []}
+{"id": "zh1.1-0114", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "問。", "src": [[919, 6, 11, 13]], "semi": []}
+{"id": "zh1.1-0115", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "世尊道。", "src": [[919, 6, 13, 17]], "semi": []}
+{"id": "zh1.1-0116", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "四十九年未嘗說一字十二分敎甚處得來師云氣衝出匣求恢復靈寶開瓶欲病銷。", "src": [[919, 6, 17, 18], [919, 7, 0, 14], [919, 8, 0, 14], [920, 0, 0, 5]], "semi": []}
+{"id": "zh1.1-0117", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[920, 0, 5, 8]], "semi": []}
+{"id": "zh1.1-0118", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "如何是自己佛。", "src": [[920, 0, 8, 15]], "semi": []}
+{"id": "zh1.1-0119", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[920, 0, 15, 18]], "semi": []}
+{"id": "zh1.1-0120", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "不向蒲萄酒。", "src": [[920, 1, 0, 6]], "semi": []}
+{"id": "zh1.1-0121", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "稀逢破甕人。", "src": [[920, 1, 6, 12]], "semi": []}
+{"id": "zh1.1-0122", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[920, 1, 12, 15]], "semi": []}
+{"id": "zh1.1-0123", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "如何理會。", "src": [[920, 1, 15, 17], [920, 2, 0, 3]], "semi": []}
+{"id": "zh1.1-0124", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[920, 2, 3, 6]], "semi": []}
+{"id": "zh1.1-0125", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "大廈一夜眠。", "src": [[920, 2, 6, 12]], "semi": []}
+{"id": "zh1.1-0126", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "長江同渡船。", "src": [[920, 2, 12, 18]], "semi": []}
+{"id": "zh1.1-0127", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云如何是古佛心師云盡道滿城無國艷。", "src": [[920, 3, 0, 14], [920, 4, 0, 4]], "semi": []}
+{"id": "zh1.1-0128", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "不知朱戶有嬋娟。", "src": [[920, 4, 4, 12]], "semi": []}
+{"id": "zh1.1-0129", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[920, 4, 12, 15]], "semi": []}
+{"id": "zh1.1-0130", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "古人道即心即佛爲什麼佛不現前師云探珠剖蚌雖難得莫向刳魚作別尋進云。", "src": [[920, 4, 15, 17], [920, 5, 0, 14], [920, 6, 0, 14], [920, 7, 0, 3]], "semi": []}
+{"id": "zh1.1-0131", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "不可以智知。", "src": [[920, 7, 3, 9]], "semi": []}
+{"id": "zh1.1-0132", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "不可以識識。", "src": [[920, 7, 9, 15]], "semi": []}
+{"id": "zh1.1-0133", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "時如何師云木人入海無生唱石女穿雲篳篥吹。", "src": [[920, 7, 15, 17], [921, 1, 0, 14], [921, 2, 0, 4]], "semi": []}
+{"id": "zh1.1-0134", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[921, 2, 4, 7]], "semi": []}
+{"id": "zh1.1-0135", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "恁麼則無識亦無知。", "src": [[921, 2, 7, 16]], "semi": []}
+{"id": "zh1.1-0136", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[921, 2, 16, 17], [921, 3, 0, 2]], "semi": []}
+{"id": "zh1.1-0137", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "孔諲未進追風識。", "src": [[921, 3, 2, 10]], "semi": []}
+{"id": "zh1.1-0138", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "薛燭非資截羽知進云見色便聞心意旨如何師云須知國解紗袴莫作邯鄲忘平桃啓問。", "src": [[921, 3, 10, 16], [921, 4, 0, 14], [921, 6, 0, 2], [921, 7, 0, 11], [921, 8, 0, 3]], "semi": []}
+{"id": "zh1.1-0139", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "如何上士家風。", "src": [[921, 8, 3, 10]], "semi": []}
+{"id": "zh1.1-0140", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[921, 8, 10, 13]], "semi": []}
+{"id": "zh1.1-0141", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "閑拋巖果呼猿接。", "src": [[921, 8, 13, 17], [921, 9, 0, 4]], "semi": []}
+{"id": "zh1.1-0142", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "懶釣溪漁引鶴爭。", "src": [[921, 9, 4, 12]], "semi": []}
+{"id": "zh1.1-0143", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[921, 9, 12, 15]], "semi": []}
+{"id": "zh1.1-0144", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "祖意與教意是同是別師云波水名雖異開含乃一花。", "src": [[921, 9, 15, 17], [921, 10, 0, 14], [922, 0, 0, 6]], "semi": []}
+{"id": "zh1.1-0145", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[922, 0, 6, 9]], "semi": []}
+{"id": "zh1.1-0146", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "菩提煩惱。", "src": [[922, 0, 9, 14]], "semi": []}
+{"id": "zh1.1-0147", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "同別如何。", "src": [[922, 0, 14, 17], [922, 1, 0, 2]], "semi": []}
+{"id": "zh1.1-0148", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[922, 1, 2, 5]], "semi": []}
+{"id": "zh1.1-0149", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "水中葚味。", "src": [[922, 1, 5, 10]], "semi": []}
+{"id": "zh1.1-0150", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "色裏膠清。", "src": [[922, 1, 10, 15]], "semi": []}
+{"id": "zh1.1-0151", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[922, 1, 15, 18]], "semi": []}
+{"id": "zh1.1-0152", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "如何是生死業。", "src": [[922, 1, 18, 19], [922, 3, 0, 6]], "semi": []}
+{"id": "zh1.1-0153", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[922, 3, 6, 9]], "semi": []}
+{"id": "zh1.1-0154", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "秋霜滴滴蘆花岸。", "src": [[922, 3, 9, 17]], "semi": []}
+{"id": "zh1.1-0155", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "夜雪紛紛月色天進云逸多不修定慧爲什麼成佛無疑。", "src": [[922, 4, 0, 14], [922, 5, 0, 9]], "semi": []}
+{"id": "zh1.1-0156", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[922, 5, 9, 12]], "semi": []}
+{"id": "zh1.1-0157", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "紅桃樹上眞時節黃菊籬邊不是春進云坐禪習定時如何。", "src": [[922, 5, 12, 16], [922, 6, 0, 14], [922, 7, 0, 6]], "semi": []}
+{"id": "zh1.1-0158", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[922, 7, 6, 9]], "semi": []}
+{"id": "zh1.1-0159", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "君王下軾鬬蛙池。", "src": [[922, 7, 9, 17]], "semi": []}
+{"id": "zh1.1-0160", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云不坐禪定時如何師云自適江湖范蠡舟問欲達無生路須知識本源。", "src": [[922, 8, 0, 14], [923, 0, 0, 14], [923, 1, 0, 2]], "semi": []}
+{"id": "zh1.1-0161", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "如何是本源。", "src": [[923, 1, 2, 8]], "semi": []}
+{"id": "zh1.1-0162", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[923, 1, 8, 11]], "semi": []}
+{"id": "zh1.1-0163", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "尋源非有本。", "src": [[923, 1, 11, 17]], "semi": []}
+{"id": "zh1.1-0164", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "據本亦無源進云教中道空即是色色即是空。", "src": [[923, 1, 17, 18], [923, 2, 0, 14], [923, 3, 0, 4]], "semi": []}
+{"id": "zh1.1-0165", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "意旨如何。", "src": [[923, 3, 4, 9]], "semi": []}
+{"id": "zh1.1-0166", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師良久。", "src": [[923, 3, 9, 13]], "semi": []}
+{"id": "zh1.1-0167", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "云會麽。", "src": [[923, 3, 13, 17]], "semi": []}
+{"id": "zh1.1-0168", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[923, 3, 17, 18], [923, 4, 0, 2]], "semi": []}
+{"id": "zh1.1-0169", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "不會。", "src": [[923, 4, 2, 5]], "semi": []}
+{"id": "zh1.1-0170", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[923, 4, 5, 8]], "semi": []}
+{"id": "zh1.1-0171", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "汝有色身麼進云。", "src": [[923, 4, 8, 16]], "semi": []}
+{"id": "zh1.1-0172", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "有。", "src": [[923, 4, 16, 18]], "semi": []}
+{"id": "zh1.1-0173", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[923, 4, 18, 19], [923, 5, 0, 2]], "semi": []}
+{"id": "zh1.1-0174", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "何謂色即是空。", "src": [[923, 5, 2, 9]], "semi": []}
+{"id": "zh1.1-0175", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "又云。", "src": [[923, 5, 9, 12]], "semi": []}
+{"id": "zh1.1-0176", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "汝見空有相貌麽。", "src": [[923, 5, 12, 17], [923, 6, 0, 3]], "semi": []}
+{"id": "zh1.1-0177", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[923, 6, 3, 6]], "semi": []}
+{"id": "zh1.1-0178", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "無。", "src": [[923, 6, 6, 8]], "semi": []}
+{"id": "zh1.1-0179", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[923, 6, 8, 11]], "semi": []}
+{"id": "zh1.1-0180", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "何謂空卽是色。", "src": [[923, 6, 11, 18]], "semi": []}
+{"id": "zh1.1-0181", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "進云。", "src": [[923, 6, 18, 19], [923, 7, 0, 2]], "semi": []}
+{"id": "zh1.1-0182", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "畢竟如何。", "src": [[923, 7, 2, 7]], "semi": []}
+{"id": "zh1.1-0183", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "師云。", "src": [[923, 7, 7, 10]], "semi": []}
+{"id": "zh1.1-0184", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "色本無空。", "src": [[923, 7, 10, 15]], "semi": []}
+{"id": "zh1.1-0185", "side": "zh", "sec": "1.1", "para": 5, "kind": "prose", "text": "空本無", "src": [[923, 7, 15, 18]], "semi": []}
+{"id": "zh1.1-0186", "side": "zh", "sec": "1.1", "para": 6, "kind": "prose", "text": "色僧禮謝師云聽吾偈曰色即是空空是色。", "src": [[924, 0, 0, 10], [924, 1, 0, 8]], "semi": []}
+{"id": "zh1.1-0187", "side": "zh", "sec": "1.1", "para": 6, "kind": "prose", "text": "三世如來方便力空本無色色無空。", "src": [[924, 1, 8, 15], [924, 2, 0, 8]], "semi": []}
+{"id": "zh1.1-0188", "side": "zh", "sec": "1.1", "para": 6, "kind": "prose", "text": "體性明明非失得。", "src": [[924, 2, 8, 16]], "semi": []}
+{"id": "zh1.2-0001", "side": "zh", "sec": "1.2", "para": 0, "kind": "prose", "text": "頌古。", "src": [[924, 3, 0, 3]], "semi": []}
+{"id": "zh1.2-0002", "side": "zh", "sec": "1.2", "para": 0, "kind": "prose", "text": "舉涅槃經云。", "src": [[924, 3, 3, 9]], "semi": []}
+{"id": "zh1.2-0003", "side": "zh", "sec": "1.2", "para": 0, "kind": "prose", "text": "諸行無常。", "src": [[924, 3, 9, 14]], "semi": []}
+{"id": "zh1.2-0004", "side": "zh", "sec": "1.2", "para": 0, "kind": "prose", "text": "是生", "src": [[924, 3, 14, 16]], "semi": []}
+{"id": "zh1.2-0005", "side": "zh", "sec": "1.2", "para": 1, "kind": "prose", "text": "滅法。", "src": [[924, 4, 0, 3]], "semi": []}
+{"id": "zh1.2-0006", "side": "zh", "sec": "1.2", "para": 1, "kind": "prose", "text": "師云。", "src": [[924, 4, 3, 6]], "semi": []}
+{"id": "zh1.2-0007", "side": "zh", "sec": "1.2", "para": 1, "kind": "prose", "text": "谁生滅。", "src": [[924, 4, 6, 10]], "semi": []}
+{"id": "zh1.2-0008", "side": "zh", "sec": "1.2", "para": 1, "kind": "prose", "text": "頌曰。", "src": [[924, 4, 10, 13]], "semi": []}
+{"id": "zh1.2-0009", "side": "zh", "sec": "1.2", "para": 2, "kind": "prose", "text": "諸行無常。", "src": [[924, 5, 0, 5]], "semi": []}
+{"id": "zh1.2-0010", "side": "zh", "sec": "1.2", "para": 2, "kind": "prose", "text": "是生滅法。", "src": [[924, 5, 5, 10]], "semi": []}
+{"id": "zh1.2-0011", "side": "zh", "sec": "1.2", "para": 2, "kind": "prose", "text": "三界雨蒙蒙。", "src": [[924, 5, 10, 16]], "semi": []}
+{"id": "zh1.2-0012", "side": "zh", "sec": "1.2", "para": 2, "kind": "prose", "text": "十", "src": [[924, 5, 16, 17]], "semi": []}
+{"id": "zh1.2-0013", "side": "zh", "sec": "1.2", "para": 3, "kind": "prose", "text": "方風颯颯。", "src": [[924, 6, 0, 5]], "semi": []}
+{"id": "zh1.2-0014", "side": "zh", "sec": "1.2", "para": 3, "kind": "prose", "text": "凡聖不同居。", "src": [[924, 6, 5, 11]], "semi": []}
+{"id": "zh1.2-0015", "side": "zh", "sec": "1.2", "para": 3, "kind": "prose", "text": "龍蛇非混雜。", "src": [[924, 6, 11, 17]], "semi": []}
+{"id": "zh1.2-0016", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "諸行無常一切空。", "src": [[924, 7, 0, 8]], "semi": []}
+{"id": "zh1.2-0017", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "生滅之心誰問答。", "src": [[924, 7, 8, 16]], "semi": []}
+{"id": "zh1.2-0018", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "若逢凍𮜻老瞿曇。", "src": [[925, 1, 0, 8]], "semi": []}
+{"id": "zh1.2-0019", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "未免欄胷踏。", "src": [[925, 1, 8, 14]], "semi": []}
+{"id": "zh1.2-0020", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "喘。", "src": [[925, 1, 14, 16]], "semi": []}
+{"id": "zh1.2-0021", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "不見陽和色能看桃李開。", "src": [[925, 2, 0, 11]], "semi": []}
+{"id": "zh1.2-0022", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "舉生滅滅已。", "src": [[925, 3, 0, 6]], "semi": []}
+{"id": "zh1.2-0023", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "寂滅爲樂。", "src": [[925, 3, 6, 11]], "semi": []}
+{"id": "zh1.2-0024", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "師云。", "src": [[925, 3, 11, 14]], "semi": []}
+{"id": "zh1.2-0025", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "淵明攬眉作麽頌曰。", "src": [[925, 3, 14, 17], [925, 4, 0, 6]], "semi": []}
+{"id": "zh1.2-0026", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "生滅滅已寂滅為樂鈍鳥謾棲蘆困魚閑止潛不管身起病恐勞手作藥休將負重擔過獨木橋著歸家罷問程從何來失腳萬一不得已依前看謀略。", "src": [[925, 5, 0, 14], [925, 7, 0, 14], [925, 8, 0, 14], [925, 9, 0, 14], [926, 0, 0, 3]], "semi": []}
+{"id": "zh1.2-0027", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "咦。", "src": [[926, 0, 3, 5]], "semi": []}
+{"id": "zh1.2-0028", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "若也不因迷萩岸。", "src": [[926, 2, 0, 8]], "semi": []}
+{"id": "zh1.2-0029", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "胡爲得到武陵溪。", "src": [[926, 2, 8, 16]], "semi": []}
+{"id": "zh1.2-0030", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "舉維摩經云。", "src": [[926, 3, 0, 6]], "semi": []}
+{"id": "zh1.2-0031", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "觀身實相。", "src": [[926, 3, 6, 11]], "semi": []}
+{"id": "zh1.2-0032", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "觀佛亦然。", "src": [[926, 3, 11, 16]], "semi": []}
+{"id": "zh1.2-0033", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "師一笑。", "src": [[926, 3, 16, 17], [926, 4, 0, 3]], "semi": []}
+{"id": "zh1.2-0034", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "頌日。", "src": [[926, 4, 3, 6]], "semi": []}
+{"id": "zh1.2-0035", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "觀身實相。", "src": [[926, 5, 0, 5]], "semi": []}
+{"id": "zh1.2-0036", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "觀佛亦然。", "src": [[926, 5, 5, 10]], "semi": []}
+{"id": "zh1.2-0037", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "求針落地。", "src": [[926, 5, 10, 15]], "semi": []}
+{"id": "zh1.2-0038", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "仰靣窺天本來無寸腹今日有多愆無縛還求縛。", "src": [[926, 5, 15, 17], [926, 6, 0, 14], [926, 7, 0, 4]], "semi": []}
+{"id": "zh1.2-0039", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "非纏卻就纒。", "src": [[926, 7, 4, 10]], "semi": []}
+{"id": "zh1.2-0040", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "虎踞眞虎踞龍眠是龍眠欲知身與佛種藕出紅蓮玉鑑團團生海角只因捏目有移遷舉華嚴經云。", "src": [[926, 7, 10, 16], [926, 8, 0, 14], [927, 0, 0, 14], [927, 1, 0, 6]], "semi": []}
+{"id": "zh1.2-0041", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "一切法不生。", "src": [[927, 1, 6, 12]], "semi": []}
+{"id": "zh1.2-0042", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "一切法不滅若能如是解諸佛常現前師云看看又云高聲告靜止餠喫麵喝頌曰黃頭饒舌賺眾生。", "src": [[927, 1, 12, 16], [927, 2, 0, 14], [927, 3, 0, 14], [927, 4, 0, 8]], "semi": []}
+{"id": "zh1.2-0043", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "處處眠時獨自行。", "src": [[927, 4, 8, 16]], "semi": []}
+{"id": "zh1.2-0044", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "不管夜闌猶夢裏。", "src": [[927, 5, 0, 8]], "semi": []}
+{"id": "zh1.2-0045", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "丁東鳳闕曉催更。", "src": [[927, 5, 8, 16]], "semi": []}
+{"id": "zh1.2-0046", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "舉萬歲禪師。", "src": [[927, 6, 0, 6]], "semi": []}
+{"id": "zh1.2-0047", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "僧問。", "src": [[927, 6, 6, 9]], "semi": []}
+{"id": "zh1.2-0048", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "大眾雲集合談何事師云序品第一師云第二亦得頌日。", "src": [[927, 6, 9, 16], [927, 7, 0, 14], [928, 0, 0, 2]], "semi": []}
+{"id": "zh1.2-0049", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "出序品第一。", "src": [[928, 1, 0, 6]], "semi": []}
+{"id": "zh1.2-0050", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "上下無等匹。", "src": [[928, 1, 6, 12]], "semi": []}
+{"id": "zh1.2-0051", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "智者無實虛。", "src": [[928, 1, 12, 16], [928, 2, 0, 2]], "semi": []}
+{"id": "zh1.2-0052", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "迷人生得失。", "src": [[928, 2, 2, 8]], "semi": []}
+{"id": "zh1.2-0053", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "木人舞拓枝。", "src": [[928, 2, 8, 14]], "semi": []}
+{"id": "zh1.2-0054", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "石女吹觱篥欲求明此意般若波羅密舉僧問長沙岑蚯蚓斬爲兩叚兩頭俱動佛性在那頭沙云動與不動是何境界師云。", "src": [[928, 2, 14, 17], [928, 3, 0, 12], [928, 4, 0, 14], [928, 5, 0, 14], [928, 6, 0, 6]], "semi": []}
+{"id": "zh1.2-0055", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "兩邊非動。", "src": [[928, 6, 6, 11]], "semi": []}
+{"id": "zh1.2-0056", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "動在汝邊。", "src": [[928, 6, 11, 16]], "semi": []}
+{"id": "zh1.2-0057", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "頌日。", "src": [[928, 6, 16, 17], [928, 7, 0, 2]], "semi": []}
+{"id": "zh1.2-0058", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "蚯蚓斬爲兩叚時。", "src": [[929, 2, 0, 8]], "semi": []}
+{"id": "zh1.2-0059", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "兩頭俱動有誰知。", "src": [[929, 2, 8, 16]], "semi": []}
+{"id": "zh1.2-0060", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "問來佛性全難得。", "src": [[929, 3, 0, 8]], "semi": []}
+{"id": "zh1.2-0061", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "辜負刳腸藏六龜舉趙州有僧寫得師眞呈師師云。", "src": [[929, 3, 8, 15], [929, 4, 0, 14]], "semi": []}
+{"id": "zh1.2-0062", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "且道似我不似我若似我打殺老僧若不似即燒卻眞僧無語師云俱是費工夫。", "src": [[929, 4, 14, 15], [929, 5, 0, 14], [929, 6, 0, 14], [929, 7, 0, 3]], "semi": []}
+{"id": "zh1.2-0063", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "頌日。", "src": [[929, 7, 3, 6]], "semi": []}
+{"id": "zh1.2-0064", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "紫兔鋒尖玉板新。", "src": [[929, 8, 0, 8]], "semi": []}
+{"id": "zh1.2-0065", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "暗描宛得本來身。", "src": [[929, 8, 8, 16]], "semi": []}
+{"id": "zh1.2-0066", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "縱饒打殺還燒卻天上人閒能幾人舉潙山封一面鏡。", "src": [[929, 9, 0, 14], [930, 0, 0, 8]], "semi": []}
+{"id": "zh1.2-0067", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "寄仰山。", "src": [[930, 0, 8, 12]], "semi": []}
+{"id": "zh1.2-0068", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "山上堂提起云。", "src": [[930, 0, 12, 16], [930, 1, 0, 3]], "semi": []}
+{"id": "zh1.2-0069", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "且道是潙山鏡。", "src": [[930, 1, 3, 10]], "semi": []}
+{"id": "zh1.2-0070", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "是仰山鏡。", "src": [[930, 1, 10, 15]], "semi": []}
+{"id": "zh1.2-0071", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "有人道得卽不撲破眾無語師乃撲破師云未免潙山禍又云以細行而棄大乘。", "src": [[930, 1, 15, 17], [930, 2, 0, 14], [930, 3, 0, 14], [930, 4, 0, 2]], "semi": []}
+{"id": "zh1.2-0072", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "頌日。", "src": [[930, 4, 2, 5]], "semi": []}
+{"id": "zh1.2-0073", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "寶鏡緘封一向前提撕妍醜自俱全破將卻負鎔來意只許清光自在懸舉老子曰寵辱若驚拈云手中巧畫千般物。", "src": [[930, 5, 0, 14], [930, 6, 0, 14], [930, 7, 0, 14], [931, 0, 0, 4]], "semi": []}
+{"id": "zh1.2-0074", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "心上緣生萬慮憂。", "src": [[931, 0, 4, 12]], "semi": []}
+{"id": "zh1.2-0075", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "頌曰。", "src": [[931, 0, 12, 15]], "semi": []}
+{"id": "zh1.2-0076", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "寒自著衣熱脫衣。", "src": [[931, 1, 0, 8]], "semi": []}
+{"id": "zh1.2-0077", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "無寒無熱有誰知。", "src": [[931, 1, 8, 16]], "semi": []}
+{"id": "zh1.2-0078", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "但看御柳宮花色不獨尋春壞四時舉臨濟到塔主。", "src": [[931, 2, 0, 14], [931, 3, 0, 7]], "semi": []}
+{"id": "zh1.2-0079", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "塔主曰。", "src": [[931, 3, 7, 11]], "semi": []}
+{"id": "zh1.2-0080", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "先禮佛。", "src": [[931, 3, 11, 15]], "semi": []}
+{"id": "zh1.2-0081", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "先禮祖。", "src": [[931, 3, 15, 17], [931, 4, 0, 2]], "semi": []}
+{"id": "zh1.2-0082", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "師曰。", "src": [[931, 4, 2, 5]], "semi": []}
+{"id": "zh1.2-0083", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "祖佛俱不禮。", "src": [[931, 4, 5, 11]], "semi": []}
+{"id": "zh1.2-0084", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "塔主日。", "src": [[931, 4, 11, 15]], "semi": []}
+{"id": "zh1.2-0085", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "祖佛與長老。", "src": [[931, 4, 15, 18], [931, 5, 0, 3]], "semi": []}
+{"id": "zh1.2-0086", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "有甚麼寃家俱不禮。", "src": [[931, 5, 3, 12]], "semi": []}
+{"id": "zh1.2-0087", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "師便拂袖而出師云得騎虎頭不捋虎鬚頌曰一重拂袖等閑行。", "src": [[931, 5, 12, 16], [931, 7, 0, 14], [931, 8, 0, 8]], "semi": []}
+{"id": "zh1.2-0088", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "塔主購盱汗不生。", "src": [[931, 8, 8, 16]], "semi": []}
+{"id": "zh1.2-0089", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "佛祖到頭俱不禮。", "src": [[932, 0, 0, 8]], "semi": []}
+{"id": "zh1.2-0090", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "秋光曉澗玉環瑛。", "src": [[932, 0, 8, 16]], "semi": []}
+{"id": "zh1.2-0091", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "舉陳尊者問僧什麽處來僧瞪目視之師云驢前馬後漢道將一句來僧無語。", "src": [[932, 1, 0, 14], [932, 2, 0, 14], [932, 3, 0, 3]], "semi": []}
+{"id": "zh1.2-0092", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "頌日。", "src": [[932, 3, 3, 6]], "semi": []}
+{"id": "zh1.2-0093", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "驢前馬後莫橫衡。", "src": [[932, 4, 0, 8]], "semi": []}
+{"id": "zh1.2-0094", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "馬踏驢蹄作麽生。", "src": [[932, 4, 8, 16]], "semi": []}
+{"id": "zh1.2-0095", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "昨夜夢中人訊語雨屍埋下一長坑舉景通後住霍山。", "src": [[932, 5, 0, 14], [932, 6, 0, 8]], "semi": []}
+{"id": "zh1.2-0096", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "有行者問。", "src": [[932, 6, 8, 13]], "semi": []}
+{"id": "zh1.2-0097", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "如何是佛法大意師乃禮拜行者云和尚為什麽禮俗人師曰汝不見道尊重弟子師云唯之與呵相去幾何又師問什麽處來僧提起坐具師曰龍頭蛇尾師云月影不是一家計活又僧問如何是佛。", "src": [[932, 6, 13, 16], [932, 7, 0, 14], [933, 0, 0, 14], [933, 1, 0, 14], [933, 2, 0, 14], [933, 4, 0, 14], [933, 5, 0, 5]], "semi": []}
+{"id": "zh1.2-0098", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "師打之。", "src": [[933, 5, 5, 9]], "semi": []}
+{"id": "zh1.2-0099", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "僧亦打師。", "src": [[933, 5, 9, 14]], "semi": []}
+{"id": "zh1.2-0100", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "師曰。", "src": [[933, 5, 14, 17]], "semi": []}
+{"id": "zh1.2-0101", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "汝打我有道理。", "src": [[933, 5, 17, 18], [933, 6, 0, 6]], "semi": []}
+{"id": "zh1.2-0102", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "我打汝無道理。", "src": [[933, 6, 6, 13]], "semi": []}
+{"id": "zh1.2-0103", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "僧無語。", "src": [[933, 6, 13, 17]], "semi": []}
+{"id": "zh1.2-0104", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "師乃趨出。", "src": [[933, 7, 0, 5]], "semi": []}
+{"id": "zh1.2-0105", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "師云。", "src": [[933, 7, 5, 8]], "semi": []}
+{"id": "zh1.2-0106", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "一箇將以暴兵。", "src": [[933, 7, 8, 15]], "semi": []}
+{"id": "zh1.2-0107", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "當無義矣。", "src": [[933, 7, 15, 17], [933, 8, 0, 3]], "semi": []}
+{"id": "zh1.2-0108", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "一箇伏鷄搏狸乳犬犯虎頌曰。", "src": [[933, 8, 3, 16]], "semi": []}
+{"id": "zh1.2-0109", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "將軍三伯未功成一帝傳聞六國纔了千槍酣戰解。", "src": [[934, 0, 0, 13], [934, 1, 0, 8]], "semi": []}
+{"id": "zh1.2-0110", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "又聞萬馬撼秋聲。", "src": [[934, 1, 8, 16]], "semi": []}
+{"id": "zh1.2-0111", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "舉譚空和尚有尼欲開堂說法師曰尼女家不用開堂。", "src": [[934, 2, 0, 14], [934, 3, 0, 8]], "semi": []}
+{"id": "zh1.2-0112", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "尼日。", "src": [[934, 3, 8, 11]], "semi": []}
+{"id": "zh1.2-0113", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "龍女八歲成佛又作麽生師云龍女十八變汝與老僧試一變看。", "src": [[934, 3, 11, 16], [934, 4, 0, 14], [934, 5, 0, 7]], "semi": []}
+{"id": "zh1.2-0114", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "尼曰變得只是野狐精師乃打趂師云是即是猶滯一線道。", "src": [[934, 5, 7, 15], [934, 6, 0, 14], [934, 7, 0, 2]], "semi": []}
+{"id": "zh1.2-0115", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "頌日。", "src": [[934, 7, 2, 5]], "semi": []}
+{"id": "zh1.2-0116", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "深憐妙法欲玄談。", "src": [[935, 0, 0, 8]], "semi": []}
+{"id": "zh1.2-0117", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "爭柰攜籃也。", "src": [[935, 0, 8, 14]], "semi": []}
+{"id": "zh1.2-0118", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "打趁野狐精意。", "src": [[935, 2, 0, 7]], "semi": []}
+{"id": "zh1.2-0119", "side": "zh", "sec": "1.2", "para": 4, "kind": "prose", "text": "旨前三三與後", "src": [[935, 2, 7, 11], [935, 3, 0, 2]], "semi": []}
+{"id": "vi1.1-0001", "side": "vi", "sec": "1.1", "para": 0, "kind": "prose", "text": "TÙY THEO CƠ DUYÊN MÀ ỨNG ĐỐI", "src": [[219, 13, 0, 28]], "sent": 1}
+{"id": "vi1.1-0002", "side": "vi", "sec": "1.1", "para": 1, "kind": "prose", "text": "Một hôm,", "src": [[219, 14, 0, 8]], "sent": 2}
+{"id": "vi1.1-0003", "side": "vi", "sec": "1.1", "para": 1, "kind": "prose", "text": "sư Tuệ Trung rảnh rang,", "src": [[219, 14, 9, 32]], "sent": 2}
+{"id": "vi1.1-0004", "side": "vi", "sec": "1.1", "para": 1, "kind": "prose", "text": "môn đệ sau trước đứng hầu.", "src": [[219, 14, 33, 59]], "sent": 2}
+{"id": "vi1.1-0005", "side": "vi", "sec": "1.1", "para": 1, "kind": "prose", "text": "Bấy giờ có một vị sư hỏi:", "src": [[219, 15, 0, 25]], "sent": 3}
+{"id": "vi1.1-0006", "side": "vi", "sec": "1.1", "para": 1, "kind": "prose", "text": "– Bạch Thượng sĩ.", "src": [[219, 15, 26, 27], [219, 16, 0, 15]], "sent": 3}
+{"id": "vi1.1-0007", "side": "vi", "sec": "1.1", "para": 1, "kind": "prose", "text": "Tôi cho rằng sống chết là việc lớn,", "src": [[219, 16, 16, 51]], "sent": 4}
+{"id": "vi1.1-0008", "side": "vi", "sec": "1.1", "para": 1, "kind": "prose", "text": "vô thường và mau lẹ.", "src": [[219, 16, 52, 61], [219, 17, 0, 10]], "sent": 4}
+{"id": "vi1.1-0009", "side": "vi", "sec": "1.1", "para": 1, "kind": "prose", "text": "Chưa rõ tấm thân này từ đâu sinh ra?", "src": [[219, 17, 11, 47]], "sent": 5}
+{"id": "vi1.1-0010", "side": "vi", "sec": "1.1", "para": 1, "kind": "prose", "text": "Chết rồi sẽ đi đâu?", "src": [[219, 17, 48, 67]], "sent": 6}
+{"id": "vi1.1-0011", "side": "vi", "sec": "1.1", "para": 1, "kind": "prose", "text": "Sư đáp:", "src": [[219, 18, 0, 7]], "sent": 7}
+{"id": "vi1.1-0012", "side": "vi", "sec": "1.1", "para": 2, "kind": "verse", "text": "Đối vành luân chuyển giữa bầu trời,", "src": [[219, 19, 0, 35]], "sent": 8}
+{"id": "vi1.1-0013", "side": "vi", "sec": "1.1", "para": 2, "kind": "verse", "text": "Biển cả lo gì chút bọt trôi.", "src": [[219, 20, 0, 28]], "sent": 8}
+{"id": "vi1.1-0014", "side": "vi", "sec": "1.1", "para": 3, "kind": "prose", "text": "Lại hỏi:", "src": [[219, 21, 0, 8]], "sent": 9}
+{"id": "vi1.1-0015", "side": "vi", "sec": "1.1", "para": 3, "kind": "prose", "text": "– Thế nào là đạo?", "src": [[219, 21, 9, 10], [219, 22, 0, 15]], "sent": 9}
+{"id": "vi1.1-0016", "side": "vi", "sec": "1.1", "para": 3, "kind": "prose", "text": "Sư đáp:", "src": [[219, 23, 0, 7]], "sent": 10}
+{"id": "vi1.1-0017", "side": "vi", "sec": "1.1", "para": 3, "kind": "prose", "text": "– Đạo không ở trong câu hỏi.", "src": [[219, 23, 8, 9], [219, 24, 0, 26]], "sent": 10}
+{"id": "vi1.1-0018", "side": "vi", "sec": "1.1", "para": 3, "kind": "prose", "text": "Câu hỏi không ở trong đạo.", "src": [[219, 24, 27, 53]], "sent": 11}
+{"id": "vi1.1-0019", "side": "vi", "sec": "1.1", "para": 3, "kind": "prose", "text": "Lại hỏi:", "src": [[219, 25, 0, 8]], "sent": 12}
+{"id": "vi1.1-0020", "side": "vi", "sec": "1.1", "para": 3, "kind": "prose", "text": "Hàng đại đức xưa nói:", "src": [[220, 0, 0, 21]], "sent": 12}
+{"id": "vi1.1-0021", "side": "vi", "sec": "1.1", "para": 3, "kind": "prose", "text": "“Vô tâm tức là đạo”,", "src": [[220, 0, 22, 42]], "sent": 12}
+{"id": "vi1.1-0022", "side": "vi", "sec": "1.1", "para": 3, "kind": "prose", "text": "đúng chăng?", "src": [[220, 0, 43, 54]], "sent": 12}
+{"id": "vi1.1-0023", "side": "vi", "sec": "1.1", "para": 3, "kind": "prose", "text": "Sư đáp:", "src": [[220, 1, 0, 7]], "sent": 13}
+{"id": "vi1.1-0024", "side": "vi", "sec": "1.1", "para": 4, "kind": "verse", "text": "Vô tâm nào phải đạo,", "src": [[220, 2, 0, 20]], "sent": 14}
+{"id": "vi1.1-0025", "side": "vi", "sec": "1.1", "para": 4, "kind": "verse", "text": "Vô đạo cũng vô tâm.", "src": [[220, 3, 0, 19]], "sent": 14}
+{"id": "vi1.1-0026", "side": "vi", "sec": "1.1", "para": 5, "kind": "prose", "text": "Sư lại nói tiếp:", "src": [[220, 4, 0, 16]], "sent": 15}
+{"id": "vi1.1-0027", "side": "vi", "sec": "1.1", "para": 5, "kind": "prose", "text": "Nếu họ bảo “Vô tâm là đạo” thì tất cả cây cỏ đều là đạo cả sao?", "src": [[220, 5, 0, 58], [220, 6, 0, 4]], "sent": 15}
+{"id": "vi1.1-0028", "side": "vi", "sec": "1.1", "para": 5, "kind": "prose", "text": "Bằng ngược lại nói “Vô tâm không phải là đạo”,", "src": [[220, 6, 5, 51]], "sent": 16}
+{"id": "vi1.1-0029", "side": "vi", "sec": "1.1", "para": 5, "kind": "prose", "text": "thì sao còn nói chuyện “hữu”,", "src": [[220, 6, 52, 63], [220, 7, 0, 17]], "sent": 16}
+{"id": "vi1.1-0030", "side": "vi", "sec": "1.1", "para": 5, "kind": "prose", "text": "“vô” làm gì?", "src": [[220, 7, 18, 30]], "sent": 16}
+{"id": "vi1.1-0031", "side": "vi", "sec": "1.1", "para": 5, "kind": "prose", "text": "Hãy nghe bài kệ của ta:", "src": [[220, 7, 31, 54]], "sent": 17}
+{"id": "vi1.1-0032", "side": "vi", "sec": "1.1", "para": 6, "kind": "verse", "text": "Vốn không tâm không đạo,", "src": [[220, 8, 0, 24]], "sent": 18}
+{"id": "vi1.1-0033", "side": "vi", "sec": "1.1", "para": 6, "kind": "verse", "text": "Có đạo chẳng không tâm.", "src": [[220, 9, 0, 23]], "sent": 18}
+{"id": "vi1.1-0034", "side": "vi", "sec": "1.1", "para": 6, "kind": "verse", "text": "Tâm, đạo là hư tịch,", "src": [[220, 10, 0, 20]], "sent": 19}
+{"id": "vi1.1-0035", "side": "vi", "sec": "1.1", "para": 6, "kind": "verse", "text": "Biết nơi nào truy tầm?", "src": [[220, 11, 0, 22]], "sent": 19}
+{"id": "vi1.1-0036", "side": "vi", "sec": "1.1", "para": 7, "kind": "prose", "text": "Môn tăng bừng tỉnh,", "src": [[220, 12, 0, 19]], "sent": 20}
+{"id": "vi1.1-0037", "side": "vi", "sec": "1.1", "para": 7, "kind": "prose", "text": "lĩnh ý,", "src": [[220, 12, 20, 27]], "sent": 20}
+{"id": "vi1.1-0038", "side": "vi", "sec": "1.1", "para": 7, "kind": "prose", "text": "vái lui ra.", "src": [[220, 12, 28, 39]], "sent": 20}
+{"id": "vi1.1-0039", "side": "vi", "sec": "1.1", "para": 7, "kind": "prose", "text": "Hỏi: Bạch Thượng sĩ.", "src": [[220, 15, 0, 4], [220, 16, 0, 15]], "sent": 21}
+{"id": "vi1.1-0040", "side": "vi", "sec": "1.1", "para": 7, "kind": "prose", "text": "Thế nào là đại ý của Phật pháp?", "src": [[220, 16, 16, 47]], "sent": 22}
+{"id": "vi1.1-0041", "side": "vi", "sec": "1.1", "para": 7, "kind": "prose", "text": "Sư đáp:", "src": [[220, 17, 0, 7]], "sent": 23}
+{"id": "vi1.1-0042", "side": "vi", "sec": "1.1", "para": 8, "kind": "verse", "text": "Đầu ngao vỗ sóng,", "src": [[220, 18, 0, 17]], "sent": 24}
+{"id": "vi1.1-0043", "side": "vi", "sec": "1.1", "para": 8, "kind": "verse", "text": "mắt sâu bọ,", "src": [[220, 18, 18, 29]], "sent": 24}
+{"id": "vi1.1-0044", "side": "vi", "sec": "1.1", "para": 8, "kind": "verse", "text": "Cánh bằng lướt gió,", "src": [[220, 19, 0, 19]], "sent": 24}
+{"id": "vi1.1-0045", "side": "vi", "sec": "1.1", "para": 8, "kind": "verse", "text": "ruột kiến trùng.", "src": [[220, 19, 20, 36]], "sent": 24}
+{"id": "vi1.1-0046", "side": "vi", "sec": "1.1", "para": 9, "kind": "prose", "text": "Lại hỏi:", "src": [[220, 20, 0, 8]], "sent": 25}
+{"id": "vi1.1-0047", "side": "vi", "sec": "1.1", "para": 9, "kind": "prose", "text": "Như vậy thì người học đạo là thế nào để bước vào nơi đó?", "src": [[220, 21, 0, 56]], "sent": 25}
+{"id": "vi1.1-0048", "side": "vi", "sec": "1.1", "para": 9, "kind": "prose", "text": "Sư đáp:", "src": [[220, 22, 0, 7]], "sent": 26}
+{"id": "vi1.1-0049", "side": "vi", "sec": "1.1", "para": 10, "kind": "verse", "text": "Gãi ngứa phải đâu ngứa của người,", "src": [[220, 23, 0, 33]], "sent": 27}
+{"id": "vi1.1-0050", "side": "vi", "sec": "1.1", "para": 10, "kind": "verse", "text": "Đói ăn chính thật bụng nhà ngươi.", "src": [[220, 24, 0, 33]], "sent": 27}
+{"id": "vi1.1-0051", "side": "vi", "sec": "1.1", "para": 11, "kind": "prose", "text": "Lại hỏi:", "src": [[220, 25, 0, 8]], "sent": 28}
+{"id": "vi1.1-0052", "side": "vi", "sec": "1.1", "para": 11, "kind": "prose", "text": "Thế nào là thanh tịnh Pháp thân?", "src": [[220, 26, 0, 32]], "sent": 28}
+{"id": "vi1.1-0053", "side": "vi", "sec": "1.1", "para": 11, "kind": "prose", "text": "Sư đáp:", "src": [[220, 27, 0, 7]], "sent": 29}
+{"id": "vi1.1-0054", "side": "vi", "sec": "1.1", "para": 12, "kind": "verse", "text": "Ra vào trong nước đái trâu,", "src": [[220, 28, 0, 27]], "sent": 30}
+{"id": "vi1.1-0055", "side": "vi", "sec": "1.1", "para": 12, "kind": "verse", "text": "Chui rúc giữa đống phân ngựa.", "src": [[220, 29, 0, 29]], "sent": 30}
+{"id": "vi1.1-0056", "side": "vi", "sec": "1.1", "para": 13, "kind": "prose", "text": "Lại hỏi:", "src": [[220, 30, 0, 8]], "sent": 31}
+{"id": "vi1.1-0057", "side": "vi", "sec": "1.1", "para": 13, "kind": "prose", "text": "Vậy làm thế nào mà chứng ngộ được?", "src": [[220, 31, 0, 34]], "sent": 31}
+{"id": "vi1.1-0058", "side": "vi", "sec": "1.1", "para": 13, "kind": "prose", "text": "Sư đáp:", "src": [[220, 32, 0, 7]], "sent": 32}
+{"id": "vi1.1-0059", "side": "vi", "sec": "1.1", "para": 13, "kind": "prose", "text": "Không có niệm nhơ bẩn tức là pháp thân thanh tịnh.", "src": [[221, 0, 0, 50]], "sent": 32}
+{"id": "vi1.1-0060", "side": "vi", "sec": "1.1", "para": 13, "kind": "prose", "text": "Hãy nghe bài kệ của ta:", "src": [[221, 0, 51, 59], [221, 1, 0, 14]], "sent": 33}
+{"id": "vi1.1-0061", "side": "vi", "sec": "1.1", "para": 14, "kind": "verse", "text": "Xưa nay không bẩn, sạch, Bẩn,", "src": [[221, 2, 0, 24], [221, 3, 0, 4]], "sent": 34}
+{"id": "vi1.1-0062", "side": "vi", "sec": "1.1", "para": 14, "kind": "verse", "text": "sạch đều hư danh.", "src": [[221, 3, 5, 22]], "sent": 34}
+{"id": "vi1.1-0063", "side": "vi", "sec": "1.1", "para": 14, "kind": "verse", "text": "Pháp thân không vướng mắc,", "src": [[221, 4, 0, 26]], "sent": 35}
+{"id": "vi1.1-0064", "side": "vi", "sec": "1.1", "para": 14, "kind": "verse", "text": "Nào “trọc” với nào “thanh”!", "src": [[221, 5, 0, 27]], "sent": 35}
+{"id": "vi1.1-0065", "side": "vi", "sec": "1.1", "para": 15, "kind": "prose", "text": "Lại hỏi:", "src": [[221, 6, 0, 8]], "sent": 36}
+{"id": "vi1.1-0066", "side": "vi", "sec": "1.1", "para": 15, "kind": "prose", "text": "Quy Sơn nói:", "src": [[221, 7, 0, 12]], "sent": 36}
+{"id": "vi1.1-0067", "side": "vi", "sec": "1.1", "para": 15, "kind": "prose", "text": "“Trăm năm sau lão tăng này sẽ xuống núi làm con trâu nước”.", "src": [[221, 7, 13, 56], [221, 8, 0, 15]], "sent": 36}
+{"id": "vi1.1-0068", "side": "vi", "sec": "1.1", "para": 15, "kind": "prose", "text": "Ý nghĩa thế nào?", "src": [[221, 8, 16, 32]], "sent": 37}
+{"id": "vi1.1-0069", "side": "vi", "sec": "1.1", "para": 15, "kind": "prose", "text": "Sư đáp:", "src": [[221, 9, 0, 7]], "sent": 38}
+{"id": "vi1.1-0070", "side": "vi", "sec": "1.1", "para": 16, "kind": "verse", "text": "Nếp hồng mổ lụi hạt anh vũ,", "src": [[221, 10, 0, 27]], "sent": 39}
+{"id": "vi1.1-0071", "side": "vi", "sec": "1.1", "para": 16, "kind": "verse", "text": "Ngô biếc ngồi trơ nhánh phượng hoàng.", "src": [[221, 11, 0, 37]], "sent": 39}
+{"id": "vi1.1-0072", "side": "vi", "sec": "1.1", "para": 17, "kind": "prose", "text": "Lại nói:", "src": [[221, 12, 0, 8]], "sent": 40}
+{"id": "vi1.1-0073", "side": "vi", "sec": "1.1", "para": 17, "kind": "prose", "text": "Xưa Thái tử Tất Đạt Đa vào miếu Thiên Thần,", "src": [[221, 13, 0, 43]], "sent": 40}
+{"id": "vi1.1-0074", "side": "vi", "sec": "1.1", "para": 17, "kind": "prose", "text": "tượng thần sụp lạy dưới chân,", "src": [[221, 13, 44, 58], [221, 14, 0, 14]], "sent": 40}
+{"id": "vi1.1-0075", "side": "vi", "sec": "1.1", "para": 17, "kind": "prose", "text": "việc ấy thế nào?", "src": [[221, 14, 15, 31]], "sent": 40}
+{"id": "vi1.1-0076", "side": "vi", "sec": "1.1", "para": 17, "kind": "prose", "text": "Sư đáp:", "src": [[221, 15, 0, 7]], "sent": 41}
+{"id": "vi1.1-0077", "side": "vi", "sec": "1.1", "para": 18, "kind": "verse", "text": "Xòe ra vẫn một bàn tay,", "src": [[221, 16, 0, 23]], "sent": 42}
+{"id": "vi1.1-0078", "side": "vi", "sec": "1.1", "para": 18, "kind": "verse", "text": "Ấn vào mắt đã hóa ngay nghìn hình.", "src": [[221, 17, 0, 34]], "sent": 42}
+{"id": "vi1.1-0079", "side": "vi", "sec": "1.1", "para": 19, "kind": "prose", "text": "Hỏi: Nam Tuyền bán mình,", "src": [[221, 18, 0, 4], [221, 19, 0, 19]], "sent": 43}
+{"id": "vi1.1-0080", "side": "vi", "sec": "1.1", "para": 19, "kind": "prose", "text": "ý nghĩa thế nào?", "src": [[221, 19, 20, 36]], "sent": 43}
+{"id": "vi1.1-0081", "side": "vi", "sec": "1.1", "para": 19, "kind": "prose", "text": "Sư hỏi lại:", "src": [[221, 20, 0, 11]], "sent": 44}
+{"id": "vi1.1-0082", "side": "vi", "sec": "1.1", "para": 19, "kind": "prose", "text": "Còn lúc chưa bán mình,", "src": [[221, 21, 0, 22]], "sent": 44}
+{"id": "vi1.1-0083", "side": "vi", "sec": "1.1", "para": 19, "kind": "prose", "text": "thì ý nghĩ thế nào?", "src": [[221, 21, 23, 42]], "sent": 44}
+{"id": "vi1.1-0084", "side": "vi", "sec": "1.1", "para": 19, "kind": "prose", "text": "Môn tăng không đáp được.", "src": [[221, 22, 0, 24]], "sent": 45}
+{"id": "vi1.1-0085", "side": "vi", "sec": "1.1", "para": 19, "kind": "prose", "text": "Sư quát lên,", "src": [[221, 23, 0, 12]], "sent": 46}
+{"id": "vi1.1-0086", "side": "vi", "sec": "1.1", "para": 19, "kind": "prose", "text": "và đi ra.", "src": [[221, 23, 13, 22]], "sent": 46}
+{"id": "vi1.1-0087", "side": "vi", "sec": "1.1", "para": 20, "kind": "prose", "text": "Hỏi:", "src": [[221, 27, 0, 4]], "sent": 47}
+{"id": "vi1.1-0088", "side": "vi", "sec": "1.1", "para": 21, "kind": "prose", "text": "Hòa thượng Thủy Lạo lần đầu tiên đến tham bái Mã Tổ,", "src": [[221, 28, 0, 52]], "sent": 48}
+{"id": "vi1.1-0089", "side": "vi", "sec": "1.1", "para": 21, "kind": "prose", "text": "hỏi về ý nghĩa việc “từ phương Tây tới”.", "src": [[221, 28, 53, 61], [221, 29, 0, 31]], "sent": 48}
+{"id": "vi1.1-0090", "side": "vi", "sec": "1.1", "para": 21, "kind": "prose", "text": "Tổ liền đạp cho một đạp ngã nhào.", "src": [[221, 29, 32, 65]], "sent": 49}
+{"id": "vi1.1-0091", "side": "vi", "sec": "1.1", "para": 21, "kind": "prose", "text": "Thủy Lạo ngồi dậy,", "src": [[221, 29, 66, 70], [221, 30, 0, 13]], "sent": 50}
+{"id": "vi1.1-0092", "side": "vi", "sec": "1.1", "para": 21, "kind": "prose", "text": "bừng tỉnh,", "src": [[221, 30, 14, 24]], "sent": 50}
+{"id": "vi1.1-0093", "side": "vi", "sec": "1.1", "para": 21, "kind": "prose", "text": "vỗ tay cười ha ha.", "src": [[221, 30, 25, 43]], "sent": 50}
+{"id": "vi1.1-0094", "side": "vi", "sec": "1.1", "para": 21, "kind": "prose", "text": "Vậy là ý thế nào?", "src": [[221, 30, 44, 61]], "sent": 51}
+{"id": "vi1.1-0095", "side": "vi", "sec": "1.1", "para": 21, "kind": "prose", "text": "Sư đáp:", "src": [[222, 0, 0, 7]], "sent": 52}
+{"id": "vi1.1-0096", "side": "vi", "sec": "1.1", "para": 22, "kind": "verse", "text": "Cái đạp của rồng voi,", "src": [[222, 1, 0, 21]], "sent": 53}
+{"id": "vi1.1-0097", "side": "vi", "sec": "1.1", "para": 22, "kind": "verse", "text": "Sức lừa nào chịu nổi.", "src": [[222, 2, 0, 21]], "sent": 53}
+{"id": "vi1.1-0098", "side": "vi", "sec": "1.1", "para": 23, "kind": "prose", "text": "Lại hỏi:", "src": [[222, 3, 0, 8]], "sent": 54}
+{"id": "vi1.1-0099", "side": "vi", "sec": "1.1", "para": 23, "kind": "prose", "text": "– Về sau,", "src": [[222, 3, 9, 10], [222, 4, 0, 7]], "sent": 54}
+{"id": "vi1.1-0100", "side": "vi", "sec": "1.1", "para": 23, "kind": "prose", "text": "mỗi khi gợi bảo cho học trò,", "src": [[222, 4, 8, 36]], "sent": 54}
+{"id": "vi1.1-0101", "side": "vi", "sec": "1.1", "para": 23, "kind": "prose", "text": "Thủy Lạo nói:", "src": [[222, 4, 37, 50]], "sent": 54}
+{"id": "vi1.1-0102", "side": "vi", "sec": "1.1", "para": 23, "kind": "prose", "text": "“Từ khi ăn đạp của Mã Tổ.", "src": [[222, 4, 51, 58], [222, 5, 0, 17]], "sent": 54}
+{"id": "vi1.1-0103", "side": "vi", "sec": "1.1", "para": 23, "kind": "prose", "text": "Cười đến bây giờ vẫn chưa thôi”.", "src": [[222, 5, 18, 50]], "sent": 55}
+{"id": "vi1.1-0104", "side": "vi", "sec": "1.1", "para": 23, "kind": "prose", "text": "Thế là ý nghĩa gì?", "src": [[222, 5, 51, 69]], "sent": 56}
+{"id": "vi1.1-0105", "side": "vi", "sec": "1.1", "para": 23, "kind": "prose", "text": "Sư đáp:", "src": [[222, 6, 0, 7]], "sent": 57}
+{"id": "vi1.1-0106", "side": "vi", "sec": "1.1", "para": 24, "kind": "verse", "text": "Quả thật tiếng gầm sư tử,", "src": [[222, 7, 0, 25]], "sent": 58}
+{"id": "vi1.1-0107", "side": "vi", "sec": "1.1", "para": 24, "kind": "verse", "text": "Phải đâu giọng rú cáo đồng.", "src": [[222, 8, 0, 27]], "sent": 58}
+{"id": "vi1.1-0108", "side": "vi", "sec": "1.1", "para": 25, "kind": "prose", "text": "Lại hỏi:", "src": [[222, 9, 0, 8]], "sent": 59}
+{"id": "vi1.1-0109", "side": "vi", "sec": "1.1", "para": 25, "kind": "prose", "text": "– Đệ tử không hiểu.", "src": [[222, 9, 9, 10], [222, 10, 0, 17]], "sent": 59}
+{"id": "vi1.1-0110", "side": "vi", "sec": "1.1", "para": 25, "kind": "prose", "text": "Sư bèn đọc bài kệ để gợi ý:", "src": [[222, 11, 0, 27]], "sent": 60}
+{"id": "vi1.1-0111", "side": "vi", "sec": "1.1", "para": 26, "kind": "verse", "text": "Một đạp ngã nhào,", "src": [[222, 12, 0, 17]], "sent": 61}
+{"id": "vi1.1-0112", "side": "vi", "sec": "1.1", "para": 26, "kind": "verse", "text": "Ai hay giảng rõ.", "src": [[222, 13, 0, 16]], "sent": 61}
+{"id": "vi1.1-0113", "side": "vi", "sec": "1.1", "para": 26, "kind": "verse", "text": "Trỗi dậy cả cười,", "src": [[222, 14, 0, 17]], "sent": 62}
+{"id": "vi1.1-0114", "side": "vi", "sec": "1.1", "para": 26, "kind": "verse", "text": "Lại sinh buồn khổ.", "src": [[222, 15, 0, 18]], "sent": 62}
+{"id": "vi1.1-0115", "side": "vi", "sec": "1.1", "para": 26, "kind": "verse", "text": "Hiểu lẽ “Tây sang”,", "src": [[222, 16, 0, 19]], "sent": 63}
+{"id": "vi1.1-0116", "side": "vi", "sec": "1.1", "para": 26, "kind": "verse", "text": "Ngựa tơ ăn cỏ.", "src": [[222, 17, 0, 14]], "sent": 63}
+{"id": "vi1.1-0117", "side": "vi", "sec": "1.1", "para": 27, "kind": "prose", "text": "Môn tăng vái,", "src": [[222, 18, 0, 13]], "sent": 64}
+{"id": "vi1.1-0118", "side": "vi", "sec": "1.1", "para": 27, "kind": "prose", "text": "lui ra.", "src": [[222, 18, 14, 21]], "sent": 64}
+{"id": "vi1.1-0119", "side": "vi", "sec": "1.1", "para": 27, "kind": "prose", "text": "Hỏi: – Dám bạch Thượng sĩ:", "src": [[222, 22, 0, 6], [222, 23, 0, 19]], "sent": 65}
+{"id": "vi1.1-0120", "side": "vi", "sec": "1.1", "para": 27, "kind": "prose", "text": "“Trúc xanh biêng biếc,", "src": [[222, 23, 20, 42]], "sent": 65}
+{"id": "vi1.1-0121", "side": "vi", "sec": "1.1", "para": 27, "kind": "prose", "text": "Thảy đều pháp thân”,", "src": [[222, 23, 43, 56], [222, 24, 0, 6]], "sent": 65}
+{"id": "vi1.1-0122", "side": "vi", "sec": "1.1", "para": 27, "kind": "prose", "text": "đúng chăng?", "src": [[222, 24, 7, 18]], "sent": 65}
+{"id": "vi1.1-0123", "side": "vi", "sec": "1.1", "para": 27, "kind": "prose", "text": "Sư đáp:", "src": [[222, 25, 0, 7]], "sent": 66}
+{"id": "vi1.1-0124", "side": "vi", "sec": "1.1", "para": 28, "kind": "verse", "text": "Sa Di măng suối chén ngày xưa,", "src": [[222, 26, 0, 30]], "sent": 67}
+{"id": "vi1.1-0125", "side": "vi", "sec": "1.1", "para": 28, "kind": "verse", "text": "Nào phải pháp thân người hiện giờ.", "src": [[222, 27, 0, 34]], "sent": 67}
+{"id": "vi1.1-0126", "side": "vi", "sec": "1.1", "para": 29, "kind": "prose", "text": "Lại hỏi:", "src": [[222, 28, 0, 8]], "sent": 68}
+{"id": "vi1.1-0127", "side": "vi", "sec": "1.1", "para": 29, "kind": "prose", "text": "“Rực rỡ hoa vàng,", "src": [[222, 29, 0, 17]], "sent": 68}
+{"id": "vi1.1-0128", "side": "vi", "sec": "1.1", "para": 29, "kind": "prose", "text": "đều là bát nhã” ý nghĩa thế nào?”", "src": [[222, 29, 18, 51]], "sent": 68}
+{"id": "vi1.1-0129", "side": "vi", "sec": "1.1", "para": 29, "kind": "prose", "text": "Sư đáp:", "src": [[222, 30, 0, 7]], "sent": 69}
+{"id": "vi1.1-0130", "side": "vi", "sec": "1.1", "para": 30, "kind": "verse", "text": "Bồ Đề nào phải ở hoa đào,", "src": [[222, 31, 0, 25]], "sent": 70}
+{"id": "vi1.1-0131", "side": "vi", "sec": "1.1", "para": 30, "kind": "verse", "text": "Giác ngộ Linh Vân,", "src": [[222, 32, 0, 18]], "sent": 70}
+{"id": "vi1.1-0132", "side": "vi", "sec": "1.1", "para": 30, "kind": "verse", "text": "hỏi cớ sao?", "src": [[222, 32, 19, 30]], "sent": 70}
+{"id": "vi1.1-0133", "side": "vi", "sec": "1.1", "para": 31, "kind": "prose", "text": "Lại hỏi:", "src": [[223, 0, 0, 8]], "sent": 71}
+{"id": "vi1.1-0134", "side": "vi", "sec": "1.1", "para": 31, "kind": "prose", "text": "Có ba vị sư trưởng đi vân du các nơi,", "src": [[223, 1, 0, 37]], "sent": 71}
+{"id": "vi1.1-0135", "side": "vi", "sec": "1.1", "para": 31, "kind": "prose", "text": "giữa đường gặp một con hổ,", "src": [[223, 1, 38, 60], [223, 2, 0, 3]], "sent": 71}
+{"id": "vi1.1-0136", "side": "vi", "sec": "1.1", "para": 31, "kind": "prose", "text": "ai nấy đều đi qua cạnh nó.", "src": [[223, 2, 4, 30]], "sent": 71}
+{"id": "vi1.1-0137", "side": "vi", "sec": "1.1", "para": 31, "kind": "prose", "text": "Bấy giờ như thế nào?", "src": [[223, 2, 31, 51]], "sent": 72}
+{"id": "vi1.1-0138", "side": "vi", "sec": "1.1", "para": 31, "kind": "prose", "text": "Sư đáp:", "src": [[223, 3, 0, 7]], "sent": 73}
+{"id": "vi1.1-0139", "side": "vi", "sec": "1.1", "para": 32, "kind": "verse", "text": "Gió xao,", "src": [[223, 4, 0, 8]], "sent": 74}
+{"id": "vi1.1-0140", "side": "vi", "sec": "1.1", "para": 32, "kind": "verse", "text": "hoa rậm quản gì,", "src": [[223, 4, 9, 25]], "sent": 74}
+{"id": "vi1.1-0141", "side": "vi", "sec": "1.1", "para": 32, "kind": "verse", "text": "Trăng chìm tận đáy,", "src": [[223, 5, 0, 19]], "sent": 74}
+{"id": "vi1.1-0142", "side": "vi", "sec": "1.1", "para": 32, "kind": "verse", "text": "nào vì suối sâu.", "src": [[223, 5, 20, 36]], "sent": 74}
+{"id": "vi1.1-0143", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Lại hỏi:", "src": [[223, 6, 0, 8]], "sent": 75}
+{"id": "vi1.1-0144", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Quy Tông nói:", "src": [[223, 7, 0, 13]], "sent": 75}
+{"id": "vi1.1-0145", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "“Lớn tựa con mèo”,", "src": [[223, 7, 14, 32]], "sent": 75}
+{"id": "vi1.1-0146", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "đó là ý gì?", "src": [[223, 7, 33, 44]], "sent": 75}
+{"id": "vi1.1-0147", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Sư đáp:", "src": [[223, 8, 0, 7]], "sent": 76}
+{"id": "vi1.1-0148", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Miệng nói không bằng mình gặp.", "src": [[223, 9, 0, 30]], "sent": 76}
+{"id": "vi1.1-0149", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Lại hỏi:", "src": [[223, 10, 0, 8]], "sent": 77}
+{"id": "vi1.1-0150", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Trí Kiên nói:", "src": [[223, 11, 0, 13]], "sent": 77}
+{"id": "vi1.1-0151", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "“Lớn như con chó”,", "src": [[223, 11, 14, 32]], "sent": 77}
+{"id": "vi1.1-0152", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "đó là ý gì?", "src": [[223, 11, 33, 44]], "sent": 77}
+{"id": "vi1.1-0153", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Sư đáp:", "src": [[223, 12, 0, 7]], "sent": 78}
+{"id": "vi1.1-0154", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Lão ấy đã nắm được cái cơ rũ sạch lâng lâng.", "src": [[223, 13, 0, 44]], "sent": 78}
+{"id": "vi1.1-0155", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Nhưng có điều đáng tiếc.", "src": [[223, 13, 45, 58], [223, 14, 0, 10]], "sent": 79}
+{"id": "vi1.1-0156", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Lại hỏi:", "src": [[223, 15, 0, 8]], "sent": 80}
+{"id": "vi1.1-0157", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Còn ý Sư thế nào?", "src": [[223, 16, 0, 17]], "sent": 80}
+{"id": "vi1.1-0158", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Sư đáp:", "src": [[223, 17, 0, 7]], "sent": 81}
+{"id": "vi1.1-0159", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Con chó.", "src": [[223, 18, 0, 8]], "sent": 81}
+{"id": "vi1.1-0160", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Lại hỏi:", "src": [[223, 19, 0, 8]], "sent": 82}
+{"id": "vi1.1-0161", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Nam Tuyền nói:", "src": [[223, 20, 0, 14]], "sent": 82}
+{"id": "vi1.1-0162", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "“Đó là con trùng lớn”,", "src": [[223, 20, 15, 37]], "sent": 82}
+{"id": "vi1.1-0163", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "đó là ý gì?", "src": [[223, 20, 38, 49]], "sent": 82}
+{"id": "vi1.1-0164", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Sư đáp:", "src": [[223, 21, 0, 7]], "sent": 83}
+{"id": "vi1.1-0165", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Chân không chấm đất.", "src": [[223, 22, 0, 20]], "sent": 83}
+{"id": "vi1.1-0166", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Hỏi: Hương Nghiêm lầu thông Tam Tạng,", "src": [[223, 26, 0, 4], [223, 27, 0, 32]], "sent": 84}
+{"id": "vi1.1-0167", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "tại sao sự việc không hiện ra trước mắt?", "src": [[223, 27, 33, 54], [223, 28, 0, 18]], "sent": 84}
+{"id": "vi1.1-0168", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Sư đáp:", "src": [[223, 29, 0, 7]], "sent": 85}
+{"id": "vi1.1-0169", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Trường Phòng cầm gậy trúc.", "src": [[224, 0, 0, 26]], "sent": 85}
+{"id": "vi1.1-0170", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Lại hỏi:", "src": [[224, 1, 0, 8]], "sent": 86}
+{"id": "vi1.1-0171", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Nghe tiếng đánh vào trúc mà quên hết điều hiểu biết ý nghĩa thế nào?", "src": [[224, 2, 0, 59], [224, 3, 0, 8]], "sent": 86}
+{"id": "vi1.1-0172", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Sư đáp:", "src": [[224, 4, 0, 7]], "sent": 87}
+{"id": "vi1.1-0173", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Ông chài mất cái thoi dệt cửi vàng.", "src": [[224, 5, 0, 35]], "sent": 87}
+{"id": "vi1.1-0174", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Lại hỏi:", "src": [[224, 6, 0, 8]], "sent": 88}
+{"id": "vi1.1-0175", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Thế nào là Pháp thân?", "src": [[224, 7, 0, 21]], "sent": 88}
+{"id": "vi1.1-0176", "side": "vi", "sec": "1.1", "para": 33, "kind": "prose", "text": "Sư đáp:", "src": [[224, 8, 0, 7]], "sent": 89}
+{"id": "vi1.1-0177", "side": "vi", "sec": "1.1", "para": 34, "kind": "verse", "text": "Bên ao thấy một đôi,", "src": [[224, 9, 0, 20]], "sent": 90}
+{"id": "vi1.1-0178", "side": "vi", "sec": "1.1", "para": 34, "kind": "verse", "text": "Dưới trăng vui ba người.", "src": [[224, 10, 0, 24]], "sent": 90}
+{"id": "vi1.1-0179", "side": "vi", "sec": "1.1", "para": 35, "kind": "prose", "text": "Lại hỏi:", "src": [[224, 11, 0, 8]], "sent": 91}
+{"id": "vi1.1-0180", "side": "vi", "sec": "1.1", "para": 35, "kind": "prose", "text": "Pháp thân với sắc thân,", "src": [[224, 12, 0, 23]], "sent": 91}
+{"id": "vi1.1-0181", "side": "vi", "sec": "1.1", "para": 35, "kind": "prose", "text": "giống nhau hay khác nhau?", "src": [[224, 12, 24, 49]], "sent": 91}
+{"id": "vi1.1-0182", "side": "vi", "sec": "1.1", "para": 35, "kind": "prose", "text": "Sư đáp:", "src": [[224, 13, 0, 7]], "sent": 92}
+{"id": "vi1.1-0183", "side": "vi", "sec": "1.1", "para": 36, "kind": "verse", "text": "Gươm mang hiệu Long Tuyền,", "src": [[224, 14, 0, 26]], "sent": 93}
+{"id": "vi1.1-0184", "side": "vi", "sec": "1.1", "para": 36, "kind": "verse", "text": "Ngọc xưng tên hổ phách.", "src": [[224, 15, 0, 23]], "sent": 93}
+{"id": "vi1.1-0185", "side": "vi", "sec": "1.1", "para": 37, "kind": "prose", "text": "Hỏi: Phật Thế Tôn nói:", "src": [[224, 16, 0, 4], [224, 17, 0, 17]], "sent": 94}
+{"id": "vi1.1-0186", "side": "vi", "sec": "1.1", "para": 37, "kind": "prose", "text": "“Suốt bốn mươi chín năm nay,", "src": [[224, 17, 18, 46]], "sent": 94}
+{"id": "vi1.1-0187", "side": "vi", "sec": "1.1", "para": 37, "kind": "prose", "text": "ta chưa hề nói một tiếng nào”,", "src": [[224, 17, 47, 57], [224, 18, 0, 19]], "sent": 94}
+{"id": "vi1.1-0188", "side": "vi", "sec": "1.1", "para": 37, "kind": "prose", "text": "thế thì mười hai phận giáo do đâu mà có?", "src": [[224, 18, 20, 60]], "sent": 94}
+{"id": "vi1.1-0189", "side": "vi", "sec": "1.1", "para": 37, "kind": "prose", "text": "Sư đáp:", "src": [[224, 19, 0, 7]], "sent": 95}
+{"id": "vi1.1-0190", "side": "vi", "sec": "1.1", "para": 38, "kind": "verse", "text": "Kiếm vung khỏi hộp mong về lại,", "src": [[224, 20, 0, 31]], "sent": 96}
+{"id": "vi1.1-0191", "side": "vi", "sec": "1.1", "para": 38, "kind": "verse", "text": "Thuốc báu lìa bình muốn bệnh tiêu.", "src": [[224, 21, 0, 34]], "sent": 96}
+{"id": "vi1.1-0192", "side": "vi", "sec": "1.1", "para": 39, "kind": "prose", "text": "Lại hỏi:", "src": [[224, 22, 0, 8]], "sent": 97}
+{"id": "vi1.1-0193", "side": "vi", "sec": "1.1", "para": 39, "kind": "prose", "text": "Thế nào là Phật chính mình?", "src": [[224, 23, 0, 27]], "sent": 97}
+{"id": "vi1.1-0194", "side": "vi", "sec": "1.1", "para": 39, "kind": "prose", "text": "Sư đáp:", "src": [[224, 24, 0, 7]], "sent": 98}
+{"id": "vi1.1-0195", "side": "vi", "sec": "1.1", "para": 40, "kind": "verse", "text": "Không nhấp rượu bồ đào,", "src": [[224, 25, 0, 23]], "sent": 99}
+{"id": "vi1.1-0196", "side": "vi", "sec": "1.1", "para": 40, "kind": "verse", "text": "Khó tìm người đập hũ.", "src": [[224, 26, 0, 21]], "sent": 99}
+{"id": "vi1.1-0197", "side": "vi", "sec": "1.1", "para": 41, "kind": "prose", "text": "Lại hỏi:", "src": [[224, 27, 0, 8]], "sent": 100}
+{"id": "vi1.1-0198", "side": "vi", "sec": "1.1", "para": 41, "kind": "prose", "text": "Làm thế nào mà biết được?", "src": [[224, 28, 0, 25]], "sent": 100}
+{"id": "vi1.1-0199", "side": "vi", "sec": "1.1", "para": 41, "kind": "prose", "text": "Sư đáp:", "src": [[224, 29, 0, 7]], "sent": 101}
+{"id": "vi1.1-0200", "side": "vi", "sec": "1.1", "para": 42, "kind": "verse", "text": "Một đêm cùng ngủ nhà to,", "src": [[225, 0, 0, 24]], "sent": 102}
+{"id": "vi1.1-0201", "side": "vi", "sec": "1.1", "para": 42, "kind": "verse", "text": "Gặp con sông rộng chung đò cùng sang.", "src": [[225, 1, 0, 37]], "sent": 102}
+{"id": "vi1.1-0202", "side": "vi", "sec": "1.1", "para": 43, "kind": "prose", "text": "Lại hỏi:", "src": [[225, 2, 0, 8]], "sent": 103}
+{"id": "vi1.1-0203", "side": "vi", "sec": "1.1", "para": 43, "kind": "prose", "text": "– Thế nào là tâm của cổ Phật?", "src": [[225, 2, 9, 10], [225, 3, 0, 27]], "sent": 103}
+{"id": "vi1.1-0204", "side": "vi", "sec": "1.1", "para": 43, "kind": "prose", "text": "Sư đáp:", "src": [[225, 4, 0, 7]], "sent": 104}
+{"id": "vi1.1-0205", "side": "vi", "sec": "1.1", "para": 44, "kind": "verse", "text": "Đều bảo khắp thành không quốc sắc,", "src": [[225, 5, 0, 34]], "sent": 105}
+{"id": "vi1.1-0206", "side": "vi", "sec": "1.1", "para": 44, "kind": "verse", "text": "Hay đâu cửa tía có thuyền quyên.", "src": [[225, 6, 0, 32]], "sent": 105}
+{"id": "vi1.1-0207", "side": "vi", "sec": "1.1", "para": 45, "kind": "prose", "text": "Lại hỏi:", "src": [[225, 7, 0, 8]], "sent": 106}
+{"id": "vi1.1-0208", "side": "vi", "sec": "1.1", "para": 45, "kind": "prose", "text": "– Người xưa nói “tức tâm tức Phật”,", "src": [[225, 7, 9, 10], [225, 8, 0, 33]], "sent": 106}
+{"id": "vi1.1-0209", "side": "vi", "sec": "1.1", "para": 45, "kind": "prose", "text": "mà sao Phật không hiện ra trước mắt?", "src": [[225, 8, 34, 59], [225, 9, 0, 10]], "sent": 106}
+{"id": "vi1.1-0210", "side": "vi", "sec": "1.1", "para": 45, "kind": "prose", "text": "Sư đáp:", "src": [[225, 10, 0, 7]], "sent": 107}
+{"id": "vi1.1-0211", "side": "vi", "sec": "1.1", "para": 46, "kind": "verse", "text": "Mổ trai,", "src": [[225, 11, 0, 8]], "sent": 108}
+{"id": "vi1.1-0212", "side": "vi", "sec": "1.1", "para": 46, "kind": "verse", "text": "đầu vẫn khó tìm châu,", "src": [[225, 11, 9, 30]], "sent": 108}
+{"id": "vi1.1-0213", "side": "vi", "sec": "1.1", "para": 46, "kind": "verse", "text": "Mồ cá,", "src": [[225, 12, 0, 6]], "sent": 108}
+{"id": "vi1.1-0214", "side": "vi", "sec": "1.1", "para": 46, "kind": "verse", "text": "đừng mong dễ kiếm đâu.", "src": [[225, 12, 7, 29]], "sent": 108}
+{"id": "vi1.1-0215", "side": "vi", "sec": "1.1", "para": 47, "kind": "prose", "text": "Lại hỏi:", "src": [[225, 13, 0, 8]], "sent": 109}
+{"id": "vi1.1-0216", "side": "vi", "sec": "1.1", "para": 47, "kind": "prose", "text": "– Không thể dùng “tri” mà biết,", "src": [[225, 13, 9, 10], [225, 14, 0, 29]], "sent": 109}
+{"id": "vi1.1-0217", "side": "vi", "sec": "1.1", "para": 47, "kind": "prose", "text": "không thể dùng thức mà “hiểu”,", "src": [[225, 14, 30, 60]], "sent": 109}
+{"id": "vi1.1-0218", "side": "vi", "sec": "1.1", "para": 47, "kind": "prose", "text": "thế thì nên làm thế nào?", "src": [[225, 15, 0, 24]], "sent": 109}
+{"id": "vi1.1-0219", "side": "vi", "sec": "1.1", "para": 47, "kind": "prose", "text": "Sư đáp:", "src": [[225, 16, 0, 7]], "sent": 110}
+{"id": "vi1.1-0220", "side": "vi", "sec": "1.1", "para": 48, "kind": "verse", "text": "Người gỗ tìm xuống biển,", "src": [[225, 17, 0, 24]], "sent": 111}
+{"id": "vi1.1-0221", "side": "vi", "sec": "1.1", "para": 48, "kind": "verse", "text": "Ca hát khúc vô sinh.", "src": [[225, 18, 0, 20]], "sent": 111}
+{"id": "vi1.1-0222", "side": "vi", "sec": "1.1", "para": 48, "kind": "verse", "text": "Gái đá lướt mây xanh,", "src": [[225, 19, 0, 21]], "sent": 112}
+{"id": "vi1.1-0223", "side": "vi", "sec": "1.1", "para": 48, "kind": "verse", "text": "Thổi điệu buồn tất lật.", "src": [[225, 20, 0, 23]], "sent": 112}
+{"id": "vi1.1-0224", "side": "vi", "sec": "1.1", "para": 49, "kind": "prose", "text": "Lại hỏi:", "src": [[225, 21, 0, 8]], "sent": 113}
+{"id": "vi1.1-0225", "side": "vi", "sec": "1.1", "para": 49, "kind": "prose", "text": "– Thế nào là “vô thức cũng vô tri”?", "src": [[225, 21, 9, 10], [225, 22, 0, 33]], "sent": 113}
+{"id": "vi1.1-0226", "side": "vi", "sec": "1.1", "para": 49, "kind": "prose", "text": "Sư đáp:", "src": [[225, 23, 0, 7]], "sent": 114}
+{"id": "vi1.1-0227", "side": "vi", "sec": "1.1", "para": 50, "kind": "verse", "text": "Khổng Nhân chưa trình rõ,", "src": [[225, 25, 0, 25]], "sent": 115}
+{"id": "vi1.1-0228", "side": "vi", "sec": "1.1", "para": 50, "kind": "verse", "text": "Tài “thức” ngựa “truy phong”;", "src": [[225, 26, 0, 29]], "sent": 115}
+{"id": "vi1.1-0229", "side": "vi", "sec": "1.1", "para": 50, "kind": "verse", "text": "Tiết Chúc hẳn khó lòng,", "src": [[225, 27, 0, 23]], "sent": 116}
+{"id": "vi1.1-0230", "side": "vi", "sec": "1.1", "para": 50, "kind": "verse", "text": "Giỏi “tri” gươm “tiệt vũ”.", "src": [[225, 28, 0, 26]], "sent": 116}
+{"id": "vi1.1-0231", "side": "vi", "sec": "1.1", "para": 51, "kind": "prose", "text": "Lại hỏi:", "src": [[225, 29, 0, 8]], "sent": 117}
+{"id": "vi1.1-0232", "side": "vi", "sec": "1.1", "para": 51, "kind": "prose", "text": "– “Thấy sắc liền nghe tâm”,", "src": [[225, 29, 9, 10], [225, 30, 0, 25]], "sent": 117}
+{"id": "vi1.1-0233", "side": "vi", "sec": "1.1", "para": 51, "kind": "prose", "text": "ý nghĩa thế nào?", "src": [[225, 30, 26, 42]], "sent": 117}
+{"id": "vi1.1-0234", "side": "vi", "sec": "1.1", "para": 51, "kind": "prose", "text": "Sư đáp:", "src": [[226, 0, 0, 7]], "sent": 118}
+{"id": "vi1.1-0235", "side": "vi", "sec": "1.1", "para": 52, "kind": "verse", "text": "Vào nước “cởi trần” nên bỏ khố,", "src": [[226, 1, 0, 31]], "sent": 119}
+{"id": "vi1.1-0236", "side": "vi", "sec": "1.1", "para": 52, "kind": "verse", "text": "Đừng ham Hàm Đan quên ngọc đào.", "src": [[226, 2, 0, 31]], "sent": 119}
+{"id": "vi1.1-0237", "side": "vi", "sec": "1.1", "para": 53, "kind": "prose", "text": "Dám hỏi:", "src": [[226, 3, 0, 8]], "sent": 120}
+{"id": "vi1.1-0238", "side": "vi", "sec": "1.1", "para": 53, "kind": "prose", "text": "Gia phong của Thượng sĩ thế nào?", "src": [[226, 3, 9, 41]], "sent": 120}
+{"id": "vi1.1-0239", "side": "vi", "sec": "1.1", "para": 53, "kind": "prose", "text": "Sư đáp:", "src": [[226, 4, 0, 7]], "sent": 121}
+{"id": "vi1.1-0240", "side": "vi", "sec": "1.1", "para": 54, "kind": "verse", "text": "Nhàn, kêu vượn đón quả rừng,", "src": [[226, 5, 0, 28]], "sent": 122}
+{"id": "vi1.1-0241", "side": "vi", "sec": "1.1", "para": 54, "kind": "verse", "text": "Lưỡi câu cá suối,", "src": [[226, 6, 0, 17]], "sent": 122}
+{"id": "vi1.1-0242", "side": "vi", "sec": "1.1", "para": 54, "kind": "verse", "text": "xin cùng hạc tranh.", "src": [[226, 6, 18, 37]], "sent": 122}
+{"id": "vi1.1-0243", "side": "vi", "sec": "1.1", "para": 55, "kind": "prose", "text": "Lại hỏi:", "src": [[226, 7, 0, 8]], "sent": 123}
+{"id": "vi1.1-0244", "side": "vi", "sec": "1.1", "para": 55, "kind": "prose", "text": "Tổ ý và giáo ý giống nhau hay khác nhau?", "src": [[226, 8, 0, 40]], "sent": 123}
+{"id": "vi1.1-0245", "side": "vi", "sec": "1.1", "para": 55, "kind": "prose", "text": "Sư đáp:", "src": [[226, 9, 0, 7]], "sent": 124}
+{"id": "vi1.1-0246", "side": "vi", "sec": "1.1", "para": 56, "kind": "verse", "text": "Sóng, nước tuy hai chẳng cách xa,", "src": [[226, 10, 0, 33]], "sent": 125}
+{"id": "vi1.1-0247", "side": "vi", "sec": "1.1", "para": 56, "kind": "verse", "text": "Hoa dù nở,", "src": [[226, 11, 0, 10]], "sent": 125}
+{"id": "vi1.1-0248", "side": "vi", "sec": "1.1", "para": 56, "kind": "verse", "text": "nụ vẫn là hoa.", "src": [[226, 11, 11, 25]], "sent": 125}
+{"id": "vi1.1-0249", "side": "vi", "sec": "1.1", "para": 57, "kind": "prose", "text": "Lại hỏi:", "src": [[226, 12, 0, 8]], "sent": 126}
+{"id": "vi1.1-0250", "side": "vi", "sec": "1.1", "para": 57, "kind": "prose", "text": "Bồ Đề và phiền não,", "src": [[226, 13, 0, 19]], "sent": 126}
+{"id": "vi1.1-0251", "side": "vi", "sec": "1.1", "para": 57, "kind": "prose", "text": "giống nhau khác nhau thế nào?", "src": [[226, 13, 20, 49]], "sent": 126}
+{"id": "vi1.1-0252", "side": "vi", "sec": "1.1", "para": 57, "kind": "prose", "text": "Sư đáp:", "src": [[226, 14, 0, 7]], "sent": 127}
+{"id": "vi1.1-0253", "side": "vi", "sec": "1.1", "para": 58, "kind": "verse", "text": "Vị muối trong nước biển,", "src": [[226, 15, 0, 24]], "sent": 128}
+{"id": "vi1.1-0254", "side": "vi", "sec": "1.1", "para": 58, "kind": "verse", "text": "Sắc keo giữa màu xanh.", "src": [[226, 16, 0, 22]], "sent": 128}
+{"id": "vi1.1-0255", "side": "vi", "sec": "1.1", "para": 59, "kind": "prose", "text": "Lại hỏi:", "src": [[226, 17, 0, 8]], "sent": 129}
+{"id": "vi1.1-0256", "side": "vi", "sec": "1.1", "para": 59, "kind": "prose", "text": "Thế nào là nghiệp sinh tử?", "src": [[226, 18, 0, 26]], "sent": 129}
+{"id": "vi1.1-0257", "side": "vi", "sec": "1.1", "para": 59, "kind": "prose", "text": "Sư đáp:", "src": [[226, 19, 0, 7]], "sent": 130}
+{"id": "vi1.1-0258", "side": "vi", "sec": "1.1", "para": 60, "kind": "verse", "text": "Sương thu tí tách bờ lau,", "src": [[226, 20, 0, 25]], "sent": 131}
+{"id": "vi1.1-0259", "side": "vi", "sec": "1.1", "para": 60, "kind": "verse", "text": "Tuyết đêm lất phất dưới bầu trời trăng.", "src": [[226, 21, 0, 39]], "sent": 131}
+{"id": "vi1.1-0260", "side": "vi", "sec": "1.1", "para": 61, "kind": "prose", "text": "Lại hỏi:", "src": [[226, 22, 0, 8]], "sent": 132}
+{"id": "vi1.1-0261", "side": "vi", "sec": "1.1", "para": 61, "kind": "prose", "text": "Dật Đa không tu định tuệ,", "src": [[226, 23, 0, 25]], "sent": 132}
+{"id": "vi1.1-0262", "side": "vi", "sec": "1.1", "para": 61, "kind": "prose", "text": "tại sao vẫn thành Phật như thường?", "src": [[226, 23, 26, 52], [226, 24, 0, 7]], "sent": 132}
+{"id": "vi1.1-0263", "side": "vi", "sec": "1.1", "para": 61, "kind": "prose", "text": "Sư đáp:", "src": [[226, 25, 0, 7]], "sent": 133}
+{"id": "vi1.1-0264", "side": "vi", "sec": "1.1", "para": 62, "kind": "verse", "text": "Trên cây,", "src": [[226, 26, 0, 9]], "sent": 134}
+{"id": "vi1.1-0265", "side": "vi", "sec": "1.1", "para": 62, "kind": "verse", "text": "đào thắm đúng kỳ,", "src": [[226, 26, 10, 27]], "sent": 134}
+{"id": "vi1.1-0266", "side": "vi", "sec": "1.1", "para": 62, "kind": "verse", "text": "Cúc vàng bên dậu chắc gì đã xuân.", "src": [[226, 27, 0, 33]], "sent": 134}
+{"id": "vi1.1-0267", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "Lại hỏi:", "src": [[226, 28, 0, 8]], "sent": 135}
+{"id": "vi1.1-0268", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "Ngồi thiền tập định thì thế nào?", "src": [[226, 29, 0, 32]], "sent": 135}
+{"id": "vi1.1-0269", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "Sư đáp:", "src": [[227, 0, 0, 7]], "sent": 136}
+{"id": "vi1.1-0270", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "Vua chúa xuống xe chào ếch bướng.", "src": [[227, 1, 0, 33]], "sent": 136}
+{"id": "vi1.1-0271", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "Lại hỏi:", "src": [[227, 2, 0, 8]], "sent": 137}
+{"id": "vi1.1-0272", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "Không ngồi thiền tập định thì thế nào?", "src": [[227, 3, 0, 38]], "sent": 137}
+{"id": "vi1.1-0273", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "Sư đáp:", "src": [[227, 4, 0, 7]], "sent": 138}
+{"id": "vi1.1-0274", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "Thuyền Phạm Lãi sông hồ thỏa thích.", "src": [[227, 5, 0, 35]], "sent": 138}
+{"id": "vi1.1-0275", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "Hỏi: “Muốn đạt đến đường vô sinh,", "src": [[227, 6, 0, 4], [227, 7, 0, 28]], "sent": 139}
+{"id": "vi1.1-0276", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "cần biết rõ cội nguồn”.", "src": [[227, 7, 29, 52]], "sent": 139}
+{"id": "vi1.1-0277", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "Thế nào là cội nguồn?", "src": [[227, 7, 53, 60], [227, 8, 0, 13]], "sent": 140}
+{"id": "vi1.1-0278", "side": "vi", "sec": "1.1", "para": 63, "kind": "prose", "text": "Sư đáp:", "src": [[227, 9, 0, 7]], "sent": 141}
+{"id": "vi1.1-0279", "side": "vi", "sec": "1.1", "para": 64, "kind": "verse", "text": "Tìm nguồn không có cội,", "src": [[227, 10, 0, 23]], "sent": 142}
+{"id": "vi1.1-0280", "side": "vi", "sec": "1.1", "para": 64, "kind": "verse", "text": "Bám cội thấy dấu nguồn.", "src": [[227, 11, 0, 23]], "sent": 142}
+{"id": "vi1.1-0281", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Lại hỏi:", "src": [[227, 12, 0, 8]], "sent": 143}
+{"id": "vi1.1-0282", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Trong giáo lý nói:", "src": [[227, 13, 0, 18]], "sent": 143}
+{"id": "vi1.1-0283", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "“Không tức là sắc,", "src": [[227, 13, 19, 37]], "sent": 143}
+{"id": "vi1.1-0284", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "sắc tức là không”,", "src": [[227, 13, 38, 56]], "sent": 143}
+{"id": "vi1.1-0285", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "ý nghĩa thế nào?", "src": [[227, 13, 57, 64], [227, 14, 0, 8]], "sent": 143}
+{"id": "vi1.1-0286", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Sư im lặng giây lâu, hỏi:", "src": [[227, 15, 0, 25]], "sent": 144}
+{"id": "vi1.1-0287", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Đã hiểu chưa?", "src": [[227, 16, 0, 13]], "sent": 144}
+{"id": "vi1.1-0288", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Đáp lại:", "src": [[227, 17, 0, 8]], "sent": 145}
+{"id": "vi1.1-0289", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Chưa hiểu.", "src": [[227, 18, 0, 10]], "sent": 145}
+{"id": "vi1.1-0290", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Sư nói:", "src": [[227, 19, 0, 7]], "sent": 146}
+{"id": "vi1.1-0291", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Người có sắc thân không?", "src": [[227, 20, 0, 24]], "sent": 146}
+{"id": "vi1.1-0292", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Đáp lại: Có.", "src": [[227, 21, 0, 8], [227, 22, 0, 3]], "sent": 147}
+{"id": "vi1.1-0293", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Sư nói:", "src": [[227, 23, 0, 7]], "sent": 148}
+{"id": "vi1.1-0294", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Vậy sao nói “sắc tức là không”?", "src": [[227, 24, 0, 31]], "sent": 148}
+{"id": "vi1.1-0295", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Lại nói tiếp:", "src": [[227, 25, 0, 13]], "sent": 149}
+{"id": "vi1.1-0296", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Người có nhìn thấy cái “không” có trạng mạo gì không?", "src": [[227, 26, 0, 53]], "sent": 149}
+{"id": "vi1.1-0297", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Đáp lại: Không.", "src": [[227, 27, 0, 8], [227, 28, 0, 6]], "sent": 150}
+{"id": "vi1.1-0298", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Sư nói:", "src": [[227, 29, 0, 7]], "sent": 151}
+{"id": "vi1.1-0299", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Vậy sao nói “không tức là sắc”.", "src": [[227, 30, 0, 31]], "sent": 151}
+{"id": "vi1.1-0300", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Lại hỏi:", "src": [[227, 31, 0, 8]], "sent": 152}
+{"id": "vi1.1-0301", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Phạm Lãi:", "src": [[227, 32, 0, 9]], "sent": 152}
+{"id": "vi1.1-0302", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Danh sĩ nước Sở,", "src": [[227, 32, 10, 26]], "sent": 152}
+{"id": "vi1.1-0303", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "thời Xuân Thu;", "src": [[227, 32, 27, 41]], "sent": 152}
+{"id": "vi1.1-0304", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "thành công xong đi ngao du Ngũ hồ.", "src": [[227, 32, 42, 76]], "sent": 152}
+{"id": "vi1.1-0305", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Rốt cuộc là thế nào?", "src": [[228, 0, 0, 20]], "sent": 153}
+{"id": "vi1.1-0306", "side": "vi", "sec": "1.1", "para": 65, "kind": "prose", "text": "Sư nói:", "src": [[228, 1, 0, 7]], "sent": 154}
+{"id": "vi1.1-0307", "side": "vi", "sec": "1.1", "para": 66, "kind": "verse", "text": "Sắc vốn chẳng phải không,", "src": [[228, 2, 0, 25]], "sent": 155}
+{"id": "vi1.1-0308", "side": "vi", "sec": "1.1", "para": 66, "kind": "verse", "text": "Không vốn không phải sắc.", "src": [[228, 3, 0, 25]], "sent": 155}
+{"id": "vi1.1-0309", "side": "vi", "sec": "1.1", "para": 67, "kind": "prose", "text": "Môn tăng lễ tạ.", "src": [[228, 4, 0, 15]], "sent": 156}
+{"id": "vi1.1-0310", "side": "vi", "sec": "1.1", "para": 67, "kind": "prose", "text": "Sư bảo:", "src": [[228, 5, 0, 7]], "sent": 157}
+{"id": "vi1.1-0311", "side": "vi", "sec": "1.1", "para": 67, "kind": "prose", "text": "– Nghe kệ ta đây:", "src": [[228, 5, 8, 9], [228, 6, 0, 15]], "sent": 157}
+{"id": "vi1.1-0312", "side": "vi", "sec": "1.1", "para": 68, "kind": "verse", "text": "Sắc tức là không,", "src": [[228, 7, 0, 17]], "sent": 158}
+{"id": "vi1.1-0313", "side": "vi", "sec": "1.1", "para": 68, "kind": "verse", "text": "không tức sắc,", "src": [[228, 7, 18, 32]], "sent": 158}
+{"id": "vi1.1-0314", "side": "vi", "sec": "1.1", "para": 68, "kind": "verse", "text": "Ba đời chư Phật quyền biến đặt,", "src": [[228, 8, 0, 31]], "sent": 158}
+{"id": "vi1.1-0315", "side": "vi", "sec": "1.1", "para": 68, "kind": "verse", "text": "Không vốn không sắc,", "src": [[228, 9, 0, 20]], "sent": 158}
+{"id": "vi1.1-0316", "side": "vi", "sec": "1.1", "para": 68, "kind": "verse", "text": "sắc không không,", "src": [[228, 9, 21, 37]], "sent": 158}
+{"id": "vi1.1-0317", "side": "vi", "sec": "1.1", "para": 68, "kind": "verse", "text": "Thể tính sáng lầu,", "src": [[228, 10, 0, 18]], "sent": 158}
+{"id": "vi1.1-0318", "side": "vi", "sec": "1.1", "para": 68, "kind": "verse", "text": "chẳng được mất.", "src": [[228, 10, 19, 34]], "sent": 158}
+{"id": "vi1.1-0319", "side": "vi", "sec": "1.1", "para": 69, "kind": "prose", "text": "Đỗ Văn Hỷ – Huệ Chi dịch", "src": [[228, 11, 0, 24]], "sent": 159}
+{"id": "vi1.2-0001", "side": "vi", "sec": "1.2", "para": 0, "kind": "prose", "text": "TỤNG CỔ", "src": [[228, 12, 0, 7]], "sent": 1}
+{"id": "vi1.2-0002", "side": "vi", "sec": "1.2", "para": 1, "kind": "prose", "text": "Dẫn cổ:", "src": [[228, 13, 0, 7]], "sent": 2}
+{"id": "vi1.2-0003", "side": "vi", "sec": "1.2", "para": 1, "kind": "prose", "text": "Kinh Niết bàn nói:", "src": [[228, 14, 0, 18]], "sent": 2}
+{"id": "vi1.2-0004", "side": "vi", "sec": "1.2", "para": 2, "kind": "prose", "text": "Muôn vật vô thường,", "src": [[228, 15, 0, 19]], "sent": 3}
+{"id": "vi1.2-0005", "side": "vi", "sec": "1.2", "para": 3, "kind": "prose", "text": "Ấy sinh diệt pháp Sư nói:", "src": [[228, 16, 0, 17], [228, 17, 0, 7]], "sent": 4}
+{"id": "vi1.2-0006", "side": "vi", "sec": "1.2", "para": 3, "kind": "prose", "text": "Ai sinh diệt?", "src": [[228, 18, 0, 13]], "sent": 4}
+{"id": "vi1.2-0007", "side": "vi", "sec": "1.2", "para": 3, "kind": "prose", "text": "Tụng rằng:", "src": [[228, 19, 0, 10]], "sent": 5}
+{"id": "vi1.2-0008", "side": "vi", "sec": "1.2", "para": 4, "kind": "prose", "text": "Muôn vật vô thường,", "src": [[228, 20, 0, 19]], "sent": 6}
+{"id": "vi1.2-0009", "side": "vi", "sec": "1.2", "para": 4, "kind": "prose", "text": "Ấy sinh diệt pháp", "src": [[228, 21, 0, 17]], "sent": 6}
+{"id": "vi1.2-0010", "side": "vi", "sec": "1.2", "para": 5, "kind": "prose", "text": "Ba cõi mưa sa,", "src": [[228, 22, 0, 14]], "sent": 7}
+{"id": "vi1.2-0011", "side": "vi", "sec": "1.2", "para": 6, "kind": "verse", "text": "Mười phương gió táp.", "src": [[228, 23, 0, 20]], "sent": 8}
+{"id": "vi1.2-0012", "side": "vi", "sec": "1.2", "para": 6, "kind": "verse", "text": "Phàm thánh chẳng chung nơi.", "src": [[228, 24, 0, 27]], "sent": 9}
+{"id": "vi1.2-0013", "side": "vi", "sec": "1.2", "para": 6, "kind": "verse", "text": "Rắn rồng không hỗn tạp.", "src": [[228, 25, 0, 23]], "sent": 10}
+{"id": "vi1.2-0014", "side": "vi", "sec": "1.2", "para": 6, "kind": "verse", "text": "Muôn vật vô thường thảy không.", "src": [[228, 26, 0, 30]], "sent": 11}
+{"id": "vi1.2-0015", "side": "vi", "sec": "1.2", "para": 6, "kind": "verse", "text": "Sinh diệt tâm kia ai hỏi đáp?", "src": [[228, 27, 0, 29]], "sent": 12}
+{"id": "vi1.2-0016", "side": "vi", "sec": "1.2", "para": 6, "kind": "verse", "text": "Ví gặp Cồ Đàm quen cóng lạnh,", "src": [[228, 28, 0, 29]], "sent": 13}
+{"id": "vi1.2-0017", "side": "vi", "sec": "1.2", "para": 7, "kind": "prose", "text": "Tránh sao khỏi ngang hông một đạp.", "src": [[229, 0, 0, 34]], "sent": 14}
+{"id": "vi1.2-0018", "side": "vi", "sec": "1.2", "para": 7, "kind": "prose", "text": "Ôi!", "src": [[229, 1, 0, 3]], "sent": 15}
+{"id": "vi1.2-0019", "side": "vi", "sec": "1.2", "para": 7, "kind": "prose", "text": "Chưa thấy mùa xuân ấm áp Nào hay đào lý đơm bông?", "src": [[229, 2, 0, 24], [229, 3, 0, 24]], "sent": 16}
+{"id": "vi1.2-0020", "side": "vi", "sec": "1.2", "para": 8, "kind": "prose", "text": "Trúc Thiên dịch Dẫn cổ:", "src": [[229, 4, 0, 15], [229, 5, 0, 7]], "sent": 17}
+{"id": "vi1.2-0021", "side": "vi", "sec": "1.2", "para": 8, "kind": "prose", "text": "Sinh diệt diệt hết,", "src": [[229, 6, 0, 19]], "sent": 17}
+{"id": "vi1.2-0022", "side": "vi", "sec": "1.2", "para": 8, "kind": "prose", "text": "Tịch diệt là vui Sư nói:", "src": [[229, 7, 0, 16], [229, 8, 0, 7]], "sent": 17}
+{"id": "vi1.2-0023", "side": "vi", "sec": "1.2", "para": 8, "kind": "prose", "text": "Uyên Minh chau mày làm gì?", "src": [[229, 9, 0, 26]], "sent": 17}
+{"id": "vi1.2-0024", "side": "vi", "sec": "1.2", "para": 8, "kind": "prose", "text": "Tụng rằng:", "src": [[229, 10, 0, 10]], "sent": 18}
+{"id": "vi1.2-0025", "side": "vi", "sec": "1.2", "para": 8, "kind": "prose", "text": "Sinh diệt diệt hết,", "src": [[229, 11, 0, 19]], "sent": 18}
+{"id": "vi1.2-0026", "side": "vi", "sec": "1.2", "para": 8, "kind": "prose", "text": "Tịch diệt là vui", "src": [[229, 12, 0, 16]], "sent": 18}
+{"id": "vi1.2-0027", "side": "vi", "sec": "1.2", "para": 9, "kind": "verse", "text": "Chim mỏi đậu khóm lau,", "src": [[229, 13, 0, 22]], "sent": 19}
+{"id": "vi1.2-0028", "side": "vi", "sec": "1.2", "para": 9, "kind": "verse", "text": "Cá mệt chìm đáy nước.", "src": [[229, 14, 0, 21]], "sent": 19}
+{"id": "vi1.2-0029", "side": "vi", "sec": "1.2", "para": 9, "kind": "verse", "text": "Quản gì thân nhuốm đau,", "src": [[229, 15, 0, 23]], "sent": 20}
+{"id": "vi1.2-0030", "side": "vi", "sec": "1.2", "para": 10, "kind": "prose", "text": "Sợ nhọc tay chế thuốc.", "src": [[229, 16, 0, 22]], "sent": 21}
+{"id": "vi1.2-0031", "side": "vi", "sec": "1.2", "para": 11, "kind": "verse", "text": "Đừng gánh nặng vai mang,", "src": [[229, 17, 0, 24]], "sent": 22}
+{"id": "vi1.2-0032", "side": "vi", "sec": "1.2", "para": 11, "kind": "verse", "text": "Mới qua cầu “khỉ” được.", "src": [[229, 18, 0, 23]], "sent": 22}
+{"id": "vi1.2-0033", "side": "vi", "sec": "1.2", "para": 12, "kind": "prose", "text": "Về nhà chó hỏi đường,", "src": [[229, 19, 0, 21]], "sent": 23}
+{"id": "vi1.2-0034", "side": "vi", "sec": "1.2", "para": 12, "kind": "prose", "text": "Vì đâu mà lạc bước.", "src": [[229, 20, 0, 19]], "sent": 23}
+{"id": "vi1.2-0035", "side": "vi", "sec": "1.2", "para": 12, "kind": "prose", "text": "Muôn một không thể dừng,", "src": [[229, 21, 0, 24]], "sent": 24}
+{"id": "vi1.2-0036", "side": "vi", "sec": "1.2", "para": 12, "kind": "prose", "text": "Mưu kế nhìn người trước.", "src": [[229, 22, 0, 24]], "sent": 24}
+{"id": "vi1.2-0037", "side": "vi", "sec": "1.2", "para": 12, "kind": "prose", "text": "Ôi!", "src": [[229, 23, 0, 3]], "sent": 25}
+{"id": "vi1.2-0038", "side": "vi", "sec": "1.2", "para": 12, "kind": "prose", "text": "Giá chẳng mê lầm tại bến lau Khi suối Vũ Lăng sao đến được!", "src": [[229, 24, 0, 28], [229, 25, 0, 30]], "sent": 26}
+{"id": "vi1.2-0039", "side": "vi", "sec": "1.2", "para": 13, "kind": "prose", "text": "Trúc Thiên dịch.", "src": [[229, 26, 0, 16]], "sent": 27}
+{"id": "vi1.2-0040", "side": "vi", "sec": "1.2", "para": 13, "kind": "prose", "text": "Dẫn cổ:", "src": [[230, 0, 0, 7]], "sent": 28}
+{"id": "vi1.2-0041", "side": "vi", "sec": "1.2", "para": 13, "kind": "prose", "text": "Kinh Duy ma nói:", "src": [[230, 1, 0, 16]], "sent": 28}
+{"id": "vi1.2-0042", "side": "vi", "sec": "1.2", "para": 14, "kind": "prose", "text": "“Quán được thực tướng của thân thế nào,Thì quán Phật cũng như vậy”.", "src": [[230, 2, 0, 42], [230, 3, 0, 24]], "sent": 29}
+{"id": "vi1.2-0043", "side": "vi", "sec": "1.2", "para": 14, "kind": "prose", "text": "Sư nở nụ cười.", "src": [[230, 4, 0, 14]], "sent": 30}
+{"id": "vi1.2-0044", "side": "vi", "sec": "1.2", "para": 14, "kind": "prose", "text": "Tụng rằng:", "src": [[230, 5, 0, 10]], "sent": 31}
+{"id": "vi1.2-0045", "side": "vi", "sec": "1.2", "para": 14, "kind": "prose", "text": "Quán thân thực tướng,", "src": [[230, 6, 0, 21]], "sent": 31}
+{"id": "vi1.2-0046", "side": "vi", "sec": "1.2", "para": 14, "kind": "prose", "text": "Quán Phật thế thôi Tìm kim dưới đất,", "src": [[230, 7, 0, 18], [230, 8, 0, 17]], "sent": 31}
+{"id": "vi1.2-0047", "side": "vi", "sec": "1.2", "para": 14, "kind": "prose", "text": "Ngửa mặt nhìn trời.", "src": [[230, 9, 0, 19]], "sent": 31}
+{"id": "vi1.2-0048", "side": "vi", "sec": "1.2", "para": 14, "kind": "prose", "text": "Xưa kia không tấc dạ,", "src": [[230, 10, 0, 21]], "sent": 32}
+{"id": "vi1.2-0049", "side": "vi", "sec": "1.2", "para": 14, "kind": "prose", "text": "Nay lầm lỗi bời bời.", "src": [[230, 11, 0, 20]], "sent": 32}
+{"id": "vi1.2-0050", "side": "vi", "sec": "1.2", "para": 14, "kind": "prose", "text": "Chẳng trói tự tìm trói,", "src": [[230, 12, 0, 23]], "sent": 33}
+{"id": "vi1.2-0051", "side": "vi", "sec": "1.2", "para": 15, "kind": "verse", "text": "Không lôi cũng tìm lôi.", "src": [[230, 13, 0, 23]], "sent": 34}
+{"id": "vi1.2-0052", "side": "vi", "sec": "1.2", "para": 15, "kind": "verse", "text": "Rồng ngủ là rồng ngủ,", "src": [[230, 14, 0, 21]], "sent": 35}
+{"id": "vi1.2-0053", "side": "vi", "sec": "1.2", "para": 15, "kind": "verse", "text": "Hổ ngồi thực hổ ngồi.", "src": [[230, 15, 0, 21]], "sent": 35}
+{"id": "vi1.2-0054", "side": "vi", "sec": "1.2", "para": 15, "kind": "verse", "text": "Muốn biết thân và Phật,", "src": [[230, 16, 0, 23]], "sent": 36}
+{"id": "vi1.2-0055", "side": "vi", "sec": "1.2", "para": 15, "kind": "verse", "text": "Ngó sen nảy đóa tươi.", "src": [[230, 17, 0, 21]], "sent": 36}
+{"id": "vi1.2-0056", "side": "vi", "sec": "1.2", "para": 15, "kind": "verse", "text": "Gương ngọc tròn xoay nơi góc biển,", "src": [[230, 18, 0, 34]], "sent": 37}
+{"id": "vi1.2-0057", "side": "vi", "sec": "1.2", "para": 15, "kind": "verse", "text": "Chỉ do hoa mắt hóa thay dời.", "src": [[230, 19, 0, 28]], "sent": 37}
+{"id": "vi1.2-0058", "side": "vi", "sec": "1.2", "para": 16, "kind": "prose", "text": "Huệ Chi dịch Dẫn cổ:", "src": [[230, 20, 0, 12], [230, 21, 0, 7]], "sent": 38}
+{"id": "vi1.2-0059", "side": "vi", "sec": "1.2", "para": 16, "kind": "prose", "text": "Kinh Hoa nghiêm nói:", "src": [[230, 22, 0, 20]], "sent": 38}
+{"id": "vi1.2-0060", "side": "vi", "sec": "1.2", "para": 17, "kind": "verse", "text": "Mọi pháp đều không sinh,", "src": [[230, 23, 0, 24]], "sent": 39}
+{"id": "vi1.2-0061", "side": "vi", "sec": "1.2", "para": 17, "kind": "verse", "text": "Mọi pháp đều không mất.", "src": [[230, 24, 0, 23]], "sent": 39}
+{"id": "vi1.2-0062", "side": "vi", "sec": "1.2", "para": 18, "kind": "prose", "text": "Nếu thấu rõ lẽ này,", "src": [[230, 25, 0, 19]], "sent": 40}
+{"id": "vi1.2-0063", "side": "vi", "sec": "1.2", "para": 18, "kind": "prose", "text": "Phật hiện ngay trước mắt.", "src": [[230, 26, 0, 25]], "sent": 40}
+{"id": "vi1.2-0064", "side": "vi", "sec": "1.2", "para": 18, "kind": "prose", "text": "Sư nói:", "src": [[230, 27, 0, 7]], "sent": 41}
+{"id": "vi1.2-0065", "side": "vi", "sec": "1.2", "para": 19, "kind": "prose", "text": "Xem đi!", "src": [[230, 28, 0, 7]], "sent": 42}
+{"id": "vi1.2-0066", "side": "vi", "sec": "1.2", "para": 19, "kind": "prose", "text": "Xem đi!", "src": [[230, 28, 8, 15]], "sent": 43}
+{"id": "vi1.2-0067", "side": "vi", "sec": "1.2", "para": 19, "kind": "prose", "text": "Lại nói:", "src": [[230, 29, 0, 8]], "sent": 44}
+{"id": "vi1.2-0068", "side": "vi", "sec": "1.2", "para": 20, "kind": "verse", "text": "Cao giọng để im đi,", "src": [[230, 30, 0, 19]], "sent": 45}
+{"id": "vi1.2-0069", "side": "vi", "sec": "1.2", "para": 20, "kind": "verse", "text": "Bỏ bánh mà ăn bột.", "src": [[230, 31, 0, 18]], "sent": 45}
+{"id": "vi1.2-0070", "side": "vi", "sec": "1.2", "para": 21, "kind": "prose", "text": "Tụng rằng:", "src": [[231, 0, 0, 10]], "sent": 46}
+{"id": "vi1.2-0071", "side": "vi", "sec": "1.2", "para": 22, "kind": "verse", "text": "Đạo thì múa lưỡi trộ sinh linh,", "src": [[231, 1, 0, 31]], "sent": 47}
+{"id": "vi1.2-0072", "side": "vi", "sec": "1.2", "para": 22, "kind": "verse", "text": "Khắp chốn giấc say,", "src": [[231, 2, 0, 19]], "sent": 47}
+{"id": "vi1.2-0073", "side": "vi", "sec": "1.2", "para": 22, "kind": "verse", "text": "việc tự mình.", "src": [[231, 2, 20, 33]], "sent": 47}
+{"id": "vi1.2-0074", "side": "vi", "sec": "1.2", "para": 22, "kind": "verse", "text": "Chẳng kể suốt đêm còn mộng mị,", "src": [[231, 3, 0, 30]], "sent": 48}
+{"id": "vi1.2-0075", "side": "vi", "sec": "1.2", "para": 22, "kind": "verse", "text": "Lầu son chuông đã giục tàn canh.", "src": [[231, 4, 0, 32]], "sent": 48}
+{"id": "vi1.2-0076", "side": "vi", "sec": "1.2", "para": 23, "kind": "prose", "text": "Huệ Chi dịch.", "src": [[231, 5, 0, 13]], "sent": 49}
+{"id": "vi1.2-0077", "side": "vi", "sec": "1.2", "para": 23, "kind": "prose", "text": "Dẫn cổ:", "src": [[231, 6, 0, 7]], "sent": 50}
+{"id": "vi1.2-0078", "side": "vi", "sec": "1.2", "para": 23, "kind": "prose", "text": "Thiền sư Vạn Tuế.", "src": [[231, 7, 0, 17]], "sent": 50}
+{"id": "vi1.2-0079", "side": "vi", "sec": "1.2", "para": 23, "kind": "prose", "text": "Một môn tăng hỏi:", "src": [[231, 8, 0, 17]], "sent": 51}
+{"id": "vi1.2-0080", "side": "vi", "sec": "1.2", "para": 23, "kind": "prose", "text": "“Mọi người đã họp lại như mây,", "src": [[231, 8, 18, 48]], "sent": 51}
+{"id": "vi1.2-0081", "side": "vi", "sec": "1.2", "para": 23, "kind": "prose", "text": "để cùng nhau bàn luận việc gì vậy”?", "src": [[231, 8, 49, 61], [231, 9, 0, 22]], "sent": 51}
+{"id": "vi1.2-0082", "side": "vi", "sec": "1.2", "para": 23, "kind": "prose", "text": "Sư đáp:", "src": [[231, 10, 0, 7]], "sent": 52}
+{"id": "vi1.2-0083", "side": "vi", "sec": "1.2", "para": 23, "kind": "prose", "text": "“Tự phẩm thứ nhất”.", "src": [[231, 10, 8, 27]], "sent": 52}
+{"id": "vi1.2-0084", "side": "vi", "sec": "1.2", "para": 23, "kind": "prose", "text": "Sư nói:", "src": [[231, 11, 0, 7]], "sent": 53}
+{"id": "vi1.2-0085", "side": "vi", "sec": "1.2", "para": 23, "kind": "prose", "text": "Thứ nhì cũng được.", "src": [[231, 12, 0, 18]], "sent": 53}
+{"id": "vi1.2-0086", "side": "vi", "sec": "1.2", "para": 23, "kind": "prose", "text": "Tụng rằng:", "src": [[231, 13, 0, 10]], "sent": 54}
+{"id": "vi1.2-0087", "side": "vi", "sec": "1.2", "para": 24, "kind": "verse", "text": "Từ tự phẩm thứ nhất,", "src": [[231, 14, 0, 20]], "sent": 55}
+{"id": "vi1.2-0088", "side": "vi", "sec": "1.2", "para": 24, "kind": "verse", "text": "Dưới trên không thứ bậc.", "src": [[231, 15, 0, 24]], "sent": 55}
+{"id": "vi1.2-0089", "side": "vi", "sec": "1.2", "para": 24, "kind": "verse", "text": "Bậc trí chẳng thực hư,", "src": [[231, 16, 0, 22]], "sent": 56}
+{"id": "vi1.2-0090", "side": "vi", "sec": "1.2", "para": 24, "kind": "verse", "text": "Người mê sinh được mất.", "src": [[231, 17, 0, 23]], "sent": 56}
+{"id": "vi1.2-0091", "side": "vi", "sec": "1.2", "para": 24, "kind": "verse", "text": "Người gỗ múa thác chi,", "src": [[231, 18, 0, 22]], "sent": 57}
+{"id": "vi1.2-0092", "side": "vi", "sec": "1.2", "para": 24, "kind": "verse", "text": "Gái đá thổi tất lật Muốn sáng rõ ý này,", "src": [[231, 19, 0, 19], [231, 20, 0, 19]], "sent": 57}
+{"id": "vi1.2-0093", "side": "vi", "sec": "1.2", "para": 24, "kind": "verse", "text": "Bát nhã ba la mật.", "src": [[231, 21, 0, 18]], "sent": 57}
+{"id": "vi1.2-0094", "side": "vi", "sec": "1.2", "para": 25, "kind": "prose", "text": "Huệ Chi dịch.", "src": [[231, 22, 0, 13]], "sent": 58}
+{"id": "vi1.2-0095", "side": "vi", "sec": "1.2", "para": 25, "kind": "prose", "text": "Dẫn cổ:", "src": [[231, 23, 0, 7]], "sent": 59}
+{"id": "vi1.2-0096", "side": "vi", "sec": "1.2", "para": 25, "kind": "prose", "text": "Một thiền tăng hỏi trưởng Sa sầm:", "src": [[231, 24, 0, 33]], "sent": 59}
+{"id": "vi1.2-0097", "side": "vi", "sec": "1.2", "para": 25, "kind": "prose", "text": "“Con giun bị chém làm hai đoạn,", "src": [[231, 24, 34, 59], [231, 25, 0, 5]], "sent": 59}
+{"id": "vi1.2-0098", "side": "vi", "sec": "1.2", "para": 25, "kind": "prose", "text": "hai phía đều động,", "src": [[231, 25, 6, 24]], "sent": 59}
+{"id": "vi1.2-0099", "side": "vi", "sec": "1.2", "para": 25, "kind": "prose", "text": "vậy Phật tính ở phía nào?”", "src": [[231, 25, 25, 51]], "sent": 59}
+{"id": "vi1.2-0100", "side": "vi", "sec": "1.2", "para": 25, "kind": "prose", "text": "Sa nói:", "src": [[231, 25, 52, 59]], "sent": 60}
+{"id": "vi1.2-0101", "side": "vi", "sec": "1.2", "para": 25, "kind": "prose", "text": "“Động và bất động là cảnh giới nào?”", "src": [[231, 25, 60, 68], [231, 26, 0, 27]], "sent": 60}
+{"id": "vi1.2-0102", "side": "vi", "sec": "1.2", "para": 25, "kind": "prose", "text": "Sư nói:", "src": [[232, 0, 0, 7]], "sent": 61}
+{"id": "vi1.2-0103", "side": "vi", "sec": "1.2", "para": 26, "kind": "verse", "text": "Hai phía đều chẳng động,", "src": [[232, 1, 0, 24]], "sent": 62}
+{"id": "vi1.2-0104", "side": "vi", "sec": "1.2", "para": 26, "kind": "verse", "text": "Động ở phía nhà ngươi.", "src": [[232, 2, 0, 22]], "sent": 62}
+{"id": "vi1.2-0105", "side": "vi", "sec": "1.2", "para": 27, "kind": "prose", "text": "Tụng răng:", "src": [[232, 3, 0, 10]], "sent": 63}
+{"id": "vi1.2-0106", "side": "vi", "sec": "1.2", "para": 28, "kind": "verse", "text": "Chặt đứt con giun thành hai khúc,", "src": [[232, 4, 0, 33]], "sent": 64}
+{"id": "vi1.2-0107", "side": "vi", "sec": "1.2", "para": 28, "kind": "verse", "text": "Hai đầu đều động,", "src": [[232, 5, 0, 17]], "sent": 64}
+{"id": "vi1.2-0108", "side": "vi", "sec": "1.2", "para": 28, "kind": "verse", "text": "có ai ngờ.", "src": [[232, 5, 18, 28]], "sent": 64}
+{"id": "vi1.2-0109", "side": "vi", "sec": "1.2", "para": 28, "kind": "verse", "text": "Hỏi rằng tính Phật không hề biết,", "src": [[232, 6, 0, 33]], "sent": 65}
+{"id": "vi1.2-0110", "side": "vi", "sec": "1.2", "para": 28, "kind": "verse", "text": "Mổ bụng cất rùa uống phí chưa!", "src": [[232, 7, 0, 30]], "sent": 65}
+{"id": "vi1.2-0111", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Đỗ Văn Hỷ dịch Dẫn cổ:", "src": [[232, 8, 0, 14], [232, 9, 0, 7]], "sent": 66}
+{"id": "vi1.2-0112", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Thiền sư Triệu Châu.", "src": [[232, 10, 0, 20]], "sent": 66}
+{"id": "vi1.2-0113", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Có một Thiền tăng vẽ được bức chân dung của Thiền sư,", "src": [[232, 11, 0, 53]], "sent": 67}
+{"id": "vi1.2-0114", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "đem trình.", "src": [[232, 11, 54, 57], [232, 12, 0, 6]], "sent": 67}
+{"id": "vi1.2-0115", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Sư bảo:", "src": [[232, 12, 7, 14]], "sent": 68}
+{"id": "vi1.2-0116", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "“Hãy nói xem!", "src": [[232, 12, 15, 28]], "sent": 68}
+{"id": "vi1.2-0117", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Giống ta chăng?", "src": [[232, 12, 29, 44]], "sent": 69}
+{"id": "vi1.2-0118", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Không giống ta chăng?", "src": [[232, 12, 45, 66]], "sent": 70}
+{"id": "vi1.2-0119", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Nếu giống ta thì đánh chết lão tăng này đi.", "src": [[232, 13, 0, 43]], "sent": 71}
+{"id": "vi1.2-0120", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Nếu không giống,", "src": [[232, 13, 44, 60]], "sent": 72}
+{"id": "vi1.2-0121", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "thì đốt quách bức hình”.", "src": [[232, 13, 61, 68], [232, 14, 0, 16]], "sent": 72}
+{"id": "vi1.2-0122", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Thiền Tăng không trả lời được.", "src": [[232, 14, 17, 47]], "sent": 73}
+{"id": "vi1.2-0123", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Sư nói:", "src": [[232, 15, 0, 7]], "sent": 74}
+{"id": "vi1.2-0124", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Rõ là uổng công phí sức.", "src": [[232, 16, 0, 24]], "sent": 74}
+{"id": "vi1.2-0125", "side": "vi", "sec": "1.2", "para": 29, "kind": "prose", "text": "Tụng răng:", "src": [[232, 17, 0, 10]], "sent": 75}
+{"id": "vi1.2-0126", "side": "vi", "sec": "1.2", "para": 30, "kind": "verse", "text": "Mũi nhọn bút lông,", "src": [[232, 18, 0, 18]], "sent": 76}
+{"id": "vi1.2-0127", "side": "vi", "sec": "1.2", "para": 30, "kind": "verse", "text": "khuôn giấy báu,", "src": [[232, 18, 19, 34]], "sent": 76}
+{"id": "vi1.2-0128", "side": "vi", "sec": "1.2", "para": 30, "kind": "verse", "text": "“Bản lai” thân ấy vẽ cho rành.", "src": [[232, 19, 0, 30]], "sent": 76}
+{"id": "vi1.2-0129", "side": "vi", "sec": "1.2", "para": 30, "kind": "verse", "text": "Ví tha tội chết thì đem đốt,", "src": [[232, 20, 0, 28]], "sent": 77}
+{"id": "vi1.2-0130", "side": "vi", "sec": "1.2", "para": 30, "kind": "verse", "text": "Thượng giới trần gian mấy kẻ sành.", "src": [[232, 21, 0, 34]], "sent": 77}
+{"id": "vi1.2-0131", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Đỗ Văn Hỷ dịch Dẫn cổ:", "src": [[232, 22, 0, 14], [232, 23, 0, 7]], "sent": 78}
+{"id": "vi1.2-0132", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Quy Sơn gói một tấm gương gửi Ngưỡng Sơn.", "src": [[232, 24, 0, 41]], "sent": 78}
+{"id": "vi1.2-0133", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Ngưỡng Sơn lên giảng đường giơ gương lên nói:", "src": [[232, 24, 42, 56], [232, 25, 0, 30]], "sent": 79}
+{"id": "vi1.2-0134", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "“Hãy nói xem!", "src": [[232, 25, 31, 44]], "sent": 79}
+{"id": "vi1.2-0135", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Đây là gương của Quy Sơn?", "src": [[232, 25, 45, 65], [233, 0, 0, 4]], "sent": 80}
+{"id": "vi1.2-0136", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Hay gương của Ngưỡng Sơn?", "src": [[233, 0, 5, 30]], "sent": 81}
+{"id": "vi1.2-0137", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Nếu ai nói được thì ta sẽ không đập vỡ”.", "src": [[233, 0, 31, 62], [233, 1, 0, 8]], "sent": 82}
+{"id": "vi1.2-0138", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Mọi người im lặng.", "src": [[233, 1, 9, 27]], "sent": 83}
+{"id": "vi1.2-0139", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Sư bèn đập vỡ tấm gương.", "src": [[233, 1, 28, 52]], "sent": 84}
+{"id": "vi1.2-0140", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Sư nói:", "src": [[233, 2, 0, 7]], "sent": 85}
+{"id": "vi1.2-0141", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Chưa tránh khỏi cái họa Quy Sơn.", "src": [[233, 3, 0, 32]], "sent": 85}
+{"id": "vi1.2-0142", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Lại nói tiếp:", "src": [[233, 4, 0, 13]], "sent": 86}
+{"id": "vi1.2-0143", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Tham cái hạnh nhỏ mà bỏ thừa lớn.", "src": [[233, 5, 0, 33]], "sent": 86}
+{"id": "vi1.2-0144", "side": "vi", "sec": "1.2", "para": 31, "kind": "prose", "text": "Tụng rằng:", "src": [[233, 6, 0, 10]], "sent": 87}
+{"id": "vi1.2-0145", "side": "vi", "sec": "1.2", "para": 32, "kind": "verse", "text": "Phong gói trình lên một tấm gương.", "src": [[233, 7, 0, 34]], "sent": 88}
+{"id": "vi1.2-0146", "side": "vi", "sec": "1.2", "para": 32, "kind": "verse", "text": "Nhắc cho xấu đẹp đủ đôi đường.", "src": [[233, 8, 0, 30]], "sent": 89}
+{"id": "vi1.2-0147", "side": "vi", "sec": "1.2", "para": 32, "kind": "verse", "text": "Đập đi nỡ phụ người trao tặng,", "src": [[233, 9, 0, 30]], "sent": 90}
+{"id": "vi1.2-0148", "side": "vi", "sec": "1.2", "para": 32, "kind": "verse", "text": "Tự tại treo cao vẻ rõ ràng.", "src": [[233, 10, 0, 27]], "sent": 90}
+{"id": "vi1.2-0149", "side": "vi", "sec": "1.2", "para": 33, "kind": "prose", "text": "Huệ Chi dịch Dẫn cổ:", "src": [[233, 11, 0, 12], [233, 12, 0, 7]], "sent": 91}
+{"id": "vi1.2-0150", "side": "vi", "sec": "1.2", "para": 33, "kind": "prose", "text": "Lão Tử nói:", "src": [[233, 13, 0, 11]], "sent": 91}
+{"id": "vi1.2-0151", "side": "vi", "sec": "1.2", "para": 33, "kind": "prose", "text": "“Vinh nhục đều sợ như nhau” Sư nói:", "src": [[233, 13, 12, 39], [233, 14, 0, 7]], "sent": 91}
+{"id": "vi1.2-0152", "side": "vi", "sec": "1.2", "para": 34, "kind": "verse", "text": "Tay khéo vẽ nên ngàn sự vật,", "src": [[233, 15, 0, 28]], "sent": 92}
+{"id": "vi1.2-0153", "side": "vi", "sec": "1.2", "para": 34, "kind": "verse", "text": "Lòng càng thêm nẩy vạn lo âu.", "src": [[233, 16, 0, 29]], "sent": 92}
+{"id": "vi1.2-0154", "side": "vi", "sec": "1.2", "para": 35, "kind": "prose", "text": "Tụng rằng:", "src": [[233, 17, 0, 10]], "sent": 93}
+{"id": "vi1.2-0155", "side": "vi", "sec": "1.2", "para": 36, "kind": "verse", "text": "Nồng cởi áo ra,", "src": [[233, 18, 0, 15]], "sent": 94}
+{"id": "vi1.2-0156", "side": "vi", "sec": "1.2", "para": 36, "kind": "verse", "text": "lạnh khoác vô,", "src": [[233, 18, 16, 30]], "sent": 94}
+{"id": "vi1.2-0157", "side": "vi", "sec": "1.2", "para": 36, "kind": "verse", "text": "Không nồng không lạnh,", "src": [[233, 19, 0, 22]], "sent": 94}
+{"id": "vi1.2-0158", "side": "vi", "sec": "1.2", "para": 36, "kind": "verse", "text": "biết sao giờ?", "src": [[233, 19, 23, 36]], "sent": 94}
+{"id": "vi1.2-0159", "side": "vi", "sec": "1.2", "para": 36, "kind": "verse", "text": "Xe, màu liễu ngự hoa cung đấy,", "src": [[233, 20, 0, 30]], "sent": 95}
+{"id": "vi1.2-0160", "side": "vi", "sec": "1.2", "para": 36, "kind": "verse", "text": "Lọ phải tìm xuân hỏng bốn mùa.", "src": [[233, 21, 0, 30]], "sent": 95}
+{"id": "vi1.2-0161", "side": "vi", "sec": "1.2", "para": 37, "kind": "prose", "text": "Trúc Thiên dịch Dẫn cổ:", "src": [[233, 22, 0, 15], [233, 23, 0, 7]], "sent": 96}
+{"id": "vi1.2-0162", "side": "vi", "sec": "1.2", "para": 37, "kind": "prose", "text": "Lâm Tế đến thăm tháp chủ.", "src": [[233, 24, 0, 25]], "sent": 96}
+{"id": "vi1.2-0163", "side": "vi", "sec": "1.2", "para": 37, "kind": "prose", "text": "Tháp chủ hỏi:", "src": [[233, 24, 26, 39]], "sent": 97}
+{"id": "vi1.2-0164", "side": "vi", "sec": "1.2", "para": 37, "kind": "prose", "text": "“Lễ Phật trước?", "src": [[233, 24, 40, 55]], "sent": 97}
+{"id": "vi1.2-0165", "side": "vi", "sec": "1.2", "para": 37, "kind": "prose", "text": "Hay lễ tổ trước?”", "src": [[233, 24, 56, 59], [233, 25, 0, 13]], "sent": 98}
+{"id": "vi1.2-0166", "side": "vi", "sec": "1.2", "para": 37, "kind": "prose", "text": "Sư đáp:", "src": [[233, 25, 14, 21]], "sent": 99}
+{"id": "vi1.2-0167", "side": "vi", "sec": "1.2", "para": 37, "kind": "prose", "text": "“Tổ và Phật đều không lễ”.", "src": [[233, 25, 22, 48]], "sent": 99}
+{"id": "vi1.2-0168", "side": "vi", "sec": "1.2", "para": 37, "kind": "prose", "text": "Tháp chủ hỏi: “Tổ,", "src": [[233, 25, 49, 67]], "sent": 100}
+{"id": "vi1.2-0169", "side": "vi", "sec": "1.2", "para": 37, "kind": "prose", "text": "Phật với Trưởng lão có chuyện oan nghiệt gì mà không lễ?”.", "src": [[233, 26, 0, 58]], "sent": 100}
+{"id": "vi1.2-0170", "side": "vi", "sec": "1.2", "para": 37, "kind": "prose", "text": "Sư phất tay áo ra đi.", "src": [[233, 26, 59, 66], [233, 27, 0, 13]], "sent": 101}
+{"id": "vi1.2-0171", "side": "vi", "sec": "1.2", "para": 38, "kind": "prose", "text": "Sư nói:", "src": [[233, 28, 0, 7]], "sent": 102}
+{"id": "vi1.2-0172", "side": "vi", "sec": "1.2", "para": 39, "kind": "verse", "text": "Được cưỡi đầu hổ,", "src": [[233, 29, 0, 17]], "sent": 103}
+{"id": "vi1.2-0173", "side": "vi", "sec": "1.2", "para": 39, "kind": "verse", "text": "Chớ vuốt râu hùm.", "src": [[233, 30, 0, 17]], "sent": 103}
+{"id": "vi1.2-0174", "side": "vi", "sec": "1.2", "para": 40, "kind": "prose", "text": "Tụng rằng:", "src": [[234, 0, 0, 10]], "sent": 104}
+{"id": "vi1.2-0175", "side": "vi", "sec": "1.2", "para": 41, "kind": "verse", "text": "Một phen phất áo bước thong dong,", "src": [[234, 1, 0, 33]], "sent": 105}
+{"id": "vi1.2-0176", "side": "vi", "sec": "1.2", "para": 41, "kind": "verse", "text": "Tháp chủ trừng trừng,", "src": [[234, 2, 0, 21]], "sent": 105}
+{"id": "vi1.2-0177", "side": "vi", "sec": "1.2", "para": 41, "kind": "verse", "text": "giận chẳng xong Phật,", "src": [[234, 2, 22, 37], [234, 3, 0, 5]], "sent": 105}
+{"id": "vi1.2-0178", "side": "vi", "sec": "1.2", "para": 41, "kind": "verse", "text": "Tổ rốt cùng đều chẳng lễ Ngọc ngân khe sớm,", "src": [[234, 3, 6, 30], [234, 4, 0, 18]], "sent": 105}
+{"id": "vi1.2-0179", "side": "vi", "sec": "1.2", "para": 41, "kind": "verse", "text": "ánh thu trong.", "src": [[234, 4, 19, 33]], "sent": 105}
+{"id": "vi1.2-0180", "side": "vi", "sec": "1.2", "para": 42, "kind": "prose", "text": "Huệ Chi dịch Dẫn cổ:", "src": [[234, 5, 0, 12], [234, 6, 0, 7]], "sent": 106}
+{"id": "vi1.2-0181", "side": "vi", "sec": "1.2", "para": 42, "kind": "prose", "text": "Trần Tôn giả hỏi một Thiền Tăng từ đâu đến.", "src": [[234, 7, 0, 43]], "sent": 106}
+{"id": "vi1.2-0182", "side": "vi", "sec": "1.2", "para": 42, "kind": "prose", "text": "Thiền Tăng trừng mắt nhìn ông.", "src": [[234, 7, 44, 60], [234, 8, 0, 13]], "sent": 107}
+{"id": "vi1.2-0183", "side": "vi", "sec": "1.2", "para": 42, "kind": "prose", "text": "Sư nói:", "src": [[234, 9, 0, 7]], "sent": 108}
+{"id": "vi1.2-0184", "side": "vi", "sec": "1.2", "para": 43, "kind": "verse", "text": "Anh chàng lừa trước ngựa sau,", "src": [[234, 10, 0, 29]], "sent": 109}
+{"id": "vi1.2-0185", "side": "vi", "sec": "1.2", "para": 43, "kind": "verse", "text": "Nói thử một tiếng xem nào?", "src": [[234, 11, 0, 26]], "sent": 109}
+{"id": "vi1.2-0186", "side": "vi", "sec": "1.2", "para": 44, "kind": "prose", "text": "Tăng không đáp.", "src": [[234, 12, 0, 15]], "sent": 110}
+{"id": "vi1.2-0187", "side": "vi", "sec": "1.2", "para": 44, "kind": "prose", "text": "Tụng rằng:", "src": [[234, 13, 0, 10]], "sent": 111}
+{"id": "vi1.2-0188", "side": "vi", "sec": "1.2", "para": 45, "kind": "verse", "text": "Ngựa sau lừa trước đừng hùng hổ,", "src": [[234, 14, 0, 32]], "sent": 112}
+{"id": "vi1.2-0189", "side": "vi", "sec": "1.2", "para": 45, "kind": "verse", "text": "Lừa đá ngựa giày dễ biết đâu.", "src": [[234, 15, 0, 29]], "sent": 112}
+{"id": "vi1.2-0190", "side": "vi", "sec": "1.2", "para": 45, "kind": "verse", "text": "Đêm trước trong mơ người ướm hỏi:", "src": [[234, 16, 0, 33]], "sent": 113}
+{"id": "vi1.2-0191", "side": "vi", "sec": "1.2", "para": 45, "kind": "verse", "text": "Hai thầy chôn dưới một mồ sâu.", "src": [[234, 17, 0, 30]], "sent": 113}
+{"id": "vi1.2-0192", "side": "vi", "sec": "1.2", "para": 46, "kind": "prose", "text": "Trúc Thiên dịch Dẫn cổ:", "src": [[234, 18, 0, 15], [234, 19, 0, 7]], "sent": 114}
+{"id": "vi1.2-0193", "side": "vi", "sec": "1.2", "para": 46, "kind": "prose", "text": "Cảnh Thông sau về trụ trì ở Hoắc Sơn.", "src": [[234, 20, 0, 37]], "sent": 114}
+{"id": "vi1.2-0194", "side": "vi", "sec": "1.2", "para": 46, "kind": "prose", "text": "Có hành giả hỏi:", "src": [[234, 20, 38, 54]], "sent": 115}
+{"id": "vi1.2-0195", "side": "vi", "sec": "1.2", "para": 46, "kind": "prose", "text": "“Thế nào là đại ý của Phật pháp?”.", "src": [[234, 20, 55, 59], [234, 21, 0, 29]], "sent": 115}
+{"id": "vi1.2-0196", "side": "vi", "sec": "1.2", "para": 46, "kind": "prose", "text": "Sư bèn vái lạy.", "src": [[234, 21, 30, 45]], "sent": 116}
+{"id": "vi1.2-0197", "side": "vi", "sec": "1.2", "para": 46, "kind": "prose", "text": "Hành giả hỏi:", "src": [[234, 21, 46, 59]], "sent": 117}
+{"id": "vi1.2-0198", "side": "vi", "sec": "1.2", "para": 46, "kind": "prose", "text": "“Tại sao Hòa thượng lại vái lạy người tục”.", "src": [[234, 21, 60, 68], [234, 22, 0, 34]], "sent": 117}
+{"id": "vi1.2-0199", "side": "vi", "sec": "1.2", "para": 46, "kind": "prose", "text": "Sư đáp:", "src": [[234, 22, 35, 42]], "sent": 118}
+{"id": "vi1.2-0200", "side": "vi", "sec": "1.2", "para": 46, "kind": "prose", "text": "“Ngươi há không nghe nói phải tôn trọng đệ tử sao?”", "src": [[234, 22, 43, 67], [234, 23, 0, 26]], "sent": 118}
+{"id": "vi1.2-0201", "side": "vi", "sec": "1.2", "para": 46, "kind": "prose", "text": "Sư nói:", "src": [[234, 24, 0, 7]], "sent": 119}
+{"id": "vi1.2-0202", "side": "vi", "sec": "1.2", "para": 46, "kind": "prose", "text": "– Vâng dạ với vậy ư khác nhau là mấy!", "src": [[234, 24, 8, 9], [234, 25, 0, 35]], "sent": 119}
+{"id": "vi1.2-0203", "side": "vi", "sec": "1.2", "para": 47, "kind": "prose", "text": "Sư lại hỏi tiếp:", "src": [[234, 26, 0, 16]], "sent": 120}
+{"id": "vi1.2-0204", "side": "vi", "sec": "1.2", "para": 47, "kind": "prose", "text": "“Ngươi ở đâu đến đây vậy?”.", "src": [[234, 26, 17, 44]], "sent": 120}
+{"id": "vi1.2-0205", "side": "vi", "sec": "1.2", "para": 47, "kind": "prose", "text": "Thiền Tăng liền giơ tấm tọa cụ lên.", "src": [[234, 26, 45, 64], [234, 27, 0, 15]], "sent": 121}
+{"id": "vi1.2-0206", "side": "vi", "sec": "1.2", "para": 47, "kind": "prose", "text": "Sư nói:", "src": [[234, 27, 16, 23]], "sent": 122}
+{"id": "vi1.2-0207", "side": "vi", "sec": "1.2", "para": 47, "kind": "prose", "text": "“Đầu rồng đuôi rắn”.", "src": [[234, 27, 24, 44]], "sent": 122}
+{"id": "vi1.2-0208", "side": "vi", "sec": "1.2", "para": 48, "kind": "prose", "text": "Sư nói:", "src": [[234, 28, 0, 7]], "sent": 123}
+{"id": "vi1.2-0209", "side": "vi", "sec": "1.2", "para": 48, "kind": "prose", "text": "– Ánh trăng chẳng phải là sinh kế một nhà.", "src": [[234, 28, 8, 9], [234, 29, 0, 40]], "sent": 123}
+{"id": "vi1.2-0210", "side": "vi", "sec": "1.2", "para": 48, "kind": "prose", "text": "Vị hành giả lại hỏi:", "src": [[234, 30, 0, 20]], "sent": 124}
+{"id": "vi1.2-0211", "side": "vi", "sec": "1.2", "para": 48, "kind": "prose", "text": "“Thế nào là Phật?”.", "src": [[234, 30, 21, 40]], "sent": 124}
+{"id": "vi1.2-0212", "side": "vi", "sec": "1.2", "para": 48, "kind": "prose", "text": "Sư bèn đánh ông ta.", "src": [[234, 30, 41, 60]], "sent": 125}
+{"id": "vi1.2-0213", "side": "vi", "sec": "1.2", "para": 48, "kind": "prose", "text": "Ông ta cũng đánh lại.", "src": [[234, 30, 61, 64], [234, 31, 0, 17]], "sent": 126}
+{"id": "vi1.2-0214", "side": "vi", "sec": "1.2", "para": 48, "kind": "prose", "text": "Sư nói:", "src": [[234, 31, 18, 25]], "sent": 127}
+{"id": "vi1.2-0215", "side": "vi", "sec": "1.2", "para": 48, "kind": "prose", "text": "“Ngươi đánh ta là có đạo lý.", "src": [[234, 31, 26, 54]], "sent": 127}
+{"id": "vi1.2-0216", "side": "vi", "sec": "1.2", "para": 48, "kind": "prose", "text": "Ta đánh ngươi không có đạo lý”.", "src": [[234, 31, 55, 68], [234, 32, 0, 17]], "sent": 128}
+{"id": "vi1.2-0217", "side": "vi", "sec": "1.2", "para": 48, "kind": "prose", "text": "Hành giả không đáp.", "src": [[234, 32, 18, 37]], "sent": 129}
+{"id": "vi1.2-0218", "side": "vi", "sec": "1.2", "para": 48, "kind": "prose", "text": "Sư bèn bỏ ra.", "src": [[234, 32, 38, 51]], "sent": 130}

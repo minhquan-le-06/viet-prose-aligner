@@ -1,0 +1,268 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S020",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T06:06:57+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS020-0001"
+   ],
+   "pa": [
+    "viS020-0002"
+   ],
+   "dn": [
+    "viS020-0008j"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS020-0002"
+   ],
+   "pa": [
+    "viS020-0003"
+   ],
+   "dn": [
+    "viS020-0010"
+   ],
+   "dt": [
+    "viS020-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9708,
+   "dt_post": 0.9847,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS020-0003"
+   ],
+   "pa": [
+    "viS020-0004"
+   ],
+   "dn": [
+    "viS020-0011"
+   ],
+   "dt": [
+    "viS020-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9706,
+   "dt_post": 0.9823,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS020-0004"
+   ],
+   "pa": [
+    "viS020-0005"
+   ],
+   "dn": [
+    "viS020-0012"
+   ],
+   "dt": [
+    "viS020-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.966,
+   "dt_post": 0.9821,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS020-0005"
+   ],
+   "pa": [
+    "viS020-0006"
+   ],
+   "dn": [
+    "viS020-0013"
+   ],
+   "dt": [
+    "viS020-0018"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9674,
+   "dt_post": 0.9834,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS020-0001",
+  "viS020-0007",
+  "viS020-0014",
+  "viS020-0019"
+ ],
+ "edits": {},
+ "made": {
+  "viS020-0008j": {
+   "text": "GỢI BẢO NHỮNG NGƯỜI TU TÂY PHƯƠNG",
+   "from": [
+    "viS020-0008",
+    "viS020-0009"
+   ],
+   "order": [
+    7
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "join",
+   "ts": "2026-11-27T06:06:24+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS020-0001"
+      ],
+      "pa": [
+       "viS020-0002"
+      ],
+      "dn": [
+       "viS020-0008",
+       "viS020-0009"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS020-0002"
+      ],
+      "pa": [
+       "viS020-0003"
+      ],
+      "dn": [
+       "viS020-0010"
+      ],
+      "dt": [
+       "viS020-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9708,
+      "dt_post": 0.9847,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS020-0003"
+      ],
+      "pa": [
+       "viS020-0004"
+      ],
+      "dn": [
+       "viS020-0011"
+      ],
+      "dt": [
+       "viS020-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9706,
+      "dt_post": 0.9823,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS020-0004"
+      ],
+      "pa": [
+       "viS020-0005"
+      ],
+      "dn": [
+       "viS020-0012"
+      ],
+      "dt": [
+       "viS020-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.966,
+      "dt_post": 0.9821,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS020-0005"
+      ],
+      "pa": [
+       "viS020-0006"
+      ],
+      "dn": [
+       "viS020-0013"
+      ],
+      "dt": [
+       "viS020-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9674,
+      "dt_post": 0.9834,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS020-0001",
+     "viS020-0007",
+     "viS020-0014",
+     "viS020-0019"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS020-0001": "示修西方輩",
+  "zhS020-0002": "心内彌陀紫磨軀",
+  "zhS020-0003": "東西南北法身周",
+  "zhS020-0004": "長空只見孤輪月",
+  "zhS020-0005": "剎海澄澄夜漫秋",
+  "viS020-0001": "Phiên âm:",
+  "viS020-0002": "THỊ TU TÂY PHƯƠNG BỐI",
+  "viS020-0003": "Tâm nội Di Đà tử ma khu,",
+  "viS020-0004": "Đông Tây Nam Bắc pháp thân chu.",
+  "viS020-0005": "Trường không chỉ kiến cô luân nguyệt,",
+  "viS020-0006": "Sát hải trừng trừng dạ mạn thu.",
+  "viS020-0007": "Dịch nghĩa:",
+  "viS020-0008": "GỢI BẢO NHỮNG NGƯỜI TU",
+  "viS020-0009": "TÂY PHƯƠNG",
+  "viS020-0010": "Cái thân vàng cao quý nhất của Phật Di Đà ở ngay trong lòng,",
+  "viS020-0011": "Pháp thân chan hòa khắp Đông Tây Nam Bắc.",
+  "viS020-0012": "Bầu trời bát ngát chỉ nhìn thấy vừng trăng cô đơn,",
+  "viS020-0013": "Bể Phật trong suốt, đêm chuyển dài vào thu.",
+  "viS020-0014": "Dịch thơ:",
+  "viS020-0015": "Thân báu Di Đà ẩn đáy lòng,",
+  "viS020-0016": "Bốn phương, thân pháp tỏa mênh mông.",
+  "viS020-0017": "Bầu trời chỉ thấy vừng trăng quạnh,",
+  "viS020-0018": "Đêm lắng vào thu, biển Phật trong.",
+  "viS020-0019": "Huệ Chi dịch"
+ }
+}

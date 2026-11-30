@@ -1,0 +1,565 @@
+{
+ "book": "thien-uyen-tap-anh",
+ "sec": "1.12",
+ "reviewer": "phan1",
+ "updated": "2026-11-28T09:33:51+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.12-0001"
+   ],
+   "vi": [
+    "vi1.12-0001"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.12-0002"
+   ],
+   "vi": [
+    "vi1.12-0002"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.12-0003",
+    "zh1.12-0004"
+   ],
+   "vi": [
+    "vi1.12-0003"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    4,
+    3,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.12-0005",
+    "zh1.12-0006"
+   ],
+   "vi": [
+    "vi1.12-0004"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    6,
+    4,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.12-0007"
+   ],
+   "vi": [
+    "vi1.12-0005"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    7,
+    5,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.12-0008"
+   ],
+   "vi": [
+    "vi1.12-0006"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    8,
+    6,
+    3,
+    1
+   ],
+   "zh": [
+    "zh1.12-0009",
+    "zh1.12-0010",
+    "zh1.12-0011"
+   ],
+   "vi": [
+    "vi1.12-0007"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    11,
+    7,
+    4,
+    1
+   ],
+   "zh": [
+    "zh1.12-0012",
+    "zh1.12-0013",
+    "zh1.12-0014",
+    "zh1.12-0015"
+   ],
+   "vi": [
+    "vi1.12-0008"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    15,
+    8,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.12-0016"
+   ],
+   "vi": [
+    "vi1.12-0009"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    16,
+    9,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.12-0017",
+    "zh1.12-0018"
+   ],
+   "vi": [
+    "vi1.12-0010"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    18,
+    10,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.12-0019a"
+   ],
+   "vi": [
+    "vi1.12-0011"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    19,
+    11,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.12-0019b"
+   ],
+   "vi": [
+    "vi1.12-0012"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    20,
+    12,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.12-0020",
+    "zh1.12-0021a"
+   ],
+   "vi": [
+    "vi1.12-0013"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    22,
+    13,
+    1,
+    1
+   ],
+   "zh": [
+    "zh1.12-0021b"
+   ],
+   "vi": [
+    "vi1.12-0014"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    23,
+    14,
+    2,
+    1
+   ],
+   "zh": [
+    "zh1.12-0022",
+    "zh1.12-0023"
+   ],
+   "vi": [
+    "vi1.12-0015"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00"
+  },
+  {
+   "b": [
+    25,
+    15,
+    1,
+    0
+   ],
+   "zh": [
+    "zh1.12-0024"
+   ],
+   "vi": [],
+   "tag": null,
+   "op": "junk",
+   "by": "phan1",
+   "ts": "2026-11-28T09:10:39+00:00",
+   "junk": true
+  }
+ ],
+ "edits": {
+  "vi1.12-0007": "Trầm nghĩ bàn tới nguồn tâm của Phật cùng chư Tổ, các bậc thánh hiền xưa cũng không thể chê trách điều gì, huống chi là những kẻ hậu học.",
+  "vi1.12-0008": "Nay trầm muốn cùng chư tôn mỗi người đều làm một bài kệ nói ý nghĩ của mình, xem sự dụng tâm của từng người ra sao.",
+  "zh1.12-0019a": "般若真無宗",
+  "zh1.12-0019b": "人空我亦空。",
+  "zh1.12-0021a": "佛",
+  "zh1.12-0021b": "法性本來同。"
+ },
+ "splits": [
+  {
+   "id": "zh1.12-0019",
+   "parts": [
+    "zh1.12-0019a",
+    "zh1.12-0019b"
+   ]
+  },
+  {
+   "id": "zh1.12-0021",
+   "parts": [
+    "zh1.12-0021a",
+    "zh1.12-0021b"
+   ]
+  }
+ ],
+ "log": [],
+ "beads": [
+  {
+   "zh": [
+    "zh1.12-0001"
+   ],
+   "vi": [
+    "vi1.12-0001"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0002"
+   ],
+   "vi": [
+    "vi1.12-0002"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0003",
+    "zh1.12-0004"
+   ],
+   "vi": [
+    "vi1.12-0003"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0005",
+    "zh1.12-0006"
+   ],
+   "vi": [
+    "vi1.12-0004"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0007"
+   ],
+   "vi": [
+    "vi1.12-0005"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0008"
+   ],
+   "vi": [
+    "vi1.12-0006"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0009",
+    "zh1.12-0010",
+    "zh1.12-0011"
+   ],
+   "vi": [
+    "vi1.12-0007"
+   ],
+   "type": "3-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0012",
+    "zh1.12-0013",
+    "zh1.12-0014",
+    "zh1.12-0015"
+   ],
+   "vi": [
+    "vi1.12-0008"
+   ],
+   "type": "4-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0016"
+   ],
+   "vi": [
+    "vi1.12-0009"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0017",
+    "zh1.12-0018"
+   ],
+   "vi": [
+    "vi1.12-0010"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0019a"
+   ],
+   "vi": [
+    "vi1.12-0011"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0019b"
+   ],
+   "vi": [
+    "vi1.12-0012"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0020",
+    "zh1.12-0021a"
+   ],
+   "vi": [
+    "vi1.12-0013"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0021b"
+   ],
+   "vi": [
+    "vi1.12-0014"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0022",
+    "zh1.12-0023"
+   ],
+   "vi": [
+    "vi1.12-0015"
+   ],
+   "type": "2-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh1.12-0024"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": true,
+   "summary": false
+  }
+ ]
+}

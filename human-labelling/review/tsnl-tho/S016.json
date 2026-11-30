@@ -1,0 +1,140 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S016",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T06:09:30+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS016-0001"
+   ],
+   "pa": [
+    "viS016-0002"
+   ],
+   "dn": [
+    "viS016-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS016-0002"
+   ],
+   "pa": [
+    "viS016-0003"
+   ],
+   "dn": [
+    "viS016-0009"
+   ],
+   "dt": [
+    "viS016-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9474,
+   "dt_post": 0.9803,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS016-0003"
+   ],
+   "pa": [
+    "viS016-0004"
+   ],
+   "dn": [
+    "viS016-0010"
+   ],
+   "dt": [
+    "viS016-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9375,
+   "dt_post": 0.9792,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS016-0004"
+   ],
+   "pa": [
+    "viS016-0005"
+   ],
+   "dn": [
+    "viS016-0011"
+   ],
+   "dt": [
+    "viS016-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9384,
+   "dt_post": 0.9813,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS016-0005"
+   ],
+   "pa": [
+    "viS016-0006"
+   ],
+   "dn": [
+    "viS016-0012"
+   ],
+   "dt": [
+    "viS016-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9551,
+   "dt_post": 0.9862,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS016-0001",
+  "viS016-0007",
+  "viS016-0013",
+  "viS016-0018"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS016-0001": "題精舍",
+  "zhS016-0002": "踏著關頭未剎那",
+  "zhS016-0003": "縱橫放語札伽陀",
+  "zhS016-0004": "年來筆嘴無端甚",
+  "zhS016-0005": "三界如來不奈何",
+  "viS016-0001": "Phiên âm:",
+  "viS016-0002": "ĐỀ TINH XÁ",
+  "viS016-0003": "Đạp trước quan đầu vị sát na,",
+  "viS016-0004": "Tung hoành phóng ngữ trát già đà.",
+  "viS016-0005": "Niên lai bút chủy vô đoan thậm,",
+  "viS016-0006": "Tam giới Như Lai bất nại hà.",
+  "viS016-0007": "Dịch nghĩa:",
+  "viS016-0008": "ĐỀ TINH XÁ",
+  "viS016-0009": "Dẫm chân tới đầu cổng chưa được giây lát.",
+  "viS016-0010": "Buông lời dọc ngang viết nên bài kệ.",
+  "viS016-0011": "Năm gần đây ngòi bút bỗng trở nên hờ hững,",
+  "viS016-0012": "Như Lai ở ba giới cũng chả biết làm thế nào.",
+  "viS016-0013": "Dịch thơ:",
+  "viS016-0014": "Bước tới cổng chùa chửa giây phút,",
+  "viS016-0015": "Dọc ngang lời kệ viết xong ngay,",
+  "viS016-0016": "Gần đây ngòi bút thờ ơ quá,",
+  "viS016-0017": "Tam giới Như Lai cũng khó hay.",
+  "viS016-0018": "Đỗ Văn Hỷ dịch"
+ }
+}

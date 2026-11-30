@@ -1,0 +1,418 @@
+{
+ "book": "tbung",
+ "sec": "T150",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT150-0001"
+   ],
+   "pa": [
+    "viT150-0003"
+   ],
+   "dn": [
+    "viT150-0013"
+   ],
+   "dt": [
+    "viT150-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9388,
+   "dt_post": 0.9655,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT150-0002"
+   ],
+   "pa": [
+    "viT150-0004"
+   ],
+   "dn": [
+    "viT150-0014"
+   ],
+   "dt": [
+    "viT150-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9367,
+   "dt_post": 0.9597,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT150-0003"
+   ],
+   "pa": [
+    "viT150-0005"
+   ],
+   "dn": [
+    "viT150-0015"
+   ],
+   "dt": [
+    "viT150-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9342,
+   "dt_post": 0.9558,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT150-0004"
+   ],
+   "pa": [
+    "viT150-0006"
+   ],
+   "dn": [
+    "viT150-0016"
+   ],
+   "dt": [
+    "viT150-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9329,
+   "dt_post": 0.955,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT150-0005"
+   ],
+   "pa": [
+    "viT150-0007"
+   ],
+   "dn": [
+    "viT150-0017"
+   ],
+   "dt": [
+    "viT150-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9267,
+   "dt_post": 0.9574,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT150-0006"
+   ],
+   "pa": [
+    "viT150-0008"
+   ],
+   "dn": [
+    "viT150-0018"
+   ],
+   "dt": [
+    "viT150-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.918,
+   "dt_post": 0.9636,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT150-0007"
+   ],
+   "pa": [
+    "viT150-0009"
+   ],
+   "dn": [
+    "viT150-0019"
+   ],
+   "dt": [
+    "viT150-0028"
+   ],
+   "score": 0.7143,
+   "posterior": 0.9586,
+   "dn_post": 0.9168,
+   "dt_post": 0.9702,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT150-0008"
+   ],
+   "pa": [
+    "viT150-0010"
+   ],
+   "dn": [
+    "viT150-0020"
+   ],
+   "dt": [
+    "viT150-0029"
+   ],
+   "score": 0.8,
+   "posterior": 0.9886,
+   "dn_post": 0.9338,
+   "dt_post": 0.6454,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT150-0001",
+  "viT150-0011",
+  "viT150-0021",
+  "viT150-0030",
+  "viT150-0031",
+  "viT150-0002",
+  "viT150-0012"
+ ],
+ "edits": {
+  "viT150-0010": "Nhậm trọng phương tri thị đại xư."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [],
+      "pa": [
+       "viT150-0002"
+      ],
+      "dn": [
+       "viT150-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT150-0001"
+      ],
+      "pa": [
+       "viT150-0003"
+      ],
+      "dn": [
+       "viT150-0013"
+      ],
+      "dt": [
+       "viT150-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9388,
+      "dt_post": 0.9655,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT150-0002"
+      ],
+      "pa": [
+       "viT150-0004"
+      ],
+      "dn": [
+       "viT150-0014"
+      ],
+      "dt": [
+       "viT150-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9367,
+      "dt_post": 0.9597,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT150-0003"
+      ],
+      "pa": [
+       "viT150-0005"
+      ],
+      "dn": [
+       "viT150-0015"
+      ],
+      "dt": [
+       "viT150-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9342,
+      "dt_post": 0.9558,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT150-0004"
+      ],
+      "pa": [
+       "viT150-0006"
+      ],
+      "dn": [
+       "viT150-0016"
+      ],
+      "dt": [
+       "viT150-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9329,
+      "dt_post": 0.955,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT150-0005"
+      ],
+      "pa": [
+       "viT150-0007"
+      ],
+      "dn": [
+       "viT150-0017"
+      ],
+      "dt": [
+       "viT150-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9267,
+      "dt_post": 0.9574,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT150-0006"
+      ],
+      "pa": [
+       "viT150-0008"
+      ],
+      "dn": [
+       "viT150-0018"
+      ],
+      "dt": [
+       "viT150-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.918,
+      "dt_post": 0.9636,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT150-0007"
+      ],
+      "pa": [
+       "viT150-0009"
+      ],
+      "dn": [
+       "viT150-0019"
+      ],
+      "dt": [
+       "viT150-0028"
+      ],
+      "score": 0.7143,
+      "posterior": 0.9586,
+      "dn_post": 0.9168,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT150-0008"
+      ],
+      "pa": [
+       "viT150-0010"
+      ],
+      "dn": [
+       "viT150-0020"
+      ],
+      "dt": [
+       "viT150-0029"
+      ],
+      "score": 0.8,
+      "posterior": 0.9886,
+      "dn_post": 0.9338,
+      "dt_post": 0.6454,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT150-0001",
+     "viT150-0011",
+     "viT150-0021",
+     "viT150-0030",
+     "viT150-0031"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT150-0001": "往往來來閱日居",
+  "zhT150-0002": "客中二十又旬餘",
+  "zhT150-0003": "衛身健僕惟長劍",
+  "zhT150-0004": "交臂良朋有古書",
+  "zhT150-0005": "迎至禮行胥鼓舞",
+  "zhT150-0006": "生陽氣復已權輿",
+  "zhT150-0007": "途長馬快遄歸早",
+  "zhT150-0008": "任重方知是大車",
+  "viT150-0001": "Phiên âm:",
+  "viT150-0002": "NHỊ",
+  "viT150-0003": "Vãng vãng lai lai duyệt nhật cư,",
+  "viT150-0004": "Khách trung nhị thập hựu tuần dư.",
+  "viT150-0005": "Vệ thân kiện bộc duy trường kiếm,",
+  "viT150-0006": "Giao tý lương bằng hữu cổ thư.",
+  "viT150-0007": "Nghênh chí lễ hành tư cổ vũ,",
+  "viT150-0008": "Sinh dương khí phục dĩ quyền dư.",
+  "viT150-0009": "Đồ trường mã khoái xuyền qui tảo,",
+  "viT150-0010": "Nhậm trọng phương tri thị đại xư (xa).",
+  "viT150-0011": "Dịch nghĩa:",
+  "viT150-0012": "BÀI HAI",
+  "viT150-0013": "Ngày ngày cứ qua qua lại lại,",
+  "viT150-0014": "Ở nơi đất khách đã hơn hai mươi tuần.",
+  "viT150-0015": "Đây tớ khỏe để bảo vệ mình chỉ một thanh gươm dài,",
+  "viT150-0016": "Bạn tốt kết giao với tay có cuốn sách cổ.",
+  "viT150-0017": "Theo lễ đón khách, cùng cổ vũ nhau,",
+  "viT150-0018": "Khí dương đã bắt đầu sinh trở lại.",
+  "viT150-0019": "Đường dài, ngựa nhanh, mau về sớm,",
+  "viT150-0020": "Thế mới biết là xe to chở nặng.",
+  "viT150-0021": "Dịch thơ:",
+  "viT150-0022": "Lại lại đi đi suốt cả ngày,",
+  "viT150-0023": "Hai mươi tuần lẻ khách nơi đây.",
+  "viT150-0024": "Giữ mình chỉ có thanh gươm sắc,",
+  "viT150-0025": "Kết bạn từng xem quyển sách hay.",
+  "viT150-0026": "Đón khách chuyện trò đều thỏa thích,",
+  "viT150-0027": "Sinh dương ấm áp đã vần xoay.",
+  "viT150-0028": "Đường trường vó ngựa, mau quay bước,",
+  "viT150-0029": "Chở nặng xe to mới biết tay.",
+  "viT150-0030": "Trần Văn Giáp dịch",
+  "viT150-0031": "Phụ tuyển:"
+ }
+}

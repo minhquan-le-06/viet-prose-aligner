@@ -1,0 +1,235 @@
+{"key": "judge:0", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:2", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu thông tin về việc 'ở nhà nghỉ ngơi' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:3", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu từ 'các' trước 'môn đệ' và không đề cập 'cửa phụ'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:4", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý 'có một vị sư hỏi' một cách tương ứng.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:5", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu tên người (Nhâm Hạnh) và phần 'Bạch' không có trong văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:6", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý 'sống chết là việc lớn' một cách tương ứng.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:7", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, giữ nguyên ý và từ ngữ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:8", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trôi chảy, giữ nguyên ý của văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:9", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý tương tự, chỉ khác về cách diễn đạt và cấu trúc câu.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:10", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:11", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu ý 'dù bay cùng nhau cũng chẳng sao' từ văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:12", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế tương ứng, dịch thoáng và giữ nguyên ý chính.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:13", "out": "{\"label\": \"ok\", \"reason\": \"Dịch đúng, chỉ thay đổi cách diễn đạt cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:14", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế dịch tương ứng, chỉ khác biệt về cách diễn đạt\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:15", "out": "{\"label\": \"OK\", \"reason\": \"Hai vế đều hỏi về tính đúng đắn của lời nói.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:17", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý tương đồng, chỉ khác về cách diễn đạt và cấu trúc câu.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:18", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế dịch tương ứng, giữ nguyên nghĩa và phong cách văn cổ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:19", "out": "{\"label\": \"ok\", \"reason\": \"Dịch thoáng, đổi 'lại nói' thành 'nói tiếp' vẫn đúng nghĩa.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:20", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu mệnh đề 'tức là' và phần nghi vấn không có trong Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:21", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế tương ứng, dịch thoáng và trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:22", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, giữ nguyên ý và cấu trúc câu.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:23", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần 'mắt bọ ngô' và 'tôn giả đáp' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:24", "out": "{\"label\": \"ADDITION\", \"reason\": \"Bản Việt thêm 'mắt sâu bọ' và 'Lại hỏi:' không có trong văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:25", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu ý 'được vào chỗ cốt yếu' từ văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:26", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần 'Bò trên vết ngứa chẳng phải là vết ngứa khác' và 'Vậy thì làm sao gọi được là thân Pháp thanh tịnh?'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:27", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu 'khe nứt' và 'con bò' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:28", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần 'thầy nói' và không trọn vẹn ý của câu Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:29", "out": "{\"label\": \"ADDITION\", \"reason\": \"Thêm 'pháp thân' không có trong văn Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:30", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế tương ứng, dịch thoáng và trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:31", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu ý 'vốn dĩ chẳng có gì' và không trọn vẹn nghĩa so với bản Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:32", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu từ 'bẩn' và 'tổng' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:33", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế dịch đều diễn đạt nghĩa tương đồng, chỉ khác biệt về từ ngữ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:34", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, giữ nguyên ý và phong cách câu hỏi\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:35", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt nghĩa 'hỏi thêm' một cách tương đương.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:36", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:37", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi cấu trúc câu cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:38", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý nghĩa tương đương, chỉ khác biệt về từ ngữ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:39", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:40", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'ngân vang' và 'tàn' từ câu Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:41", "out": "{\"label\": \"OK\", \"reason\": \"Dịch trung thành, chỉ thay đổi từ ngữ cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:42", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần giải thích về 'ý chỉ' của Nam Tuyền và kết thúc không đầy đủ\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:43", "out": "{\"label\": \"ADDITION\", \"reason\": \"Bản Việt thêm nội dung không có trong văn Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:44", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần 'và đi ra' không có trong văn Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:45", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi cách diễn đạt cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:46", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi chút từ ngữ cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:47", "out": "{\"label\": \"ok\", \"reason\": \"Cả hai vế đều diễn đạt ý tương đồng, chỉ khác về cách diễn đạt và trật tự từ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:48", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:49", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu nội dung chính của văn Hán, thêm nội dung không có trong Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:50", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'tiếng gầm của sư tử thực sự khác hẳn với tiếng kêu của loài linh dương hoang'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:51", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, giữ nguyên ý và phong cách câu ngắn gọn.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:52", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý 'ai hiểu nổi' hoặc 'ai giảng rõ'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:53", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'cười lớn' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:54", "out": "{\"label\": \"ADDITION\", \"reason\": \"Bản Việt thêm ý 'Môn tăng vái' không có trong văn Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:55", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi cách diễn đạt cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:56", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu phần cuối của câu hỏi và đáp án của sư.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:57", "out": "{\"label\": \"ok\", \"reason\": \"Cả hai vế đều diễn đạt ý tương đồng, chỉ khác về cách diễn đạt và trật tự từ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:58", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần trả lời của vị sư và một số chi tiết trong câu hỏi\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:59", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:60", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu phần 'cũng chẳng sao' và 'dưới khe sâu thẳm' từ bản Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:61", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:62", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu ý 'sống như thế nào' từ vế Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:63", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:64", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý tương đồng, chỉ khác biệt về cách diễn đạt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:65", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:66", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế tương ứng, dịch trôi chảy\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:67", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu nội dung 'đáng tiếc khi Sư Tiến Vân phải sống cuộc đời như vậy' và phần cuối 'Sư đáp:' không khớp với văn bản Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:68", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu từ 'kia' trong bản dịch Việt so với bản dịch máy và văn bản Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:69", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:70", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế tương ứng, dịch đúng và trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:71", "out": "{\"label\": \"ok\", \"reason\": \"Dịch đúng, chỉ thay đổi cách diễn đạt cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:73", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu phần '漁父失金梭進云' và không hoàn chỉnh ý của câu hỏi đầu\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:74", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều hỏi về khái niệm Pháp thân, nghĩa tương đương.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:75", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:76", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu số lượng 'hai' và dùng 'đôi' thay cho 'người'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:77", "out": "{\"label\": \"ok\", \"reason\": \"Cả hai vế đều diễn đạt ý tương tự, chỉ khác về cách sắp xếp từ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:78", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:79", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế tương ứng, dịch thoáng và trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:80", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều hỏi về sự giống và khác nhau.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:81", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:82", "out": "{\"label\": \"ok\", \"reason\": \"Dịch đúng, chỉ thay đổi cách gọi tên và thêm chữ 'hiệu' thay cho 'tên'.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:83", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi cấu trúc câu cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:84", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế tương ứng, dịch trôi chảy\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:85", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'khí tức bùng phát' và 'mở nắp bình để căn bệnh tan biến'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:86", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế dịch có nghĩa tương đương, chỉ khác về cách diễn đạt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:87", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:88", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi từ 'bồ đào' thay vì 'nho' cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:89", "out": "{\"label\": \"ok\", \"reason\": \"Cả hai vế đều diễn đạt ý tương tự, chỉ khác biệt về từ ngữ và cách diễn đạt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:90", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu các phần 'Tiến Vân' và 'Thầy nói' so với văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:91", "out": "{\"label\": \"OK\", \"reason\": \"Dịch thoáng, giữ nguyên ý chính và trôi chảy hơn.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:92", "out": "{\"label\": \"ADDITION\", \"reason\": \"Bản Việt thêm nội dung 'Lại hỏi:' không có trong văn Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:93", "out": "{\"label\": \"ADDITION\", \"reason\": \"Bản Việt thêm ý 'Mổ trai, đầu vẫn khó tìm châu, Mồ cá, đừng mong dễ kiếm đâu' không có trong văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:94", "out": "{\"label\": \"ok\", \"reason\": \"Dịch đúng, chỉ thay từ “trí tuệ” bằng “tri” và thêm dấu ngoặc kép.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:95", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay từ 'trí tuệ' bằng 'thức' và 'nhận biết' bằng 'hiểu'.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:96", "out": "{\"label\": \"ADDITION\", \"reason\": \"Bản Việt thêm ý 'Ca hát khúc vô sinh' và 'Thổi điệu buồn tất lật' không có trong văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:97", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu nội dung chính của vế Hán, chỉ đề cập tên riêng không rõ nghĩa.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:98", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu nhiều nội dung quan trọng từ văn Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:99", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều hỏi về phong cách gia đình của người Thượng sĩ, nghĩa tương đương.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:100", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:101", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trôi chảy, giữ nguyên ý chính của câu Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:102", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'lười' và 'dẫn' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:103", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu nội dung về 'khác nhau' và 'một thứ duy nhất' từ bản Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:104", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều đề cập đến Bồ Đề và phiền não, thứ tự không ảnh hưởng đến nghĩa chung.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:105", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'sao' ở cuối câu so với bản Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:106", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:107", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Hán và Việt không tương ứng, sai cặp\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:108", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'trong' và 'như' trong dịch Việt\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:109", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:110", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế dịch tương ứng, chỉ thay đổi thứ tự từ để trôi chảy hơn.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:111", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:112", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trôi chảy, giữ nguyên ý và hình ảnh của câu Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:113", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu phần giải thích lý do Dật Đa thành Phật\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:114", "out": "{\"label\": \"ok\", \"reason\": \"Bản dịch Việt đúng nghĩa và tương ứng với văn Hán, chỉ thay đổi cách diễn đạt cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:115", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'đấu' trong bản dịch Việt\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:116", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần đáp lại câu hỏi 'Thế nào là cội nguồn?'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:118", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế dịch đều diễn đạt nghĩa tương đồng, chỉ khác biệt nhỏ về từ ngữ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:119", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu nội dung 'không có nguồn gốc nào' từ văn Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:120", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt nghĩa tương đương, chỉ khác biệt về cách diễn đạt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:121", "out": "{\"label\": \"ok\", \"reason\": \"Dịch đúng, thêm phần hỏi để trôi chảy\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:122", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Hán và vế Việt không tương ứng\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:123", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:124", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'không đâu' từ bản dịch máy\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:125", "out": "{\"label\": \"ok\", \"reason\": \"Dịch đúng, thêm chữ 'nói' để trôi chảy hơn.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:126", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản dịch Việt thiếu phần 'hãy vào mây đi' từ văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:127", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều dịch đúng và tương ứng với nhau.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:128", "out": "{\"label\": \"ok\", \"reason\": \"Dịch đúng, thêm chữ 'nói' để trôi chảy hơn.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:129", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế dịch đều diễn đạt đúng ý của câu Hán, chỉ khác biệt về cách diễn đạt trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:130", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý 'lại nói rằng' một cách tương đương.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:131", "out": "{\"label\": \"OK\", \"reason\": \"Dịch trôi chảy, giữ nguyên ý và tên riêng\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:132", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt nghĩa 'Không' một cách tương ứng.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:133", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều dịch đúng từ '師' thành 'Sư' hoặc 'Thầy'.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:134", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán, nội dung không liên quan.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:135", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Hán và vế Việt không tương ứng, nội dung hoàn toàn khác nhau.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:136", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần giải thích về 'sắc tức là không, không tức sắc' và ý nghĩa của 'ba đời chư Phật quyền biến đặt'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:137", "out": "{\"label\": \"OK\", \"reason\": \"Dịch trung thành, chỉ thay đổi từ ngữ cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:138", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không phải là bản dịch của vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:140", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế tương ứng, dịch thoáng và đúng nghĩa.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:141", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý 'tất cả các hiện tượng đều vô thường' một cách tương đồng.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:142", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi cách sắp xếp từ\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:143", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế hoàn toàn tương ứng, không thiếu hay thêm ý.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:144", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều dịch đúng từ '頌曰' thành 'Tụng rằng' hoặc 'Kinh ca rằng'.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:145", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý 'tất cả các hiện tượng đều vô thường' một cách tương đồng.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:146", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý 'quy luật sinh diệt' một cách ngắn gọn, tương ứng với nhau.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:147", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn tả mưa rơi trên ba cõi, chỉ khác biệt về từ ngữ\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:148", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi từ 'thổi vi vu' thành 'gió táp' cho phù hợp.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:149", "out": "{\"label\": \"ok\", \"reason\": \"Dịch thoáng, giữ nguyên nghĩa của câu Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:150", "out": "{\"label\": \"ok\", \"reason\": \"Cả hai vế đều diễn đạt nghĩa tương tự, chỉ khác biệt về cách sắp xếp từ và dùng từ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:151", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi từ ngữ cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:152", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi thứ tự từ để trôi chảy hơn.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:153", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, tên riêng có thể khác nhau\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:154", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'thở hổn hển' và 'chẳng thể bước tiếp' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:155", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu mệnh đề 'giơ tay lên' từ văn Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:156", "out": "{\"label\": \"ADDITION\", \"reason\": \"Bản Việt thêm nội dung không có trong văn Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:157", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản dịch Việt thiếu nhiều ý như 'sinh diệt đã tận', 'con chim ngu dốt', 'con cá bị mắc kẹt', 'dựng kế hoạch từ trước'...\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:158", "out": "{\"label\": \"ADDITION\", \"reason\": \"Bản Việt thêm phần 'Mưu kế nhìn người trước' không có trong văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:159", "out": "{\"label\": \"ok\", \"reason\": \"Dịch đúng, tên kinh được dịch khác nhưng vẫn tương ứng.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:160", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi cấu trúc câu cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:161", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn tả hành động cười của thầy, chỉ khác biệt về từ ngữ\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:162", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu nội dung chính của câu Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:163", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế dịch tương ứng, chỉ khác biệt về cách diễn đạt từ ngữ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:164", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu ý 'cũng vậy' và không trọn vẹn ý nghĩa\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:165", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu các ý 'cầu kim rơi xuống đất' và 'vẫn còn mong được ràng buộc' từ văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:166", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi chút từ ngữ cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:167", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế hoàn toàn tương ứng, dịch đúng nghĩa và trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:168", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần ăn bánh, uống súp và câu tụng trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:169", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:170", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu tên nhân vật và một phần ngữ cảnh trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:171", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu từ 'tôn vinh' và tên 'Vạn Tuế' không khớp với 'Vạn Thọ'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:172", "out": "{\"label\": \"ok\", \"reason\": \"Dịch đúng, chỉ thay đổi từ 'môn tăng' thay vì 'tu sĩ' và thêm 'một' để trôi chảy hơn.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:173", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu phần 'hạng hai cũng xứng đáng được ca ngợi' từ bản Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:174", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'không có gì sánh kịp' từ bản Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:175", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, giữ nguyên ý và phong cách văn học.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:176", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu từ 'mất' trong câu dịch Việt, không trọn vẹn ý Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:177", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu từ 'vươn' và 'cành' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:179", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần trả lời của thầy và nội dung liên quan đến 'động với không động là cảnh giới gì'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:182", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, giữ nguyên nghĩa và phong cách văn cổ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:183", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế dịch đều diễn đạt nghĩa tương đương, chỉ khác biệt về từ ngữ trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:184", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:185", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn tả việc chặt con giun đất thành hai đoạn, nghĩa tương đồng.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:186", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần 'có ai biết được' từ câu Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:187", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu nội dung chính của câu Hán về việc 'khắc ruột giấu sáu rùa' và 'trình sư'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:188", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần 'vị sư ấy im lặng, nói rằng tất cả đều là uổng công mà thôi' và 'tán ngợi mặt trời'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:189", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:190", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi cấu trúc câu cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:191", "out": "{\"label\": \"ADDITION\", \"reason\": \"Bản Việt thêm nội dung không có trong văn Hán như 'Đỗ Văn Hỷ dịch Dẫn cổ' và 'Ngưỡng Sơn lên giảng đường giơ gương lên nói'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:192", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu nội dung chính của câu Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:193", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu các ý về 'người nói', 'phá vỡ sự im lặng', và 'đường hẹp hòi' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:194", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu nhiều nội dung quan trọng từ văn Hán như '寶鏡緘封' và '清光自在懸'\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:195", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trôi chảy, giữ nguyên ý và thêm từ 'càng' để nhấn mạnh.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:196", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều dịch đúng từ '頌曰' thành 'Tán rằng' hoặc 'Tụng rằng'.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:197", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu phần 'lạnh thì mặc áo' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:198", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu phần 'không nóng' và 'ai mà biết được' từ vế Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:199", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán, nội dung không liên quan.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:200", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu mệnh đề 'nói rằng' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:201", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu ý 'cúng dường' và 'trước hết' so với bản Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:202", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'trước hết phải' và 'tôn kính' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:203", "out": "{\"label\": \"ok\", \"reason\": \"Dịch đúng, 'Sư đáp' tương đương 'Thầy nói' trong ngữ cảnh.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:204", "out": "{\"label\": \"ok\", \"reason\": \"Dịch đúng nghĩa, chỉ thay đổi cách diễn đạt cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:205", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'ngày' trong vế Việt so với vế Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:206", "out": "{\"label\": \"ok\", \"reason\": \"Dịch trung thành, chỉ thay đổi chút ngôn từ cho trôi chảy.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:207", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:208", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'đến đầu cùng' và 'rốt cùng đều chẳng lễ' trong bản dịch Việt.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:209", "out": "{\"label\": \"ADDITION\", \"reason\": \"Bản Việt thêm nội dung 'Anh chàng lừa trước ngựa sau, Nói thử một tiếng xem nào?' không có trong văn Hán.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:210", "out": "{\"label\": \"OMISSION\", \"reason\": \"Thiếu ý 'đừng cố chống đối' và 'làm sao mà sống nổi' từ văn Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:211", "out": "{\"label\": \"ok\", \"reason\": \"Hai vế đều diễn đạt ý giống nhau, chỉ khác biệt nhỏ về từ ngữ.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:212", "out": "{\"label\": \"OMISSION\", \"reason\": \"Bản Việt thiếu nhiều phần quan trọng trong văn Hán như 'đầu rồng, đuôi rắn', 'bóng trăng không phải một nhà', và phần cuối về 'hỏi Phật là gì'.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:213", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:214", "out": "{\"label\": \"MISSING\", \"reason\": \"Hai vế không tương ứng, nội dung hoàn toàn khác nhau.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:215", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:216", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:220", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Hán và vế Việt không tương ứng, không có nội dung liên quan.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:221", "out": "{\"label\": \"MISSING\", \"reason\": \"Hai vế không tương ứng, nội dung hoàn toàn khác nhau.\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "judge:222", "out": "{\"label\": \"MISSING\", \"reason\": \"Vế Việt không tương ứng với vế Hán\"}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:0", "out": "{\n  \"ends\": [0, 2, 4],\n  \"labels\": [\"OMISSION\", \"OMISSION\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:1", "out": "{\n  \"ends\": [1, 2, 3, 4, 4],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:2", "out": "{\n  \"ends\": [1, 2, 4, 4, 9, 10, 11],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:3", "out": "{\n  \"ends\": [1, 2, 4, 5, 6, 7, 9, 10, 11, 15, 17, 18, 21, 25, 27, 30, 32, 35, 37, 39, 39, 39, 39, 39],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:4", "out": "{\n  \"ends\": [1, 2, 3, 4, 4, 5],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:5", "out": "{\n  \"ends\": [0, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 21, 21, 21, 21, 21, 21],\n  \"labels\": [\"OMISSION\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:6", "out": "{\n  \"ends\": [1, 2, 4, 5, 7, 9, 16, 17, 24, 30, 33, 36, 37, 38, 38, 38, 38, 38, 38],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:7", "out": "{\n  \"ends\": [4, 4, 10, 10, 10, 16, 16, 16, 16],\n  \"labels\": [\"ok\", \"OMISSION\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:8", "out": "{\n  \"ends\": [1, 2, 4, 8, 9, 10],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:9", "out": "{\n  \"ends\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 19],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:10", "out": "{\n  \"ends\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:11", "out": "{\n  \"ends\": [1, 5, 5, 9, 9, 13, 16, 19, 22, 22],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:12", "out": "{\n  \"ends\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:13", "out": "{\n  \"ends\": [1, 2, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 24, 24],\n  \"labels\": [\"OMISSION\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ADDITION\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:14", "out": "{\n  \"ends\": [1, 2],\n  \"labels\": [\"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:15", "out": "{\n  \"ends\": [1, 2, 3, 4, 14, 14],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"OMISSION\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:16", "out": "{\n  \"ends\": [0, 2, 6, 7, 7, 8],\n  \"labels\": [\"OMISSION\", \"OMISSION\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:17", "out": "{\n  \"ends\": [1, 2, 3, 6, 7, 13, 16, 23, 29, 31, 33],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:18", "out": "{\n  \"ends\": [1, 2, 5, 10, 11],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:19", "out": "{\n  \"ends\": [1, 10, 13, 14, 16, 16],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:20", "out": "{\n  \"ends\": [6, 6, 13, 13, 15, 15, 15, 15, 23, 23, 23, 33, 33, 33, 41, 41, 45, 45],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:21", "out": "{\n  \"ends\": [2, 2, 2, 6, 2, 11, 12, 18, 22, 22, 22, 24, 27],\n  \"labels\": [\"ok\", \"OMISSION\", \"OMISSION\", \"ok\", \"OMISSION\", \"ok\", \"ok\", \"ok\", \"OMISSION\", \"ok\", \"OMISSION\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}
+{"key": "region:22", "out": "{\n  \"ends\": [12, 19, 20, 21, 22, 23, 23, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24],\n  \"labels\": [\"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\", \"ok\"]\n}", "engine": "vllm:Qwen/Qwen3-14B-AWQ"}

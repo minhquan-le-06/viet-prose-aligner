@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T091",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:40:26+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT091-0001"
+   ],
+   "pa": [
+    "viT091-0002"
+   ],
+   "dn": [
+    "viT091-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT091-0002"
+   ],
+   "pa": [
+    "viT091-0003"
+   ],
+   "dn": [
+    "viT091-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9778,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT091-0003"
+   ],
+   "pa": [
+    "viT091-0004"
+   ],
+   "dn": [
+    "viT091-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9653,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT091-0004"
+   ],
+   "pa": [
+    "viT091-0005"
+   ],
+   "dn": [
+    "viT091-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9449,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT091-0005"
+   ],
+   "pa": [
+    "viT091-0006"
+   ],
+   "dn": [
+    "viT091-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9323,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT091-0006"
+   ],
+   "pa": [
+    "viT091-0007"
+   ],
+   "dn": [
+    "viT091-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9248,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT091-0007"
+   ],
+   "pa": [
+    "viT091-0008"
+   ],
+   "dn": [
+    "viT091-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9159,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT091-0008"
+   ],
+   "pa": [
+    "viT091-0009"
+   ],
+   "dn": [
+    "viT091-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9181,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT091-0009"
+   ],
+   "pa": [
+    "viT091-0010"
+   ],
+   "dn": [
+    "viT091-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9355,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT091-0001",
+  "viT091-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT091-0001": "生年自述",
+  "zhT091-0002": "戊子重逢戊子生",
+  "zhT091-0003": "春正月紀甲寅正",
+  "zhT091-0004": "天心聖德相符驗",
+  "zhT091-0005": "物理人情自著明",
+  "zhT091-0006": "小往大來知泰長",
+  "zhT091-0007": "尊光卑裕保謙亨",
+  "zhT091-0008": "新年再喜迎新福",
+  "zhT091-0009": "好好優游樂太平",
+  "viT091-0001": "- Phiên am:",
+  "viT091-0002": "SINH NIÊN TỰ THUẬT",
+  "viT091-0003": "Mậu tý trùng phùng Mậu tý sinh,",
+  "viT091-0004": "Xuân chinh nguyệt kỷ Giáp dần chinh.",
+  "viT091-0005": "Thiên tâm thánh đức tương phù nghiệm,",
+  "viT091-0006": "Vật lý nhân tình tự trứ minh.",
+  "viT091-0007": "Tiểu vãng đại lai trí Thái trưởng,",
+  "viT091-0008": "Tôn quang ty dụ bảo Khiêm hanh.",
+  "viT091-0009": "Tân niên tái hỷ nghênh tân phúc,",
+  "viT091-0010": "Hảo hảo ưu du lạc thái bình.",
+  "viT091-0011": "Dịch nghĩa:",
+  "viT091-0012": "TỰ THUẬT NHÂN NĂM SINH",
+  "viT091-0013": "Ta sinh năm Mậu tý, năm nay lại là năm Mậu tý,",
+  "viT091-0014": "Mùa xuân tháng Giêng lại đúng là tháng Giáp dần.",
+  "viT091-0015": "Đức vua hợp với lòng trời đã có chứng nghiệm,",
+  "viT091-0016": "Tình người lý vật tự tỏ rõ.",
+  "viT091-0017": "Nhỏ đi, lớn lại, biết rằng đạo Thái đang phát triển,",
+  "viT091-0018": "Cao mà sáng, thấp mà đủ đầy, giữ lấy đức hanh quẻ Khiêm.",
+  "viT091-0019": "Năm mới lại mừng đón phúc mới,",
+  "viT091-0020": "Thong dong thư thái vui cảnh thái bình."
+ }
+}

@@ -1,0 +1,783 @@
+{
+ "book": "tbung",
+ "sec": "T134",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT134-0001"
+   ],
+   "pa": [
+    "viT134-0002"
+   ],
+   "dn": [
+    "viT134-0013"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT134-0002"
+   ],
+   "pa": [
+    "viT134-0003"
+   ],
+   "dn": [
+    "viT134-0014j"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT134-0003"
+   ],
+   "pa": [
+    "viT134-0004"
+   ],
+   "dn": [
+    "viT134-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9374,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT134-0004"
+   ],
+   "pa": [
+    "viT134-0005"
+   ],
+   "dn": [
+    "viT134-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9135,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT134-0005"
+   ],
+   "pa": [
+    "viT134-0006"
+   ],
+   "dn": [
+    "viT134-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8948,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT134-0006"
+   ],
+   "pa": [
+    "viT134-0007"
+   ],
+   "dn": [
+    "viT134-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8925,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT134-0007"
+   ],
+   "pa": [
+    "viT134-0008"
+   ],
+   "dn": [
+    "viT134-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9127,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT134-0008"
+   ],
+   "pa": [
+    "viT134-0009"
+   ],
+   "dn": [
+    "viT134-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9245,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT134-0009"
+   ],
+   "pa": [
+    "viT134-0010"
+   ],
+   "dn": [
+    "viT134-0022"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8639,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT134-0010"
+   ],
+   "pa": [
+    "viT134-0011"
+   ],
+   "dn": [
+    "viT134-0023"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.7875,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT134-0001",
+  "viT134-0012",
+  "viT134-0024",
+  "viT134-0025",
+  "viT134-0048",
+  "viT134-0049",
+  "viT134-0050",
+  "viT134-0071",
+  "viT134-0026",
+  "viT134-0027",
+  "viT134-0028",
+  "viT134-0029",
+  "viT134-0030",
+  "viT134-0031",
+  "viT134-0032",
+  "viT134-0033",
+  "viT134-0034",
+  "viT134-0035",
+  "viT134-0036",
+  "viT134-0037",
+  "viT134-0038",
+  "viT134-0039",
+  "viT134-0040",
+  "viT134-0041",
+  "viT134-0042",
+  "viT134-0043",
+  "viT134-0044",
+  "viT134-0045",
+  "viT134-0046",
+  "viT134-0047",
+  "viT134-0051",
+  "viT134-0052",
+  "viT134-0053",
+  "viT134-0054",
+  "viT134-0055",
+  "viT134-0056",
+  "viT134-0057",
+  "viT134-0058",
+  "viT134-0059",
+  "viT134-0060",
+  "viT134-0061",
+  "viT134-0062",
+  "viT134-0063",
+  "viT134-0064",
+  "viT134-0065",
+  "viT134-0066",
+  "viT134-0067",
+  "viT134-0068",
+  "viT134-0069",
+  "viT134-0070"
+ ],
+ "edits": {},
+ "made": {
+  "viT134-0014j": {
+   "text": "(Sông này ở trạm Lôi Cảng, huyện Vọng Giang, phủ An Khánh)",
+   "from": [
+    "viT134-0014",
+    "viT134-0015"
+   ],
+   "order": [
+    13
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT134-0001",
+       "zhT134-0002"
+      ],
+      "pa": [
+       "viT134-0002",
+       "viT134-0003"
+      ],
+      "dn": [
+       "viT134-0013",
+       "viT134-0014",
+       "viT134-0015"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0003"
+      ],
+      "pa": [
+       "viT134-0004"
+      ],
+      "dn": [
+       "viT134-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9374,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0004"
+      ],
+      "pa": [
+       "viT134-0005"
+      ],
+      "dn": [
+       "viT134-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9135,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0005"
+      ],
+      "pa": [
+       "viT134-0006"
+      ],
+      "dn": [
+       "viT134-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8948,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0006"
+      ],
+      "pa": [
+       "viT134-0007"
+      ],
+      "dn": [
+       "viT134-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8925,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0007"
+      ],
+      "pa": [
+       "viT134-0008"
+      ],
+      "dn": [
+       "viT134-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9127,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0008"
+      ],
+      "pa": [
+       "viT134-0009"
+      ],
+      "dn": [
+       "viT134-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9245,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0009"
+      ],
+      "pa": [
+       "viT134-0010"
+      ],
+      "dn": [
+       "viT134-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8639,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0010"
+      ],
+      "pa": [
+       "viT134-0011"
+      ],
+      "dn": [
+       "viT134-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.7875,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT134-0001",
+     "viT134-0012",
+     "viT134-0024",
+     "viT134-0025",
+     "viT134-0048",
+     "viT134-0049",
+     "viT134-0050",
+     "viT134-0071",
+     "viT134-0026",
+     "viT134-0027",
+     "viT134-0028",
+     "viT134-0029",
+     "viT134-0030",
+     "viT134-0031",
+     "viT134-0032",
+     "viT134-0033",
+     "viT134-0034",
+     "viT134-0035",
+     "viT134-0036",
+     "viT134-0037",
+     "viT134-0038",
+     "viT134-0039",
+     "viT134-0040",
+     "viT134-0041",
+     "viT134-0042",
+     "viT134-0043",
+     "viT134-0044",
+     "viT134-0045",
+     "viT134-0046",
+     "viT134-0047",
+     "viT134-0051",
+     "viT134-0052",
+     "viT134-0053",
+     "viT134-0054",
+     "viT134-0055",
+     "viT134-0056",
+     "viT134-0057",
+     "viT134-0058",
+     "viT134-0059",
+     "viT134-0060",
+     "viT134-0061",
+     "viT134-0062",
+     "viT134-0063",
+     "viT134-0064",
+     "viT134-0065",
+     "viT134-0066",
+     "viT134-0067",
+     "viT134-0068",
+     "viT134-0069",
+     "viT134-0070"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  },
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT134-0001"
+      ],
+      "pa": [
+       "viT134-0002"
+      ],
+      "dn": [
+       "viT134-0013"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0002"
+      ],
+      "pa": [
+       "viT134-0003"
+      ],
+      "dn": [
+       "viT134-0014",
+       "viT134-0015"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0003"
+      ],
+      "pa": [
+       "viT134-0004"
+      ],
+      "dn": [
+       "viT134-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9374,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0004"
+      ],
+      "pa": [
+       "viT134-0005"
+      ],
+      "dn": [
+       "viT134-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9135,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0005"
+      ],
+      "pa": [
+       "viT134-0006"
+      ],
+      "dn": [
+       "viT134-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8948,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0006"
+      ],
+      "pa": [
+       "viT134-0007"
+      ],
+      "dn": [
+       "viT134-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8925,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0007"
+      ],
+      "pa": [
+       "viT134-0008"
+      ],
+      "dn": [
+       "viT134-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9127,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0008"
+      ],
+      "pa": [
+       "viT134-0009"
+      ],
+      "dn": [
+       "viT134-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9245,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0009"
+      ],
+      "pa": [
+       "viT134-0010"
+      ],
+      "dn": [
+       "viT134-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8639,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT134-0010"
+      ],
+      "pa": [
+       "viT134-0011"
+      ],
+      "dn": [
+       "viT134-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.7875,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT134-0001",
+     "viT134-0012",
+     "viT134-0024",
+     "viT134-0025",
+     "viT134-0048",
+     "viT134-0049",
+     "viT134-0050",
+     "viT134-0071",
+     "viT134-0026",
+     "viT134-0027",
+     "viT134-0028",
+     "viT134-0029",
+     "viT134-0030",
+     "viT134-0031",
+     "viT134-0032",
+     "viT134-0033",
+     "viT134-0034",
+     "viT134-0035",
+     "viT134-0036",
+     "viT134-0037",
+     "viT134-0038",
+     "viT134-0039",
+     "viT134-0040",
+     "viT134-0041",
+     "viT134-0042",
+     "viT134-0043",
+     "viT134-0044",
+     "viT134-0045",
+     "viT134-0046",
+     "viT134-0047",
+     "viT134-0051",
+     "viT134-0052",
+     "viT134-0053",
+     "viT134-0054",
+     "viT134-0055",
+     "viT134-0056",
+     "viT134-0057",
+     "viT134-0058",
+     "viT134-0059",
+     "viT134-0060",
+     "viT134-0061",
+     "viT134-0062",
+     "viT134-0063",
+     "viT134-0064",
+     "viT134-0065",
+     "viT134-0066",
+     "viT134-0067",
+     "viT134-0068",
+     "viT134-0069",
+     "viT134-0070"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT134-0001": "望江曉發",
+  "zhT134-0002": "在安慶府望江縣雷港驛",
+  "zhT134-0003": "一統山河一統同",
+  "zhT134-0004": "望江曉發望江中",
+  "zhT134-0005": "三竿檣掛三竿日",
+  "zhT134-0006": "萬斛舟乘萬斛風",
+  "zhT134-0007": "天意順人人意順",
+  "zhT134-0008": "水程通使使程通",
+  "zhT134-0009": "從安慶路有安慶",
+  "zhT134-0010": "五色雲低五色紅",
+  "viT134-0001": "Phiên âm:",
+  "viT134-0002": "VỌNG GIANG HIỂU PHÁT",
+  "viT134-0003": "(Tại An Khánh phủ, Vọng Giang huyện, Lôi Cảng dịch)",
+  "viT134-0004": "Nhất thống sơn hà nhất thống đồng,",
+  "viT134-0005": "Vọng Giang hiểu phát vọng giang trung.",
+  "viT134-0006": "Tam can tường quải tam can nhật,",
+  "viT134-0007": "Vạn hộc chu thừa vạn hộc phong.",
+  "viT134-0008": "Thiên ý thuận nhân nhân ý thuận,",
+  "viT134-0009": "Thủy trình thông sứ sứ trình thông.",
+  "viT134-0010": "Tòng An Khánh lộ hữu an khánh,",
+  "viT134-0011": "Ngũ sắc vân đê ngũ sắc hồng.",
+  "viT134-0012": "Dịch nghĩa:",
+  "viT134-0013": "BUỔI SÁNG RA ĐI TỪ VỌNG GIANG",
+  "viT134-0014": "(Sông này ở trạm Lôi Cảng, huyện Vọng",
+  "viT134-0015": "Giang, phủ An Khánh)",
+  "viT134-0016": "Nhất thống non sông, nhất thống cả,",
+  "viT134-0017": "Buổi sớm ra đi từ Vọng Giang ngắm lòng sông.",
+  "viT134-0018": "Cột buồm dài ba sào treo dưới bóng mặt trời lên cao ba sào.",
+  "viT134-0019": "Thuyền to chở muôn học gặp sức gió to đẩy được muôn học.",
+  "viT134-0020": "Ý trời chiều người, ý người cũng thuận,",
+  "viT134-0021": "Đường thủy tiện cho sứ giả nên đường sứ giả đi được thông.",
+  "viT134-0022": "Đi theo đường An Khánh, được bình an phúc khánh,",
+  "viT134-0023": "Mây năm sắc bao trùm, năm sắc rực rỡ.",
+  "viT134-0024": "VĂN THO THÁNH TIẾT KHÁNH HA THI TÁP",
+  "viT134-0025": "(Tập thơ chúc mừng vạn thọ thánh tiết)",
+  "viT134-0026": "Trong các tập thơ đi sứ còn lại, cụm thơ chúc thọ vua Minh mang nhiều tên khác nhau.",
+  "viT134-0027": "Phùng Khắc Khoan trong Mai lĩnh sứ hoa thi tập đặt cho cụm thơ một cái tên khá dài:",
+  "viT134-0028": "An Nam kỳ mục Phùng",
+  "viT134-0029": "Khắc Khoan vạn bái vạn chúc hạ thiên triều hoàng đế vạn thọ tiết thi",
+  "viT134-0030": "(Thơ của kỳ mục nước An Nam là Phùng Khắc Khoan muôn lạy, muôn chúc mừng tiết vạn thọ của thiên triều hoàng đế).",
+  "viT134-0031": "Thiếu bảo,",
+  "viT134-0032": "Thượng thư bộ Lại là Trương Vị của triều Minh, khi dâng thơ chúc thọ này lên vua Minh, thì gọi cụm thơ này là Vạn thọ thi tập (Tập thơ",
+  "viT134-0033": "Vạn thọ).",
+  "viT134-0034": "Lý Túy Quang, sứ Triều Tiên khi viết Tựa cho cụm thơ này để rõ:",
+  "viT134-0035": "An Nam sứ thần vạn thọ thánh tiết khánh hạ thi tập tự (Bài Tựa tập thơ mừng vạn thọ thánh tiết của sứ thần An Nam)...",
+  "viT134-0036": "Dựa vào bản in bài Tựa từ Hàn Quốc đem về, phù hợp với bản chép tay cùng tác phẩm của ta, lấy tên tập thơ là:",
+  "viT134-0037": "Vạn thọ thánh tiết khánh hạ thi tập",
+  "viT134-0038": "(Tập thơ mừng vạn thọ thánh tiết) là thỏa đáng.",
+  "viT134-0039": "Số bài của tập thơ có sách đề 30 bài, có sách đề 31 bài, có lẽ sách đề 35 bài, không hề trùng nhau mới là số chuẩn.",
+  "viT134-0040": "Phân trích tuyển chỉ chọn 5 bài, để độc giả qua thơ mà thấy được phần nào tính chất đặc thù của văn chương bang giao nước",
+  "viT134-0041": "Việt, trong bối cảnh văn hóa của các nước đồng văn khu vực Đông",
+  "viT134-0042": "Bắc Á thời trung đại.",
+  "viT134-0043": "Ngoài ra, trích thêm bài Tựa tập thơ của Lý",
+  "viT134-0044": "Túy Quang để trước phần tuyển tác phẩm.",
+  "viT134-0045": "Còn đoạn văn chép việc",
+  "viT134-0046": "Trương Vị dâng tập thơ này lên vua Minh thì để ở Phụ tuyển sau phần tuyển thơ.",
+  "viT134-0047": "Phụ tuyển:",
+  "viT134-0048": "AN NAM SỨ THẦN VẠN THỌ THÁNH TIẾT",
+  "viT134-0049": "KHÁNH HẠ THI TẬP TỰ",
+  "viT134-0050": "(Bài tựa tập thơ chúc mừng Vạn thọ thánh tiết của sứ thần An Nam)",
+  "viT134-0051": "Lý Túy Quang",
+  "viT134-0052": "Trong khoảng trời đất có cái khí tinh anh trong lành, hoặc chung đúc vào vật, hoặc chung đúc vào người.",
+  "viT134-0053": "Cái khí ấy chung đúc đầy rẫy khắp nơi, ắt sinh ra nhân tài tuấn tú kỳ dị, không chỉ ở nơi gần mà cả ở nơi xa, không chỉ phú cho muôn vật mà còn phú cho người.",
+  "viT134-0054": "Tôi nghe Giao Châu là nơi cực nam, có nhiều vật báu vàng ngọc, ngà voi, sừng tê.",
+  "viT134-0055": "Là vì cái khí tinh anh trong lành đặc biệt chung đúc vào nơi ấy cho nên ắt sẽ có bậc dị nhân sinh ra ở đấy, há chỉ có vật báu mà thôi đâu.",
+  "viT134-0056": "Nay sứ thần Phùng công, đầu tóc bạc phơ, thân hình gầy guộc, tuổi bảy mươi mà vẻ mặt còn trẻ, đi đường xa phải qua phiên dịch ba lần mà chân không mỏi, xem lễ minh đình, triều cống thượng quốc.",
+  "viT134-0057": "Ông có làm ba mươi mốt bài thơ mừng tiết Vạn thọ, tán tụng phô bày, ý tứ hồn hậu, khác gì nhả ngọc phun châu, ròn rã tiếng vàng tiếng ngọc, thế há chẳng gọi là dị nhân sao?",
+  "viT134-0058": "Ôi!",
+  "viT134-0059": "Mặt trời tỏa rạng giữa trời, đấng thánh nhân trị vì ngôi báu, ân huệ ra khắp bốn biển, uy thanh chấn động chín cõi, mênh mông vòi vọi, hơn cả đời thịnh triều Chu, thế cho nên trĩ trắng hiện điểm lành, người già mến đức lớn.",
+  "viT134-0060": "Nay ngài tới đây cũng chưa rõ trời quả thực không có gió lớn, biển quả thực không nổi ba đào như đời Thành Chu xưa kia.",
+  "viT134-0061": "Như thế thì ngài tức là bậc già thời cổ và thơ ngài làm ra còn tốt lành hơn dâng bạch trí nhiều.",
+  "viT134-0062": "Thời cổ có chức Thái sử chuyên đi lượm phong dao để phổ vào đàn hát.",
+  "viT134-0063": "Biết đâu thơ ngài lại chẳng được nhạc quan biên chép để tỏ rõ nền thịnh trị muôn đời của Trung Quốc.",
+  "viT134-0064": "Kẻ bất tài này sinh ở phương Đông, được tiếp chuyện ngài, được xem thơ ngài, bàng hoàng như cưỡi xe mây ngựa gió, thần hồn chơi nơi biển lửa, chân bước đến chỗ cột đồng, thật may mắn lắm, đâu dám vì không sành văn chương mà chối từ.",
+  "viT134-0065": "Vậy làm bài tựa này.",
+  "viT134-0066": "Niên hiệu Vạn Lịch, năm Đinh dậu (1597), hạ tuần,",
+  "viT134-0067": "Quốc sứ",
+  "viT134-0068": "Triều Tiên,",
+  "viT134-0069": "Hình bộ Tào tham tán, tên là Lý Túy Quang, hiệu là Chi",
+  "viT134-0070": "Phong đạo nhân làm bài tựa.",
+  "viT134-0071": "Bùi Duy Tân dịch"
+ }
+}

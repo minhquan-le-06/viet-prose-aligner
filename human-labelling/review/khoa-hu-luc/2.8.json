@@ -1,0 +1,356 @@
+{
+ "book": "khoa-hu-luc",
+ "sec": "2.8",
+ "reviewer": "phan1",
+ "updated": "2026-11-30T06:01:40+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.8-0001"
+   ],
+   "vi": [
+    "vi2.8-0001"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  },
+  {
+   "b": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "zh": [
+    "zh2.8-0002"
+   ],
+   "vi": [],
+   "tag": "OMISSION",
+   "op": "tag",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  },
+  {
+   "b": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.8-0003"
+   ],
+   "vi": [
+    "vi2.8-0002a"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  },
+  {
+   "b": [
+    3,
+    2,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.8-0004"
+   ],
+   "vi": [
+    "vi2.8-0002b"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  },
+  {
+   "b": [
+    4,
+    3,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.8-0005"
+   ],
+   "vi": [
+    "vi2.8-0002c",
+    "vi2.8-0003"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  },
+  {
+   "b": [
+    5,
+    5,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.8-0006"
+   ],
+   "vi": [
+    "vi2.8-0004"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  }
+ ],
+ "edits": {
+  "vi2.8-0002a": "Tôi nay theo Phật sinh lòng vui mừng,",
+  "vi2.8-0002b": "Sớm hôm thành kính sám hối nguyên nhân của lỗi lầm.",
+  "vi2.8-0002c": "Mong"
+ },
+ "splits": [
+  {
+   "id": "vi2.8-0002",
+   "parts": [
+    "vi2.8-0002a",
+    "vi2.8-0002b",
+    "vi2.8-0002c"
+   ]
+  }
+ ],
+ "log": [
+  {
+   "ts": "2026-11-30T06:01:40+00:00",
+   "reviewer": "phan1",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.8-0001"
+      ],
+      "vi": [
+       "vi2.8-0001"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     },
+     {
+      "b": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "zh": [
+       "zh2.8-0002"
+      ],
+      "vi": [],
+      "tag": "OMISSION",
+      "op": "tag",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     },
+     {
+      "b": [
+       2,
+       1,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.8-0003"
+      ],
+      "vi": [
+       "vi2.8-0002a"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     },
+     {
+      "b": [
+       3,
+       2,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.8-0004"
+      ],
+      "vi": [
+       "vi2.8-0002b"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     },
+     {
+      "b": [
+       4,
+       3,
+       1,
+       2
+      ],
+      "zh": [
+       "zh2.8-0005"
+      ],
+      "vi": [
+       "vi2.8-0002c",
+       "vi2.8-0003"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     },
+     {
+      "b": [
+       5,
+       5,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.8-0006"
+      ],
+      "vi": [
+       "vi2.8-0004"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.8-0002a": "Tôi nay theo Phật sinh lòng vui mừng,",
+     "vi2.8-0002b": "Sớm hôm thành kính sám hối nguyên nhân của lỗi lầm.",
+     "vi2.8-0002c": "Mong"
+    },
+    "splits": [
+     {
+      "id": "vi2.8-0002",
+      "parts": [
+       "vi2.8-0002a",
+       "vi2.8-0002b",
+       "vi2.8-0002c"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh2.8-0001"
+   ],
+   "vi": [
+    "vi2.8-0001"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.8-0002"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": "OMISSION",
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.8-0003"
+   ],
+   "vi": [
+    "vi2.8-0002a"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.8-0004"
+   ],
+   "vi": [
+    "vi2.8-0002b"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.8-0005"
+   ],
+   "vi": [
+    "vi2.8-0002c",
+    "vi2.8-0003"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.8-0006"
+   ],
+   "vi": [
+    "vi2.8-0004"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}

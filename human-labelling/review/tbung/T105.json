@@ -1,0 +1,562 @@
+{
+ "book": "tbung",
+ "sec": "T105",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:24:33+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT105-0001"
+   ],
+   "pa": [
+    "viT105-0002"
+   ],
+   "dn": [
+    "viT105-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT105-0002"
+   ],
+   "pa": [
+    "viT105-0003"
+   ],
+   "dn": [
+    "viT105-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9536,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT105-0003"
+   ],
+   "pa": [
+    "viT105-0004"
+   ],
+   "dn": [
+    "viT105-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9326,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT105-0004"
+   ],
+   "pa": [
+    "viT105-0005"
+   ],
+   "dn": [
+    "viT105-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.8836,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT105-0005"
+   ],
+   "pa": [
+    "viT105-0006"
+   ],
+   "dn": [
+    "viT105-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8391,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT105-0006"
+   ],
+   "pa": [
+    "viT105-0007"
+   ],
+   "dn": [
+    "viT105-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.6792,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT105-0007"
+   ],
+   "pa": [
+    "viT105-0008"
+   ],
+   "dn": [
+    "viT105-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.1761,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT105-0008"
+   ],
+   "pa": [
+    "viT105-0009"
+   ],
+   "dn": [
+    "viT105-0024"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.6721,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT105-0009"
+   ],
+   "pa": [
+    "viT105-0010"
+   ],
+   "dn": [
+    "viT105-0025"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.6877,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT105-0001",
+  "viT105-0011",
+  "viT105-0018",
+  "viT105-0019",
+  "viT105-0021",
+  "viT105-0022",
+  "viT105-0023"
+ ],
+ "edits": {
+  "viT105-0005": "Thân thượng nhiễm thành Đài lệnh cúc,",
+  "viT105-0020": "Được Kinh Thi tán dương là “ra khỏi hang vắng dời lên cây cao”"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:22:25+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT105-0001"
+      ],
+      "pa": [
+       "viT105-0002"
+      ],
+      "dn": [
+       "viT105-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0002"
+      ],
+      "pa": [
+       "viT105-0003"
+      ],
+      "dn": [
+       "viT105-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9536,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0003"
+      ],
+      "pa": [
+       "viT105-0004"
+      ],
+      "dn": [
+       "viT105-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9326,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0004"
+      ],
+      "pa": [
+       "viT105-0005"
+      ],
+      "dn": [
+       "viT105-0015"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8836,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0005"
+      ],
+      "pa": [
+       "viT105-0006"
+      ],
+      "dn": [
+       "viT105-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8391,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0006"
+      ],
+      "pa": [
+       "viT105-0007"
+      ],
+      "dn": [
+       "viT105-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6792,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0007"
+      ],
+      "pa": [
+       "viT105-0008"
+      ],
+      "dn": [
+       "viT105-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.1761,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0008"
+      ],
+      "pa": [
+       "viT105-0009"
+      ],
+      "dn": [
+       "viT105-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6721,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0009"
+      ],
+      "pa": [
+       "viT105-0010"
+      ],
+      "dn": [
+       "viT105-0025"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.6877,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT105-0001",
+     "viT105-0011",
+     "viT105-0018",
+     "viT105-0019",
+     "viT105-0021",
+     "viT105-0022",
+     "viT105-0023"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:24:19+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT105-0001"
+      ],
+      "pa": [
+       "viT105-0002"
+      ],
+      "dn": [
+       "viT105-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0002"
+      ],
+      "pa": [
+       "viT105-0003"
+      ],
+      "dn": [
+       "viT105-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9536,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0003"
+      ],
+      "pa": [
+       "viT105-0004"
+      ],
+      "dn": [
+       "viT105-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9326,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0004"
+      ],
+      "pa": [
+       "viT105-0005"
+      ],
+      "dn": [
+       "viT105-0015"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8836,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0005"
+      ],
+      "pa": [
+       "viT105-0006"
+      ],
+      "dn": [
+       "viT105-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8391,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0006"
+      ],
+      "pa": [
+       "viT105-0007"
+      ],
+      "dn": [
+       "viT105-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6792,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0007"
+      ],
+      "pa": [
+       "viT105-0008"
+      ],
+      "dn": [
+       "viT105-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.1761,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0008"
+      ],
+      "pa": [
+       "viT105-0009"
+      ],
+      "dn": [
+       "viT105-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6721,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT105-0009"
+      ],
+      "pa": [
+       "viT105-0010"
+      ],
+      "dn": [
+       "viT105-0025"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.6877,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT105-0001",
+     "viT105-0011",
+     "viT105-0018",
+     "viT105-0019",
+     "viT105-0021",
+     "viT105-0022",
+     "viT105-0023"
+    ],
+    "edits": {
+     "viT105-0005": "Thân thượng nhiễm thành Đài lệnh cúc,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT105-0001": "黃鳥",
+  "zhT105-0002": "金衣公子玉其相",
+  "zhT105-0003": "楚楚坤裳色正黄",
+  "zhT105-0004": "身上染成陶令菊",
+  "zhT105-0005": "舌端吹弄女媧簧",
+  "zhT105-0006": "于丘知止孔稱美",
+  "zhT105-0007": "出谷遷喬詩贊揚",
+  "zhT105-0008": "二月皇都春色好",
+  "zhT105-0009": "英聲飛入御堤楊",
+  "viT105-0001": "Phiên âm:",
+  "viT105-0002": "HOÀNG ĐIỂU",
+  "viT105-0003": "Kim y công tử ngọc kỳ tương,",
+  "viT105-0004": "Sở sở khôn thường sắc chính hoàng.",
+  "viT105-0005": "Thân thượng nhiễm thành Đài lệnh cúc.",
+  "viT105-0006": "Thiệt đoan xuy lộng Nữ Oa hoàng.",
+  "viT105-0007": "Vu khâu tri chỉ Khổng xưng mỹ,",
+  "viT105-0008": "Xuất cốc thiên kiều Thi tán dương.",
+  "viT105-0009": "Nhị nguyệt hoàng đô xuân sắc hảo,",
+  "viT105-0010": "Anh thanh phi nhập ngự đê dương.",
+  "viT105-0011": "Dịch nghĩa:",
+  "viT105-0012": "CHIM HOÀNG OANH",
+  "viT105-0013": "Vị công tử áo vàng chải chuốt như ngọc,",
+  "viT105-0014": "Cái xiêm quẻ khôn màu vàng rạng rỡ.",
+  "viT105-0015": "Trên mình nhuộm thành màu hoa cúc của quan lệnh họ Đào,",
+  "viT105-0016": "Đầu lưỡi thổi điệu khèn của thần Nữ Oa.",
+  "viT105-0017": "Được Khổng Tử khen ngợi “đậu ở góc gò là biết chỗ đậu”,",
+  "viT105-0018": "Chim hoàng oanh: loài chim sắc vàng.",
+  "viT105-0019": "Kinh Thi có thơ Hoàng điểu.",
+  "viT105-0020": "Vị công tử áo vàng: biệt hiệu của chim hoàng oanh.",
+  "viT105-0021": "Cái xiêm quẻ khôn: hào Lục nhị trong quẻ Khôn của Kinh Dịch có câu: “hoàng thường nguyên cát” (màu xiêm vàng là điềm rất tốt lành).",
+  "viT105-0022": "Ý nói hào",
+  "viT105-0023": "Lục nhị ở quẻ khôn có tính nhu thuận, trung chính, để ví với kẻ bề tôi phục vụ nhà vua hết lòng thì mọi việc tốt lành. textbf{Được Kinh Thi tán dương là “ra khỏi hang vắng dời lên cây cao”.",
+  "viT105-0024": "Sắc xuân tháng hai ở hoàng đô tốt đẹp,",
+  "viT105-0025": "Tiếng hót ríu rít bay tới cây dương liễu trên bờ đê trong vườn"
+ }
+}

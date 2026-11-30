@@ -1,0 +1,140 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S002",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T09:10:26+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS002-0001"
+   ],
+   "pa": [
+    "viS002-0002"
+   ],
+   "dn": [
+    "viS002-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS002-0002"
+   ],
+   "pa": [
+    "viS002-0003"
+   ],
+   "dn": [
+    "viS002-0009"
+   ],
+   "dt": [
+    "viS002-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9629,
+   "dt_post": 0.9824,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS002-0003"
+   ],
+   "pa": [
+    "viS002-0004"
+   ],
+   "dn": [
+    "viS002-0010"
+   ],
+   "dt": [
+    "viS002-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9536,
+   "dt_post": 0.9804,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS002-0004"
+   ],
+   "pa": [
+    "viS002-0005"
+   ],
+   "dn": [
+    "viS002-0011"
+   ],
+   "dt": [
+    "viS002-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9526,
+   "dt_post": 0.9802,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS002-0005"
+   ],
+   "pa": [
+    "viS002-0006"
+   ],
+   "dn": [
+    "viS002-0012"
+   ],
+   "dt": [
+    "viS002-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.962,
+   "dt_post": 0.9832,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS002-0001",
+  "viS002-0007",
+  "viS002-0013",
+  "viS002-0018"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS002-0001": "養真",
+  "zhS002-0002": "衰颯形骸豈足云",
+  "zhS002-0003": "非關老鶴避雞群",
+  "zhS002-0004": "千青萬翠迷鄉國",
+  "zhS002-0005": "海角天頭是養真",
+  "viS002-0001": "Phiên âm:",
+  "viS002-0002": "DƯỠNG CHÂN",
+  "viS002-0003": "Suy táp hình hài khởi túc vân,",
+  "viS002-0004": "Phi quan, lão hạc tị kê quần.",
+  "viS002-0005": "Thiên thanh vạn thúy mê hương quốc,",
+  "viS002-0006": "Hải giốc thiên đầu thị dưỡng chân.",
+  "viS002-0007": "Dịch nghĩa:",
+  "viS002-0008": "NUÔI DƯỠNG CHÂN TÍNH",
+  "viS002-0009": "Hình hài suy yếu đâu phải là chuyện đáng bàn,",
+  "viS002-0010": "Cũng không phải chuyện chim hạc lánh đàn gà.",
+  "viS002-0011": "Nghìn màu xanh, muôn vẻ thúy, tràn ngập làng nước,",
+  "viS002-0012": "Góc bể chân trời là nơi nuôi dưỡng chân tính của ta.",
+  "viS002-0013": "Dịch thơ:",
+  "viS002-0014": "Tấm thân suy yếu kể chi mà,",
+  "viS002-0015": "Hạc nội nào đâu lẩn tránh gà.",
+  "viS002-0016": "Muôn tía nghìn xanh tràn đất nước,",
+  "viS002-0017": "Chân trời góc biển dưỡng tình ta.",
+  "viS002-0018": "Đỗ Văn Hỷ dịch"
+ }
+}

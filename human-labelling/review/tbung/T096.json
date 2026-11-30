@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T096",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:42:48+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT096-0001"
+   ],
+   "pa": [
+    "viT096-0002"
+   ],
+   "dn": [
+    "viT096-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT096-0002"
+   ],
+   "pa": [
+    "viT096-0003"
+   ],
+   "dn": [
+    "viT096-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.8852,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT096-0003"
+   ],
+   "pa": [
+    "viT096-0004"
+   ],
+   "dn": [
+    "viT096-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8588,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT096-0004"
+   ],
+   "pa": [
+    "viT096-0005"
+   ],
+   "dn": [
+    "viT096-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8427,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT096-0005"
+   ],
+   "pa": [
+    "viT096-0006"
+   ],
+   "dn": [
+    "viT096-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8425,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT096-0006"
+   ],
+   "pa": [
+    "viT096-0007"
+   ],
+   "dn": [
+    "viT096-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8491,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT096-0007"
+   ],
+   "pa": [
+    "viT096-0008"
+   ],
+   "dn": [
+    "viT096-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8748,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT096-0008"
+   ],
+   "pa": [
+    "viT096-0009"
+   ],
+   "dn": [
+    "viT096-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8969,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT096-0009"
+   ],
+   "pa": [
+    "viT096-0010"
+   ],
+   "dn": [
+    "viT096-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9106,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT096-0001",
+  "viT096-0011"
+ ],
+ "edits": {
+  "viT096-0020": "Miền Giang Nam chưa được rảnh để ngâm thơ “rau thuần gỏi vược”."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:42:44+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT096-0001"
+      ],
+      "pa": [
+       "viT096-0002"
+      ],
+      "dn": [
+       "viT096-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT096-0002"
+      ],
+      "pa": [
+       "viT096-0003"
+      ],
+      "dn": [
+       "viT096-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8852,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT096-0003"
+      ],
+      "pa": [
+       "viT096-0004"
+      ],
+      "dn": [
+       "viT096-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8588,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT096-0004"
+      ],
+      "pa": [
+       "viT096-0005"
+      ],
+      "dn": [
+       "viT096-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8427,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT096-0005"
+      ],
+      "pa": [
+       "viT096-0006"
+      ],
+      "dn": [
+       "viT096-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8425,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT096-0006"
+      ],
+      "pa": [
+       "viT096-0007"
+      ],
+      "dn": [
+       "viT096-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8491,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT096-0007"
+      ],
+      "pa": [
+       "viT096-0008"
+      ],
+      "dn": [
+       "viT096-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8748,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT096-0008"
+      ],
+      "pa": [
+       "viT096-0009"
+      ],
+      "dn": [
+       "viT096-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8969,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT096-0009"
+      ],
+      "pa": [
+       "viT096-0010"
+      ],
+      "dn": [
+       "viT096-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9106,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT096-0001",
+     "viT096-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT096-0001": "孟秋",
+  "zhT096-0002": "新涼纔見入郊墟",
+  "zhT096-0003": "知是秋來七月初",
+  "zhT096-0004": "燕喜風遲歸信急",
+  "zhT096-0005": "雁驚雲密去行疏",
+  "zhT096-0006": "數聲長笛一樓月",
+  "zhT096-0007": "幾點寒燈萬卷書",
+  "zhT096-0008": "顧我乾坤方整頓",
+  "zhT096-0009": "江南未暇賦蓴魚",
+  "viT096-0001": "Phiên ám:",
+  "viT096-0002": "MẠNH THU",
+  "viT096-0003": "Tân lương tài kiến nhập giao khư,",
+  "viT096-0004": "Tri thị thu lai thất nguyệt sơ.",
+  "viT096-0005": "Yến hỷ phong trì quy tín cấp,",
+  "viT096-0006": "Nhạn kinh vân mật khứ hành sơ.",
+  "viT096-0007": "Sổ thanh trường địch nhất lâu nguyệt,",
+  "viT096-0008": "Kỷ điểm hàn đăng vạn quyển thư.",
+  "viT096-0009": "Cố ngã càn khôn phương chỉnh đốn,",
+  "viT096-0010": "Giang Nam vị hạ phú thuần ngư.",
+  "viT096-0011": "Dịch nghĩa:",
+  "viT096-0012": "MẠNH THU",
+  "viT096-0013": "Vừa thấy không khí mới mát mẻ vào đến gò núi ngoại thành,",
+  "viT096-0014": "Biết là tháng bảy đầu mùa thu đã tới rồi.",
+  "viT096-0015": "Gió nhẹ, chim én mừng bay về đưa thư gấp,",
+  "viT096-0016": "Mây dày, ngỗng trời sợ bay đi thưa nhặt.",
+  "viT096-0017": "Vài tiếng sáo ngân dài trên một lầu trăng,",
+  "viT096-0018": "Mấy ngọn đèn lạnh lẽo trước vạn quyển sách.",
+  "viT096-0019": "Ngoảnh nhìn trời đất vừa được chỉnh đốn,",
+  "viT096-0020": "Miền Giang Nam chưa được rảnh để ngâm thơ “rau thuần gỏi"
+ }
+}

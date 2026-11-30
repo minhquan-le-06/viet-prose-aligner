@@ -1,0 +1,621 @@
+{
+ "book": "tbung",
+ "sec": "T155",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT155-0001j"
+   ],
+   "pa": [
+    "viT155-0002j"
+   ],
+   "dn": [
+    "viT155-0014j"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT155-0003"
+   ],
+   "pa": [
+    "viT155-0004"
+   ],
+   "dn": [
+    "viT155-0017"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT155-0004"
+   ],
+   "pa": [
+    "viT155-0005"
+   ],
+   "dn": [
+    "viT155-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.981,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT155-0005"
+   ],
+   "pa": [
+    "viT155-0006"
+   ],
+   "dn": [
+    "viT155-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.966,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT155-0006"
+   ],
+   "pa": [
+    "viT155-0007"
+   ],
+   "dn": [
+    "viT155-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9553,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT155-0007"
+   ],
+   "pa": [
+    "viT155-0008"
+   ],
+   "dn": [
+    "viT155-0021"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9546,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT155-0008"
+   ],
+   "pa": [
+    "viT155-0009"
+   ],
+   "dn": [
+    "viT155-0022"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9594,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT155-0009"
+   ],
+   "pa": [
+    "viT155-0010"
+   ],
+   "dn": [
+    "viT155-0023"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9606,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT155-0010"
+   ],
+   "pa": [
+    "viT155-0011"
+   ],
+   "dn": [
+    "viT155-0024"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.962,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT155-0011"
+   ],
+   "pa": [
+    "viT155-0012"
+   ],
+   "dn": [
+    "viT155-0025"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9665,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT155-0001",
+  "viT155-0013"
+ ],
+ "edits": {},
+ "made": {
+  "zhT155-0001j": {
+   "text": "海東金羊逸士敬次使公前韻猥呈梅南毅齋二首",
+   "from": [
+    "zhT155-0001",
+    "zhT155-0002"
+   ],
+   "order": [
+    0
+   ]
+  },
+  "viT155-0002j": {
+   "text": "HẢI ĐÔNG KIM DƯƠNG DẬT SĨ KÍNH THỨ SỨ CÔNG TIỀN VẬN, ỔI TRÌNH MAI NAM NGHỊ TRAI (NHỊ THỦ)",
+   "from": [
+    "viT155-0002",
+    "viT155-0003"
+   ],
+   "order": [
+    1
+   ]
+  },
+  "viT155-0014j": {
+   "text": "KIM DƯƠNG DẬT SĨ Ở HẢI ĐÔNG KÍNH THEO VẦN THƠ TRƯỚC CỦA SỨ CÔNG, MẠN PHÉP TRÌNH NGÀI MAI NAM NGHỊ TRAI (HAI BÀI)",
+   "from": [
+    "viT155-0014",
+    "viT155-0015",
+    "viT155-0016"
+   ],
+   "order": [
+    13
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT155-0001",
+       "zhT155-0002",
+       "zhT155-0003"
+      ],
+      "pa": [
+       "viT155-0002",
+       "viT155-0003",
+       "viT155-0004"
+      ],
+      "dn": [
+       "viT155-0014",
+       "viT155-0015",
+       "viT155-0016",
+       "viT155-0017"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0004"
+      ],
+      "pa": [
+       "viT155-0005"
+      ],
+      "dn": [
+       "viT155-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.981,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0005"
+      ],
+      "pa": [
+       "viT155-0006"
+      ],
+      "dn": [
+       "viT155-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.966,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0006"
+      ],
+      "pa": [
+       "viT155-0007"
+      ],
+      "dn": [
+       "viT155-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9553,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0007"
+      ],
+      "pa": [
+       "viT155-0008"
+      ],
+      "dn": [
+       "viT155-0021"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9546,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0008"
+      ],
+      "pa": [
+       "viT155-0009"
+      ],
+      "dn": [
+       "viT155-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9594,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0009"
+      ],
+      "pa": [
+       "viT155-0010"
+      ],
+      "dn": [
+       "viT155-0023"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9606,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0010"
+      ],
+      "pa": [
+       "viT155-0011"
+      ],
+      "dn": [
+       "viT155-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.962,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0011"
+      ],
+      "pa": [
+       "viT155-0012"
+      ],
+      "dn": [
+       "viT155-0025"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9665,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT155-0001",
+     "viT155-0013"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  },
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT155-0001",
+       "zhT155-0002"
+      ],
+      "pa": [
+       "viT155-0002",
+       "viT155-0003"
+      ],
+      "dn": [
+       "viT155-0014",
+       "viT155-0015",
+       "viT155-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0003"
+      ],
+      "pa": [
+       "viT155-0004"
+      ],
+      "dn": [
+       "viT155-0017"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0004"
+      ],
+      "pa": [
+       "viT155-0005"
+      ],
+      "dn": [
+       "viT155-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.981,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0005"
+      ],
+      "pa": [
+       "viT155-0006"
+      ],
+      "dn": [
+       "viT155-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.966,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0006"
+      ],
+      "pa": [
+       "viT155-0007"
+      ],
+      "dn": [
+       "viT155-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9553,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0007"
+      ],
+      "pa": [
+       "viT155-0008"
+      ],
+      "dn": [
+       "viT155-0021"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9546,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0008"
+      ],
+      "pa": [
+       "viT155-0009"
+      ],
+      "dn": [
+       "viT155-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.9594,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0009"
+      ],
+      "pa": [
+       "viT155-0010"
+      ],
+      "dn": [
+       "viT155-0023"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9606,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0010"
+      ],
+      "pa": [
+       "viT155-0011"
+      ],
+      "dn": [
+       "viT155-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.962,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT155-0011"
+      ],
+      "pa": [
+       "viT155-0012"
+      ],
+      "dn": [
+       "viT155-0025"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9665,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT155-0001",
+     "viT155-0013"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT155-0001": "海東金羊逸士敬次使公前韻",
+  "zhT155-0002": "猥呈梅南毅齋二首",
+  "zhT155-0003": "其一",
+  "zhT155-0004": "安南風俗自成鄉",
+  "zhT155-0005": "終古君臣拱聖王",
+  "zhT155-0006": "地有山川偏地界",
+  "zhT155-0007": "天無雨雪浹衣裳",
+  "zhT155-0008": "獻來白雉三重譯",
+  "zhT155-0009": "包得青茅一匭香",
+  "zhT155-0010": "跋涉長途餘四萬",
+  "zhT155-0011": "問公年紀正鷹揚",
+  "viT155-0001": "Phiên âm:",
+  "viT155-0002": "HẢI ĐÔNG KIM DƯƠNG DẬT SĨ KÍNH THỨ SỨ CÔNG",
+  "viT155-0003": "TIỀN VẬN, ỔI TRÌNH MAI NAM NGHỊ TRAI (NHỊ THỦ)",
+  "viT155-0004": "KỲ NHẤT",
+  "viT155-0005": "An Nam phong tục tự thành hương,",
+  "viT155-0006": "Chung cổ quân thần củng thánh vương.",
+  "viT155-0007": "Địa hữu sơn xuyên thiên địa giới,",
+  "viT155-0008": "Thiên vô vũ tuyết thiếp y thường.",
+  "viT155-0009": "Hiến lai bạch trĩ tam trùng dịch,",
+  "viT155-0010": "Bao đắc thanh mao nhất quĩ hương.",
+  "viT155-0011": "Bạt thiệp trường đồ dư tứ vạn,",
+  "viT155-0012": "Vấn công niên kỷ chính ưng dương.",
+  "viT155-0013": "Dịch nghĩa:",
+  "viT155-0014": "KIM DƯƠNG DẬT SĨ Ở HẢI ĐÔNG",
+  "viT155-0015": "KÍNH THEO VẦN THƠ TRƯỚC CỦA SỨ CÔNG,",
+  "viT155-0016": "MẠN PHÉP TRÌNH NGÀI MAI NAM NGHỊ TRAI (HAI BÀI)",
+  "viT155-0017": "BÀI MỘT",
+  "viT155-0018": "Phong tục An Nam tự thành một nước,",
+  "viT155-0019": "Xưa nay vua tôi vẫn thần phục thánh đế Trung Hoa.",
+  "viT155-0020": "Đất có núi sông, địa giới hơi thiên lệch,",
+  "viT155-0021": "Trời không có mưa tuyết, chẳng ướt áo xiêm.",
+  "viT155-0022": "Tới dâng bạch trĩ, qua ba lần phiên dịch,",
+  "viT155-0023": "Cống cỏ thanh mao, một hòm thơm phức.",
+  "viT155-0024": "Lội suối, trèo đèo, đường dài hơn bốn vạn dặm,",
+  "viT155-0025": "Hỏi tuổi ngài, đương lúc ưng dương."
+ }
+}

@@ -1,0 +1,563 @@
+{
+ "book": "tbung",
+ "sec": "T092",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T08:21:47+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT092-0001"
+   ],
+   "pa": [
+    "viT092-0002"
+   ],
+   "dn": [
+    "viT092-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT092-0002"
+   ],
+   "pa": [
+    "viT092-0003"
+   ],
+   "dn": [
+    "viT092-0013"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.6087,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT092-0003"
+   ],
+   "pa": [
+    "viT092-0004"
+   ],
+   "dn": [
+    "viT092-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.5773,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT092-0004"
+   ],
+   "pa": [
+    "viT092-0005"
+   ],
+   "dn": [
+    "viT092-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.5586,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT092-0005"
+   ],
+   "pa": [
+    "viT092-0006"
+   ],
+   "dn": [
+    "viT092-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.5048,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT092-0006"
+   ],
+   "pa": [
+    "viT092-0007"
+   ],
+   "dn": [
+    "viT092-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.3817,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT092-0007"
+   ],
+   "pa": [
+    "viT092-0008"
+   ],
+   "dn": [
+    "viT092-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.2907,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT092-0008"
+   ],
+   "pa": [
+    "viT092-0009"
+   ],
+   "dn": [
+    "viT092-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.2188,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT092-0009"
+   ],
+   "pa": [
+    "viT092-0010"
+   ],
+   "dn": [
+    "viT092-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.1114,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT092-0001",
+  "viT092-0011",
+  "viT092-0023",
+  "viT092-0032",
+  "viT092-0033",
+  "viT092-0039",
+  "viT092-0040",
+  "viT092-0021",
+  "viT092-0022",
+  "viT092-0024",
+  "viT092-0025",
+  "viT092-0026",
+  "viT092-0027",
+  "viT092-0028",
+  "viT092-0029",
+  "viT092-0030",
+  "viT092-0031",
+  "viT092-0034",
+  "viT092-0035",
+  "viT092-0036",
+  "viT092-0037",
+  "viT092-0038",
+  "viT092-0041",
+  "viT092-0042",
+  "viT092-0043",
+  "viT092-0044",
+  "viT092-0045",
+  "viT092-0046",
+  "viT092-0047",
+  "viT092-0048",
+  "viT092-0049",
+  "viT092-0050",
+  "viT092-0051",
+  "viT092-0052",
+  "viT092-0053",
+  "viT092-0054",
+  "viT092-0055",
+  "viT092-0056",
+  "viT092-0057",
+  "viT092-0058",
+  "viT092-0059",
+  "viT092-0060",
+  "viT092-0061",
+  "viT092-0062",
+  "viT092-0063",
+  "viT092-0064",
+  "viT092-0065",
+  "viT092-0066",
+  "viT092-0067",
+  "viT092-0068",
+  "viT092-0069",
+  "viT092-0070",
+  "viT092-0071",
+  "viT092-0072",
+  "viT092-0073",
+  "viT092-0074",
+  "viT092-0075",
+  "viT092-0076",
+  "viT092-0077",
+  "viT092-0078",
+  "viT092-0079",
+  "viT092-0080",
+  "viT092-0081",
+  "viT092-0082",
+  "viT092-0083",
+  "viT092-0084"
+ ],
+ "edits": {
+  "viT092-0003": "Thất tuần cơ nhất hựu tam tam,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:18:54+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT092-0001"
+      ],
+      "pa": [
+       "viT092-0002"
+      ],
+      "dn": [
+       "viT092-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT092-0002"
+      ],
+      "pa": [
+       "viT092-0003"
+      ],
+      "dn": [
+       "viT092-0013"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.6087,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT092-0003"
+      ],
+      "pa": [
+       "viT092-0004"
+      ],
+      "dn": [
+       "viT092-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.5773,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT092-0004"
+      ],
+      "pa": [
+       "viT092-0005"
+      ],
+      "dn": [
+       "viT092-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.5586,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT092-0005"
+      ],
+      "pa": [
+       "viT092-0006"
+      ],
+      "dn": [
+       "viT092-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.5048,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT092-0006"
+      ],
+      "pa": [
+       "viT092-0007"
+      ],
+      "dn": [
+       "viT092-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.3817,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT092-0007"
+      ],
+      "pa": [
+       "viT092-0008"
+      ],
+      "dn": [
+       "viT092-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.2907,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT092-0008"
+      ],
+      "pa": [
+       "viT092-0009"
+      ],
+      "dn": [
+       "viT092-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.2188,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT092-0009"
+      ],
+      "pa": [
+       "viT092-0010"
+      ],
+      "dn": [
+       "viT092-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.1114,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT092-0001",
+     "viT092-0011",
+     "viT092-0023",
+     "viT092-0032",
+     "viT092-0033",
+     "viT092-0039",
+     "viT092-0040",
+     "viT092-0021",
+     "viT092-0022",
+     "viT092-0024",
+     "viT092-0025",
+     "viT092-0026",
+     "viT092-0027",
+     "viT092-0028",
+     "viT092-0029",
+     "viT092-0030",
+     "viT092-0031",
+     "viT092-0034",
+     "viT092-0035",
+     "viT092-0036",
+     "viT092-0037",
+     "viT092-0038",
+     "viT092-0041",
+     "viT092-0042",
+     "viT092-0043",
+     "viT092-0044",
+     "viT092-0045",
+     "viT092-0046",
+     "viT092-0047",
+     "viT092-0048",
+     "viT092-0049",
+     "viT092-0050",
+     "viT092-0051",
+     "viT092-0052",
+     "viT092-0053",
+     "viT092-0054",
+     "viT092-0055",
+     "viT092-0056",
+     "viT092-0057",
+     "viT092-0058",
+     "viT092-0059",
+     "viT092-0060",
+     "viT092-0061",
+     "viT092-0062",
+     "viT092-0063",
+     "viT092-0064",
+     "viT092-0065",
+     "viT092-0066",
+     "viT092-0067",
+     "viT092-0068",
+     "viT092-0069",
+     "viT092-0070",
+     "viT092-0071",
+     "viT092-0072",
+     "viT092-0073",
+     "viT092-0074",
+     "viT092-0075",
+     "viT092-0076",
+     "viT092-0077",
+     "viT092-0078",
+     "viT092-0079",
+     "viT092-0080",
+     "viT092-0081",
+     "viT092-0082",
+     "viT092-0083",
+     "viT092-0084"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT092-0001": "丁酉奉使述懷",
+  "zhT092-0002": "七旬奇一又三三",
+  "zhT092-0003": "壯不如人況老堪",
+  "zhT092-0004": "載驟載馳駰駱駟",
+  "zhT092-0005": "咨詢咨度甸侯男",
+  "zhT092-0006": "君威國勢全憑藉",
+  "zhT092-0007": "儂語渠言未習諳",
+  "zhT092-0008": "塞北驩盟王事濟",
+  "zhT092-0009": "得朋本自我西南",
+  "viT092-0001": "Phiên âm:",
+  "viT092-0002": "ĐINH DẬU PHỤNG SỨ THUẬT HOÀI",
+  "viT092-0003": "Thất tuần cơ nhất hụt tam tam,",
+  "viT092-0004": "Tráng bất như nhân huống lão kham.",
+  "viT092-0005": "Tái sậu tái trì nhân lạc tứ,",
+  "viT092-0006": "Tư tuân tư đạc điện hầu nam.",
+  "viT092-0007": "Quân uy quốc thế toàn bằng tạ,",
+  "viT092-0008": "Nùng ngữ cừ ngôn vị tập am.",
+  "viT092-0009": "Tái bắc hoan minh vương sự tế,",
+  "viT092-0010": "Đắc bằng bản tự ngã Tây Nam.",
+  "viT092-0011": "Dịch nghia:",
+  "viT092-0012": "NĂM ĐINH DẬU VÂNG MỆNH ĐI SỨ THUẬT LẠI NỖI LÒNG",
+  "viT092-0013": "Bảy mươi, lẻ một lại thêm chín là tám mươi tuổi,",
+  "viT092-0014": "Lúc trẻ khỏe còn không bằng người huống chi tuổi đã già lại phải đảm đương.",
+  "viT092-0015": "Rong ruổi rong rong trên xe ngựa nhân, ngựa lạc,",
+  "viT092-0016": "Bàn bạc, thăm hỏi khắp cả các cõi điện, cõi hầu, cõi Nam.",
+  "viT092-0017": "Uy vua thế nước đều dựa vào đây cả,",
+  "viT092-0018": "Ngôn ngữ nước ngoài lại chưa từng tập quen.",
+  "viT092-0019": "Nơi ải bắc vui vẻ hội thể, việc nhà vua sai đã hoàn thành,",
+  "viT092-0020": "Được bạn vốn do ta từ phía Tây Nam.",
+  "viT092-0021": "Năm Đinh dậu (1597),",
+  "viT092-0022": "Phùng Khắc Khoan vâng mệnh đi sứ Minh.",
+  "viT092-0023": "2",
+  "viT092-0024": "Dựa vào lời thơ của câu này, ý thơ “đã hoàn thành việc nhà vua” ở câu 7 và “được bạn...” ở câu 8, thì lúc làm thơ cụ Phùng 80 tuổi.",
+  "viT092-0025": "Làm thơ là để nhớ lại chuyện đi sứ 10 năm về trước.",
+  "viT092-0026": "Nhưng nếu như chữ thất (bảy) do lục (sáu) viết lầm, thì khi đó nhà thơ 70 tuổi và việc làm thơ diễn ra ngay khi đang phụng sứ.",
+  "viT092-0027": "Hiểu như thế thì có phần khiên cưỡng.",
+  "viT092-0028": "Hơn nữa trong thơ Ngôn chí, từng có bài viết là do nhớ lại.",
+  "viT092-0029": "Bài này có lẽ cũng như vậy.",
+  "viT092-0030": "Ngựa nhân, ngựa lạc: ngựa nhân là ngựa trắng có đốm, ngựa lạc là ngựa trắng bờm đen.",
+  "viT092-0031": "Câu này tác giả dùng chữ ở thơ Tứ mẫu, thơ Hoàng hoàng giả hoa là những bài có nội dung vua sai khiến bề tôi trong Kinh Thi.",
+  "viT092-0032": "THUÂN ĐỒNG THÌ TẠP",
+  "viT092-0033": "(Tập thơ dạy trẻ)",
+  "viT092-0034": "Huấn đồng thi tập: tập thơ dạy trẻ cách thức làm thơ của Phùng",
+  "viT092-0035": "Khắc Khoan, khởi thảo từ năm Quý mùi (1583) khi nhà thơ đã 56 tuổi.",
+  "viT092-0036": "Theo Lê Quý Đôn trong Kiến văn tiểu lục, thi tập có đến 172 bài, nhưng hiện còn chỉ 34 bài và một bài Tựa.",
+  "viT092-0037": "Ở đây trích tuyển toàn văn bài Tựa lấy trong Kiến văn tiểu lục và 10 bài thơ lấy trong Toàn",
+  "viT092-0038": "Việt thi lục.",
+  "viT092-0039": "HUẤN ĐỒNG THI TẬP TỰ",
+  "viT092-0040": "(Bài tựa tập thơ dạy trẻ)",
+  "viT092-0041": "Tôi nghe đức Khổng Tử nói:",
+  "viT092-0042": "“Tiểu tử, sao không học thi văn?”",
+  "viT092-0043": "Nhưng thi văn có phải tiểu tử dễ mà học được đâu, tất phải có bậc đại nhân lưu ý về văn mặc dạy bảo cho đại thể thi văn mới được.",
+  "viT092-0044": "Nay tìm trong lời dạy của người đời cổ,",
+  "viT092-0045": "Chu Văn công bàn về thi văn nói:",
+  "viT092-0046": "“Học giả làm thơ, trước hết phải lập ý, ý đã đúng, rồi sau mới theo thể thơ mà sử dụng”.",
+  "viT092-0047": "Thủy tiên cấm ngữ của Phạm Đức Ky ở Thanh",
+  "viT092-0048": "Giang nói:",
+  "viT092-0049": "“Làm thơ trước hết phải lập ý, như người làm nhà, khuôn thước hình thể tất phải chứa sẵn trong bụng, sau sẽ dùng đến búa rìu.",
+  "viT092-0050": "Cách cục làm thơ: câu phá đề, hoặc mở đầu bằng đối cảnh, hoặc mở đầu bằng tức sự, hoặc theo đầu đề để làm câu mở đầu, hoặc dùng ý liên hợp với đầu đề để làm câu mở đầu, cần phải đột ngột cao xa như gió to cuốn sóng lên, thế muốn ngập trời; câu hàm liên, hoặc tả ý, hoặc tả cảnh, hoặc chép việc, hoặc dùng việc để dẫn chứng, cần phải liên tiếp với câu phá, như hạt ngọc ở hàm con rồng, lúc nào cũng ôm khư khư không bỏ; câu cảnh liên, hoặc tả ý, hoặc tả cảnh, hoặc chép việc, hoặc dùng việc để dẫn chứng, cùng với ý câu trên hô ứng nhau, tránh trùng điệp nhau, cần phải biến hóa, như tiếng sét bất thình lình phá tan quả núi, làm cho người xem thơ phải hoảng sợ; câu kết, hoặc theo đầu đề để thúc kết, hoặc mở ra một đường, hoặc nối theo ý câu trên, hoặc dùng sự việc và làm câu buông tổng để tán đàn, như con thuyền Diễm Khê đi về một cách tự nhiên”.",
+  "viT092-0051": "Phạm Đức Ky lại nói:",
+  "viT092-0052": "“Thơ cần phải trình bày có đầu mối, dụng ý sâu xa, luyện câu trang nhã, chữ dùng đúng, âm hưởng vang, câu kết lại càng khó.",
+  "viT092-0053": "Người làm thơ mà không làm được câu kết đẹp đẽ, thì có thể biết được người ấy tương lai không thành đạt được”.",
+  "viT092-0054": "Bàn về thơ,",
+  "viT092-0055": "Chu Hối Am nói:",
+  "viT092-0056": "“Hai câu đối nhau cho đẹp đẽ, có thể dễ làm được, nhưng khó làm được câu kết hay”.",
+  "viT092-0057": "Về phép làm thơ,",
+  "viT092-0058": "Bạch Cư Dị nói:",
+  "viT092-0059": "“Luyện câu không bằng luyện chữ, luyện chữ không bằng luyện ý, luyện ý không bằng luyện cách”.",
+  "viT092-0060": "Và lại thơ: có cách khen mà bên trong ngụ ý chê, có cách chê mà bên trong ngụ ý khen, có cách trước hỏi sau đáp, có cách cảm đời nay nhớ đời xưa, có cách tạo ý trong một câu, có cách lập ý trong hai câu.",
+  "viT092-0061": "Các phép đều đủ, khó có thể trình bày hết được.",
+  "viT092-0062": "Thơ của Bạch Cư Dị có ý trong, có ý ngoài.",
+  "viT092-0063": "Về phép đặt câu: như Phạm",
+  "viT092-0064": "Đức Ky có câu dùng lối vấn đáp, có câu trên ba chữ, dưới ba chữ, có câu trên bốn chữ, dưới bốn chữ, có câu trên thưa dưới gọi, có câu trên gọi dưới thưa, có câu như gió đi mây theo, có câu đảo điên rối loạn, có câu nói ngược mà lẽ xuôi, hoặc hai câu, hoặc một câu.",
+  "viT092-0065": "Về phép làm thơ: phải dùng chữ điêu luyện cân đối với nhau, trước hết phải nghĩ chữ đối nhau, rồi sau sẽ sáng tác cả câu, không nên nghĩ từng câu một.",
+  "viT092-0066": "Thượng Quan nhà Đường nói:",
+  "viT092-0067": "“Thơ có 6 thể đối nhau: 1- chính đối, 2- đồng loại đối, 3- liên châu đối, 4- song thanh đối, 5- điệp vận đối, 6- song nghĩ đối”.",
+  "viT092-0068": "Lại nói:",
+  "viT092-0069": "“Thơ có 8 thể đối nhau: 1- đích danh đối, 2- dị loại đối, 3- song thanh đối, 4- điệp vận đối, 5- liên cẩm đối, 6- song nghĩ đối, 7- hồi văn đối, 8- cách cú đối”.",
+  "viT092-0070": "Lại nói:",
+  "viT092-0071": "“Người đối khéo có tá vận đối”.",
+  "viT092-0072": "Su trung kim tập nói:",
+  "viT092-0073": "“Phàm làm thơ, dùng được sự thật vào tự nhãn chữ cốt yếu, thì câu thơ mới được cứng cáp”.",
+  "viT092-0074": "Lại nói:",
+  "viT092-0075": "“Tự nhãn nên dùng chữ có âm hưởng”.",
+  "viT092-0076": "Phan Phân Chí nói:",
+  "viT092-0077": "“Dùng chữ cần chữ có âm hưởng, đấy là chỗ dụng công”.",
+  "viT092-0078": "Lại nói:",
+  "viT092-0079": "“Tự nhãn dùng chữ biến ảo, cũng là phép ảo tự, ảo cú của Lỗ Trực”.",
+  "viT092-0080": "Lại có người dùng chữ mẫu tử để đặt câu, cũng có người dùng hư tự để đặt câu. lại có người dùng điển trong kinh hoặc sử để đặt vào ba chữ cuối một câu.",
+  "viT092-0081": "Lại có người đặt câu như nối đầu mối với nhau, lại có người đặt câu lối gãy lưng ong.",
+  "viT092-0082": "Ngoài ra, thể cách các nhà thơ rất nhiều, khó có thể trình bày hết được.",
+  "viT092-0083": "Ở đây chỉ thuật lại sơ lược cốt cách thơ văn, để khuyên dạy hậu sinh đương trổ tài bay nhảy mà thôi.",
+  "viT092-0084": "Trích từ Kiến văn tiểu lục,"
+ }
+}

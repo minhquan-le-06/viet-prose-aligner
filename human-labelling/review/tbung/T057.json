@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T057",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT057-0001"
+   ],
+   "pa": [
+    "viT057-0002"
+   ],
+   "dn": [
+    "viT057-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT057-0002"
+   ],
+   "pa": [
+    "viT057-0003"
+   ],
+   "dn": [
+    "viT057-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9584,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT057-0003"
+   ],
+   "pa": [
+    "viT057-0004"
+   ],
+   "dn": [
+    "viT057-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9519,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT057-0004"
+   ],
+   "pa": [
+    "viT057-0005"
+   ],
+   "dn": [
+    "viT057-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9414,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT057-0005"
+   ],
+   "pa": [
+    "viT057-0006"
+   ],
+   "dn": [
+    "viT057-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8963,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT057-0006"
+   ],
+   "pa": [
+    "viT057-0007"
+   ],
+   "dn": [
+    "viT057-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8885,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT057-0007"
+   ],
+   "pa": [
+    "viT057-0008"
+   ],
+   "dn": [
+    "viT057-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.8978,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT057-0008"
+   ],
+   "pa": [
+    "viT057-0009"
+   ],
+   "dn": [
+    "viT057-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9277,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT057-0009"
+   ],
+   "pa": [
+    "viT057-0010"
+   ],
+   "dn": [
+    "viT057-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9553,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT057-0001",
+  "viT057-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT057-0001": "行年自述",
+  "zhT057-0002": "行庚四七妙齡男",
+  "zhT057-0003": "德行文章兩未堪",
+  "zhT057-0004": "世爲變多流薄義",
+  "zhT057-0005": "學因見獨局常談",
+  "zhT057-0006": "乖疏幸有人猶識",
+  "zhT057-0007": "造次無忘道與參",
+  "zhT057-0008": "春到蟄龍潛亦奮",
+  "zhT057-0009": "崢嶸頭角聳天南",
+  "viT057-0001": "Phiên âm:",
+  "viT057-0002": "HÀNH NIÊN TỰ THUẬT",
+  "viT057-0003": "Hành canh tứ thất diệu linh nam,",
+  "viT057-0004": "Đức hạnh văn chương lưỡng vị kham.",
+  "viT057-0005": "Thế vị biến đa lưu bạc nghĩa,",
+  "viT057-0006": "Học nhân kiến độc cục thường đàm.",
+  "viT057-0007": "Quai sơ hạnh hữu nhân do thức,",
+  "viT057-0008": "Tháo thứ vô vong đạo dữ tham.",
+  "viT057-0009": "Xuân đáo trập long tiềm diệc phấn,",
+  "viT057-0010": "Tranh vanh đầu giác tủng thiên Nam.",
+  "viT057-0011": "Dịch nghĩa:",
+  "viT057-0012": "TỰ THUẬT VIỆC TRONG NĂM",
+  "viT057-0013": "Năm nay ta hai mươi tám tuổi, một chàng trai trẻ,",
+  "viT057-0014": "Đức hạnh, văn chương hai điều đều chưa có.",
+  "viT057-0015": "Đời vì biến cố quá nhiều thành ra bạc nghĩa,",
+  "viT057-0016": "Vì kiến thức học được hạn hẹp nên vụng về ngay cả khi nói chuyện bình thường.",
+  "viT057-0017": "Ta tài hèn may mà còn có người biết đến,",
+  "viT057-0018": "Lúc vội vã khó khăn không quên khi cùng đạo.",
+  "viT057-0019": "Xuân về, rồng náu hình, trước ẩn tàng nay liền phấn khởi,",
+  "viT057-0020": "Đầu sừng đã nghênh ngang đĩnh đạc ở góc trời Nam."
+ }
+}

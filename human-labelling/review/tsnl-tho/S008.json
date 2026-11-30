@@ -1,0 +1,140 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S008",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T08:59:24+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS008-0001"
+   ],
+   "pa": [
+    "viS008-0002"
+   ],
+   "dn": [
+    "viS008-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS008-0002"
+   ],
+   "pa": [
+    "viS008-0003"
+   ],
+   "dn": [
+    "viS008-0009"
+   ],
+   "dt": [
+    "viS008-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9633,
+   "dt_post": 0.9802,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS008-0003"
+   ],
+   "pa": [
+    "viS008-0004"
+   ],
+   "dn": [
+    "viS008-0010"
+   ],
+   "dt": [
+    "viS008-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9427,
+   "dt_post": 0.9786,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS008-0004"
+   ],
+   "pa": [
+    "viS008-0005"
+   ],
+   "dn": [
+    "viS008-0011"
+   ],
+   "dt": [
+    "viS008-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9342,
+   "dt_post": 0.9786,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS008-0005"
+   ],
+   "pa": [
+    "viS008-0006"
+   ],
+   "dn": [
+    "viS008-0012"
+   ],
+   "dt": [
+    "viS008-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9454,
+   "dt_post": 0.9802,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS008-0001",
+  "viS008-0007",
+  "viS008-0013",
+  "viS008-0018"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS008-0001": "示眾",
+  "zhS008-0002": "世間宜妄不宜真",
+  "zhS008-0003": "真妄之心亦是塵",
+  "zhS008-0004": "要得一高超彼岸",
+  "zhS008-0005": "好參童子面前人",
+  "viS008-0001": "Phiên âm:",
+  "viS008-0002": "THỊ CHÚNG",
+  "viS008-0003": "Thế gian nghi vọng bất nghi chân,",
+  "viS008-0004": "Chân vọng chi tâm diệc thị trần.",
+  "viS008-0005": "Yếu đắc nhất cao siêu bỉ ngạn,",
+  "viS008-0006": "Hiếu tham đồng tử diện tiền nhân.",
+  "viS008-0007": "Dịch nghĩa:",
+  "viS008-0008": "GỢI BẢO MỌI NGƯỜI",
+  "viS008-0009": "Thế gian ưa dối không ưa thực,",
+  "viS008-0010": "Cái tâm thực hay dối cũng đều là bụi cả!",
+  "viS008-0011": "Nếu muốn vượt lên cao sang bờ bên kia",
+  "viS008-0012": "Hãy hỏi đứa trẻ thơ ở ngay trước mặt.",
+  "viS008-0013": "Dịch thơ:",
+  "viS008-0014": "“Dối” ưa “thực” ghét, ấy trò đời,",
+  "viS008-0015": "Thực dối tâm kia, bụi cả thôi.",
+  "viS008-0016": "Muốn nhảy cho cao, sang bến nọ,",
+  "viS008-0017": "Hỏi xem con trẻ, có như lời?",
+  "viS008-0018": "Huệ Chi dịch"
+ }
+}

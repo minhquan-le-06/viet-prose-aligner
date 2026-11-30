@@ -1,0 +1,120 @@
+{
+ "book": "tbung",
+ "sec": "T132",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:47:23+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT132-0001"
+   ],
+   "pa": [
+    "viT132-0002"
+   ],
+   "dn": [
+    "viT132-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT132-0002"
+   ],
+   "pa": [
+    "viT132-0003"
+   ],
+   "dn": [
+    "viT132-0009"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9136,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT132-0003"
+   ],
+   "pa": [
+    "viT132-0004"
+   ],
+   "dn": [
+    "viT132-0010"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.8843,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT132-0004"
+   ],
+   "pa": [
+    "viT132-0005"
+   ],
+   "dn": [
+    "viT132-0011"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8744,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT132-0005"
+   ],
+   "pa": [
+    "viT132-0006"
+   ],
+   "dn": [
+    "viT132-0012"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.8764,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT132-0001",
+  "viT132-0007"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT132-0001": "到安南偶成",
+  "zhT132-0002": "薰風隨我自南來",
+  "zhT132-0003": "嶺霧行看到處開",
+  "zhT132-0004": "擬向帝前歌帝德",
+  "zhT132-0005": "解吾民慍阜民財",
+  "viT132-0001": "Phiên âm:",
+  "viT132-0002": "ĐÁO AN NAM NGẦU THÀNH",
+  "viT132-0003": "Huân phong tùy ngã tự Nam lai,",
+  "viT132-0004": "Lĩnh vụ hành khan đáo xứ khai.",
+  "viT132-0005": "Nghĩ hướng đế tiền ca đế đức,",
+  "viT132-0006": "Giải ngô dân uấn phụ dân tài.",
+  "viT132-0007": "Dịch nghĩa:",
+  "viT132-0008": "ĐẾN AN NAM, BẤT CHỢT THÀNH THƠ",
+  "viT132-0009": "Gió huân ấm áp theo ta từ phương nam tới,",
+  "viT132-0010": "Mây mù núi sẽ thấy, ta đi đến đâu quang đến đó.",
+  "viT132-0011": "Ta muốn đến trước vua, ca tụng công đức nhà vua,",
+  "viT132-0012": "Đức nhà vua như gió nam giải nỗi buồn giận cho dân và làm cho của dân giàu có."
+ }
+}

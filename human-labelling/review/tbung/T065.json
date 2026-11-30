@@ -1,0 +1,392 @@
+{
+ "book": "tbung",
+ "sec": "T065",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T12:03:15+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT065-0001"
+   ],
+   "pa": [
+    "viT065-0002"
+   ],
+   "dn": [
+    "viT065-0013"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT065-0002"
+   ],
+   "pa": [
+    "viT065-0003"
+   ],
+   "dn": [
+    "viT065-0014"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT065-0003"
+   ],
+   "pa": [
+    "viT065-0004"
+   ],
+   "dn": [
+    "viT065-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.936,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT065-0004"
+   ],
+   "pa": [
+    "viT065-0005"
+   ],
+   "dn": [
+    "viT065-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9299,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT065-0005"
+   ],
+   "pa": [
+    "viT065-0006"
+   ],
+   "dn": [
+    "viT065-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9403,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT065-0006"
+   ],
+   "pa": [
+    "viT065-0007"
+   ],
+   "dn": [
+    "viT065-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.945,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT065-0007"
+   ],
+   "pa": [
+    "viT065-0008"
+   ],
+   "dn": [
+    "viT065-0019"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9507,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT065-0008"
+   ],
+   "pa": [
+    "viT065-0009"
+   ],
+   "dn": [
+    "viT065-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9599,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT065-0009"
+   ],
+   "pa": [
+    "viT065-0010"
+   ],
+   "dn": [
+    "viT065-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9449,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT065-0010"
+   ],
+   "pa": [
+    "viT065-0011"
+   ],
+   "dn": [
+    "viT065-0022"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9491,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT065-0001",
+  "viT065-0012"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT065-0001",
+       "zhT065-0002"
+      ],
+      "pa": [
+       "viT065-0002",
+       "viT065-0003"
+      ],
+      "dn": [
+       "viT065-0013",
+       "viT065-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT065-0003"
+      ],
+      "pa": [
+       "viT065-0004"
+      ],
+      "dn": [
+       "viT065-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.936,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT065-0004"
+      ],
+      "pa": [
+       "viT065-0005"
+      ],
+      "dn": [
+       "viT065-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9299,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT065-0005"
+      ],
+      "pa": [
+       "viT065-0006"
+      ],
+      "dn": [
+       "viT065-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9403,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT065-0006"
+      ],
+      "pa": [
+       "viT065-0007"
+      ],
+      "dn": [
+       "viT065-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.945,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT065-0007"
+      ],
+      "pa": [
+       "viT065-0008"
+      ],
+      "dn": [
+       "viT065-0019"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9507,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT065-0008"
+      ],
+      "pa": [
+       "viT065-0009"
+      ],
+      "dn": [
+       "viT065-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9599,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT065-0009"
+      ],
+      "pa": [
+       "viT065-0010"
+      ],
+      "dn": [
+       "viT065-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9449,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT065-0010"
+      ],
+      "pa": [
+       "viT065-0011"
+      ],
+      "dn": [
+       "viT065-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9491,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT065-0001",
+     "viT065-0012"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT065-0001": "其六",
+  "zhT065-0002": "青山排闥",
+  "zhT065-0003": "近水軒清不點埃",
+  "zhT065-0004": "遠山排闥送青來",
+  "zhT065-0005": "蝦鬚捲處文峰現",
+  "zhT065-0006": "螺髻橫時畫障開",
+  "zhT065-0007": "舉目風光殊華嶽",
+  "zhT065-0008": "回頭仙境近蓬萊",
+  "zhT065-0009": "八荒洞達歸吾闥",
+  "zhT065-0010": "眞廣居中克己齋",
+  "viT065-0001": "Phiên âm:",
+  "viT065-0002": "KỲ LỤC",
+  "viT065-0003": "THANH SƠN BÀI THÁT",
+  "viT065-0004": "Cận thủy hiên thanh bất điểm ai,",
+  "viT065-0005": "Viễn sơn bài thát tống thanh lai.",
+  "viT065-0006": "Hà tu quyển xứ văn phong hiện,",
+  "viT065-0007": "Loa kế hoành thời họa chướng khai.",
+  "viT065-0008": "Cử mục phong quang thù Họa Nhạc,",
+  "viT065-0009": "Hồi đầu tiên cảnh cận Bồng Lai.",
+  "viT065-0010": "Bát hoang động đạt quy ngô thát,",
+  "viT065-0011": "Chân quảng cư trung khắc kỷ trai.",
+  "viT065-0012": "Dịch nghĩa:",
+  "viT065-0013": "BÀI SÁU",
+  "viT065-0014": "NON XANH SẮP HÀNG TRƯỚC CỬA",
+  "viT065-0015": "Gần sông, hiên nhà học trong sạch, chẳng chút bụi trần,",
+  "viT065-0016": "Núi non xa xa sắp hàng phía trước cửa, đưa màu xanh lại.",
+  "viT065-0017": "Chỗ mành mành cuốn cao lên, ngọn núi văn chương hiện,",
+  "viT065-0018": "Núi xoắn xuýt giăng ngang như bức bình họa mở ra.",
+  "viT065-0019": "Đưa mắt nhìn thấy phong cảnh khác hẳn núi Họa Nhạc,",
+  "viT065-0020": "Quay đầu lại, tưởng tiên cảnh cạnh Bồng Lai.",
+  "viT065-0021": "Tám phương xa sáng sủa rộng rãi, quay cả về cửa nhà học ta,",
+  "viT065-0022": "Thực là làm nhà “khắc kỷ” ở trong chỗ “quảng cư” vậy."
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "book": "tbung",
+ "sec": "T074",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T12:03:15+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT074-0001"
+   ],
+   "pa": [
+    "viT074-0002"
+   ],
+   "dn": [
+    "viT074-0009"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT074-0002"
+   ],
+   "pa": [
+    "viT074-0003"
+   ],
+   "dn": [
+    "viT074-0010"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT074-0003"
+   ],
+   "pa": [
+    "viT074-0004"
+   ],
+   "dn": [
+    "viT074-0011"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9317,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT074-0004"
+   ],
+   "pa": [
+    "viT074-0005"
+   ],
+   "dn": [
+    "viT074-0012"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9038,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT074-0005"
+   ],
+   "pa": [
+    "viT074-0006"
+   ],
+   "dn": [
+    "viT074-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.842,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT074-0006"
+   ],
+   "pa": [
+    "viT074-0007"
+   ],
+   "dn": [
+    "viT074-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.8471,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT074-0001",
+  "viT074-0008"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT074-0001",
+       "zhT074-0002"
+      ],
+      "pa": [
+       "viT074-0002",
+       "viT074-0003"
+      ],
+      "dn": [
+       "viT074-0009",
+       "viT074-0010"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT074-0003"
+      ],
+      "pa": [
+       "viT074-0004"
+      ],
+      "dn": [
+       "viT074-0011"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9317,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT074-0004"
+      ],
+      "pa": [
+       "viT074-0005"
+      ],
+      "dn": [
+       "viT074-0012"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9038,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT074-0005"
+      ],
+      "pa": [
+       "viT074-0006"
+      ],
+      "dn": [
+       "viT074-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.842,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT074-0006"
+      ],
+      "pa": [
+       "viT074-0007"
+      ],
+      "dn": [
+       "viT074-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8471,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT074-0001",
+     "viT074-0008"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT074-0001": "題魚樵圖二首",
+  "zhT074-0002": "其一",
+  "zhT074-0003": "閒看名利等浮雲",
+  "zhT074-0004": "智水仁山樂此身",
+  "zhT074-0005": "水火性情都默會",
+  "zhT074-0006": "相逢喜把問漁薪",
+  "viT074-0001": "Phiên âm:",
+  "viT074-0002": "ĐỀ NGƯ TIỀU ĐỒ (NHỊ THỦ)",
+  "viT074-0003": "KỲ NHẤT",
+  "viT074-0004": "Nhàn khan danh lợi đẳng phù vân,",
+  "viT074-0005": "Trí thủy nhân sơn lạc thử thân.",
+  "viT074-0006": "Thủy hỏa tính tình đô mặc hội,",
+  "viT074-0007": "Tương phùng hỷ bả vấn ngư tân.",
+  "viT074-0008": "Dịch nghĩa:",
+  "viT074-0009": "ĐỀ TRANH NGƯỜI ĐÁNH CÁ, NGƯỜI KIẾM CỦI (HAI BÀI)",
+  "viT074-0010": "BÀI MỘT",
+  "viT074-0011": "Xem thường danh lợi như đám mây nổi,",
+  "viT074-0012": "Vui cái thân này như người trí thích nước, người nhân thích núi.",
+  "viT074-0013": "Tính chất của nước của lửa, người đánh cá và người kiếm củi đều am tường cả,",
+  "viT074-0014": "Gặp nhau vui mừng, đem chuyện đánh cá, chuyện kiếm củi ra hỏi han nhau."
+ }
+}

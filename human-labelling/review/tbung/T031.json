@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T031",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT031-0001"
+   ],
+   "pa": [
+    "viT031-0002"
+   ],
+   "dn": [
+    "viT031-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT031-0002"
+   ],
+   "pa": [
+    "viT031-0003"
+   ],
+   "dn": [
+    "viT031-0013"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9924,
+   "dn_post": 0.9459,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT031-0003"
+   ],
+   "pa": [
+    "viT031-0004"
+   ],
+   "dn": [
+    "viT031-0014"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9898,
+   "dn_post": 0.9406,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT031-0004"
+   ],
+   "pa": [
+    "viT031-0005"
+   ],
+   "dn": [
+    "viT031-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9898,
+   "dn_post": 0.9313,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT031-0005"
+   ],
+   "pa": [
+    "viT031-0006"
+   ],
+   "dn": [
+    "viT031-0016"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.8773,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT031-0006"
+   ],
+   "pa": [
+    "viT031-0007"
+   ],
+   "dn": [
+    "viT031-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.8626,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT031-0007"
+   ],
+   "pa": [
+    "viT031-0008"
+   ],
+   "dn": [
+    "viT031-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.8669,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT031-0008"
+   ],
+   "pa": [
+    "viT031-0009"
+   ],
+   "dn": [
+    "viT031-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9006,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT031-0009"
+   ],
+   "pa": [
+    "viT031-0010"
+   ],
+   "dn": [
+    "viT031-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9322,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT031-0001",
+  "viT031-0011"
+ ],
+ "edits": {
+  "viT031-0011": "Dịch nghĩa:"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT031-0001"
+      ],
+      "pa": [
+       "viT031-0002"
+      ],
+      "dn": [
+       "viT031-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT031-0002"
+      ],
+      "pa": [
+       "viT031-0003"
+      ],
+      "dn": [
+       "viT031-0013"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9924,
+      "dn_post": 0.9459,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT031-0003"
+      ],
+      "pa": [
+       "viT031-0004"
+      ],
+      "dn": [
+       "viT031-0014"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9898,
+      "dn_post": 0.9406,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT031-0004"
+      ],
+      "pa": [
+       "viT031-0005"
+      ],
+      "dn": [
+       "viT031-0015"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9898,
+      "dn_post": 0.9313,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT031-0005"
+      ],
+      "pa": [
+       "viT031-0006"
+      ],
+      "dn": [
+       "viT031-0016"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8773,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT031-0006"
+      ],
+      "pa": [
+       "viT031-0007"
+      ],
+      "dn": [
+       "viT031-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.8626,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT031-0007"
+      ],
+      "pa": [
+       "viT031-0008"
+      ],
+      "dn": [
+       "viT031-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8669,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT031-0008"
+      ],
+      "pa": [
+       "viT031-0009"
+      ],
+      "dn": [
+       "viT031-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9006,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT031-0009"
+      ],
+      "pa": [
+       "viT031-0010"
+      ],
+      "dn": [
+       "viT031-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9322,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT031-0001",
+     "viT031-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT031-0001": "學舍新成",
+  "zhT031-0002": "夐塵地闢兩三篙",
+  "zhT031-0003": "學舍弘開淑士曹",
+  "zhT031-0004": "竹幾風來濃道味",
+  "zhT031-0005": "梅窗月霽玩羲爻",
+  "zhT031-0006": "魚知硯洗窺清沼",
+  "zhT031-0007": "兔喜詩成躍白毫",
+  "zhT031-0008": "會見人才成也易",
+  "zhT031-0009": "升堂總是冠時髦",
+  "viT031-0001": "Phiên âm:",
+  "viT031-0002": "HỌC XÁ TÂN THÀNH",
+  "viT031-0003": "Quýnh trần địa tịch lưỡng tam cao,",
+  "viT031-0004": "Học xá hoàng khai thục sĩ tào.",
+  "viT031-0005": "Trúc kỷ phong lai nùng đạo vị,",
+  "viT031-0006": "Mai song nguyệt tễ ngoạn Hy hào.",
+  "viT031-0007": "Ngư tri nghiễn tẩy khuy thanh chiểu,",
+  "viT031-0008": "Thố hỷ thi thành dược bạch hào.",
+  "viT031-0009": "Hội kiến nhân tài thành dã dị,",
+  "viT031-0010": "Thăng đường tổng thị quán thời mao.",
+  "viT031-0011": "- Dịch nghĩa:",
+  "viT031-0012": "NHÀ HỌC MỚI LÀM XONG",
+  "viT031-0013": "Mở mang vài ba sào đất cao ráo xa trần tục,",
+  "viT031-0014": "Dựng một ngôi nhà học để đào luyện đám học trò.",
+  "viT031-0015": "Ghế bằng trúc, gió mát thoảng qua nồng đậm mùi đạo lý,",
+  "viT031-0016": "Cửa sổ mai, trăng sáng soi tới, ngồi ngẫm nghĩ quái hào Phục Hy.",
+  "viT031-0017": "Rửa nghiên, cá biết, trộm tìm chỗ nước trong,",
+  "viT031-0018": "Thơ thành, thỏ mừng dựng lông trắng.",
+  "viT031-0019": "Sẽ thấy nhân tài được tác thành cũng dễ,",
+  "viT031-0020": "Học hành tấn tới, đều là những người tuấn tú hơn đời."
+ }
+}

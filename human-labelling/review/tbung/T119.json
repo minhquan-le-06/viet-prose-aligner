@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T119",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:45:34+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT119-0001"
+   ],
+   "pa": [
+    "viT119-0002"
+   ],
+   "dn": [
+    "viT119-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT119-0002"
+   ],
+   "pa": [
+    "viT119-0003"
+   ],
+   "dn": [
+    "viT119-0013"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9311,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT119-0003"
+   ],
+   "pa": [
+    "viT119-0004"
+   ],
+   "dn": [
+    "viT119-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9295,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT119-0004"
+   ],
+   "pa": [
+    "viT119-0005"
+   ],
+   "dn": [
+    "viT119-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9163,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT119-0005"
+   ],
+   "pa": [
+    "viT119-0006"
+   ],
+   "dn": [
+    "viT119-0016"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9148,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT119-0006"
+   ],
+   "pa": [
+    "viT119-0007"
+   ],
+   "dn": [
+    "viT119-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.929,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT119-0007"
+   ],
+   "pa": [
+    "viT119-0008"
+   ],
+   "dn": [
+    "viT119-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9384,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT119-0008"
+   ],
+   "pa": [
+    "viT119-0009"
+   ],
+   "dn": [
+    "viT119-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9244,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT119-0009"
+   ],
+   "pa": [
+    "viT119-0010"
+   ],
+   "dn": [
+    "viT119-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9196,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT119-0001",
+  "viT119-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT119-0001": "蘋",
+  "zhT119-0002": "芥看凡卉總紛紛",
+  "zhT119-0003": "酷愛江東水上蘋",
+  "zhT119-0004": "茁葉每於春以後",
+  "zhT119-0005": "托根都是水之濱",
+  "zhT119-0006": "仙人薄采風流異",
+  "zhT119-0007": "宗廟虔將禮意新",
+  "zhT119-0008": "花客眞爲知味者",
+  "zhT119-0009": "釋來葩傳豈無因",
+  "viT119-0001": "Phiên âm:",
+  "viT119-0002": "TẦN",
+  "viT119-0003": "Giới khan phàm hủy tổng phân phân,",
+  "viT119-0004": "Khốc ái Giang Đông thủy thượng tần.",
+  "viT119-0005": "Đốt diệp mỗi ư xuân dĩ hậu,",
+  "viT119-0006": "Thác căn đô thị thủy chi tần.",
+  "viT119-0007": "Tiên nhân bạc thái phong lưu dị,",
+  "viT119-0008": "Tôn miếu kiền tương lễ ý tân.",
+  "viT119-0009": "Hoa khách chân vi tri vị giả,",
+  "viT119-0010": "Thích lai Ba truyện khởi vô nhân.",
+  "viT119-0011": "Dịch nghĩa:",
+  "viT119-0012": "RAU TẦN",
+  "viT119-0013": "Loại rau thường biết bao mà kể,",
+  "viT119-0014": "Rất đáng yêu, rau tần mọc ở trên nước miền Giang Đông.",
+  "viT119-0015": "Lá xanh mơn mởn từ mùa xuân trở đi,",
+  "viT119-0016": "Rễ bám đều là ở bến sông nước.",
+  "viT119-0017": "Người tiên đi hái lượm coi vẻ phong lưu khác thường,",
+  "viT119-0018": "Nhà tôn miếu dâng lễ tâm thành với ý niệm mới.",
+  "viT119-0019": "Hoa khách thật là kẻ biết mùi vị,",
+  "viT119-0020": "Đem rau tần chú thích vào Kinh Thi lẽ nào không có"
+ }
+}

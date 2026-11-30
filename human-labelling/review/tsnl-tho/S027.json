@@ -1,0 +1,444 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S027",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T05:35:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS027-0001"
+   ],
+   "pa": [
+    "viS027-0002"
+   ],
+   "dn": [
+    "viS027-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS027-0002"
+   ],
+   "pa": [
+    "viS027-0003"
+   ],
+   "dn": [
+    "viS027-0013"
+   ],
+   "dt": [
+    "viS027-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9658,
+   "dt_post": 0.981,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS027-0003"
+   ],
+   "pa": [
+    "viS027-0004"
+   ],
+   "dn": [
+    "viS027-0014"
+   ],
+   "dt": [
+    "viS027-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.963,
+   "dt_post": 0.9787,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS027-0004"
+   ],
+   "pa": [
+    "viS027-0005"
+   ],
+   "dn": [
+    "viS027-0015"
+   ],
+   "dt": [
+    "viS027-0024"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9512,
+   "dt_post": 0.9765,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS027-0005"
+   ],
+   "pa": [
+    "viS027-0006"
+   ],
+   "dn": [
+    "viS027-0016"
+   ],
+   "dt": [
+    "viS027-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9425,
+   "dt_post": 0.9733,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS027-0006"
+   ],
+   "pa": [
+    "viS027-0007"
+   ],
+   "dn": [
+    "viS027-0017"
+   ],
+   "dt": [
+    "viS027-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9038,
+   "dt_post": 0.9695,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS027-0007"
+   ],
+   "pa": [
+    "viS027-0008"
+   ],
+   "dn": [
+    "viS027-0018"
+   ],
+   "dt": [
+    "viS027-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9005,
+   "dt_post": 0.9695,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS027-0008"
+   ],
+   "pa": [
+    "viS027-0009"
+   ],
+   "dn": [
+    "viS027-0019"
+   ],
+   "dt": [
+    "viS027-0028j"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.913,
+   "dt_post": 0.525,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS027-0009"
+   ],
+   "pa": [
+    "viS027-0010"
+   ],
+   "dn": [
+    "viS027-0020"
+   ],
+   "dt": [
+    "viS027-0030"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9256,
+   "dt_post": 0.6137,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS027-0001",
+  "viS027-0011",
+  "viS027-0021",
+  "viS027-0031"
+ ],
+ "edits": {},
+ "made": {
+  "viS027-0028j": {
+   "text": "Hãy xem đàn én lầu Vương, Tạ,",
+   "from": [
+    "viS027-0028",
+    "viS027-0029"
+   ],
+   "order": [
+    27
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "join",
+   "ts": "2026-11-27T05:35:32+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS027-0001"
+      ],
+      "pa": [
+       "viS027-0002"
+      ],
+      "dn": [
+       "viS027-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS027-0002"
+      ],
+      "pa": [
+       "viS027-0003"
+      ],
+      "dn": [
+       "viS027-0013"
+      ],
+      "dt": [
+       "viS027-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9658,
+      "dt_post": 0.981,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS027-0003"
+      ],
+      "pa": [
+       "viS027-0004"
+      ],
+      "dn": [
+       "viS027-0014"
+      ],
+      "dt": [
+       "viS027-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.963,
+      "dt_post": 0.9787,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS027-0004"
+      ],
+      "pa": [
+       "viS027-0005"
+      ],
+      "dn": [
+       "viS027-0015"
+      ],
+      "dt": [
+       "viS027-0024"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9512,
+      "dt_post": 0.9765,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS027-0005"
+      ],
+      "pa": [
+       "viS027-0006"
+      ],
+      "dn": [
+       "viS027-0016"
+      ],
+      "dt": [
+       "viS027-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9425,
+      "dt_post": 0.9733,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS027-0006"
+      ],
+      "pa": [
+       "viS027-0007"
+      ],
+      "dn": [
+       "viS027-0017"
+      ],
+      "dt": [
+       "viS027-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9038,
+      "dt_post": 0.9695,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS027-0007"
+      ],
+      "pa": [
+       "viS027-0008"
+      ],
+      "dn": [
+       "viS027-0018"
+      ],
+      "dt": [
+       "viS027-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9005,
+      "dt_post": 0.9695,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS027-0008"
+      ],
+      "pa": [
+       "viS027-0009"
+      ],
+      "dn": [
+       "viS027-0019"
+      ],
+      "dt": [
+       "viS027-0028",
+       "viS027-0029"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.913,
+      "dt_post": 0.525,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS027-0009"
+      ],
+      "pa": [
+       "viS027-0010"
+      ],
+      "dn": [
+       "viS027-0020"
+      ],
+      "dt": [
+       "viS027-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9256,
+      "dt_post": 0.6137,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS027-0001",
+     "viS027-0011",
+     "viS027-0021",
+     "viS027-0031"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS027-0001": "世態虛幻",
+  "zhS027-0002": "衣狗浮雲變態多",
+  "zhS027-0003": "悠悠都付夢南柯",
+  "zhS027-0004": "霜容洗夏荷方綻",
+  "zhS027-0005": "風色來春梅已花",
+  "zhS027-0006": "西月沉空難復影",
+  "zhS027-0007": "東流赴海豈回波",
+  "zhS027-0008": "君看王謝樓前燕",
+  "zhS027-0009": "今入尋常百姓家",
+  "viS027-0001": "Phiên âm:",
+  "viS027-0002": "THẾ THÁI HƯ HUYỄN",
+  "viS027-0003": "Y cẩu phù vân biến thái đa,",
+  "viS027-0004": "Du du đô phó mộng Nam Kha.",
+  "viS027-0005": "Sương dung tẩy hạ hà phương trạm,",
+  "viS027-0006": "Phong sắc lai xuân mai dĩ hoa.",
+  "viS027-0007": "Tây nguyệt trầm không nan phục ảnh,",
+  "viS027-0008": "Đông lưu phó hải khởi hồi ba.",
+  "viS027-0009": "Quân khan Vương, Tạ lâu tiền yến,",
+  "viS027-0010": "Kim nhập tầm thường bách tính gia.",
+  "viS027-0011": "Dịch nghĩa:",
+  "viS027-0012": "THÓI ĐỜI HƯ ẢO",
+  "viS027-0013": "Cuộc đời như đám mây nổi luôn luôn thay đổi nhiều vẻ,",
+  "viS027-0014": "Mơ màng đành phó cho giấc mộng Nam Kha.",
+  "viS027-0015": "Vẻ sương tắm hạ, sen mới đâm bông,",
+  "viS027-0016": "Sắc gió vời xuân đến, mai đã nở hoa.",
+  "viS027-0017": "Mặt trăng phương Tây đã chìm xuống chân trời thì bóng trăng khó quay trở lại,",
+  "viS027-0018": "Dòng sông Đông đã ra tới biển thì sóng nước há có thể trở về.",
+  "viS027-0019": "Anh hãy xem đàn én trước lầu họ Vương, họ Tạ,",
+  "viS027-0020": "Nay xuống đỗ ở nhà trăm họ bình thường.",
+  "viS027-0021": "Dịch thơ:",
+  "viS027-0022": "Vân cẩu đổi thay lắm vẻ mà,",
+  "viS027-0023": "Mơ màng phô trọn giấc Nam Kha.",
+  "viS027-0024": "Sương vừa tắm hạ, sen đang nụ,",
+  "viS027-0025": "Gió kịp vời xuân, mai đã hoa.",
+  "viS027-0026": "Trăng lặn, bóng trăng khôn trở lại,",
+  "viS027-0027": "Sông trôi, sóng nước mãi trôi qua.",
+  "viS027-0028": "Hãy xem đàn én lầu Vương,",
+  "viS027-0029": "Tạ,",
+  "viS027-0030": "Nay xuống làm thân với mọi nhà.",
+  "viS027-0031": "Huệ Chi dịch"
+ }
+}

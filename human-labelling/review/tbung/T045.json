@@ -1,0 +1,257 @@
+{
+ "book": "tbung",
+ "sec": "T045",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT045-0001"
+   ],
+   "pa": [
+    "viT045-0002"
+   ],
+   "dn": [
+    "viT045-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT045-0002"
+   ],
+   "pa": [
+    "viT045-0003"
+   ],
+   "dn": [
+    "viT045-0009"
+   ],
+   "dt": [
+    "viT045-0014"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9623,
+   "dt_post": 0.9848,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT045-0003"
+   ],
+   "pa": [
+    "viT045-0004"
+   ],
+   "dn": [
+    "viT045-0010"
+   ],
+   "dt": [
+    "viT045-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.954,
+   "dt_post": 0.9831,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT045-0004"
+   ],
+   "pa": [
+    "viT045-0005"
+   ],
+   "dn": [
+    "viT045-0011"
+   ],
+   "dt": [
+    "viT045-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9564,
+   "dt_post": 0.9838,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT045-0005"
+   ],
+   "pa": [
+    "viT045-0006"
+   ],
+   "dn": [
+    "viT045-0012"
+   ],
+   "dt": [
+    "viT045-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9637,
+   "dt_post": 0.986,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT045-0001",
+  "viT045-0007",
+  "viT045-0013",
+  "viT045-0018"
+ ],
+ "edits": {
+  "viT045-0008": "HẸN ĐẾN TÂY ĐÔ, ỨNG KHẨU THÀNH THƠ"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT045-0001"
+      ],
+      "pa": [
+       "viT045-0002"
+      ],
+      "dn": [
+       "viT045-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT045-0002"
+      ],
+      "pa": [
+       "viT045-0003"
+      ],
+      "dn": [
+       "viT045-0009"
+      ],
+      "dt": [
+       "viT045-0014"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9623,
+      "dt_post": 0.9848,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT045-0003"
+      ],
+      "pa": [
+       "viT045-0004"
+      ],
+      "dn": [
+       "viT045-0010"
+      ],
+      "dt": [
+       "viT045-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.954,
+      "dt_post": 0.9831,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT045-0004"
+      ],
+      "pa": [
+       "viT045-0005"
+      ],
+      "dn": [
+       "viT045-0011"
+      ],
+      "dt": [
+       "viT045-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9564,
+      "dt_post": 0.9838,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT045-0005"
+      ],
+      "pa": [
+       "viT045-0006"
+      ],
+      "dn": [
+       "viT045-0012"
+      ],
+      "dt": [
+       "viT045-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9637,
+      "dt_post": 0.986,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT045-0001",
+     "viT045-0007",
+     "viT045-0013",
+     "viT045-0018"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT045-0001": "約至西都口占",
+  "zhT045-0002": "西都人道古遺踪",
+  "zhT045-0003": "今早行經此地中",
+  "zhT045-0004": "火急報春承我意",
+  "zhT045-0005": "催花開莫待東風",
+  "viT045-0001": "Phiên âm:",
+  "viT045-0002": "ƯỚC CHÍ TÂY ĐÔ KHẨU CHIẾM",
+  "viT045-0003": "Tây đô nhân đạo cổ di tung,",
+  "viT045-0004": "Kim tảo hành kinh thử địa trung.",
+  "viT045-0005": "Hỏa cấp báo xuân thừa ngã ý,",
+  "viT045-0006": "Thôi hoa khai mạc đãi đông phong.",
+  "viT045-0007": "Dịch nghĩa:",
+  "viT045-0008": "HẸN ĐẾN TÂY ĐÔ, ÚNG KHẨU THÀNH THƠ",
+  "viT045-0009": "Người ở Tây Đô bảo đây là di tích thời cổ,",
+  "viT045-0010": "Sớm nay ta mới đi qua chỗ đất này.",
+  "viT045-0011": "Khéo chiều ý ta, có tin gấp báo xuân đã về,",
+  "viT045-0012": "Giục giã hoa nở, chẳng đợi gió xuân nữa.",
+  "viT045-0013": "Dịch thơ:",
+  "viT045-0014": "Người ở Tây Đô chỉ dấu xưa,",
+  "viT045-0015": "Sớm nay thành cũ mới đi qua.",
+  "viT045-0016": "Chiều ta gấp báo tin xuân đến,",
+  "viT045-0017": "Chẳng đợi đông phong, giục trổ hoa.",
+  "viT045-0018": "Bùi Duy Tân dịch"
+ }
+}

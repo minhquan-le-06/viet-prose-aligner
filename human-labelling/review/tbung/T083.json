@@ -1,0 +1,1224 @@
+{
+ "book": "tbung",
+ "sec": "T083",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT083-0001"
+   ],
+   "pa": [
+    "viT083-0002"
+   ],
+   "dn": [
+    "viT083-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT083-0002"
+   ],
+   "pa": [
+    "viT083-0003"
+   ],
+   "dn": [
+    "viT083-0013"
+   ],
+   "dt": [
+    "viT083-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9735,
+   "dt_post": 0.9822,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT083-0003"
+   ],
+   "pa": [
+    "viT083-0004"
+   ],
+   "dn": [
+    "viT083-0014"
+   ],
+   "dt": [
+    "viT083-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9693,
+   "dt_post": 0.98,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT083-0004"
+   ],
+   "pa": [
+    "viT083-0005"
+   ],
+   "dn": [
+    "viT083-0015"
+   ],
+   "dt": [
+    "viT083-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9708,
+   "dt_post": 0.9791,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT083-0005"
+   ],
+   "pa": [
+    "viT083-0006"
+   ],
+   "dn": [
+    "viT083-0016"
+   ],
+   "dt": [
+    "viT083-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.967,
+   "dt_post": 0.9763,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT083-0006"
+   ],
+   "pa": [
+    "viT083-0007"
+   ],
+   "dn": [
+    "viT083-0017"
+   ],
+   "dt": [
+    "viT083-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9546,
+   "dt_post": 0.9732,
+   "flag": "",
+   "note": "Sách in đảo câu 5–6 ở Dịch thơ để hiệp vần; đã chỉnh khớp Hán"
+  },
+  {
+   "zh": [
+    "zhT083-0007"
+   ],
+   "pa": [
+    "viT083-0008"
+   ],
+   "dn": [
+    "viT083-0018"
+   ],
+   "dt": [
+    "viT083-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9529,
+   "dt_post": 0.9736,
+   "flag": "",
+   "note": "Sách in đảo câu 5–6 ở Dịch thơ để hiệp vần; đã chỉnh khớp Hán"
+  },
+  {
+   "zh": [
+    "zhT083-0008"
+   ],
+   "pa": [
+    "viT083-0009"
+   ],
+   "dn": [
+    "viT083-0019"
+   ],
+   "dt": [
+    "viT083-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9601,
+   "dt_post": 0.9778,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT083-0009"
+   ],
+   "pa": [
+    "viT083-0010"
+   ],
+   "dn": [
+    "viT083-0020"
+   ],
+   "dt": [
+    "viT083-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.972,
+   "dt_post": 0.9818,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT083-0001",
+  "viT083-0011",
+  "viT083-0021",
+  "viT083-0030"
+ ],
+ "edits": {
+  "viT083-0001": "Phiên âm:",
+  "viT083-0026": "Đem giáp binh, luôn vận đáy lòng.",
+  "viT083-0027": "Mặc gai vẩy, bỗng hằn trên cánh,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT083-0001"
+      ],
+      "pa": [
+       "viT083-0002"
+      ],
+      "dn": [
+       "viT083-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0002"
+      ],
+      "pa": [
+       "viT083-0003"
+      ],
+      "dn": [
+       "viT083-0013"
+      ],
+      "dt": [
+       "viT083-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9735,
+      "dt_post": 0.9822,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0003"
+      ],
+      "pa": [
+       "viT083-0004"
+      ],
+      "dn": [
+       "viT083-0014"
+      ],
+      "dt": [
+       "viT083-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9693,
+      "dt_post": 0.98,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0004"
+      ],
+      "pa": [
+       "viT083-0005"
+      ],
+      "dn": [
+       "viT083-0015"
+      ],
+      "dt": [
+       "viT083-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9708,
+      "dt_post": 0.9791,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0005"
+      ],
+      "pa": [
+       "viT083-0006"
+      ],
+      "dn": [
+       "viT083-0016"
+      ],
+      "dt": [
+       "viT083-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.967,
+      "dt_post": 0.9763,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0006"
+      ],
+      "pa": [
+       "viT083-0007"
+      ],
+      "dn": [
+       "viT083-0017"
+      ],
+      "dt": [
+       "viT083-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9546,
+      "dt_post": 0.9732,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0007"
+      ],
+      "pa": [
+       "viT083-0008"
+      ],
+      "dn": [
+       "viT083-0018"
+      ],
+      "dt": [
+       "viT083-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9529,
+      "dt_post": 0.9736,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0008"
+      ],
+      "pa": [
+       "viT083-0009"
+      ],
+      "dn": [
+       "viT083-0019"
+      ],
+      "dt": [
+       "viT083-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9601,
+      "dt_post": 0.9778,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0009"
+      ],
+      "pa": [
+       "viT083-0010"
+      ],
+      "dn": [
+       "viT083-0020"
+      ],
+      "dt": [
+       "viT083-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.972,
+      "dt_post": 0.9818,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT083-0001",
+     "viT083-0011",
+     "viT083-0021",
+     "viT083-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT083-0001"
+      ],
+      "pa": [
+       "viT083-0002"
+      ],
+      "dn": [
+       "viT083-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0002"
+      ],
+      "pa": [
+       "viT083-0003"
+      ],
+      "dn": [
+       "viT083-0013"
+      ],
+      "dt": [
+       "viT083-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9735,
+      "dt_post": 0.9822,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0003"
+      ],
+      "pa": [
+       "viT083-0004"
+      ],
+      "dn": [
+       "viT083-0014"
+      ],
+      "dt": [
+       "viT083-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9693,
+      "dt_post": 0.98,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0004"
+      ],
+      "pa": [
+       "viT083-0005"
+      ],
+      "dn": [
+       "viT083-0015"
+      ],
+      "dt": [
+       "viT083-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9708,
+      "dt_post": 0.9791,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0005"
+      ],
+      "pa": [
+       "viT083-0006"
+      ],
+      "dn": [
+       "viT083-0016"
+      ],
+      "dt": [
+       "viT083-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.967,
+      "dt_post": 0.9763,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0006"
+      ],
+      "pa": [
+       "viT083-0007"
+      ],
+      "dn": [
+       "viT083-0017"
+      ],
+      "dt": [
+       "viT083-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9546,
+      "dt_post": 0.9732,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0007"
+      ],
+      "pa": [
+       "viT083-0008"
+      ],
+      "dn": [
+       "viT083-0018"
+      ],
+      "dt": [
+       "viT083-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9529,
+      "dt_post": 0.9736,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0008"
+      ],
+      "pa": [
+       "viT083-0009"
+      ],
+      "dn": [
+       "viT083-0019"
+      ],
+      "dt": [
+       "viT083-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9601,
+      "dt_post": 0.9778,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0009"
+      ],
+      "pa": [
+       "viT083-0010"
+      ],
+      "dn": [
+       "viT083-0020"
+      ],
+      "dt": [
+       "viT083-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.972,
+      "dt_post": 0.9818,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT083-0001",
+     "viT083-0011",
+     "viT083-0021",
+     "viT083-0030"
+    ],
+    "edits": {
+     "viT083-0001": "Phiên âm:"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT083-0001"
+      ],
+      "pa": [
+       "viT083-0002"
+      ],
+      "dn": [
+       "viT083-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0002"
+      ],
+      "pa": [
+       "viT083-0003"
+      ],
+      "dn": [
+       "viT083-0013"
+      ],
+      "dt": [
+       "viT083-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9735,
+      "dt_post": 0.9822,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0003"
+      ],
+      "pa": [
+       "viT083-0004"
+      ],
+      "dn": [
+       "viT083-0014"
+      ],
+      "dt": [
+       "viT083-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9693,
+      "dt_post": 0.98,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0004"
+      ],
+      "pa": [
+       "viT083-0005"
+      ],
+      "dn": [
+       "viT083-0015"
+      ],
+      "dt": [
+       "viT083-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9708,
+      "dt_post": 0.9791,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0005"
+      ],
+      "pa": [
+       "viT083-0006"
+      ],
+      "dn": [
+       "viT083-0016"
+      ],
+      "dt": [
+       "viT083-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.967,
+      "dt_post": 0.9763,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0006"
+      ],
+      "pa": [
+       "viT083-0007"
+      ],
+      "dn": [
+       "viT083-0017"
+      ],
+      "dt": [
+       "viT083-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9546,
+      "dt_post": 0.9732,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0007"
+      ],
+      "pa": [
+       "viT083-0008"
+      ],
+      "dn": [
+       "viT083-0018"
+      ],
+      "dt": [
+       "viT083-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9529,
+      "dt_post": 0.9736,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0008"
+      ],
+      "pa": [
+       "viT083-0009"
+      ],
+      "dn": [
+       "viT083-0019"
+      ],
+      "dt": [
+       "viT083-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9601,
+      "dt_post": 0.9778,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0009"
+      ],
+      "pa": [
+       "viT083-0010"
+      ],
+      "dn": [
+       "viT083-0020"
+      ],
+      "dt": [
+       "viT083-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.972,
+      "dt_post": 0.9818,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT083-0001",
+     "viT083-0011",
+     "viT083-0021",
+     "viT083-0030"
+    ],
+    "edits": {
+     "viT083-0001": "Phiên âm:",
+     "viT083-0026": "Đem giáp binh, luôn vận đáy lòng."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "flag",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT083-0001"
+      ],
+      "pa": [
+       "viT083-0002"
+      ],
+      "dn": [
+       "viT083-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0002"
+      ],
+      "pa": [
+       "viT083-0003"
+      ],
+      "dn": [
+       "viT083-0013"
+      ],
+      "dt": [
+       "viT083-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9735,
+      "dt_post": 0.9822,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0003"
+      ],
+      "pa": [
+       "viT083-0004"
+      ],
+      "dn": [
+       "viT083-0014"
+      ],
+      "dt": [
+       "viT083-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9693,
+      "dt_post": 0.98,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0004"
+      ],
+      "pa": [
+       "viT083-0005"
+      ],
+      "dn": [
+       "viT083-0015"
+      ],
+      "dt": [
+       "viT083-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9708,
+      "dt_post": 0.9791,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0005"
+      ],
+      "pa": [
+       "viT083-0006"
+      ],
+      "dn": [
+       "viT083-0016"
+      ],
+      "dt": [
+       "viT083-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.967,
+      "dt_post": 0.9763,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0006"
+      ],
+      "pa": [
+       "viT083-0007"
+      ],
+      "dn": [
+       "viT083-0017"
+      ],
+      "dt": [
+       "viT083-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9546,
+      "dt_post": 0.9732,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0007"
+      ],
+      "pa": [
+       "viT083-0008"
+      ],
+      "dn": [
+       "viT083-0018"
+      ],
+      "dt": [
+       "viT083-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9529,
+      "dt_post": 0.9736,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0008"
+      ],
+      "pa": [
+       "viT083-0009"
+      ],
+      "dn": [
+       "viT083-0019"
+      ],
+      "dt": [
+       "viT083-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9601,
+      "dt_post": 0.9778,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0009"
+      ],
+      "pa": [
+       "viT083-0010"
+      ],
+      "dn": [
+       "viT083-0020"
+      ],
+      "dt": [
+       "viT083-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.972,
+      "dt_post": 0.9818,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT083-0001",
+     "viT083-0011",
+     "viT083-0021",
+     "viT083-0030"
+    ],
+    "edits": {
+     "viT083-0001": "Phiên âm:",
+     "viT083-0026": "Đem giáp binh, luôn vận đáy lòng.",
+     "viT083-0027": "Mặc gai vẩy, bỗng hằn trên cánh,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "flag",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT083-0001"
+      ],
+      "pa": [
+       "viT083-0002"
+      ],
+      "dn": [
+       "viT083-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0002"
+      ],
+      "pa": [
+       "viT083-0003"
+      ],
+      "dn": [
+       "viT083-0013"
+      ],
+      "dt": [
+       "viT083-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9735,
+      "dt_post": 0.9822,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0003"
+      ],
+      "pa": [
+       "viT083-0004"
+      ],
+      "dn": [
+       "viT083-0014"
+      ],
+      "dt": [
+       "viT083-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9693,
+      "dt_post": 0.98,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0004"
+      ],
+      "pa": [
+       "viT083-0005"
+      ],
+      "dn": [
+       "viT083-0015"
+      ],
+      "dt": [
+       "viT083-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9708,
+      "dt_post": 0.9791,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0005"
+      ],
+      "pa": [
+       "viT083-0006"
+      ],
+      "dn": [
+       "viT083-0016"
+      ],
+      "dt": [
+       "viT083-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.967,
+      "dt_post": 0.9763,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0006"
+      ],
+      "pa": [
+       "viT083-0007"
+      ],
+      "dn": [
+       "viT083-0017"
+      ],
+      "dt": [
+       "viT083-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9546,
+      "dt_post": 0.9732,
+      "flag": "",
+      "note": "Sách in đảo câu 5–6 ở Dịch thơ để hiệp vần; đã chỉnh khớp Hán"
+     },
+     {
+      "zh": [
+       "zhT083-0007"
+      ],
+      "pa": [
+       "viT083-0008"
+      ],
+      "dn": [
+       "viT083-0018"
+      ],
+      "dt": [
+       "viT083-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9529,
+      "dt_post": 0.9736,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0008"
+      ],
+      "pa": [
+       "viT083-0009"
+      ],
+      "dn": [
+       "viT083-0019"
+      ],
+      "dt": [
+       "viT083-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9601,
+      "dt_post": 0.9778,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT083-0009"
+      ],
+      "pa": [
+       "viT083-0010"
+      ],
+      "dn": [
+       "viT083-0020"
+      ],
+      "dt": [
+       "viT083-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.972,
+      "dt_post": 0.9818,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT083-0001",
+     "viT083-0011",
+     "viT083-0021",
+     "viT083-0030"
+    ],
+    "edits": {
+     "viT083-0001": "Phiên âm:",
+     "viT083-0026": "Đem giáp binh, luôn vận đáy lòng.",
+     "viT083-0027": "Mặc gai vẩy, bỗng hằn trên cánh,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT083-0001": "從軍遇風寒偶作",
+  "zhT083-0002": "生平壯志在君親",
+  "zhT083-0003": "衣褐從戎效古人",
+  "zhT083-0004": "義迪坤三勞肯憚",
+  "zhT083-0005": "信逢巽二報何頻",
+  "zhT083-0006": "但知日運胸中甲",
+  "zhT083-0007": "不覺時生臂上鱗",
+  "zhT083-0008": "幸賴天留元氣在",
+  "zhT083-0009": "律回復喜有陽春",
+  "viT083-0001": "Phien âm:",
+  "viT083-0002": "TÒNG QUÂN NGỘ PHONG HÀN NGẪU TÁC",
+  "viT083-0003": "Sinh bình tráng chí tại quân thân,",
+  "viT083-0004": "Ý hạt tòng nhung hiệu cổ nhân.",
+  "viT083-0005": "Nghĩa địch Khôn Tam lao khẳng đạn,",
+  "viT083-0006": "Tín phùng Tốn Nhị báo hà tần.",
+  "viT083-0007": "Đãn tri nhật vận hung trung giáp,",
+  "viT083-0008": "Bất giác thời sinh tý thượng lân.",
+  "viT083-0009": "Hạnh lại thiên lưu nguyên khí tại,",
+  "viT083-0010": "Luật hồi phục hỷ hữu dương xuân.",
+  "viT083-0011": "Dịch nghĩa:",
+  "viT083-0012": "THEO VIỆC QUÂN, GẶP GIÓ RÉT, BẤT CHỢT LÀM THƠ",
+  "viT083-0013": "Bình sinh chí lớn để cả vào quân vương, phụ mẫu,",
+  "viT083-0014": "Mặc áo ngắn đi tòng quân, bắt chước người xưa.",
+  "viT083-0015": "Nghĩa tiến lên Khôn Tam, khó nhọc không quản,",
+  "viT083-0016": "Tín gặp được Tốn Nhị, báo đáp được luôn.",
+  "viT083-0017": "Chỉ biết hàng ngày vận dụng mưu lược trong bụng,",
+  "viT083-0018": "Quên cả những lúc mọc đầy vẩy trên cánh tay.",
+  "viT083-0019": "May nhờ trời vẫn còn để lại cho nguyên khí,",
+  "viT083-0020": "Khí dương trở lại, lại mừng có ngày xuân.",
+  "viT083-0021": "Dịch thơ:",
+  "viT083-0022": "Bình sinh chí ở hiếu và trung,",
+  "viT083-0023": "Bắt chước người xưa nịt áo nhung.",
+  "viT083-0024": "Nghĩa quẻ Khôn tam bao quản nhọc,",
+  "viT083-0025": "Tín hào Tốn nhị vẫn hằng mong.",
+  "viT083-0026": "Mặc gai vẩy, bỗng hằn trên cánh,",
+  "viT083-0027": "Đem giáp binh, luôn vận đáy lòng.",
+  "viT083-0028": "May được trời lưu nguyên khí lại,",
+  "viT083-0029": "Luật xoay chuyển gặp bóng dương hồng.",
+  "viT083-0030": "Tham Tuyền dịch"
+ }
+}

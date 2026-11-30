@@ -1,0 +1,140 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S017",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T06:09:06+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS017-0001"
+   ],
+   "pa": [
+    "viS017-0002"
+   ],
+   "dn": [
+    "viS017-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS017-0002"
+   ],
+   "pa": [
+    "viS017-0003"
+   ],
+   "dn": [
+    "viS017-0009"
+   ],
+   "dt": [
+    "viS017-0014"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.929,
+   "dt_post": 0.9794,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS017-0003"
+   ],
+   "pa": [
+    "viS017-0004"
+   ],
+   "dn": [
+    "viS017-0010"
+   ],
+   "dt": [
+    "viS017-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9098,
+   "dt_post": 0.9779,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS017-0004"
+   ],
+   "pa": [
+    "viS017-0005"
+   ],
+   "dn": [
+    "viS017-0011"
+   ],
+   "dt": [
+    "viS017-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.9086,
+   "dt_post": 0.9789,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS017-0005"
+   ],
+   "pa": [
+    "viS017-0006"
+   ],
+   "dn": [
+    "viS017-0012"
+   ],
+   "dt": [
+    "viS017-0017"
+   ],
+   "score": 0.7143,
+   "posterior": 0.9617,
+   "dn_post": 0.925,
+   "dt_post": 0.9809,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS017-0001",
+  "viS017-0007",
+  "viS017-0013",
+  "viS017-0018"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS017-0001": "偶作",
+  "zhS017-0002": "夢起還須仔細看",
+  "zhS017-0003": "投機觸目莫瞞肝",
+  "zhS017-0004": "縱饒五眼通明在",
+  "zhS017-0005": "未免呼鐘甕作看",
+  "viS017-0001": "Phiên âm:",
+  "viS017-0002": "NGẪU TÁC",
+  "viS017-0003": "Mộng khởi hoàn tu tử tế khan,",
+  "viS017-0004": "Đầu cơ xúc mục mạc man can.",
+  "viS017-0005": "Túng nhiêu ngũ nhãn thông minh tại,",
+  "viS017-0006": "Vị miễn hô chung ủng tác khan.",
+  "viS017-0007": "Dịch nghĩa:",
+  "viS017-0008": "CHỢT HỨNG LÀM THƠ",
+  "viS017-0009": "Tan giấc mơ trở dậy cần xem lại cẩn thận,",
+  "viS017-0010": "Phải hợp thời đúng lúc chứ đừng lờ mờ.",
+  "viS017-0011": "Dù rằng năm mắt sáng suốt đấy,",
+  "viS017-0012": "Nhưng chưa khỏi gọi cái chuông là vò đựng rượu.",
+  "viS017-0013": "Dịch thơ:",
+  "viS017-0014": "Mơ dậy còn nên xét rõ rành,",
+  "viS017-0015": "Hợp thời đúng lúc cốt tinh anh.",
+  "viS017-0016": "Mặc cho năm mắt thông minh đấy,",
+  "viS017-0017": "Không khỏi nhìn chuông hóa hũ sành.",
+  "viS017-0018": "Đỗ Văn Hỷ dịch"
+ }
+}

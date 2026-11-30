@@ -1,0 +1,140 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S011",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T08:55:33+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS011-0001"
+   ],
+   "pa": [
+    "viS011-0002"
+   ],
+   "dn": [
+    "viS011-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS011-0002"
+   ],
+   "pa": [
+    "viS011-0003"
+   ],
+   "dn": [
+    "viS011-0009"
+   ],
+   "dt": [
+    "viS011-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9591,
+   "dt_post": 0.9796,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS011-0003"
+   ],
+   "pa": [
+    "viS011-0004"
+   ],
+   "dn": [
+    "viS011-0010"
+   ],
+   "dt": [
+    "viS011-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9502,
+   "dt_post": 0.9764,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS011-0004"
+   ],
+   "pa": [
+    "viS011-0005"
+   ],
+   "dn": [
+    "viS011-0011"
+   ],
+   "dt": [
+    "viS011-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9469,
+   "dt_post": 0.9764,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS011-0005"
+   ],
+   "pa": [
+    "viS011-0006"
+   ],
+   "dn": [
+    "viS011-0012"
+   ],
+   "dt": [
+    "viS011-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9503,
+   "dt_post": 0.9796,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS011-0001",
+  "viS011-0007",
+  "viS011-0013",
+  "viS011-0018"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS011-0001": "澗底松",
+  "zhS011-0002": "最愛青松種幾年",
+  "zhS011-0003": "休嗟地勢所居偏",
+  "zhS011-0004": "棟樑未用人休怪",
+  "zhS011-0005": "野草閑花滿目前",
+  "viS011-0001": "Phiên âm:",
+  "viS011-0002": "GIẢN ĐỂ TÙNG",
+  "viS011-0003": "Tối ái thanh tùng chủng kỷ niên,",
+  "viS011-0004": "Hưu ta địa thế sở cư thiên.",
+  "viS011-0005": "Đống lương vị dụng nhân hưu quái,",
+  "viS011-0006": "Dã thảo nhàn hoa mãn mục tiền.",
+  "viS011-0007": "Dịch nghĩa:",
+  "viS011-0008": "CÂY THÔNG DƯỚI KHE",
+  "viS011-0009": "Rất yêu cây thông xanh trồng mấy năm qua,",
+  "viS011-0010": "Đừng thở than ở vào địa thế hiu quạnh.",
+  "viS011-0011": "Tài rường cột chưa được dùng, người đời chớ lấy làm lạ,",
+  "viS011-0012": "Nơi đây cỏ nội hoa nhàn đầy cả nước mắt.",
+  "viS011-0013": "Dịch thơ:",
+  "viS011-0014": "Mấy năm yêu dấu gốc tùng xanh,",
+  "viS011-0015": "Đừng thở than rằng đất vắng tanh.",
+  "viS011-0016": "Rường cột chưa dùng người chớ lạ,",
+  "viS011-0017": "Hoa nhàn cỏ nội khắp chung quanh,",
+  "viS011-0018": "Đào Phương Bình dịch"
+ }
+}

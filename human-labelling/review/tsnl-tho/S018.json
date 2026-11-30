@@ -1,0 +1,140 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S018",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T06:08:09+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS018-0001"
+   ],
+   "pa": [
+    "viS018-0002"
+   ],
+   "dn": [
+    "viS018-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS018-0002"
+   ],
+   "pa": [
+    "viS018-0003"
+   ],
+   "dn": [
+    "viS018-0009"
+   ],
+   "dt": [
+    "viS018-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9596,
+   "dt_post": 0.9865,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS018-0003"
+   ],
+   "pa": [
+    "viS018-0004"
+   ],
+   "dn": [
+    "viS018-0010"
+   ],
+   "dt": [
+    "viS018-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9497,
+   "dt_post": 0.9842,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS018-0004"
+   ],
+   "pa": [
+    "viS018-0005"
+   ],
+   "dn": [
+    "viS018-0011"
+   ],
+   "dt": [
+    "viS018-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9504,
+   "dt_post": 0.9847,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS018-0005"
+   ],
+   "pa": [
+    "viS018-0006"
+   ],
+   "dn": [
+    "viS018-0012"
+   ],
+   "dt": [
+    "viS018-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9618,
+   "dt_post": 0.9864,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS018-0001",
+  "viS018-0007",
+  "viS018-0013",
+  "viS018-0018"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS018-0001": "照身",
+  "zhS018-0002": "焦頭爛額被金袍",
+  "zhS018-0003": "五七年間是廠槽",
+  "zhS018-0004": "縱也超群兼拔萃",
+  "zhS018-0005": "一回放下一回高",
+  "viS018-0001": "Phiên âm:",
+  "viS018-0002": "CHIẾU THÂN",
+  "viS018-0003": "Tiêu đầu lạn ngạch bị kim bào,",
+  "viS018-0004": "Ngũ thất niên gian thị xưởng tào.",
+  "viS018-0005": "Túng dã siêu quần kiêm bạt tụy,",
+  "viS018-0006": "Nhất hồi phóng hạ nhất hồi cao.",
+  "viS018-0007": "Dịch nghĩa:",
+  "viS018-0008": "SOI MÌNH",
+  "viS018-0009": "Cháy đầu bỏng trán thì được mặc áo bào vàng,",
+  "viS018-0010": "Còn mình năm bảy năm nay vẫn ở nơi xay giã.",
+  "viS018-0011": "Nếu là bậc siêu quần xuất chúng,",
+  "viS018-0012": "Thì cứ mỗi lần hạ xuống lại một lần lên cao.",
+  "viS018-0013": "Dịch thơ:",
+  "viS018-0014": "Cháy đầu bỏng trán mặc kim bào,",
+  "viS018-0015": "Xay giã bao năm ai biết nào.",
+  "viS018-0016": "Nếu thực siêu quần và xuất chúng,",
+  "viS018-0017": "Mỗi lần hạ xuống một lần cao.",
+  "viS018-0018": "Đỗ Văn Hỷ dịch"
+ }
+}

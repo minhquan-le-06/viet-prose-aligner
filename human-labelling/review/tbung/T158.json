@@ -1,0 +1,213 @@
+{
+ "book": "tbung",
+ "sec": "T158",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:07:58+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT158-0001"
+   ],
+   "pa": [],
+   "dn": [
+    "viT158-0017"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT158-0002"
+   ],
+   "pa": [
+    "viT158-0003"
+   ],
+   "dn": [
+    "viT158-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9579,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT158-0003"
+   ],
+   "pa": [
+    "viT158-0004"
+   ],
+   "dn": [
+    "viT158-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9408,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT158-0004"
+   ],
+   "pa": [
+    "viT158-0005"
+   ],
+   "dn": [
+    "viT158-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.938,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT158-0005"
+   ],
+   "pa": [
+    "viT158-0011"
+   ],
+   "dn": [
+    "viT158-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.9414,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT158-0006"
+   ],
+   "pa": [
+    "viT158-0012"
+   ],
+   "dn": [
+    "viT158-0022"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9588,
+   "dn_post": 0.9387,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT158-0007"
+   ],
+   "pa": [
+    "viT158-0013"
+   ],
+   "dn": [
+    "viT158-0023"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.6175,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT158-0008"
+   ],
+   "pa": [
+    "viT158-0014"
+   ],
+   "dn": [
+    "viT158-0024",
+    "viT158-0025"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.5557,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT158-0009"
+   ],
+   "pa": [
+    "viT158-0015"
+   ],
+   "dn": [
+    "viT158-0026"
+   ],
+   "dt": [],
+   "score": 0.9333,
+   "posterior": 0.9964,
+   "dn_post": 0.9266,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT158-0001",
+  "viT158-0002",
+  "viT158-0006",
+  "viT158-0007",
+  "viT158-0008",
+  "viT158-0009",
+  "viT158-0010",
+  "viT158-0016"
+ ],
+ "edits": {
+  "viT158-0015": "Tương tế đồng chu xuất cộng xư."
+ },
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT158-0001": "其二",
+  "zhT158-0002": "同一芝蘭一室居",
+  "zhT158-0003": "日相薰德有香餘",
+  "zhT158-0004": "氣排栗烈三冬雪",
+  "zhT158-0005": "信報平安萬里書",
+  "zhT158-0006": "南暨東漸陶教化",
+  "zhT158-0007": "春回陽燠滿堪輿",
+  "zhT158-0008": "古云四海皆兄弟",
+  "zhT158-0009": "相濟同舟出共車",
+  "viT158-0001": "相濟同舟出共車",
+  "viT158-0002": "相濟同舟出共車 KỲ NHỊ",
+  "viT158-0003": "Đồng nhất chi lan nhất thất cư,",
+  "viT158-0004": "Nhật tương huân đức hữu hương dư.",
+  "viT158-0005": "Khí bài lật liệt tam đông tuyết,",
+  "viT158-0006": "Phiên âm:",
+  "viT158-0007": "KỲ NHỊ",
+  "viT158-0008": "Đồng nhất chi lan nhất thất cư,",
+  "viT158-0009": "Nhật tương huân đức hữu hương dư.",
+  "viT158-0010": "Khí bài lật liệt tam đông tuyết,",
+  "viT158-0011": "Tín báo bình an vạn lý thư.",
+  "viT158-0012": "Nam kị đông tiềm đào giáo hóa,",
+  "viT158-0013": "Xuân hồi dương úc mãn kham dư.",
+  "viT158-0014": "Cổ vân: Tứ hải giai huynh đệ,",
+  "viT158-0015": "Tương tế đồng chu xuất cộng xư (xa).",
+  "viT158-0016": "Dịch nghĩa:",
+  "viT158-0017": "BÀI HAI",
+  "viT158-0018": "Chúng ta cùng ở một nhà có cỏ chi, hoa lan,",
+  "viT158-0019": "Ngày ngày cùng rèn luyện cho nhau có đức, thơm có thừa.",
+  "viT158-0020": "Tuyết ba tháng đông, khí trời lạnh buốt,",
+  "viT158-0021": "Thư từ muôn dặm, báo vẫn bình an.",
+  "viT158-0022": "Giáo hóa huân đào đến cả phương Nam, phương Đông,",
+  "viT158-0023": "Xuân về, khí ấm tràn trề trời đất.",
+  "viT158-0024": "Người xưa nói:",
+  "viT158-0025": "Bốn bể đều là anh em,",
+  "viT158-0026": "Ngồi cùng thuyền, ra cùng xe, cùng giúp nhau."
+ }
+}

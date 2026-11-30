@@ -1,0 +1,438 @@
+{
+ "book": "tbung",
+ "sec": "T145",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT145-0001"
+   ],
+   "pa": [
+    "viT145-0004"
+   ],
+   "dn": [
+    "viT145-0016"
+   ],
+   "dt": [
+    "viT145-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9559,
+   "dt_post": 0.7463,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT145-0002"
+   ],
+   "pa": [
+    "viT145-0005"
+   ],
+   "dn": [
+    "viT145-0017"
+   ],
+   "dt": [
+    "viT145-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9458,
+   "dt_post": 0.6902,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT145-0003"
+   ],
+   "pa": [
+    "viT145-0006"
+   ],
+   "dn": [
+    "viT145-0018"
+   ],
+   "dt": [
+    "viT145-0027",
+    "viT145-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9427,
+   "dt_post": 0.3413,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT145-0004"
+   ],
+   "pa": [
+    "viT145-0007"
+   ],
+   "dn": [
+    "viT145-0019"
+   ],
+   "dt": [
+    "viT145-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9468,
+   "dt_post": 0.3814,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT145-0005"
+   ],
+   "pa": [
+    "viT145-0008"
+   ],
+   "dn": [
+    "viT145-0020"
+   ],
+   "dt": [
+    "viT145-0030"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9602,
+   "dt_post": 0.5418,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT145-0006"
+   ],
+   "pa": [
+    "viT145-0009"
+   ],
+   "dn": [
+    "viT145-0021"
+   ],
+   "dt": [
+    "viT145-0031"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9544,
+   "dt_post": 0.4555,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT145-0007"
+   ],
+   "pa": [
+    "viT145-0010"
+   ],
+   "dn": [
+    "viT145-0022"
+   ],
+   "dt": [
+    "viT145-0032"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9523,
+   "dt_post": 0.3491,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT145-0008"
+   ],
+   "pa": [
+    "viT145-0011"
+   ],
+   "dn": [
+    "viT145-0023"
+   ],
+   "dt": [
+    "viT145-0033"
+   ],
+   "score": 0.9333,
+   "posterior": 0.9963,
+   "dn_post": 0.9643,
+   "dt_post": 0.2319,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT145-0001",
+  "viT145-0002",
+  "viT145-0003",
+  "viT145-0012",
+  "viT145-0013",
+  "viT145-0014",
+  "viT145-0024",
+  "viT145-0034",
+  "viT145-0035",
+  "viT145-0036",
+  "viT145-0037",
+  "viT145-0038",
+  "viT145-0015"
+ ],
+ "edits": {
+  "viT145-0011": "Đông Nam ngũ sắc vọng vân xư."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [],
+      "pa": [],
+      "dn": [
+       "viT145-0015"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT145-0001"
+      ],
+      "pa": [
+       "viT145-0004"
+      ],
+      "dn": [
+       "viT145-0016"
+      ],
+      "dt": [
+       "viT145-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9559,
+      "dt_post": 0.7463,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT145-0002"
+      ],
+      "pa": [
+       "viT145-0005"
+      ],
+      "dn": [
+       "viT145-0017"
+      ],
+      "dt": [
+       "viT145-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9458,
+      "dt_post": 0.6902,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT145-0003"
+      ],
+      "pa": [
+       "viT145-0006"
+      ],
+      "dn": [
+       "viT145-0018"
+      ],
+      "dt": [
+       "viT145-0027",
+       "viT145-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9427,
+      "dt_post": 0.3413,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT145-0004"
+      ],
+      "pa": [
+       "viT145-0007"
+      ],
+      "dn": [
+       "viT145-0019"
+      ],
+      "dt": [
+       "viT145-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9468,
+      "dt_post": 0.3814,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT145-0005"
+      ],
+      "pa": [
+       "viT145-0008"
+      ],
+      "dn": [
+       "viT145-0020"
+      ],
+      "dt": [
+       "viT145-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9602,
+      "dt_post": 0.5418,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT145-0006"
+      ],
+      "pa": [
+       "viT145-0009"
+      ],
+      "dn": [
+       "viT145-0021"
+      ],
+      "dt": [
+       "viT145-0031"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9544,
+      "dt_post": 0.4555,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT145-0007"
+      ],
+      "pa": [
+       "viT145-0010"
+      ],
+      "dn": [
+       "viT145-0022"
+      ],
+      "dt": [
+       "viT145-0032"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9523,
+      "dt_post": 0.3491,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT145-0008"
+      ],
+      "pa": [
+       "viT145-0011"
+      ],
+      "dn": [
+       "viT145-0023"
+      ],
+      "dt": [
+       "viT145-0033"
+      ],
+      "score": 0.9333,
+      "posterior": 0.9963,
+      "dn_post": 0.9643,
+      "dt_post": 0.2319,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT145-0001",
+     "viT145-0002",
+     "viT145-0003",
+     "viT145-0012",
+     "viT145-0013",
+     "viT145-0014",
+     "viT145-0024",
+     "viT145-0034",
+     "viT145-0035",
+     "viT145-0036",
+     "viT145-0037",
+     "viT145-0038"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT145-0001": "義安何地不安居",
+  "zhT145-0002": "禮接誠交樂有餘",
+  "zhT145-0003": "彼此雖殊山海域",
+  "zhT145-0004": "淵源同一聖賢書",
+  "zhT145-0005": "交鄰便是信為本",
+  "zhT145-0006": "進德深惟敬作輿",
+  "zhT145-0007": "記取使軺回國日",
+  "zhT145-0008": "東南五色望雲車",
+  "viT145-0001": "記取使軺回國日",
+  "viT145-0002": "東南五色望雲車",
+  "viT145-0003": "記取使軺回國日 東南五色望雲車 NHỊ",
+  "viT145-0004": "Nghĩa an hà địa bất an cư,",
+  "viT145-0005": "Lễ tiếp thành giao lạc hữu dư.",
+  "viT145-0006": "Bỉ thử tuy thù sơn hải vực,",
+  "viT145-0007": "Uyên nguyên đồng nhất thánh hiền thư.",
+  "viT145-0008": "Giao lân tiện thị tín vi bản,",
+  "viT145-0009": "Tiến đức thâm duy kính tác dư.",
+  "viT145-0010": "Ký thủ sứ thiều hồi quốc nhật,",
+  "viT145-0011": "Đông Nam ngũ sắc vọng vân xư (xa).",
+  "viT145-0012": "Nghĩa an hà địa bất an cư,",
+  "viT145-0013": "Lễ tiếp thành giao lạc hữu dư.",
+  "viT145-0014": "Dịch nghĩa:",
+  "viT145-0015": "BÀI HAI",
+  "viT145-0016": "Yên theo nghĩa thì nơi nào mà chẳng ở yên,",
+  "viT145-0017": "Giao tiếp với nhau bằng Lễ, bằng Thành nên vui có thừa.",
+  "viT145-0018": "Đấy đây dẫu khác nhau về núi sông, bờ cõi,",
+  "viT145-0019": "Nhưng chung nhau một nguồn sâu là sách thánh hiền.",
+  "viT145-0020": "Giao thiệp với lân bang nên lấy tín làm gốc,",
+  "viT145-0021": "Tiến đức nên nghĩ lấy kính làm xe.",
+  "viT145-0022": "Nhớ lấy ngày xe sứ về nước,",
+  "viT145-0023": "Ngóng theo xe mây năm sắc rẽ đôi ngả Đông Nam.",
+  "viT145-0024": "Dịch thơ:",
+  "viT145-0025": "Trọn nghĩa nơi nào chẳng ở yên,",
+  "viT145-0026": "Lễ thành tiếp dãi mới vui bền.",
+  "viT145-0027": "Non sông dù cách miền Nam,",
+  "viT145-0028": "Bắc,",
+  "viT145-0029": "Đạo học cùng chung sách thánh hiền.",
+  "viT145-0030": "Bền vững bang giao tin ấy gốc,",
+  "viT145-0031": "Trau dồi đức tiến kính là trên.",
+  "viT145-0032": "Nhớ ngày sứ bộ quay về nước,",
+  "viT145-0033": "Trông bóng xe mây rẽ mỗi bên.",
+  "viT145-0034": "Hoàng Việt thi văn tuyển Tập 3,",
+  "viT145-0035": "NXB.",
+  "viT145-0036": "Văn hóa,",
+  "viT145-0037": "H.1958.",
+  "viT145-0038": "Phụ tuyển:"
+ }
+}

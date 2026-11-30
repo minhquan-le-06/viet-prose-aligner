@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T078",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT078-0001"
+   ],
+   "pa": [
+    "viT078-0002"
+   ],
+   "dn": [
+    "viT078-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT078-0002"
+   ],
+   "pa": [
+    "viT078-0003"
+   ],
+   "dn": [
+    "viT078-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9295,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT078-0003"
+   ],
+   "pa": [
+    "viT078-0004"
+   ],
+   "dn": [
+    "viT078-0014"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9018,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT078-0004"
+   ],
+   "pa": [
+    "viT078-0005"
+   ],
+   "dn": [
+    "viT078-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.8861,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT078-0005"
+   ],
+   "pa": [
+    "viT078-0006"
+   ],
+   "dn": [
+    "viT078-0016"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.8838,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT078-0006"
+   ],
+   "pa": [
+    "viT078-0007"
+   ],
+   "dn": [
+    "viT078-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.8856,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT078-0007"
+   ],
+   "pa": [
+    "viT078-0008"
+   ],
+   "dn": [
+    "viT078-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.904,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT078-0008"
+   ],
+   "pa": [
+    "viT078-0009"
+   ],
+   "dn": [
+    "viT078-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9184,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT078-0009"
+   ],
+   "pa": [
+    "viT078-0010"
+   ],
+   "dn": [
+    "viT078-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9381,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT078-0001",
+  "viT078-0011"
+ ],
+ "edits": {
+  "viT078-0006": "Quyền cá cầm môn đối thủy lưu."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT078-0001"
+      ],
+      "pa": [
+       "viT078-0002"
+      ],
+      "dn": [
+       "viT078-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT078-0002"
+      ],
+      "pa": [
+       "viT078-0003"
+      ],
+      "dn": [
+       "viT078-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9295,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT078-0003"
+      ],
+      "pa": [
+       "viT078-0004"
+      ],
+      "dn": [
+       "viT078-0014"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9018,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT078-0004"
+      ],
+      "pa": [
+       "viT078-0005"
+      ],
+      "dn": [
+       "viT078-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.8861,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT078-0005"
+      ],
+      "pa": [
+       "viT078-0006"
+      ],
+      "dn": [
+       "viT078-0016"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8838,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT078-0006"
+      ],
+      "pa": [
+       "viT078-0007"
+      ],
+      "dn": [
+       "viT078-0017"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8856,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT078-0007"
+      ],
+      "pa": [
+       "viT078-0008"
+      ],
+      "dn": [
+       "viT078-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.904,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT078-0008"
+      ],
+      "pa": [
+       "viT078-0009"
+      ],
+      "dn": [
+       "viT078-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9184,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT078-0009"
+      ],
+      "pa": [
+       "viT078-0010"
+      ],
+      "dn": [
+       "viT078-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9381,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT078-0001",
+     "viT078-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT078-0001": "其六",
+  "zhT078-0002": "塵世紛紛一筆勾",
+  "zhT078-0003": "林泉深處任優游",
+  "zhT078-0004": "蓋間茅屋牽蘿補",
+  "zhT078-0005": "權箇琴門對水流",
+  "zhT078-0006": "打那閒眠眞可樂",
+  "zhT078-0007": "喫些淡飯自忘憂",
+  "zhT078-0008": "眼前多少英雄輩",
+  "zhT078-0009": "管甚由來不點頭",
+  "viT078-0001": "Phiên âm:",
+  "viT078-0002": "KỲ LỤC",
+  "viT078-0003": "Trần thế phân phân nhất bút câu,",
+  "viT078-0004": "Lâm tuyền thâm xử nhậm ưu du.",
+  "viT078-0005": "Cái gian mao ốc khiên la bổ,",
+  "viT078-0006": "Quyền cá cầm môn đối thủ lưu.",
+  "viT078-0007": "Đả ná nhàn miên chân khả lạc,",
+  "viT078-0008": "Khiết ta đạm phạn tự vong ưu.",
+  "viT078-0009": "Nhãn tiền đa thiểu anh hùng bối,",
+  "viT078-0010": "Quản thậm do lai bất điểm đầu.",
+  "viT078-0011": "Dịch nghĩa:",
+  "viT078-0012": "BÀI SÁU",
+  "viT078-0013": "Việc trần thế bời bời, một nét bút xóa bỏ đi hết,",
+  "viT078-0014": "Ta ở sâu trong rừng suối, tùy ý tiêu dao.",
+  "viT078-0015": "Kéo cỏ la vá víu, lợp gian nhà tranh,",
+  "viT078-0016": "Vỗ đàn cầm, nhìn dòng suối chảy.",
+  "viT078-0017": "Đánh giấc ngủ ngon lành, thật là thích thú,",
+  "viT078-0018": "Ăn bữa cơm đạm bạc, tự khắc quên lo.",
+  "viT078-0019": "Bao kẻ anh hùng trước mắt ta,",
+  "viT078-0020": "Làm việc gì, xưa nay đều không bằng lòng, vừa ý."
+ }
+}

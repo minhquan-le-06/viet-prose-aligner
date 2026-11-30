@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T126",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:46:56+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT126-0001"
+   ],
+   "pa": [
+    "viT126-0002"
+   ],
+   "dn": [
+    "viT126-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT126-0002"
+   ],
+   "pa": [
+    "viT126-0003"
+   ],
+   "dn": [
+    "viT126-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9555,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT126-0003"
+   ],
+   "pa": [
+    "viT126-0004"
+   ],
+   "dn": [
+    "viT126-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9377,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT126-0004"
+   ],
+   "pa": [
+    "viT126-0005"
+   ],
+   "dn": [
+    "viT126-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9367,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT126-0005"
+   ],
+   "pa": [
+    "viT126-0006"
+   ],
+   "dn": [
+    "viT126-0016"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9534,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT126-0006"
+   ],
+   "pa": [
+    "viT126-0007"
+   ],
+   "dn": [
+    "viT126-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9688,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT126-0007"
+   ],
+   "pa": [
+    "viT126-0008"
+   ],
+   "dn": [
+    "viT126-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.954,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT126-0008"
+   ],
+   "pa": [
+    "viT126-0009"
+   ],
+   "dn": [
+    "viT126-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.943,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT126-0009"
+   ],
+   "pa": [
+    "viT126-0010"
+   ],
+   "dn": [
+    "viT126-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.946,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT126-0001",
+  "viT126-0011"
+ ],
+ "edits": {
+  "viT126-0006": "Ngạo tuyết lăng sương tiết dũ trinh."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:46:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT126-0001"
+      ],
+      "pa": [
+       "viT126-0002"
+      ],
+      "dn": [
+       "viT126-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT126-0002"
+      ],
+      "pa": [
+       "viT126-0003"
+      ],
+      "dn": [
+       "viT126-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9555,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT126-0003"
+      ],
+      "pa": [
+       "viT126-0004"
+      ],
+      "dn": [
+       "viT126-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9377,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT126-0004"
+      ],
+      "pa": [
+       "viT126-0005"
+      ],
+      "dn": [
+       "viT126-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9367,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT126-0005"
+      ],
+      "pa": [
+       "viT126-0006"
+      ],
+      "dn": [
+       "viT126-0016"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9534,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT126-0006"
+      ],
+      "pa": [
+       "viT126-0007"
+      ],
+      "dn": [
+       "viT126-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9688,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT126-0007"
+      ],
+      "pa": [
+       "viT126-0008"
+      ],
+      "dn": [
+       "viT126-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.954,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT126-0008"
+      ],
+      "pa": [
+       "viT126-0009"
+      ],
+      "dn": [
+       "viT126-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.943,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT126-0009"
+      ],
+      "pa": [
+       "viT126-0010"
+      ],
+      "dn": [
+       "viT126-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.946,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT126-0001",
+     "viT126-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT126-0001": "檜",
+  "zhT126-0002": "柏葉松身異種生",
+  "zhT126-0003": "阿誰木以檜爲名",
+  "zhT126-0004": "昂霄聳壑標堪仰",
+  "zhT126-0005": "傲雪凌霜節愈貞",
+  "zhT126-0006": "譜在葩詩時取重",
+  "zhT126-0007": "名垂禹貢價非輕",
+  "zhT126-0008": "濟川用汝作舟楫",
+  "zhT126-0009": "副我皇王倚望情",
+  "viT126-0001": "- Phiên ám:",
+  "viT126-0002": "CỐI",
+  "viT126-0003": "Bách diệp tùng thân dị chủng sinh,",
+  "viT126-0004": "A thùy mộc dĩ cối vi danh?",
+  "viT126-0005": "Ngang tiêu tủng hác tiêu kham ngưỡng,",
+  "viT126-0006": "Ngạo tuyết lãng sương tiết dũ trinh.",
+  "viT126-0007": "Phả tại Ba thi, thời thủ trọng,",
+  "viT126-0008": "Danh thùy Vũ cống giá phi khinh.",
+  "viT126-0009": "Tế xuyên dụng nhữ tác chu tiếp,",
+  "viT126-0010": "Phó ngã hoàng vương ỷ vọng tình.",
+  "viT126-0011": "Dịch nghĩa:",
+  "viT126-0012": "CÂY CỐI",
+  "viT126-0013": "Lá bách, thân tùng, sinh ra là một giống khác,",
+  "viT126-0014": "Kìa ai đặt tên cây là cối?",
+  "viT126-0015": "Vươn lên tầng mây, cao trội trên bờ suối, đáng ngưỡng vọng,",
+  "viT126-0016": "Nhờn với tuyết, lấn cả sương, tiết tháo tỏ ra vững vàng.",
+  "viT126-0017": "Phả hệ nêu ở Kinh Thi được đời xem trọng,",
+  "viT126-0018": "Danh để lại trong thiên Vũ cống, phẩm giá chẳng thường.",
+  "viT126-0019": "Vượt qua sông lớn, dùng nhà ngươi làm bơi chèo,",
+  "viT126-0020": "Thỏa mãn lòng trông cậy của nhà vua ta."
+ }
+}

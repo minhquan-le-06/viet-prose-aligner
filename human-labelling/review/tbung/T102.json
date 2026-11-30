@@ -1,0 +1,254 @@
+{
+ "book": "tbung",
+ "sec": "T102",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T08:57:37+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT102-0001"
+   ],
+   "pa": [
+    "viT102-0002"
+   ],
+   "dn": [
+    "viT102-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT102-0002"
+   ],
+   "pa": [
+    "viT102-0003"
+   ],
+   "dn": [
+    "viT102-0013"
+   ],
+   "dt": [
+    "viT102-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.952,
+   "dt_post": 0.9429,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT102-0003"
+   ],
+   "pa": [
+    "viT102-0004"
+   ],
+   "dn": [
+    "viT102-0014"
+   ],
+   "dt": [
+    "viT102-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9359,
+   "dt_post": 0.9348,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT102-0004"
+   ],
+   "pa": [
+    "viT102-0005"
+   ],
+   "dn": [
+    "viT102-0015"
+   ],
+   "dt": [
+    "viT102-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9244,
+   "dt_post": 0.9283,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT102-0005"
+   ],
+   "pa": [
+    "viT102-0006"
+   ],
+   "dn": [
+    "viT102-0016"
+   ],
+   "dt": [
+    "viT102-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.923,
+   "dt_post": 0.9231,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT102-0006"
+   ],
+   "pa": [
+    "viT102-0007"
+   ],
+   "dn": [
+    "viT102-0017"
+   ],
+   "dt": [
+    "viT102-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9324,
+   "dt_post": 0.9189,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT102-0007"
+   ],
+   "pa": [
+    "viT102-0008"
+   ],
+   "dn": [
+    "viT102-0018"
+   ],
+   "dt": [
+    "viT102-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9377,
+   "dt_post": 0.9128,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT102-0008"
+   ],
+   "pa": [
+    "viT102-0009"
+   ],
+   "dn": [
+    "viT102-0019"
+   ],
+   "dt": [
+    "viT102-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9429,
+   "dt_post": 0.9041,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT102-0009"
+   ],
+   "pa": [
+    "viT102-0010"
+   ],
+   "dn": [
+    "viT102-0020"
+   ],
+   "dt": [
+    "viT102-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9625,
+   "dt_post": 0.8968,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT102-0001",
+  "viT102-0011",
+  "viT102-0021",
+  "viT102-0030",
+  "viT102-0031",
+  "viT102-0032",
+  "viT102-0033",
+  "viT102-0034",
+  "viT102-0035",
+  "viT102-0036",
+  "viT102-0037",
+  "viT102-0038",
+  "viT102-0039"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT102-0001": "庭前梅",
+  "zhT102-0002": "殖殖其庭對景開",
+  "zhT102-0003": "這中養得數株梅",
+  "zhT102-0004": "月移疏影穿簾透",
+  "zhT102-0005": "風引清香入户來",
+  "zhT102-0006": "時察天機知動靜",
+  "zhT102-0007": "日加人力厚栽培",
+  "zhT102-0008": "子孫奕葉承家蔭",
+  "zhT102-0009": "春到年年又占魁",
+  "viT102-0001": "Phiên âm:",
+  "viT102-0002": "ĐÌNH TIỀN MAI",
+  "viT102-0003": "Thực thực kỳ đình đối cảnh khai,",
+  "viT102-0004": "Giá trung dưỡng đắc sổ chu mai.",
+  "viT102-0005": "Nguyệt di sơ ảnh xuyên liêm thấu,",
+  "viT102-0006": "Phong dẫn thanh hương nhập hộ lai.",
+  "viT102-0007": "Thời sát thiên cơ tri động tĩnh,",
+  "viT102-0008": "Nhật gia nhân lực hậu tài bồi.",
+  "viT102-0009": "Tử tôn dịch diệp thừa gia ấm,",
+  "viT102-0010": "Xuân đáo niên niên hựu chiếm khôi.",
+  "viT102-0011": "- Dịch nghĩa:",
+  "viT102-0012": "CÂY MAI TRƯỚC SÂN",
+  "viT102-0013": "Cây cối sinh sôi trong sân, mở ra cảnh trí đăng đối.",
+  "viT102-0014": "Trong đó nuôi dưỡng được mấy cây mai.",
+  "viT102-0015": "Trăng đi, bóng chuyển xuyên qua bức rèm,",
+  "viT102-0016": "Gió thổi hương đưa lọt vào cửa.",
+  "viT102-0017": "Thời khắc xem xét máy trời biết được động tĩnh.",
+  "viT102-0018": "Ngày tháng tăng sức người, dày thêm sự vun trồng.",
+  "viT102-0019": "Con cháu kế tiếp nhau nhờ phúc ấm gia đình,",
+  "viT102-0020": "Hàng năm xuân đến lại chiếm khôi khoa.",
+  "viT102-0021": "- Dịch thơ:",
+  "viT102-0022": "Cây cối ngoài sân thực đẹp thay,",
+  "viT102-0023": "Bên trong gây được mấy cây mai.",
+  "viT102-0024": "Trăng đi bóng chuyển xuyên rèm rọi,",
+  "viT102-0025": "Gió lọt hương đưa lọt gối đầy.",
+  "viT102-0026": "Xem xét máy trời thông động tĩnh,",
+  "viT102-0027": "Gia công nhân lực đắp đêm ngày.",
+  "viT102-0028": "Cháu con kế tiếp nhờ gia ấm,",
+  "viT102-0029": "Xuân đến nở hoa chiếm bảng đầu.",
+  "viT102-0030": "Thái Phương dịch",
+  "viT102-0031": "ĐÃ THÚC TẠP",
+  "viT102-0032": "(Tập thơ biết nhiều)",
+  "viT102-0033": "Đa thức tập là tập thơ làm cho người ta hay biết thêm nhiều tri thức.",
+  "viT102-0034": "Đây là tập thơ Phùng Khắc Khoan phỏng theo tinh thần:",
+  "viT102-0035": "Đọc",
+  "viT102-0036": "Kinh thi thì biết được nhiều tên chim muông, cây cỏ... của Khổng Tử mà tạo thành.",
+  "viT102-0037": "Cũng như Huấn đồng thi tập,",
+  "viT102-0038": "Đa thức tập là tập thơ đề vịnh, giáo hối, viết ra với kiến thức uyên bác và mục đích giáo huấn tri thức, đạo lý; giá trị văn chương không được như tập thơ Ngôn chí.",
+  "viT102-0039": "Thơ còn khoảng non trăm bài chép trong Toàn Việt thi lục (A.132)"
+ }
+}

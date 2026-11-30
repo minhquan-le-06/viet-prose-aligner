@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T098",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:38:24+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT098-0001"
+   ],
+   "pa": [
+    "viT098-0002"
+   ],
+   "dn": [
+    "viT098-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT098-0002"
+   ],
+   "pa": [
+    "viT098-0003"
+   ],
+   "dn": [
+    "viT098-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9659,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT098-0003"
+   ],
+   "pa": [
+    "viT098-0004"
+   ],
+   "dn": [
+    "viT098-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9369,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT098-0004"
+   ],
+   "pa": [
+    "viT098-0005"
+   ],
+   "dn": [
+    "viT098-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8973,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT098-0005"
+   ],
+   "pa": [
+    "viT098-0006"
+   ],
+   "dn": [
+    "viT098-0016"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.8861,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT098-0006"
+   ],
+   "pa": [
+    "viT098-0007"
+   ],
+   "dn": [
+    "viT098-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.8842,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT098-0007"
+   ],
+   "pa": [
+    "viT098-0008"
+   ],
+   "dn": [
+    "viT098-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9937,
+   "dn_post": 0.8862,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT098-0008"
+   ],
+   "pa": [
+    "viT098-0009"
+   ],
+   "dn": [
+    "viT098-0019"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9586,
+   "dn_post": 0.8993,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT098-0009"
+   ],
+   "pa": [
+    "viT098-0010"
+   ],
+   "dn": [
+    "viT098-0020"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9919,
+   "dn_post": 0.9211,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT098-0001",
+  "viT098-0011"
+ ],
+ "edits": {
+  "viT098-0009": "Nhược luận hỗ hàn kiên vãn tiết,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:38:16+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT098-0001"
+      ],
+      "pa": [
+       "viT098-0002"
+      ],
+      "dn": [
+       "viT098-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT098-0002"
+      ],
+      "pa": [
+       "viT098-0003"
+      ],
+      "dn": [
+       "viT098-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9659,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT098-0003"
+      ],
+      "pa": [
+       "viT098-0004"
+      ],
+      "dn": [
+       "viT098-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9369,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT098-0004"
+      ],
+      "pa": [
+       "viT098-0005"
+      ],
+      "dn": [
+       "viT098-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8973,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT098-0005"
+      ],
+      "pa": [
+       "viT098-0006"
+      ],
+      "dn": [
+       "viT098-0016"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8861,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT098-0006"
+      ],
+      "pa": [
+       "viT098-0007"
+      ],
+      "dn": [
+       "viT098-0017"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.8842,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT098-0007"
+      ],
+      "pa": [
+       "viT098-0008"
+      ],
+      "dn": [
+       "viT098-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9937,
+      "dn_post": 0.8862,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT098-0008"
+      ],
+      "pa": [
+       "viT098-0009"
+      ],
+      "dn": [
+       "viT098-0019"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9586,
+      "dn_post": 0.8993,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT098-0009"
+      ],
+      "pa": [
+       "viT098-0010"
+      ],
+      "dn": [
+       "viT098-0020"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9919,
+      "dn_post": 0.9211,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT098-0001",
+     "viT098-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT098-0001": "孟冬",
+  "zhT098-0002": "豐山一自應鳴鐘",
+  "zhT098-0003": "玄律初回十月冬",
+  "zhT098-0004": "路洗彩凝寒日色",
+  "zhT098-0005": "霜濃石滑遠山容",
+  "zhT098-0006": "采薇役喜歸期近",
+  "zhT098-0007": "掌稻人歡樂歲逢",
+  "zhT098-0008": "若論沍寒堅晚節",
+  "zhT098-0009": "箇中誰有大夫松",
+  "viT098-0001": "Phiên âm:",
+  "viT098-0002": "MẠNH ĐÔNG",
+  "viT098-0003": "Phong sơn nhất tự ứng minh chung,",
+  "viT098-0004": "Huyền luật sơ hồi thập nguyệt đông.",
+  "viT098-0005": "Lộ tẩy thái ngưng hàn nhật sắc,",
+  "viT098-0006": "Sương nùng thạch hoạt viễn sơn dung.",
+  "viT098-0007": "Thái vi dịch hỷ quy kỳ cận,",
+  "viT098-0008": "Chưởng đạo nhân hoan lạc tuế phùng.",
+  "viT098-0009": "Nhược luận hỗ hàn kiên văn tiết,",
+  "viT098-0010": "Cá trung duy hữu đại phu tùng.",
+  "viT098-0011": "Dịch nghĩa:",
+  "viT098-0012": "MẠNH ĐÔNG",
+  "viT098-0013": "Từ khi chuông trên núi Phong Sơn kêu lên,",
+  "viT098-0014": "Quy luật diệu huyền bắt đầu trở về tháng mười mùa đông.",
+  "viT098-0015": "Đường sạch màu ngưng, sắc ngày lạnh,",
+  "viT098-0016": "Sương đậm đá trơn, hình núi xa.",
+  "viT098-0017": "Việc “thái vi” mừng vì hạn về sắp tới,",
+  "viT098-0018": "Người coi việc thóc lúa vui vì gặp năm được mùa.",
+  "viT098-0019": "Nếu bàn về rét mướt mà bền tiết tháo,",
+  "viT098-0020": "Trong các loài, chỉ có cây tùng xứng đáng bậc đại trượng phu."
+ }
+}

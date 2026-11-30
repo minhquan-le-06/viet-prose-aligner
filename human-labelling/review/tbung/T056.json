@@ -1,0 +1,911 @@
+{
+ "book": "tbung",
+ "sec": "T056",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T10:34:16+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT056-0001"
+   ],
+   "pa": [
+    "viT056-0002"
+   ],
+   "dn": [
+    "viT056-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT056-0002"
+   ],
+   "pa": [
+    "viT056-0003"
+   ],
+   "dn": [
+    "viT056-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9761,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT056-0003"
+   ],
+   "pa": [
+    "viT056-0004"
+   ],
+   "dn": [
+    "viT056-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9593,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT056-0004"
+   ],
+   "pa": [
+    "viT056-0005"
+   ],
+   "dn": [
+    "viT056-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9364,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT056-0005"
+   ],
+   "pa": [
+    "viT056-0006"
+   ],
+   "dn": [
+    "viT056-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9286,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT056-0006"
+   ],
+   "pa": [
+    "viT056-0007"
+   ],
+   "dn": [
+    "viT056-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9332,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT056-0007"
+   ],
+   "pa": [
+    "viT056-0008"
+   ],
+   "dn": [
+    "viT056-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9342,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT056-0008"
+   ],
+   "pa": [
+    "viT056-0009"
+   ],
+   "dn": [
+    "viT056-0019"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.541,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT056-0009"
+   ],
+   "pa": [
+    "viT056-0010"
+   ],
+   "dn": [
+    "viT056-0020j"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.4579,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT056-0001",
+  "viT056-0011"
+ ],
+ "edits": {
+  "viT056-0013": "Hiếu là thiên kinh địa nghĩa, xây dựng nên luân thường,",
+  "viT056-0015": "Trong tâm ta không lúc nào được quên thành kính,",
+  "viT056-0009": "Cắng cổ lai kim đồng thử lý,"
+ },
+ "made": {
+  "viT056-0020j": {
+   "text": "Than ôi! Ta lấy gì để báo đáp cha mẹ?",
+   "from": [
+    "viT056-0020",
+    "viT056-0021"
+   ],
+   "order": [
+    19
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT056-0001"
+      ],
+      "pa": [
+       "viT056-0002"
+      ],
+      "dn": [
+       "viT056-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0002"
+      ],
+      "pa": [
+       "viT056-0003"
+      ],
+      "dn": [
+       "viT056-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9761,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0003"
+      ],
+      "pa": [
+       "viT056-0004"
+      ],
+      "dn": [
+       "viT056-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9593,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0004"
+      ],
+      "pa": [
+       "viT056-0005"
+      ],
+      "dn": [
+       "viT056-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9364,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0005"
+      ],
+      "pa": [
+       "viT056-0006"
+      ],
+      "dn": [
+       "viT056-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9286,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0006"
+      ],
+      "pa": [
+       "viT056-0007"
+      ],
+      "dn": [
+       "viT056-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9332,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0007"
+      ],
+      "pa": [
+       "viT056-0008"
+      ],
+      "dn": [
+       "viT056-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9342,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0008"
+      ],
+      "pa": [
+       "viT056-0009"
+      ],
+      "dn": [
+       "viT056-0019"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.541,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0009"
+      ],
+      "pa": [
+       "viT056-0010"
+      ],
+      "dn": [
+       "viT056-0020",
+       "viT056-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.4579,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT056-0001",
+     "viT056-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT056-0001"
+      ],
+      "pa": [
+       "viT056-0002"
+      ],
+      "dn": [
+       "viT056-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0002"
+      ],
+      "pa": [
+       "viT056-0003"
+      ],
+      "dn": [
+       "viT056-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9761,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0003"
+      ],
+      "pa": [
+       "viT056-0004"
+      ],
+      "dn": [
+       "viT056-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9593,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0004"
+      ],
+      "pa": [
+       "viT056-0005"
+      ],
+      "dn": [
+       "viT056-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9364,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0005"
+      ],
+      "pa": [
+       "viT056-0006"
+      ],
+      "dn": [
+       "viT056-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9286,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0006"
+      ],
+      "pa": [
+       "viT056-0007"
+      ],
+      "dn": [
+       "viT056-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9332,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0007"
+      ],
+      "pa": [
+       "viT056-0008"
+      ],
+      "dn": [
+       "viT056-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9342,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0008"
+      ],
+      "pa": [
+       "viT056-0009"
+      ],
+      "dn": [
+       "viT056-0019"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.541,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0009"
+      ],
+      "pa": [
+       "viT056-0010"
+      ],
+      "dn": [
+       "viT056-0020",
+       "viT056-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.4579,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT056-0001",
+     "viT056-0011"
+    ],
+    "edits": {
+     "viT056-0013": "Hiếu là thiên kinh địa nghĩa, xây dựng nên luân thường,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "join",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT056-0001"
+      ],
+      "pa": [
+       "viT056-0002"
+      ],
+      "dn": [
+       "viT056-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0002"
+      ],
+      "pa": [
+       "viT056-0003"
+      ],
+      "dn": [
+       "viT056-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9761,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0003"
+      ],
+      "pa": [
+       "viT056-0004"
+      ],
+      "dn": [
+       "viT056-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9593,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0004"
+      ],
+      "pa": [
+       "viT056-0005"
+      ],
+      "dn": [
+       "viT056-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9364,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0005"
+      ],
+      "pa": [
+       "viT056-0006"
+      ],
+      "dn": [
+       "viT056-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9286,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0006"
+      ],
+      "pa": [
+       "viT056-0007"
+      ],
+      "dn": [
+       "viT056-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9332,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0007"
+      ],
+      "pa": [
+       "viT056-0008"
+      ],
+      "dn": [
+       "viT056-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9342,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0008"
+      ],
+      "pa": [
+       "viT056-0009"
+      ],
+      "dn": [
+       "viT056-0019"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.541,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0009"
+      ],
+      "pa": [
+       "viT056-0010"
+      ],
+      "dn": [
+       "viT056-0020",
+       "viT056-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.4579,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT056-0001",
+     "viT056-0011"
+    ],
+    "edits": {
+     "viT056-0013": "Hiếu là thiên kinh địa nghĩa, xây dựng nên luân thường,",
+     "viT056-0015": "Trong tâm ta không lúc nào được quên thành kính,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T10:31:04+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT056-0001"
+      ],
+      "pa": [
+       "viT056-0002"
+      ],
+      "dn": [
+       "viT056-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0002"
+      ],
+      "pa": [
+       "viT056-0003"
+      ],
+      "dn": [
+       "viT056-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9761,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0003"
+      ],
+      "pa": [
+       "viT056-0004"
+      ],
+      "dn": [
+       "viT056-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9593,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0004"
+      ],
+      "pa": [
+       "viT056-0005"
+      ],
+      "dn": [
+       "viT056-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9364,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0005"
+      ],
+      "pa": [
+       "viT056-0006"
+      ],
+      "dn": [
+       "viT056-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9286,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0006"
+      ],
+      "pa": [
+       "viT056-0007"
+      ],
+      "dn": [
+       "viT056-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9332,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0007"
+      ],
+      "pa": [
+       "viT056-0008"
+      ],
+      "dn": [
+       "viT056-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9342,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0008"
+      ],
+      "pa": [
+       "viT056-0009"
+      ],
+      "dn": [
+       "viT056-0019"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.541,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT056-0009"
+      ],
+      "pa": [
+       "viT056-0010"
+      ],
+      "dn": [
+       "viT056-0020j"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.4579,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT056-0001",
+     "viT056-0011"
+    ],
+    "edits": {
+     "viT056-0013": "Hiếu là thiên kinh địa nghĩa, xây dựng nên luân thường,",
+     "viT056-0015": "Trong tâm ta không lúc nào được quên thành kính,"
+    },
+    "made": {
+     "viT056-0020j": {
+      "text": "Than ôi! Ta lấy gì để báo đáp cha mẹ?",
+      "from": [
+       "viT056-0020",
+       "viT056-0021"
+      ],
+      "order": [
+       19
+      ]
+     }
+    },
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT056-0001": "孝",
+  "zhT056-0002": "天經地義植彝倫",
+  "zhT056-0003": "百行都從一孝純",
+  "zhT056-0004": "誠敬不忘心在我",
+  "zhT056-0005": "始終惟篤事乎親",
+  "zhT056-0006": "大稱虞舜仁而聖",
+  "zhT056-0007": "達美周公子又臣",
+  "zhT056-0008": "亘古來今同此理",
+  "zhT056-0009": "嗟余何以報萱椿",
+  "viT056-0001": "Phiên âm:",
+  "viT056-0002": "HIẾU",
+  "viT056-0003": "Thiên kinh địa nghĩa thực di luân,",
+  "viT056-0004": "Bách hạnh đô tòng nhất hiếu thuần.",
+  "viT056-0005": "Thành kính bất vong tâm tại ngã,",
+  "viT056-0006": "Thủy chung duy đốc sự hồ thân.",
+  "viT056-0007": "Đại xưng Ngu Thuấn nhân nhi thánh,",
+  "viT056-0008": "Đạt mỹ Chu Công tử hựu thần.",
+  "viT056-0009": "Căng cổ lai kim đồng thử lý,",
+  "viT056-0010": "Ta dư hà dĩ báo huyên xuân.",
+  "viT056-0011": "Dịch nghĩa:",
+  "viT056-0012": "HIẾU",
+  "viT056-0013": "Hiếu là thiên kinh địa nghĩa, xây dựng nên luân thường.",
+  "viT056-0014": "Trăm đức hạnh đều do lòng hiếu mà ra.",
+  "viT056-0015": "Trong tâm ta không lúc nào được quên thành kính.",
+  "viT056-0016": "Trước sau dốc lòng phụng thờ cha mẹ.",
+  "viT056-0017": "Khen Ngu Thuấn là “đại hiếu”; vừa là bậc nhân vừa là bậc thánh,",
+  "viT056-0018": "Khen Chu Công là “đạt hiếu”, vừa là phận con vừa là bầy tôi.",
+  "viT056-0019": "Từ xưa đến nay đều chung một lẽ ấy,",
+  "viT056-0020": "Than ôi!",
+  "viT056-0021": "Ta lấy gì để báo đáp cha mẹ?"
+ }
+}

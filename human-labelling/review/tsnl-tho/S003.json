@@ -1,0 +1,257 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S003",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T09:08:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS003-0001"
+   ],
+   "pa": [
+    "viS003-0002"
+   ],
+   "dn": [
+    "viS003-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS003-0002"
+   ],
+   "pa": [
+    "viS003-0003"
+   ],
+   "dn": [
+    "viS003-0009"
+   ],
+   "dt": [
+    "viS003-0014"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9563,
+   "dt_post": 0.98,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS003-0003"
+   ],
+   "pa": [
+    "viS003-0004"
+   ],
+   "dn": [
+    "viS003-0010"
+   ],
+   "dt": [
+    "viS003-0015"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9539,
+   "dt_post": 0.9788,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS003-0004"
+   ],
+   "pa": [
+    "viS003-0005"
+   ],
+   "dn": [
+    "viS003-0011"
+   ],
+   "dt": [
+    "viS003-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9566,
+   "dt_post": 0.9803,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS003-0005"
+   ],
+   "pa": [
+    "viS003-0006"
+   ],
+   "dn": [
+    "viS003-0012"
+   ],
+   "dt": [
+    "viS003-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.969,
+   "dt_post": 0.9831,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS003-0001",
+  "viS003-0007",
+  "viS003-0013",
+  "viS003-0018"
+ ],
+ "edits": {
+  "viS003-0004": "Đằng tỵ khiên lai vị khẳng hưu."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:07:42+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS003-0001"
+      ],
+      "pa": [
+       "viS003-0002"
+      ],
+      "dn": [
+       "viS003-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS003-0002"
+      ],
+      "pa": [
+       "viS003-0003"
+      ],
+      "dn": [
+       "viS003-0009"
+      ],
+      "dt": [
+       "viS003-0014"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9563,
+      "dt_post": 0.98,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS003-0003"
+      ],
+      "pa": [
+       "viS003-0004"
+      ],
+      "dn": [
+       "viS003-0010"
+      ],
+      "dt": [
+       "viS003-0015"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9539,
+      "dt_post": 0.9788,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS003-0004"
+      ],
+      "pa": [
+       "viS003-0005"
+      ],
+      "dn": [
+       "viS003-0011"
+      ],
+      "dt": [
+       "viS003-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9566,
+      "dt_post": 0.9803,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS003-0005"
+      ],
+      "pa": [
+       "viS003-0006"
+      ],
+      "dn": [
+       "viS003-0012"
+      ],
+      "dt": [
+       "viS003-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.969,
+      "dt_post": 0.9831,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS003-0001",
+     "viS003-0007",
+     "viS003-0013",
+     "viS003-0018"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS003-0001": "守泥牛",
+  "zhS003-0002": "一身獨守一泥牛",
+  "zhS003-0003": "騰鼻牽來未肯休",
+  "zhS003-0004": "將到曹溪都放下",
+  "zhS003-0005": "茫茫水急打圓球",
+  "viS003-0001": "Phiên âm:",
+  "viS003-0002": "THỦ NÊ NGƯU",
+  "viS003-0003": "Nhất thân độc thủ nhất nê ngưu,",
+  "viS003-0004": "Đằng ty khiên lai vị khẳng hưu.",
+  "viS003-0005": "Tương đáo Tào Khê đô phóng hạ,",
+  "viS003-0006": "Mang mang thủy cấp đả viên cầu.",
+  "viS003-0007": "Dịch nghĩa:",
+  "viS003-0008": "GIỮ CON TRÂU ĐẤT",
+  "viS003-0009": "Một mình riêng giữ con trâu đất.",
+  "viS003-0010": "Xỏ mũi dắt về chưa từng chịu nghỉ.",
+  "viS003-0011": "Đem đến Tào Khê thì thả ra,",
+  "viS003-0012": "Mênh mông nước chảy cuốn quả cầu tròn.",
+  "viS003-0013": "Dịch thơ:",
+  "viS003-0014": "Một mình giữ một con trâu đất,",
+  "viS003-0015": "Xỏ mũi lôi theo chẳng chịu rời.",
+  "viS003-0016": "Vừa tới Tào Khê buông thả quách,",
+  "viS003-0017": "Mênh mông nước cuộn, quả cầu trôi.",
+  "viS003-0018": "Huệ Chi dịch"
+ }
+}

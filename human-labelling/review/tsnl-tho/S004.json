@@ -1,0 +1,670 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S004",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T04:58:20+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS004-0001"
+   ],
+   "pa": [
+    "viS004-0002"
+   ],
+   "dn": [
+    "viS004-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS004-0002"
+   ],
+   "pa": [
+    "viS004-0003"
+   ],
+   "dn": [
+    "viS004-0009"
+   ],
+   "dt": [
+    "viS004-0015"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.8879,
+   "dt_post": 0.9762,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS004-0003"
+   ],
+   "pa": [
+    "viS004-0004"
+   ],
+   "dn": [
+    "viS004-0010"
+   ],
+   "dt": [
+    "viS004-0016"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.7489,
+   "dt_post": 0.973,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS004-0004"
+   ],
+   "pa": [
+    "viS004-0005"
+   ],
+   "dn": [
+    "viS004-0011"
+   ],
+   "dt": [
+    "viS004-0017"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.6317,
+   "dt_post": 0.973,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS004-0005"
+   ],
+   "pa": [
+    "viS004-0006a"
+   ],
+   "dn": [
+    "viS004-0006b"
+   ],
+   "dt": [
+    "viS004-0018"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.6317,
+   "dt_post": 0.9762,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS004-0001",
+  "viS004-0007",
+  "viS004-0012",
+  "viS004-0014",
+  "viS004-0019",
+  "viS004-0013"
+ ],
+ "edits": {
+  "viS004-0006b": "Nào ai nghe tiếng vượn cô đơn kêu nơi rừng sâu thẳm"
+ },
+ "made": {
+  "viS004-0006a": {
+   "text": "Thùy thính cô viên đề xứ thâm.",
+   "from": [
+    "viS004-0006"
+   ],
+   "order": [
+    5,
+    0
+   ]
+  },
+  "viS004-0006b": {
+   "text": "Nào ai nghe tiếng vượn cô đơn kêu nơi rừng sâu thẳm.",
+   "from": [
+    "viS004-0006"
+   ],
+   "order": [
+    5,
+    1
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T04:54:05+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS004-0001"
+      ],
+      "pa": [
+       "viS004-0002"
+      ],
+      "dn": [
+       "viS004-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0002"
+      ],
+      "pa": [
+       "viS004-0003"
+      ],
+      "dn": [
+       "viS004-0009"
+      ],
+      "dt": [
+       "viS004-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8879,
+      "dt_post": 0.9762,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0003"
+      ],
+      "pa": [
+       "viS004-0004"
+      ],
+      "dn": [
+       "viS004-0010"
+      ],
+      "dt": [
+       "viS004-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7489,
+      "dt_post": 0.973,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0004"
+      ],
+      "pa": [
+       "viS004-0005"
+      ],
+      "dn": [
+       "viS004-0011"
+      ],
+      "dt": [
+       "viS004-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6317,
+      "dt_post": 0.973,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0005"
+      ],
+      "pa": [
+       "viS004-0006"
+      ],
+      "dn": [],
+      "dt": [
+       "viS004-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.6317,
+      "dt_post": 0.9762,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS004-0001",
+     "viS004-0007",
+     "viS004-0012",
+     "viS004-0014",
+     "viS004-0019",
+     "viS004-0013"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "split",
+   "ts": "2026-11-27T04:54:12+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS004-0001"
+      ],
+      "pa": [
+       "viS004-0002"
+      ],
+      "dn": [
+       "viS004-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0002"
+      ],
+      "pa": [
+       "viS004-0003"
+      ],
+      "dn": [
+       "viS004-0009"
+      ],
+      "dt": [
+       "viS004-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8879,
+      "dt_post": 0.9762,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0003"
+      ],
+      "pa": [
+       "viS004-0004"
+      ],
+      "dn": [
+       "viS004-0010"
+      ],
+      "dt": [
+       "viS004-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7489,
+      "dt_post": 0.973,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0004"
+      ],
+      "pa": [
+       "viS004-0005"
+      ],
+      "dn": [
+       "viS004-0011"
+      ],
+      "dt": [
+       "viS004-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6317,
+      "dt_post": 0.973,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0005"
+      ],
+      "pa": [
+       "viS004-0006"
+      ],
+      "dn": [],
+      "dt": [
+       "viS004-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.6317,
+      "dt_post": 0.9762,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS004-0001",
+     "viS004-0007",
+     "viS004-0012",
+     "viS004-0014",
+     "viS004-0019",
+     "viS004-0013"
+    ],
+    "edits": {
+     "viS004-0006": "Thùy thính cô viên đề xứ thâm. Nào ai nghe tiếng vượn cô đơn kêu nơi rừng sâu thẳm."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "move_lane",
+   "ts": "2026-11-27T04:54:16+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS004-0001"
+      ],
+      "pa": [
+       "viS004-0002"
+      ],
+      "dn": [
+       "viS004-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0002"
+      ],
+      "pa": [
+       "viS004-0003"
+      ],
+      "dn": [
+       "viS004-0009"
+      ],
+      "dt": [
+       "viS004-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8879,
+      "dt_post": 0.9762,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0003"
+      ],
+      "pa": [
+       "viS004-0004"
+      ],
+      "dn": [
+       "viS004-0010"
+      ],
+      "dt": [
+       "viS004-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7489,
+      "dt_post": 0.973,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0004"
+      ],
+      "pa": [
+       "viS004-0005"
+      ],
+      "dn": [
+       "viS004-0011"
+      ],
+      "dt": [
+       "viS004-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6317,
+      "dt_post": 0.973,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0005"
+      ],
+      "pa": [
+       "viS004-0006a",
+       "viS004-0006b"
+      ],
+      "dn": [],
+      "dt": [
+       "viS004-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.6317,
+      "dt_post": 0.9762,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS004-0001",
+     "viS004-0007",
+     "viS004-0012",
+     "viS004-0014",
+     "viS004-0019",
+     "viS004-0013"
+    ],
+    "edits": {},
+    "made": {
+     "viS004-0006a": {
+      "text": "Thùy thính cô viên đề xứ thâm.",
+      "from": [
+       "viS004-0006"
+      ],
+      "order": [
+       5,
+       0
+      ]
+     },
+     "viS004-0006b": {
+      "text": "Nào ai nghe tiếng vượn cô đơn kêu nơi rừng sâu thẳm.",
+      "from": [
+       "viS004-0006"
+      ],
+      "order": [
+       5,
+       1
+      ]
+     }
+    },
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T04:55:01+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhS004-0001"
+      ],
+      "pa": [
+       "viS004-0002"
+      ],
+      "dn": [
+       "viS004-0008"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0002"
+      ],
+      "pa": [
+       "viS004-0003"
+      ],
+      "dn": [
+       "viS004-0009"
+      ],
+      "dt": [
+       "viS004-0015"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8879,
+      "dt_post": 0.9762,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0003"
+      ],
+      "pa": [
+       "viS004-0004"
+      ],
+      "dn": [
+       "viS004-0010"
+      ],
+      "dt": [
+       "viS004-0016"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7489,
+      "dt_post": 0.973,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0004"
+      ],
+      "pa": [
+       "viS004-0005"
+      ],
+      "dn": [
+       "viS004-0011"
+      ],
+      "dt": [
+       "viS004-0017"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6317,
+      "dt_post": 0.973,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhS004-0005"
+      ],
+      "pa": [
+       "viS004-0006a"
+      ],
+      "dn": [
+       "viS004-0006b"
+      ],
+      "dt": [
+       "viS004-0018"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.6317,
+      "dt_post": 0.9762,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viS004-0001",
+     "viS004-0007",
+     "viS004-0012",
+     "viS004-0014",
+     "viS004-0019",
+     "viS004-0013"
+    ],
+    "edits": {},
+    "made": {
+     "viS004-0006a": {
+      "text": "Thùy thính cô viên đề xứ thâm.",
+      "from": [
+       "viS004-0006"
+      ],
+      "order": [
+       5,
+       0
+      ]
+     },
+     "viS004-0006b": {
+      "text": "Nào ai nghe tiếng vượn cô đơn kêu nơi rừng sâu thẳm.",
+      "from": [
+       "viS004-0006"
+      ],
+      "order": [
+       5,
+       1
+      ]
+     }
+    },
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhS004-0001": "訪僧田大師",
+  "zhS004-0002": "不要朱門不要林",
+  "zhS004-0003": "到頭何處不安心",
+  "zhS004-0004": "人間盡見千山曉",
+  "zhS004-0005": "誰聽孤猿啼處深",
+  "viS004-0001": "Phiên âm:",
+  "viS004-0002": "PHỎNG TĂNG ĐIỀN ĐẠI SƯ",
+  "viS004-0003": "Bất yếu chu môn, bất yếu lâm,",
+  "viS004-0004": "Đáo đầu hà xứ bất an tâm?",
+  "viS004-0005": "Nhân gian tận kiến thiên sơn hiểu,",
+  "viS004-0006": "Thùy thính cô viên đề xứ thâm.",
+  "viS004-0007": "Dịch nghĩa:",
+  "viS004-0008": "THĂM ĐẠI SƯ TĂNG ĐIỀN",
+  "viS004-0009": "Chẳng cần cửa son cũng chẳng cần rừng,",
+  "viS004-0010": "Rốt cuộc, chốn nào là chẳng an tâm.",
+  "viS004-0011": "Người đời hết thảy chỉ nhìn thấy nghìn non sáng sủa,",
+  "viS004-0012": "3",
+  "viS004-0013": "Nào ai nghe tiếng vượn cô đơn kêu nơi rừng sâu thẳm",
+  "viS004-0014": "Dịch thơ:",
+  "viS004-0015": "Nào phải rừng xanh hay cửa tía,",
+  "viS004-0016": "Cuối cùng đâu chẳng chốn yên lòng.",
+  "viS004-0017": "Người đời chỉ thấy nghìn non sáng,",
+  "viS004-0018": "Tiếng vượn rừng sâu ai biết không?",
+  "viS004-0019": "Đỗ Văn Hỷ dịch"
+ }
+}

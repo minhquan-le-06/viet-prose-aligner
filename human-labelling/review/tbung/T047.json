@@ -1,0 +1,1227 @@
+{
+ "book": "tbung",
+ "sec": "T047",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT047-0001"
+   ],
+   "pa": [
+    "viT047-0002"
+   ],
+   "dn": [
+    "viT047-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT047-0002"
+   ],
+   "pa": [
+    "viT047-0003"
+   ],
+   "dn": [
+    "viT047-0013"
+   ],
+   "dt": [
+    "viT047-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9702,
+   "dt_post": 0.9802,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT047-0003"
+   ],
+   "pa": [
+    "viT047-0004"
+   ],
+   "dn": [
+    "viT047-0014"
+   ],
+   "dt": [
+    "viT047-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9909,
+   "dn_post": 0.9516,
+   "dt_post": 0.9768,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT047-0004"
+   ],
+   "pa": [
+    "viT047-0005"
+   ],
+   "dn": [
+    "viT047-0015"
+   ],
+   "dt": [
+    "viT047-0024"
+   ],
+   "score": 0.5714,
+   "posterior": 0.7777,
+   "dn_post": 0.9349,
+   "dt_post": 0.9701,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT047-0005"
+   ],
+   "pa": [
+    "viT047-0006"
+   ],
+   "dn": [
+    "viT047-0016"
+   ],
+   "dt": [
+    "viT047-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9909,
+   "dn_post": 0.9352,
+   "dt_post": 0.9642,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT047-0006"
+   ],
+   "pa": [
+    "viT047-0007"
+   ],
+   "dn": [
+    "viT047-0017"
+   ],
+   "dt": [
+    "viT047-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9499,
+   "dt_post": 0.9622,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT047-0007"
+   ],
+   "pa": [
+    "viT047-0008"
+   ],
+   "dn": [
+    "viT047-0018"
+   ],
+   "dt": [
+    "viT047-0027"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9633,
+   "dt_post": 0.9631,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT047-0008"
+   ],
+   "pa": [
+    "viT047-0009"
+   ],
+   "dn": [
+    "viT047-0019"
+   ],
+   "dt": [
+    "viT047-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.966,
+   "dt_post": 0.9674,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT047-0009"
+   ],
+   "pa": [
+    "viT047-0010"
+   ],
+   "dn": [
+    "viT047-0020"
+   ],
+   "dt": [
+    "viT047-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.973,
+   "dt_post": 0.974,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT047-0001",
+  "viT047-0011",
+  "viT047-0021",
+  "viT047-0030"
+ ],
+ "edits": {
+  "viT047-0021": "Dịch thơ:",
+  "viT047-0012": "ĐỨNG TRƯỚC CẢNH Ở LAN LĂNG",
+  "viT047-0014": "Ở đất Lan Lăng, người với cảnh đẹp thành một đôi.",
+  "viT047-0023": "Lan Lăng người đối cảnh thành đôi.",
+  "zhT047-0004": "侯人道擁千頭橘"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT047-0001"
+      ],
+      "pa": [
+       "viT047-0002"
+      ],
+      "dn": [
+       "viT047-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0002"
+      ],
+      "pa": [
+       "viT047-0003"
+      ],
+      "dn": [
+       "viT047-0013"
+      ],
+      "dt": [
+       "viT047-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9702,
+      "dt_post": 0.9802,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0003"
+      ],
+      "pa": [
+       "viT047-0004"
+      ],
+      "dn": [
+       "viT047-0014"
+      ],
+      "dt": [
+       "viT047-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9909,
+      "dn_post": 0.9516,
+      "dt_post": 0.9768,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0004"
+      ],
+      "pa": [
+       "viT047-0005"
+      ],
+      "dn": [
+       "viT047-0015"
+      ],
+      "dt": [
+       "viT047-0024"
+      ],
+      "score": 0.5714,
+      "posterior": 0.7777,
+      "dn_post": 0.9349,
+      "dt_post": 0.9701,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0005"
+      ],
+      "pa": [
+       "viT047-0006"
+      ],
+      "dn": [
+       "viT047-0016"
+      ],
+      "dt": [
+       "viT047-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9909,
+      "dn_post": 0.9352,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0006"
+      ],
+      "pa": [
+       "viT047-0007"
+      ],
+      "dn": [
+       "viT047-0017"
+      ],
+      "dt": [
+       "viT047-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9499,
+      "dt_post": 0.9622,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0007"
+      ],
+      "pa": [
+       "viT047-0008"
+      ],
+      "dn": [
+       "viT047-0018"
+      ],
+      "dt": [
+       "viT047-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9633,
+      "dt_post": 0.9631,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0008"
+      ],
+      "pa": [
+       "viT047-0009"
+      ],
+      "dn": [
+       "viT047-0019"
+      ],
+      "dt": [
+       "viT047-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.966,
+      "dt_post": 0.9674,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0009"
+      ],
+      "pa": [
+       "viT047-0010"
+      ],
+      "dn": [
+       "viT047-0020"
+      ],
+      "dt": [
+       "viT047-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.973,
+      "dt_post": 0.974,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT047-0001",
+     "viT047-0011",
+     "viT047-0021",
+     "viT047-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT047-0001"
+      ],
+      "pa": [
+       "viT047-0002"
+      ],
+      "dn": [
+       "viT047-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0002"
+      ],
+      "pa": [
+       "viT047-0003"
+      ],
+      "dn": [
+       "viT047-0013"
+      ],
+      "dt": [
+       "viT047-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9702,
+      "dt_post": 0.9802,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0003"
+      ],
+      "pa": [
+       "viT047-0004"
+      ],
+      "dn": [
+       "viT047-0014"
+      ],
+      "dt": [
+       "viT047-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9909,
+      "dn_post": 0.9516,
+      "dt_post": 0.9768,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0004"
+      ],
+      "pa": [
+       "viT047-0005"
+      ],
+      "dn": [
+       "viT047-0015"
+      ],
+      "dt": [
+       "viT047-0024"
+      ],
+      "score": 0.5714,
+      "posterior": 0.7777,
+      "dn_post": 0.9349,
+      "dt_post": 0.9701,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0005"
+      ],
+      "pa": [
+       "viT047-0006"
+      ],
+      "dn": [
+       "viT047-0016"
+      ],
+      "dt": [
+       "viT047-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9909,
+      "dn_post": 0.9352,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0006"
+      ],
+      "pa": [
+       "viT047-0007"
+      ],
+      "dn": [
+       "viT047-0017"
+      ],
+      "dt": [
+       "viT047-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9499,
+      "dt_post": 0.9622,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0007"
+      ],
+      "pa": [
+       "viT047-0008"
+      ],
+      "dn": [
+       "viT047-0018"
+      ],
+      "dt": [
+       "viT047-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9633,
+      "dt_post": 0.9631,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0008"
+      ],
+      "pa": [
+       "viT047-0009"
+      ],
+      "dn": [
+       "viT047-0019"
+      ],
+      "dt": [
+       "viT047-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.966,
+      "dt_post": 0.9674,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0009"
+      ],
+      "pa": [
+       "viT047-0010"
+      ],
+      "dn": [
+       "viT047-0020"
+      ],
+      "dt": [
+       "viT047-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.973,
+      "dt_post": 0.974,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT047-0001",
+     "viT047-0011",
+     "viT047-0021",
+     "viT047-0030"
+    ],
+    "edits": {
+     "viT047-0021": "Dịch thơ:"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT047-0001"
+      ],
+      "pa": [
+       "viT047-0002"
+      ],
+      "dn": [
+       "viT047-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0002"
+      ],
+      "pa": [
+       "viT047-0003"
+      ],
+      "dn": [
+       "viT047-0013"
+      ],
+      "dt": [
+       "viT047-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9702,
+      "dt_post": 0.9802,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0003"
+      ],
+      "pa": [
+       "viT047-0004"
+      ],
+      "dn": [
+       "viT047-0014"
+      ],
+      "dt": [
+       "viT047-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9909,
+      "dn_post": 0.9516,
+      "dt_post": 0.9768,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0004"
+      ],
+      "pa": [
+       "viT047-0005"
+      ],
+      "dn": [
+       "viT047-0015"
+      ],
+      "dt": [
+       "viT047-0024"
+      ],
+      "score": 0.5714,
+      "posterior": 0.7777,
+      "dn_post": 0.9349,
+      "dt_post": 0.9701,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0005"
+      ],
+      "pa": [
+       "viT047-0006"
+      ],
+      "dn": [
+       "viT047-0016"
+      ],
+      "dt": [
+       "viT047-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9909,
+      "dn_post": 0.9352,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0006"
+      ],
+      "pa": [
+       "viT047-0007"
+      ],
+      "dn": [
+       "viT047-0017"
+      ],
+      "dt": [
+       "viT047-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9499,
+      "dt_post": 0.9622,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0007"
+      ],
+      "pa": [
+       "viT047-0008"
+      ],
+      "dn": [
+       "viT047-0018"
+      ],
+      "dt": [
+       "viT047-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9633,
+      "dt_post": 0.9631,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0008"
+      ],
+      "pa": [
+       "viT047-0009"
+      ],
+      "dn": [
+       "viT047-0019"
+      ],
+      "dt": [
+       "viT047-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.966,
+      "dt_post": 0.9674,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0009"
+      ],
+      "pa": [
+       "viT047-0010"
+      ],
+      "dn": [
+       "viT047-0020"
+      ],
+      "dt": [
+       "viT047-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.973,
+      "dt_post": 0.974,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT047-0001",
+     "viT047-0011",
+     "viT047-0021",
+     "viT047-0030"
+    ],
+    "edits": {
+     "viT047-0021": "Dịch thơ:",
+     "viT047-0012": "ĐỨNG TRƯỚC CẢNH Ở LAN LĂNG"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT047-0001"
+      ],
+      "pa": [
+       "viT047-0002"
+      ],
+      "dn": [
+       "viT047-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0002"
+      ],
+      "pa": [
+       "viT047-0003"
+      ],
+      "dn": [
+       "viT047-0013"
+      ],
+      "dt": [
+       "viT047-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9702,
+      "dt_post": 0.9802,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0003"
+      ],
+      "pa": [
+       "viT047-0004"
+      ],
+      "dn": [
+       "viT047-0014"
+      ],
+      "dt": [
+       "viT047-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9909,
+      "dn_post": 0.9516,
+      "dt_post": 0.9768,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0004"
+      ],
+      "pa": [
+       "viT047-0005"
+      ],
+      "dn": [
+       "viT047-0015"
+      ],
+      "dt": [
+       "viT047-0024"
+      ],
+      "score": 0.5714,
+      "posterior": 0.7777,
+      "dn_post": 0.9349,
+      "dt_post": 0.9701,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0005"
+      ],
+      "pa": [
+       "viT047-0006"
+      ],
+      "dn": [
+       "viT047-0016"
+      ],
+      "dt": [
+       "viT047-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9909,
+      "dn_post": 0.9352,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0006"
+      ],
+      "pa": [
+       "viT047-0007"
+      ],
+      "dn": [
+       "viT047-0017"
+      ],
+      "dt": [
+       "viT047-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9499,
+      "dt_post": 0.9622,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0007"
+      ],
+      "pa": [
+       "viT047-0008"
+      ],
+      "dn": [
+       "viT047-0018"
+      ],
+      "dt": [
+       "viT047-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9633,
+      "dt_post": 0.9631,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0008"
+      ],
+      "pa": [
+       "viT047-0009"
+      ],
+      "dn": [
+       "viT047-0019"
+      ],
+      "dt": [
+       "viT047-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.966,
+      "dt_post": 0.9674,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0009"
+      ],
+      "pa": [
+       "viT047-0010"
+      ],
+      "dn": [
+       "viT047-0020"
+      ],
+      "dt": [
+       "viT047-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.973,
+      "dt_post": 0.974,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT047-0001",
+     "viT047-0011",
+     "viT047-0021",
+     "viT047-0030"
+    ],
+    "edits": {
+     "viT047-0021": "Dịch thơ:",
+     "viT047-0012": "ĐỨNG TRƯỚC CẢNH Ở LAN LĂNG",
+     "viT047-0014": "Ở đất Lan Lăng, người với cảnh đẹp thành một đôi."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT047-0001"
+      ],
+      "pa": [
+       "viT047-0002"
+      ],
+      "dn": [
+       "viT047-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0002"
+      ],
+      "pa": [
+       "viT047-0003"
+      ],
+      "dn": [
+       "viT047-0013"
+      ],
+      "dt": [
+       "viT047-0022"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9702,
+      "dt_post": 0.9802,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0003"
+      ],
+      "pa": [
+       "viT047-0004"
+      ],
+      "dn": [
+       "viT047-0014"
+      ],
+      "dt": [
+       "viT047-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9909,
+      "dn_post": 0.9516,
+      "dt_post": 0.9768,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0004"
+      ],
+      "pa": [
+       "viT047-0005"
+      ],
+      "dn": [
+       "viT047-0015"
+      ],
+      "dt": [
+       "viT047-0024"
+      ],
+      "score": 0.5714,
+      "posterior": 0.7777,
+      "dn_post": 0.9349,
+      "dt_post": 0.9701,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0005"
+      ],
+      "pa": [
+       "viT047-0006"
+      ],
+      "dn": [
+       "viT047-0016"
+      ],
+      "dt": [
+       "viT047-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9909,
+      "dn_post": 0.9352,
+      "dt_post": 0.9642,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0006"
+      ],
+      "pa": [
+       "viT047-0007"
+      ],
+      "dn": [
+       "viT047-0017"
+      ],
+      "dt": [
+       "viT047-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9499,
+      "dt_post": 0.9622,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0007"
+      ],
+      "pa": [
+       "viT047-0008"
+      ],
+      "dn": [
+       "viT047-0018"
+      ],
+      "dt": [
+       "viT047-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9633,
+      "dt_post": 0.9631,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0008"
+      ],
+      "pa": [
+       "viT047-0009"
+      ],
+      "dn": [
+       "viT047-0019"
+      ],
+      "dt": [
+       "viT047-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.966,
+      "dt_post": 0.9674,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT047-0009"
+      ],
+      "pa": [
+       "viT047-0010"
+      ],
+      "dn": [
+       "viT047-0020"
+      ],
+      "dt": [
+       "viT047-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.973,
+      "dt_post": 0.974,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT047-0001",
+     "viT047-0011",
+     "viT047-0021",
+     "viT047-0030"
+    ],
+    "edits": {
+     "viT047-0021": "Dịch thơ:",
+     "viT047-0012": "ĐỨNG TRƯỚC CẢNH Ở LAN LĂNG",
+     "viT047-0014": "Ở đất Lan Lăng, người với cảnh đẹp thành một đôi.",
+     "viT047-0023": "Lan Lăng người đối cảnh thành đôi."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT047-0001": "蘭陵對景",
+  "zhT047-0002": "佳興頻頻爲客忙",
+  "zhT047-0003": "蘭陵人對景成雙",
+  "zhT047-0004": "侯道人擁千頭橘",
+  "zhT047-0005": "鋪練波澄一帶江",
+  "zhT047-0006": "宇宙寬閒迷望眼",
+  "zhT047-0007": "山川收拾滿詩腔",
+  "zhT047-0008": "知心最愛黃昏月",
+  "zhT047-0009": "有意時來照我窗",
+  "viT047-0001": "Phiên âm:",
+  "viT047-0002": "LAN LĂNG ĐỐI CẢNH",
+  "viT047-0003": "Giai hứng tần tần vị khách mang,",
+  "viT047-0004": "Lan Lăng nhân đối cảnh thành song.",
+  "viT047-0005": "Hậu nhân đạo ủng thiên đầu quất,",
+  "viT047-0006": "Phô luyện ba trừng nhất đới giang.",
+  "viT047-0007": "Vũ trụ khoan nhàn mê vọng nhãn,",
+  "viT047-0008": "Sơn xuyên thu nhập mãn thi xoang.",
+  "viT047-0009": "Tri tâm tối ái hoàng hôn nguyệt,",
+  "viT047-0010": "Hữu ý thời lai chiếu ngã song.",
+  "viT047-0011": "Dịch nghĩa:",
+  "viT047-0012": "ĐÚNG TRƯỚC CẢNH Ở LAN LÃNG",
+  "viT047-0013": "Hứng thú dạt dào làm cho khách bận rộn,",
+  "viT047-0014": "Ở đất Lan Lãng, người với cảnh đẹp thành một đôi.",
+  "viT047-0015": "Ngàn cây quất mọc bên đường như đón đợi khách đến.",
+  "viT047-0016": "Dải sông lặng sóng hình như tấm lụa.",
+  "viT047-0017": "Cảnh vũ trụ khoan nhàn, làm mê mắt ngắm,",
+  "viT047-0018": "Núi sông thu gom đầy cả vào hồn thơ.",
+  "viT047-0019": "Bạn tri âm đáng yêu nhất là mặt trăng buổi tối,",
+  "viT047-0020": "Có lúc dụng ý chiếu vào cửa sổ ta.",
+  "viT047-0021": "- Dịch thơ:",
+  "viT047-0022": "Hứng khởi tràn lan ngập cả người,",
+  "viT047-0023": "Lan Lăng người dối cảnh thành đôi.",
+  "viT047-0024": "Nghìn đầu quýt xếp hàng cây đón,",
+  "viT047-0025": "Một nhánh sông liền dải lụa phơi.",
+  "viT047-0026": "Tầm mắt mỏi trông trời đất rộng,",
+  "viT047-0027": "Tứ thơ khắp lượn nước non phơi.",
+  "viT047-0028": "Hiểu lòng ta cho trăng chiều tối,",
+  "viT047-0029": "Hữu ý len vào cửa sổ soi.",
+  "viT047-0030": "Tham Tuyền dịch"
+ }
+}

@@ -1,0 +1,994 @@
+{
+ "book": "tbung",
+ "sec": "T081",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT081-0001"
+   ],
+   "pa": [
+    "viT081-0002"
+   ],
+   "dn": [
+    "viT081-0014"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT081-0002j"
+   ],
+   "pa": [
+    "viT081-0003j"
+   ],
+   "dn": [
+    "viT081-0015j"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT081-0004"
+   ],
+   "pa": [
+    "viT081-0005"
+   ],
+   "dn": [
+    "viT081-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.8516,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT081-0005"
+   ],
+   "pa": [
+    "viT081-0006"
+   ],
+   "dn": [
+    "viT081-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.836,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT081-0006"
+   ],
+   "pa": [
+    "viT081-0007"
+   ],
+   "dn": [
+    "viT081-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8241,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT081-0007"
+   ],
+   "pa": [
+    "viT081-0008"
+   ],
+   "dn": [
+    "viT081-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.807,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT081-0008"
+   ],
+   "pa": [
+    "viT081-0009"
+   ],
+   "dn": [
+    "viT081-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.859,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT081-0009"
+   ],
+   "pa": [
+    "viT081-0010"
+   ],
+   "dn": [
+    "viT081-0022"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8717,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT081-0010"
+   ],
+   "pa": [
+    "viT081-0011"
+   ],
+   "dn": [
+    "viT081-0023"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.7993,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT081-0011"
+   ],
+   "pa": [
+    "viT081-0012"
+   ],
+   "dn": [
+    "viT081-0024"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.7674,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT081-0001",
+  "viT081-0013",
+  "viT081-0025",
+  "viT081-0026",
+  "viT081-0027"
+ ],
+ "edits": {
+  "viT081-0025": "Phù Lê - Hà Lương: tên đất thuộc Thanh Hoa.",
+  "viT081-0015j": "(Bấy giờ là năm Đinh mão [1567], tôi 40 tuổi. Dinh ở Phù Lê, nhà ở Hà Lương)"
+ },
+ "made": {
+  "zhT081-0002j": {
+   "text": "時蓋丁卯之四十歲也營在扶黎家在河梁",
+   "from": [
+    "zhT081-0002",
+    "zhT081-0003"
+   ],
+   "order": [
+    1
+   ]
+  },
+  "viT081-0003j": {
+   "text": "(Thời cái Đinh mão chi tứ thập tuế dã. Doanh tại Phù Lê, gia tại Hà Lương)",
+   "from": [
+    "viT081-0003",
+    "viT081-0004"
+   ],
+   "order": [
+    2
+   ]
+  },
+  "viT081-0015j": {
+   "text": "(Bấy giờ là năm Đinh mão [1567], tôi 40 tuổi. Dinh ở Phù Lê, nhà ở Hà Lương)",
+   "from": [
+    "viT081-0015",
+    "viT081-0016"
+   ],
+   "order": [
+    14
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT081-0001",
+       "zhT081-0002",
+       "zhT081-0003"
+      ],
+      "pa": [
+       "viT081-0002",
+       "viT081-0003",
+       "viT081-0004"
+      ],
+      "dn": [
+       "viT081-0014",
+       "viT081-0015",
+       "viT081-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0004"
+      ],
+      "pa": [
+       "viT081-0005"
+      ],
+      "dn": [
+       "viT081-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8516,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0005"
+      ],
+      "pa": [
+       "viT081-0006"
+      ],
+      "dn": [
+       "viT081-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.836,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0006"
+      ],
+      "pa": [
+       "viT081-0007"
+      ],
+      "dn": [
+       "viT081-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8241,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0007"
+      ],
+      "pa": [
+       "viT081-0008"
+      ],
+      "dn": [
+       "viT081-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.807,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0008"
+      ],
+      "pa": [
+       "viT081-0009"
+      ],
+      "dn": [
+       "viT081-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0009"
+      ],
+      "pa": [
+       "viT081-0010"
+      ],
+      "dn": [
+       "viT081-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8717,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0010"
+      ],
+      "pa": [
+       "viT081-0011"
+      ],
+      "dn": [
+       "viT081-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7993,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0011"
+      ],
+      "pa": [
+       "viT081-0012"
+      ],
+      "dn": [
+       "viT081-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.7674,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT081-0001",
+     "viT081-0013",
+     "viT081-0025",
+     "viT081-0026",
+     "viT081-0027"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT081-0001",
+       "zhT081-0002",
+       "zhT081-0003"
+      ],
+      "pa": [
+       "viT081-0002",
+       "viT081-0003",
+       "viT081-0004"
+      ],
+      "dn": [
+       "viT081-0014",
+       "viT081-0015",
+       "viT081-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0004"
+      ],
+      "pa": [
+       "viT081-0005"
+      ],
+      "dn": [
+       "viT081-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8516,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0005"
+      ],
+      "pa": [
+       "viT081-0006"
+      ],
+      "dn": [
+       "viT081-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.836,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0006"
+      ],
+      "pa": [
+       "viT081-0007"
+      ],
+      "dn": [
+       "viT081-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8241,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0007"
+      ],
+      "pa": [
+       "viT081-0008"
+      ],
+      "dn": [
+       "viT081-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.807,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0008"
+      ],
+      "pa": [
+       "viT081-0009"
+      ],
+      "dn": [
+       "viT081-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0009"
+      ],
+      "pa": [
+       "viT081-0010"
+      ],
+      "dn": [
+       "viT081-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8717,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0010"
+      ],
+      "pa": [
+       "viT081-0011"
+      ],
+      "dn": [
+       "viT081-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7993,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0011"
+      ],
+      "pa": [
+       "viT081-0012"
+      ],
+      "dn": [
+       "viT081-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.7674,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT081-0001",
+     "viT081-0013",
+     "viT081-0025",
+     "viT081-0026",
+     "viT081-0027"
+    ],
+    "edits": {
+     "viT081-0015": "(Bấy giờ là năm Đinh mão [1567], tôi 40 tuổi."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT081-0001",
+       "zhT081-0002",
+       "zhT081-0003"
+      ],
+      "pa": [
+       "viT081-0002",
+       "viT081-0003",
+       "viT081-0004"
+      ],
+      "dn": [
+       "viT081-0014",
+       "viT081-0015",
+       "viT081-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0004"
+      ],
+      "pa": [
+       "viT081-0005"
+      ],
+      "dn": [
+       "viT081-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8516,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0005"
+      ],
+      "pa": [
+       "viT081-0006"
+      ],
+      "dn": [
+       "viT081-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.836,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0006"
+      ],
+      "pa": [
+       "viT081-0007"
+      ],
+      "dn": [
+       "viT081-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8241,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0007"
+      ],
+      "pa": [
+       "viT081-0008"
+      ],
+      "dn": [
+       "viT081-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.807,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0008"
+      ],
+      "pa": [
+       "viT081-0009"
+      ],
+      "dn": [
+       "viT081-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0009"
+      ],
+      "pa": [
+       "viT081-0010"
+      ],
+      "dn": [
+       "viT081-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8717,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0010"
+      ],
+      "pa": [
+       "viT081-0011"
+      ],
+      "dn": [
+       "viT081-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7993,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0011"
+      ],
+      "pa": [
+       "viT081-0012"
+      ],
+      "dn": [
+       "viT081-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.7674,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT081-0001",
+     "viT081-0013",
+     "viT081-0025",
+     "viT081-0026",
+     "viT081-0027"
+    ],
+    "edits": {
+     "viT081-0015": "(Bấy giờ là năm Đinh mão [1567], tôi 40 tuổi.",
+     "viT081-0025": "Phù Lê - Hà Lương: tên đất thuộc Thanh Hoa."
+    },
+    "made": {},
+    "reviewed": true
+   }
+  },
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT081-0001"
+      ],
+      "pa": [
+       "viT081-0002"
+      ],
+      "dn": [
+       "viT081-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0002",
+       "zhT081-0003"
+      ],
+      "pa": [
+       "viT081-0003",
+       "viT081-0004"
+      ],
+      "dn": [
+       "viT081-0015",
+       "viT081-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0004"
+      ],
+      "pa": [
+       "viT081-0005"
+      ],
+      "dn": [
+       "viT081-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8516,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0005"
+      ],
+      "pa": [
+       "viT081-0006"
+      ],
+      "dn": [
+       "viT081-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.836,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0006"
+      ],
+      "pa": [
+       "viT081-0007"
+      ],
+      "dn": [
+       "viT081-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8241,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0007"
+      ],
+      "pa": [
+       "viT081-0008"
+      ],
+      "dn": [
+       "viT081-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.807,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0008"
+      ],
+      "pa": [
+       "viT081-0009"
+      ],
+      "dn": [
+       "viT081-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.859,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0009"
+      ],
+      "pa": [
+       "viT081-0010"
+      ],
+      "dn": [
+       "viT081-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.8717,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0010"
+      ],
+      "pa": [
+       "viT081-0011"
+      ],
+      "dn": [
+       "viT081-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7993,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT081-0011"
+      ],
+      "pa": [
+       "viT081-0012"
+      ],
+      "dn": [
+       "viT081-0024"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.7674,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT081-0001",
+     "viT081-0013",
+     "viT081-0025",
+     "viT081-0026",
+     "viT081-0027"
+    ],
+    "edits": {
+     "viT081-0015": "(Bấy giờ là năm Đinh mão [1567], tôi 40 tuổi.",
+     "viT081-0025": "Phù Lê - Hà Lương: tên đất thuộc Thanh Hoa."
+    },
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT081-0001": "行年",
+  "zhT081-0002": "時蓋丁卯之四十歲也",
+  "zhT081-0003": "營在扶黎家在河梁",
+  "zhT081-0004": "自讀書來四十霜",
+  "zhT081-0005": "書中奧義月期將",
+  "zhT081-0006": "理求不惑師吾聖",
+  "zhT081-0007": "世寂無聞戒彼狂",
+  "zhT081-0008": "養勇益堅心肯動",
+  "zhT081-0009": "得時自喜仕當強",
+  "zhT081-0010": "日新勉進方來善",
+  "zhT081-0011": "以是祈天集百祥",
+  "viT081-0001": "Phiên âm:",
+  "viT081-0002": "HÀNH NIÊN",
+  "viT081-0003": "(Thời cái Đinh mão chi tứ thập tuế dã.",
+  "viT081-0004": "Doanh tại Phù Lê, gia tại Hà Lương)",
+  "viT081-0005": "Tự độc thư lai tứ thập sương,",
+  "viT081-0006": "Thư trung áo nghĩa nguyệt kỳ tương.",
+  "viT081-0007": "Lý cầu bất hoặc sư ngô thánh,",
+  "viT081-0008": "Thế tịch vô văn giới bỉ cuồng.",
+  "viT081-0009": "Dưỡng dũng ích kiên tâm khẳng động,",
+  "viT081-0010": "Đắc thời tự hỷ sĩ đương cường.",
+  "viT081-0011": "Nhật tân miễn tiến phương lai thiện,",
+  "viT081-0012": "Dĩ thị kỳ thiên tập bách tường.",
+  "viT081-0013": "Dịch nghĩa:",
+  "viT081-0014": "NĂM TRẢI QUA",
+  "viT081-0015": "(Bấy giờ là năm Đinh mão 1567, tôi 40 tuổi.",
+  "viT081-0016": "Dinh ở Phù Lê, nhà ở Hà Lương)",
+  "viT081-0017": "Từ khi đi học đến nay, ta đã bốn mươi tuổi,",
+  "viT081-0018": "Nghĩa lý sâu xa trong sách, ngày tháng mong hiểu biết sâu rộng.",
+  "viT081-0019": "Ta tìm chân lý, bốn mươi tuổi thì bất hoặc, học theo Khổng phu tử ta.",
+  "viT081-0020": "Bốn mươi tuổi mà lặng yên không có tiếng tăm gì ở đời, đó là lời răn đối với kẻ cuồng kia.",
+  "viT081-0021": "Ta cố dưỡng khí như Mạnh Tử không chịu động tâm,",
+  "viT081-0022": "Ta mừng đắc thời, ra làm quan đương lúc cường tráng.",
+  "viT081-0023": "Ta không ngừng đổi mới, cố gắng tiến lên, điều thiện sắp đến với ta,",
+  "viT081-0024": "Dùng những việc ấy cầu trời giáng cho trăm phúc lành.",
+  "viT081-0025": "Phù Lê Hà Lương: tên đất thuộc Thanh Hoa.",
+  "viT081-0026": "Sau bài này có bài Canh ngọ niên tự thuật, tác giả trước tác lúc 43 tuổi, khi ấy tác giả theo việc quân tại hành điện Lại Hà.",
+  "viT081-0027": "Từ năm này trở đi cho đến năm 52 tuổi, tác giả đều có thơ Hành niên."
+ }
+}

@@ -1,0 +1,689 @@
+{
+ "book": "tbung",
+ "sec": "T143",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T08:40:48+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT143-0001"
+   ],
+   "pa": [
+    "viT143-0002"
+   ],
+   "dn": [
+    "viT143-0014"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT143-0002"
+   ],
+   "pa": [
+    "viT143-0003"
+   ],
+   "dn": [
+    "viT143-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.8815,
+   "dt_post": 0.8727,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT143-0003"
+   ],
+   "pa": [
+    "viT143-0005"
+   ],
+   "dn": [
+    "viT143-0017"
+   ],
+   "dt": [
+    "viT143-0026"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.8775,
+   "dt_post": 0.3769,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT143-0004"
+   ],
+   "pa": [
+    "viT143-0006"
+   ],
+   "dn": [
+    "viT143-0018"
+   ],
+   "dt": [
+    "viT143-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9937,
+   "dn_post": 0.8932,
+   "dt_post": 0.3769,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT143-0005"
+   ],
+   "pa": [
+    "viT143-0007"
+   ],
+   "dn": [
+    "viT143-0019"
+   ],
+   "dt": [
+    "viT143-0028"
+   ],
+   "score": 0.7143,
+   "posterior": 0.9588,
+   "dn_post": 0.9083,
+   "dt_post": 0.4223,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT143-0006"
+   ],
+   "pa": [
+    "viT143-0008"
+   ],
+   "dn": [
+    "viT143-0020"
+   ],
+   "dt": [
+    "viT143-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.9288,
+   "dt_post": 0.4812,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT143-0007"
+   ],
+   "pa": [
+    "viT143-0009"
+   ],
+   "dn": [
+    "viT143-0021"
+   ],
+   "dt": [
+    "viT143-0030"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9598,
+   "dt_post": 0.669,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT143-0008"
+   ],
+   "pa": [
+    "viT143-0010"
+   ],
+   "dn": [
+    "viT143-0022"
+   ],
+   "dt": [
+    "viT143-0031"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9601,
+   "dt_post": 0.7133,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT143-0009"
+   ],
+   "pa": [
+    "viT143-0011"
+   ],
+   "dn": [
+    "viT143-0023"
+   ],
+   "dt": [
+    "viT143-0032"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9723,
+   "dt_post": 0.8546,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT143-0010"
+   ],
+   "pa": [
+    "viT143-0012"
+   ],
+   "dn": [
+    "viT143-0024"
+   ],
+   "dt": [
+    "viT143-0033"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9783,
+   "dt_post": 0.8868,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT143-0001",
+  "viT143-0004",
+  "viT143-0013",
+  "viT143-0016",
+  "viT143-0025",
+  "viT143-0034"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [
+  {
+   "op": "move_row",
+   "ts": "2026-11-27T08:40:42+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT143-0001"
+      ],
+      "pa": [
+       "viT143-0002"
+      ],
+      "dn": [
+       "viT143-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0002"
+      ],
+      "pa": [
+       "viT143-0003"
+      ],
+      "dn": [
+       "viT143-0015"
+      ],
+      "dt": [
+       "viT143-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8815,
+      "dt_post": 0.8727,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0003"
+      ],
+      "pa": [
+       "viT143-0005"
+      ],
+      "dn": [
+       "viT143-0017"
+      ],
+      "dt": [
+       "viT143-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8775,
+      "dt_post": 0.3769,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0004"
+      ],
+      "pa": [
+       "viT143-0006"
+      ],
+      "dn": [
+       "viT143-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9937,
+      "dn_post": 0.8932,
+      "dt_post": 0.3769,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0005"
+      ],
+      "pa": [
+       "viT143-0007"
+      ],
+      "dn": [
+       "viT143-0019"
+      ],
+      "dt": [
+       "viT143-0028"
+      ],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9083,
+      "dt_post": 0.4223,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0006"
+      ],
+      "pa": [
+       "viT143-0008"
+      ],
+      "dn": [
+       "viT143-0020"
+      ],
+      "dt": [
+       "viT143-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9288,
+      "dt_post": 0.4812,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0007"
+      ],
+      "pa": [
+       "viT143-0009"
+      ],
+      "dn": [
+       "viT143-0021"
+      ],
+      "dt": [
+       "viT143-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9598,
+      "dt_post": 0.669,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0008"
+      ],
+      "pa": [
+       "viT143-0010"
+      ],
+      "dn": [
+       "viT143-0022"
+      ],
+      "dt": [
+       "viT143-0031"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9601,
+      "dt_post": 0.7133,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0009"
+      ],
+      "pa": [
+       "viT143-0011"
+      ],
+      "dn": [
+       "viT143-0023"
+      ],
+      "dt": [
+       "viT143-0032"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9723,
+      "dt_post": 0.8546,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0010"
+      ],
+      "pa": [
+       "viT143-0012"
+      ],
+      "dn": [
+       "viT143-0024"
+      ],
+      "dt": [
+       "viT143-0033"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9783,
+      "dt_post": 0.8868,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT143-0001",
+     "viT143-0004",
+     "viT143-0013",
+     "viT143-0016",
+     "viT143-0025",
+     "viT143-0034"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "move_row",
+   "ts": "2026-11-27T08:40:44+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT143-0001"
+      ],
+      "pa": [
+       "viT143-0002"
+      ],
+      "dn": [
+       "viT143-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0002"
+      ],
+      "pa": [
+       "viT143-0003"
+      ],
+      "dn": [
+       "viT143-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.8815,
+      "dt_post": 0.8727,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0003"
+      ],
+      "pa": [
+       "viT143-0005"
+      ],
+      "dn": [
+       "viT143-0017"
+      ],
+      "dt": [
+       "viT143-0026",
+       "viT143-0027"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8775,
+      "dt_post": 0.3769,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0004"
+      ],
+      "pa": [
+       "viT143-0006"
+      ],
+      "dn": [
+       "viT143-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9937,
+      "dn_post": 0.8932,
+      "dt_post": 0.3769,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0005"
+      ],
+      "pa": [
+       "viT143-0007"
+      ],
+      "dn": [
+       "viT143-0019"
+      ],
+      "dt": [
+       "viT143-0028"
+      ],
+      "score": 0.7143,
+      "posterior": 0.9588,
+      "dn_post": 0.9083,
+      "dt_post": 0.4223,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0006"
+      ],
+      "pa": [
+       "viT143-0008"
+      ],
+      "dn": [
+       "viT143-0020"
+      ],
+      "dt": [
+       "viT143-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9288,
+      "dt_post": 0.4812,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0007"
+      ],
+      "pa": [
+       "viT143-0009"
+      ],
+      "dn": [
+       "viT143-0021"
+      ],
+      "dt": [
+       "viT143-0030"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9598,
+      "dt_post": 0.669,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0008"
+      ],
+      "pa": [
+       "viT143-0010"
+      ],
+      "dn": [
+       "viT143-0022"
+      ],
+      "dt": [
+       "viT143-0031"
+      ],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9601,
+      "dt_post": 0.7133,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0009"
+      ],
+      "pa": [
+       "viT143-0011"
+      ],
+      "dn": [
+       "viT143-0023"
+      ],
+      "dt": [
+       "viT143-0032"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9723,
+      "dt_post": 0.8546,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT143-0010"
+      ],
+      "pa": [
+       "viT143-0012"
+      ],
+      "dn": [
+       "viT143-0024"
+      ],
+      "dt": [
+       "viT143-0033"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9783,
+      "dt_post": 0.8868,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT143-0001",
+     "viT143-0004",
+     "viT143-0013",
+     "viT143-0016",
+     "viT143-0025",
+     "viT143-0034"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT143-0001": "肅次芝峰使公韻二首",
+  "zhT143-0002": "安南使臣馮克寬",
+  "zhT143-0003": "異域同歸禮義鄉",
+  "zhT143-0004": "喜逢今日共來王",
+  "zhT143-0005": "趨朝接武殷冠冔",
+  "zhT143-0006": "觀國瞻光舜冕裳",
+  "zhT143-0007": "宴饗在庭霑帝澤",
+  "zhT143-0008": "歸來滿袖惹天香",
+  "zhT143-0009": "唯君子識眞君子",
+  "zhT143-0010": "幸得詩中一表揚",
+  "viT143-0001": "Phiên âm:",
+  "viT143-0002": "TÚC THỨ CHI PHONG SỨ CÔNG VẬN (NHỊ THỦ)",
+  "viT143-0003": "An Nam sứ thần Phùng Khắc Khoan",
+  "viT143-0004": "NHẤT",
+  "viT143-0005": "Dị vực đồng qui lễ nghĩa hương,",
+  "viT143-0006": "Hỷ phùng kim nhật cộng lai vương.",
+  "viT143-0007": "Xu triều tiếp vũ Ân quan hủ,",
+  "viT143-0008": "Quan quốc chiêm quang Thuấn miện thường.",
+  "viT143-0009": "Yến hưởng tại đình triêm đế trạch,",
+  "viT143-0010": "Qui lai mãn tụ nhạ thiên hương.",
+  "viT143-0011": "Duy quân tử thức chân quân tử,",
+  "viT143-0012": "Hạnh đắc thi trung nhất biểu dương.",
+  "viT143-0013": "Dịch nghĩa:",
+  "viT143-0014": "KÍNH HỌA VẦN THƠ CỦA CHI PHONG SỨ CÔNG (HAI BÀI)",
+  "viT143-0015": "Sứ thần An Nam Phùng Khắc Khoan",
+  "viT143-0016": "BÀI MỘT",
+  "viT143-0017": "Chúng ta ở những nơi khác nhau cùng trở về quê hương lễ nghĩa.",
+  "viT143-0018": "Mừng gặp ngày hôm nay cùng đi sứ sang chầu vua.",
+  "viT143-0019": "Đến triều thấy nối tiếp mũ hủ của nhà Ân,",
+  "viT143-0020": "Sang thượng quốc xem vẻ sáng tươi, được thấy mũ miện, áo xiêm của vua Thuấn.",
+  "viT143-0021": "Ăn yến tại triều đình, thấm ơn hoàng đế,",
+  "viT143-0022": "Lúc trở về hương trời nức đầy tay áo.",
+  "viT143-0023": "Chỉ có bậc quân tử mới biết được bậc chân quân tử,",
+  "viT143-0024": "May được trong thơ ngài lại biểu dương tôi.",
+  "viT143-0025": "Dịch thơ:",
+  "viT143-0026": "Khác miền, lễ nghĩa khác đâu,",
+  "viT143-0027": "Mừng thăm nay gặp cùng chầu quân vương.",
+  "viT143-0028": "Sân chầu tưởng tượng Ân Thương,",
+  "viT143-0029": "Mũ xiêm vua Thuấn đủ đường uy nghi.",
+  "viT143-0030": "Ân ban yến tiệc trân kỳ,",
+  "viT143-0031": "Hương thơm đầy áo khi đi ra về.",
+  "viT143-0032": "Biết nhau quân tử thường lề,",
+  "viT143-0033": "Trong thơ lại được thêm bề tán dương.",
+  "viT143-0034": "Trần Văn Giáp dịch"
+ }
+}

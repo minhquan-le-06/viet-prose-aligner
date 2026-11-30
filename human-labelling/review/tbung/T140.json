@@ -1,0 +1,789 @@
+{
+ "book": "tbung",
+ "sec": "T140",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T08:37:57+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT140-0001"
+   ],
+   "pa": [
+    "viT140-0002"
+   ],
+   "dn": [],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT140-0002"
+   ],
+   "pa": [
+    "viT140-0003"
+   ],
+   "dn": [
+    "viT140-0010"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9975,
+   "dn_post": 0.4987,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT140-0003"
+   ],
+   "pa": [
+    "viT140-0004"
+   ],
+   "dn": [
+    "viT140-0011",
+    "viT140-0012"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9951,
+   "dn_post": 0.8908,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT140-0004",
+    "zhT140-0005"
+   ],
+   "pa": [
+    "viT140-0005",
+    "viT140-0006"
+   ],
+   "dn": [
+    "viT140-0013",
+    "viT140-0014"
+   ],
+   "dt": [],
+   "score": 0.963,
+   "posterior": 0.9796,
+   "dn_post": 0.9174,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT140-0001",
+  "viT140-0007",
+  "viT140-0015",
+  "viT140-0016",
+  "viT140-0008",
+  "viT140-0009",
+  "viT140-0017",
+  "viT140-0018",
+  "viT140-0019",
+  "viT140-0020",
+  "viT140-0021",
+  "viT140-0022",
+  "viT140-0023",
+  "viT140-0024",
+  "viT140-0025",
+  "viT140-0026",
+  "viT140-0027",
+  "viT140-0028",
+  "viT140-0029",
+  "viT140-0030",
+  "viT140-0031",
+  "viT140-0032",
+  "viT140-0033",
+  "viT140-0034",
+  "viT140-0035",
+  "viT140-0036",
+  "viT140-0037",
+  "viT140-0038",
+  "viT140-0039",
+  "viT140-0040",
+  "viT140-0041",
+  "viT140-0042",
+  "viT140-0043",
+  "viT140-0044",
+  "viT140-0045",
+  "viT140-0046",
+  "viT140-0047",
+  "viT140-0048",
+  "viT140-0049",
+  "viT140-0050",
+  "viT140-0051",
+  "viT140-0052",
+  "viT140-0053",
+  "viT140-0054",
+  "viT140-0055",
+  "viT140-0056",
+  "viT140-0057",
+  "viT140-0058",
+  "viT140-0059"
+ ],
+ "edits": {
+  "viT140-0006": "gia bao mỹ”. Tức mệnh hạ khắc bản ban hành thiên hạ.",
+  "viT140-0005": "Trẫm lãm thi tập, cụ kiến Phùng Khắc Khoan trung khổn, thù khả thâm"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "move_row",
+   "ts": "2026-11-27T08:35:36+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT140-0001"
+      ],
+      "pa": [
+       "viT140-0002"
+      ],
+      "dn": [],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0002"
+      ],
+      "pa": [
+       "viT140-0003"
+      ],
+      "dn": [
+       "viT140-0010"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9975,
+      "dn_post": 0.4987,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0003"
+      ],
+      "pa": [
+       "viT140-0004"
+      ],
+      "dn": [
+       "viT140-0011",
+       "viT140-0012"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9951,
+      "dn_post": 0.8908,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0004"
+      ],
+      "pa": [
+       "viT140-0005"
+      ],
+      "dn": [
+       "viT140-0013"
+      ],
+      "dt": [],
+      "score": 0.963,
+      "posterior": 0.9796,
+      "dn_post": 0.9174,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0005"
+      ],
+      "pa": [
+       "viT140-0006"
+      ],
+      "dn": [
+       "viT140-0014"
+      ],
+      "dt": [],
+      "score": 0.96,
+      "posterior": 0.982,
+      "dn_post": 0.8908,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT140-0001",
+     "viT140-0007",
+     "viT140-0015",
+     "viT140-0016",
+     "viT140-0008",
+     "viT140-0009",
+     "viT140-0017",
+     "viT140-0018",
+     "viT140-0019",
+     "viT140-0020",
+     "viT140-0021",
+     "viT140-0022",
+     "viT140-0023",
+     "viT140-0024",
+     "viT140-0025",
+     "viT140-0026",
+     "viT140-0027",
+     "viT140-0028",
+     "viT140-0029",
+     "viT140-0030",
+     "viT140-0031",
+     "viT140-0032",
+     "viT140-0033",
+     "viT140-0034",
+     "viT140-0035",
+     "viT140-0036",
+     "viT140-0037",
+     "viT140-0038",
+     "viT140-0039",
+     "viT140-0040",
+     "viT140-0041",
+     "viT140-0042",
+     "viT140-0043",
+     "viT140-0044",
+     "viT140-0045",
+     "viT140-0046",
+     "viT140-0047",
+     "viT140-0048",
+     "viT140-0049",
+     "viT140-0050",
+     "viT140-0051",
+     "viT140-0052",
+     "viT140-0053",
+     "viT140-0054",
+     "viT140-0055",
+     "viT140-0056",
+     "viT140-0057",
+     "viT140-0058",
+     "viT140-0059"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "move_row",
+   "ts": "2026-11-27T08:35:41+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT140-0001"
+      ],
+      "pa": [
+       "viT140-0002"
+      ],
+      "dn": [
+       "viT140-0010"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0002"
+      ],
+      "pa": [
+       "viT140-0003"
+      ],
+      "dn": [],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9975,
+      "dn_post": 0.4987,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0003"
+      ],
+      "pa": [
+       "viT140-0004"
+      ],
+      "dn": [
+       "viT140-0011",
+       "viT140-0012"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9951,
+      "dn_post": 0.8908,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0004"
+      ],
+      "pa": [
+       "viT140-0005"
+      ],
+      "dn": [
+       "viT140-0013"
+      ],
+      "dt": [],
+      "score": 0.963,
+      "posterior": 0.9796,
+      "dn_post": 0.9174,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0005"
+      ],
+      "pa": [
+       "viT140-0006"
+      ],
+      "dn": [
+       "viT140-0014"
+      ],
+      "dt": [],
+      "score": 0.96,
+      "posterior": 0.982,
+      "dn_post": 0.8908,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT140-0001",
+     "viT140-0007",
+     "viT140-0015",
+     "viT140-0016",
+     "viT140-0008",
+     "viT140-0009",
+     "viT140-0017",
+     "viT140-0018",
+     "viT140-0019",
+     "viT140-0020",
+     "viT140-0021",
+     "viT140-0022",
+     "viT140-0023",
+     "viT140-0024",
+     "viT140-0025",
+     "viT140-0026",
+     "viT140-0027",
+     "viT140-0028",
+     "viT140-0029",
+     "viT140-0030",
+     "viT140-0031",
+     "viT140-0032",
+     "viT140-0033",
+     "viT140-0034",
+     "viT140-0035",
+     "viT140-0036",
+     "viT140-0037",
+     "viT140-0038",
+     "viT140-0039",
+     "viT140-0040",
+     "viT140-0041",
+     "viT140-0042",
+     "viT140-0043",
+     "viT140-0044",
+     "viT140-0045",
+     "viT140-0046",
+     "viT140-0047",
+     "viT140-0048",
+     "viT140-0049",
+     "viT140-0050",
+     "viT140-0051",
+     "viT140-0052",
+     "viT140-0053",
+     "viT140-0054",
+     "viT140-0055",
+     "viT140-0056",
+     "viT140-0057",
+     "viT140-0058",
+     "viT140-0059"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:37:39+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT140-0001"
+      ],
+      "pa": [
+       "viT140-0002"
+      ],
+      "dn": [],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0002"
+      ],
+      "pa": [
+       "viT140-0003"
+      ],
+      "dn": [
+       "viT140-0010"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9975,
+      "dn_post": 0.4987,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0003"
+      ],
+      "pa": [
+       "viT140-0004"
+      ],
+      "dn": [
+       "viT140-0011",
+       "viT140-0012"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9951,
+      "dn_post": 0.8908,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0004"
+      ],
+      "pa": [
+       "viT140-0005"
+      ],
+      "dn": [
+       "viT140-0013"
+      ],
+      "dt": [],
+      "score": 0.963,
+      "posterior": 0.9796,
+      "dn_post": 0.9174,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0005"
+      ],
+      "pa": [
+       "viT140-0006"
+      ],
+      "dn": [
+       "viT140-0014"
+      ],
+      "dt": [],
+      "score": 0.96,
+      "posterior": 0.982,
+      "dn_post": 0.8908,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT140-0001",
+     "viT140-0007",
+     "viT140-0015",
+     "viT140-0016",
+     "viT140-0008",
+     "viT140-0009",
+     "viT140-0017",
+     "viT140-0018",
+     "viT140-0019",
+     "viT140-0020",
+     "viT140-0021",
+     "viT140-0022",
+     "viT140-0023",
+     "viT140-0024",
+     "viT140-0025",
+     "viT140-0026",
+     "viT140-0027",
+     "viT140-0028",
+     "viT140-0029",
+     "viT140-0030",
+     "viT140-0031",
+     "viT140-0032",
+     "viT140-0033",
+     "viT140-0034",
+     "viT140-0035",
+     "viT140-0036",
+     "viT140-0037",
+     "viT140-0038",
+     "viT140-0039",
+     "viT140-0040",
+     "viT140-0041",
+     "viT140-0042",
+     "viT140-0043",
+     "viT140-0044",
+     "viT140-0045",
+     "viT140-0046",
+     "viT140-0047",
+     "viT140-0048",
+     "viT140-0049",
+     "viT140-0050",
+     "viT140-0051",
+     "viT140-0052",
+     "viT140-0053",
+     "viT140-0054",
+     "viT140-0055",
+     "viT140-0056",
+     "viT140-0057",
+     "viT140-0058",
+     "viT140-0059"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T08:37:43+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT140-0001"
+      ],
+      "pa": [
+       "viT140-0002"
+      ],
+      "dn": [],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0002"
+      ],
+      "pa": [
+       "viT140-0003"
+      ],
+      "dn": [
+       "viT140-0010"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9975,
+      "dn_post": 0.4987,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0003"
+      ],
+      "pa": [
+       "viT140-0004"
+      ],
+      "dn": [
+       "viT140-0011",
+       "viT140-0012"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9951,
+      "dn_post": 0.8908,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0004"
+      ],
+      "pa": [
+       "viT140-0005"
+      ],
+      "dn": [
+       "viT140-0013"
+      ],
+      "dt": [],
+      "score": 0.963,
+      "posterior": 0.9796,
+      "dn_post": 0.9174,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT140-0005"
+      ],
+      "pa": [
+       "viT140-0006"
+      ],
+      "dn": [
+       "viT140-0014"
+      ],
+      "dt": [],
+      "score": 0.96,
+      "posterior": 0.982,
+      "dn_post": 0.8908,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT140-0001",
+     "viT140-0007",
+     "viT140-0015",
+     "viT140-0016",
+     "viT140-0008",
+     "viT140-0009",
+     "viT140-0017",
+     "viT140-0018",
+     "viT140-0019",
+     "viT140-0020",
+     "viT140-0021",
+     "viT140-0022",
+     "viT140-0023",
+     "viT140-0024",
+     "viT140-0025",
+     "viT140-0026",
+     "viT140-0027",
+     "viT140-0028",
+     "viT140-0029",
+     "viT140-0030",
+     "viT140-0031",
+     "viT140-0032",
+     "viT140-0033",
+     "viT140-0034",
+     "viT140-0035",
+     "viT140-0036",
+     "viT140-0037",
+     "viT140-0038",
+     "viT140-0039",
+     "viT140-0040",
+     "viT140-0041",
+     "viT140-0042",
+     "viT140-0043",
+     "viT140-0044",
+     "viT140-0045",
+     "viT140-0046",
+     "viT140-0047",
+     "viT140-0048",
+     "viT140-0049",
+     "viT140-0050",
+     "viT140-0051",
+     "viT140-0052",
+     "viT140-0053",
+     "viT140-0054",
+     "viT140-0055",
+     "viT140-0056",
+     "viT140-0057",
+     "viT140-0058",
+     "viT140-0059"
+    ],
+    "edits": {
+     "viT140-0006": "gia bao mỹ”. Tức mệnh hạ khắc bản ban hành thiên hạ."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT140-0001": "武英殿大學士少保兼太子太保",
+  "zhT140-0002": "吏部尚書張位以萬壽詩集上進",
+  "zhT140-0003": "天皇帝御筆批云賢才何代無之",
+  "zhT140-0004": "朕覽詩集具見馮克寬忠悃殊可深",
+  "zhT140-0005": "嘉褒美即命下刻板頒行天下",
+  "viT140-0001": "Phiên âm:",
+  "viT140-0002": "Vũ Anh điện Đại học sĩ; Thiếu bảo kiêm Thái tử Thái bảo,",
+  "viT140-0003": "Lại bộ Thượng thư, Trương Vị dĩ Vạn thọ thi tập thượng tiến.",
+  "viT140-0004": "Thiên Hoàng đế ngự bút phê vân: “Hiền tài hà đại vô chi.",
+  "viT140-0005": "Trẫm lãm thi tập, cụ kiến Phùng Khắc Khoan trung khổn, thù khả",
+  "viT140-0006": "thâm gia bao mỹ”. Tức mệnh hạ khắc bản ban hành thiên hạ.",
+  "viT140-0007": "Dịch nghĩa:",
+  "viT140-0008": "Quan Đại học sĩ điện Vũ Anh, chức Thiếu bảo kiêm chức",
+  "viT140-0009": "Thái tử Thái bảo,",
+  "viT140-0010": "Thượng thư bộ Lại, tên là Trương Vị đem Tập thơ vạn thọ dâng lên vua xem.",
+  "viT140-0011": "Thiên Hoàng đế chính tay phê rằng:",
+  "viT140-0012": "“Người hiền tài, đời nào mà không có,",
+  "viT140-0013": "Trẫm xem tập thơ này, đủ thấy rõ tấm lòng trung chính của Phùng Khắc Khoan, thật đáng khen ngợi lắm”.",
+  "viT140-0014": "Rồi ra lệnh ngay cho khắc thành bản, in ban hành trong thiên hạ.",
+  "viT140-0015": "DỮ TRIỀU TIÊN QUỐC SỨ THÂN XƯỞNG HỌA THI",
+  "viT140-0016": "(Thơ xướng họa với sứ thần nước Triều Tiên)",
+  "viT140-0017": "Tên gọi này do Nhóm biên soạn đặt dựa vào đề tài, tính chất của mảng thơ và từ sự gợi ý của nhan đề mảng thơ tương ứng của Lý Túy",
+  "viT140-0018": "Quang.",
+  "viT140-0019": "Văn bản phần thơ xướng họa này rút từ An Nam quốc sứ thần xướng họa vấn đáp lục (Hỏi đáp xướng họa cùng sứ thần nước",
+  "viT140-0020": "An Nam) do chúng tôi mang từ Hàn Quốc về, có tham khảo các văn bản của ta để bổ sung.",
+  "viT140-0021": "Thơ xướng họa giữa Phùng Khắc Khoan với Lý",
+  "viT140-0022": "Túy Quang tức Lý Chi Phong (9 bài) và Kim Dương dật sĩ (2 bài) đều là quốc sứ Triều Tiên, có 11 bài.",
+  "viT140-0023": "Phần trích tuyển theo thứ lớp xướng",
+  "viT140-0024": "Lý Túy Quang đặt nhan đề:",
+  "viT140-0025": "An Nam quốc sứ thần xướng họa vấn đáp lục cho toàn bộ thơ văn xướng họa, giao tiếp, hỏi đáp... với Phùng Khắc Khoan ở",
+  "viT140-0026": "Yên Kinh.",
+  "viT140-0027": "Phùng Khắc Khoan - Chánh sứ nước ta và Lý Túy Quang - Chánh sứ Triều",
+  "viT140-0028": "Tiên có thơ văn xướng họa giao tiếp khi gặp nhau ở Yên Kinh.",
+  "viT140-0029": "Phần viết của",
+  "viT140-0030": "Lý Túy Quang được tập hợp trong:",
+  "viT140-0031": "An Nam quốc sứ thần xướng họa vấn đáp lục.",
+  "viT140-0032": "Xem:",
+  "viT140-0033": "Hàn quốc văn tập tùng san 66 Chi Phong tiên sinh tập quyển 8",
+  "viT140-0034": "An Nam quốc sứ thần xướng họa vấn đáp lục Bản chữ Hán 1991 tờ 85 92.",
+  "viT140-0035": "Tài liệu do Bùi Duy Tân đem từ Hàn Quốc về.",
+  "viT140-0036": "Lý Túy Quang (Ly Xúc",
+  "viT140-0037": "Wan) tự là Nhuận Khanh, hiệu là Chi Phong, bút danh Tai-bon, học rộng đỗ cao, có văn tài học hạnh, danh sĩ nổi tiếng, người khởi xướng phong trào",
+  "viT140-0038": "Siéc-hác (Sirhak), phong trào thực học, phê phán giáo điều, coi trọng kiến thức thực tiễn...",
+  "viT140-0039": "Ông đi sứ Minh nhiều lần, năm 1597 có điều kiện giao tiếp với Phùng Khắc Khoan, sứ giả nước ta.",
+  "viT140-0040": "Đây là lần gặp gỡ đầu tiên giữa sứ thần hai nước Triều Việt trên đất Trung Hoa.",
+  "viT140-0041": "Cuộc tao ngộ sứ giả nhà thơ ấy đã để lại cho đời tập thơ văn kỳ thú nói trên.",
+  "viT140-0042": "Các bài thơ xướng họa giữa Phùng Khắc Khoan và Kim Dương dật sĩ là rút từ văn bản của ta, tập sách của Lý Chi Phong không có.",
+  "viT140-0043": "Trong số các thi tập của Phùng Khắc Khoan, ở phần sau Ngôn chí thi tập (VHv.1442) có chép tay",
+  "viT140-0044": "tập:",
+  "viT140-0045": "An Nam quốc sứ thần xướng họa vấn đáp lục, trích từ Chi Phong tiên sinh tập quyển chi bát.",
+  "viT140-0046": "Bản sao này vốn là của Thư viện hội Khai trí tiến đức.",
+  "viT140-0047": "Đối chiếu thì thấy bản sao này khá giống với bản in của Hàn Quốc.",
+  "viT140-0048": "Trang đầu Thơ xướng họa với sứ thân Triều Tiên trong An Nam quốc sử thần xướng họa vấn đáp lục -",
+  "viT140-0049": "Tài liệu đem từ Hàn Quốc về \"thành họa cua văn ban góc gồm 14 bài, 7 bài là phụ tuyên thơ xướng của hai\" sứ thần Triều Tiên, 7 bài là thơ họa của Phùng Khắc Khoan.",
+  "viT140-0050": "Để độc giả có dịp tiếp cận với một số áng văn xuôi viết chân thực và ý vị về chân dung, tình cảm sứ thần Phùng Khắc Khoan, về lối sống và sinh hoạt của đoàn sứ bộ nước ta, ngoài bài Tựa của Lý",
+  "viT140-0051": "Túy Quang viết cho tập thơ Vạn thọ thánh tiết... đã phụ tuyển ở trên, xin được đưa thêm vào đây các bài:",
+  "viT140-0052": "Hậu,",
+  "viT140-0053": "Vấn đáp,",
+  "viT140-0054": "Chí,",
+  "viT140-0055": "Bạt của Lý",
+  "viT140-0056": "Túy Quang viết về Phùng Khắc Khoan cùng sứ bộ nước ta, và nhân sĩ",
+  "viT140-0057": "Triều Tiên bình luận về thơ xướng họa, tình giao hảo giữa Lý Túy",
+  "viT140-0058": "Quang với Phùng Khắc Khoan.",
+  "viT140-0059": "Đây là những áng thơ văn hiếm quý đánh dấu sự khai sáng tình hữu nghị Việt Triều thời trung đại."
+ }
+}

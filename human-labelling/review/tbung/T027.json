@@ -1,0 +1,925 @@
+{
+ "book": "tbung",
+ "sec": "T027",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT027-0001"
+   ],
+   "pa": [
+    "viT027-0002"
+   ],
+   "dn": [
+    "viT027-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT027-0002"
+   ],
+   "pa": [
+    "viT027-0003"
+   ],
+   "dn": [
+    "viT027-0013"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9481,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT027-0003"
+   ],
+   "pa": [
+    "viT027-0004"
+   ],
+   "dn": [
+    "viT027-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9308,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT027-0004"
+   ],
+   "pa": [
+    "viT027-0005"
+   ],
+   "dn": [
+    "viT027-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9235,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT027-0005"
+   ],
+   "pa": [
+    "viT027-0006"
+   ],
+   "dn": [
+    "viT027-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.7296,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT027-0006"
+   ],
+   "pa": [
+    "viT027-0007"
+   ],
+   "dn": [
+    "viT027-0017j"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.6222,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT027-0007"
+   ],
+   "pa": [
+    "viT027-0008"
+   ],
+   "dn": [
+    "viT027-0019j"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.5301,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT027-0008"
+   ],
+   "pa": [
+    "viT027-0009"
+   ],
+   "dn": [
+    "viT027-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8039,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT027-0009"
+   ],
+   "pa": [
+    "viT027-0010"
+   ],
+   "dn": [
+    "viT027-0022"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.832,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT027-0001",
+  "viT027-0011"
+ ],
+ "edits": {
+  "zhT027-0002": "世亂英雄爛漫爭",
+  "viT027-0010": "Sở học tương suy sở dĩ hành."
+ },
+ "made": {
+  "viT027-0017j": {
+   "text": "Đọc sách Khổng, Mạnh trước hết phân biệt nghĩa, lợi,",
+   "from": [
+    "viT027-0017",
+    "viT027-0018"
+   ],
+   "order": [
+    16
+   ]
+  },
+  "viT027-0019j": {
+   "text": "Coi thường thuật của Tô Tần, Trương Nghi, gạt thuyết hợp tung, liên hoành ra ngoài.",
+   "from": [
+    "viT027-0019",
+    "viT027-0020"
+   ],
+   "order": [
+    18
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT027-0001"
+      ],
+      "pa": [
+       "viT027-0002"
+      ],
+      "dn": [
+       "viT027-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0002"
+      ],
+      "pa": [
+       "viT027-0003"
+      ],
+      "dn": [
+       "viT027-0013"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9481,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0003"
+      ],
+      "pa": [
+       "viT027-0004"
+      ],
+      "dn": [
+       "viT027-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9308,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0004"
+      ],
+      "pa": [
+       "viT027-0005"
+      ],
+      "dn": [
+       "viT027-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9235,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0005"
+      ],
+      "pa": [
+       "viT027-0006"
+      ],
+      "dn": [
+       "viT027-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7296,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0006"
+      ],
+      "pa": [
+       "viT027-0007"
+      ],
+      "dn": [
+       "viT027-0017",
+       "viT027-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6222,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0007"
+      ],
+      "pa": [
+       "viT027-0008"
+      ],
+      "dn": [
+       "viT027-0019",
+       "viT027-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.5301,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0008"
+      ],
+      "pa": [
+       "viT027-0009"
+      ],
+      "dn": [
+       "viT027-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8039,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0009"
+      ],
+      "pa": [
+       "viT027-0010"
+      ],
+      "dn": [
+       "viT027-0022"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.832,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT027-0001",
+     "viT027-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT027-0001"
+      ],
+      "pa": [
+       "viT027-0002"
+      ],
+      "dn": [
+       "viT027-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0002"
+      ],
+      "pa": [
+       "viT027-0003"
+      ],
+      "dn": [
+       "viT027-0013"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9481,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0003"
+      ],
+      "pa": [
+       "viT027-0004"
+      ],
+      "dn": [
+       "viT027-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9308,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0004"
+      ],
+      "pa": [
+       "viT027-0005"
+      ],
+      "dn": [
+       "viT027-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9235,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0005"
+      ],
+      "pa": [
+       "viT027-0006"
+      ],
+      "dn": [
+       "viT027-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7296,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0006"
+      ],
+      "pa": [
+       "viT027-0007"
+      ],
+      "dn": [
+       "viT027-0017",
+       "viT027-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6222,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0007"
+      ],
+      "pa": [
+       "viT027-0008"
+      ],
+      "dn": [
+       "viT027-0019",
+       "viT027-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.5301,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0008"
+      ],
+      "pa": [
+       "viT027-0009"
+      ],
+      "dn": [
+       "viT027-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8039,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0009"
+      ],
+      "pa": [
+       "viT027-0010"
+      ],
+      "dn": [
+       "viT027-0022"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.832,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT027-0001",
+     "viT027-0011"
+    ],
+    "edits": {
+     "zhT027-0002": "世亂英雄爛漫爭"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "join",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT027-0001"
+      ],
+      "pa": [
+       "viT027-0002"
+      ],
+      "dn": [
+       "viT027-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0002"
+      ],
+      "pa": [
+       "viT027-0003"
+      ],
+      "dn": [
+       "viT027-0013"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9481,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0003"
+      ],
+      "pa": [
+       "viT027-0004"
+      ],
+      "dn": [
+       "viT027-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9308,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0004"
+      ],
+      "pa": [
+       "viT027-0005"
+      ],
+      "dn": [
+       "viT027-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9235,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0005"
+      ],
+      "pa": [
+       "viT027-0006"
+      ],
+      "dn": [
+       "viT027-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7296,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0006"
+      ],
+      "pa": [
+       "viT027-0007"
+      ],
+      "dn": [
+       "viT027-0017",
+       "viT027-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6222,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0007"
+      ],
+      "pa": [
+       "viT027-0008"
+      ],
+      "dn": [
+       "viT027-0019",
+       "viT027-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.5301,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0008"
+      ],
+      "pa": [
+       "viT027-0009"
+      ],
+      "dn": [
+       "viT027-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8039,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0009"
+      ],
+      "pa": [
+       "viT027-0010"
+      ],
+      "dn": [
+       "viT027-0022"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.832,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT027-0001",
+     "viT027-0011"
+    ],
+    "edits": {
+     "zhT027-0002": "世亂英雄爛漫爭",
+     "viT027-0010": "Sở học tương suy sở dĩ hành."
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "join",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT027-0001"
+      ],
+      "pa": [
+       "viT027-0002"
+      ],
+      "dn": [
+       "viT027-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0002"
+      ],
+      "pa": [
+       "viT027-0003"
+      ],
+      "dn": [
+       "viT027-0013"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9481,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0003"
+      ],
+      "pa": [
+       "viT027-0004"
+      ],
+      "dn": [
+       "viT027-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9308,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0004"
+      ],
+      "pa": [
+       "viT027-0005"
+      ],
+      "dn": [
+       "viT027-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9235,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0005"
+      ],
+      "pa": [
+       "viT027-0006"
+      ],
+      "dn": [
+       "viT027-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.7296,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0006"
+      ],
+      "pa": [
+       "viT027-0007"
+      ],
+      "dn": [
+       "viT027-0017j"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.6222,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0007"
+      ],
+      "pa": [
+       "viT027-0008"
+      ],
+      "dn": [
+       "viT027-0019",
+       "viT027-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.5301,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0008"
+      ],
+      "pa": [
+       "viT027-0009"
+      ],
+      "dn": [
+       "viT027-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8039,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT027-0009"
+      ],
+      "pa": [
+       "viT027-0010"
+      ],
+      "dn": [
+       "viT027-0022"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.832,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT027-0001",
+     "viT027-0011"
+    ],
+    "edits": {
+     "zhT027-0002": "世亂英雄爛漫爭",
+     "viT027-0010": "Sở học tương suy sở dĩ hành."
+    },
+    "made": {
+     "viT027-0017j": {
+      "text": "Đọc sách Khổng, Mạnh trước hết phân biệt nghĩa, lợi,",
+      "from": [
+       "viT027-0017",
+       "viT027-0018"
+      ],
+      "order": [
+       16
+      ]
+     }
+    },
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT027-0001": "其五",
+  "zhT027-0002": "世亂雄英爛漫爭",
+  "zhT027-0003": "誰將可與說儒生",
+  "zhT027-0004": "濟時粗有賢人志",
+  "zhT027-0005": "擇主猶慚智者明",
+  "zhT027-0006": "讀孔孟書先義利",
+  "zhT027-0007": "小蘇張術外縱橫",
+  "zhT027-0008": "平生所學者何事",
+  "zhT027-0009": "所學將推所以行",
+  "viT027-0001": "Phiên âm:",
+  "viT027-0002": "KỲ NGŨ",
+  "viT027-0003": "Thế loạn anh hùng lạn mạn tranh,",
+  "viT027-0004": "Thùy tương khả dữ thuyết Nho sinh.",
+  "viT027-0005": "Tế thời thô hữu hiền nhân chí,",
+  "viT027-0006": "Trạch chủ do tàm trí giả minh.",
+  "viT027-0007": "Độc Khổng, Mạnh thư tiên nghĩa lợi,",
+  "viT027-0008": "Tiểu Tô, Trương thuật ngoại tung hoành.",
+  "viT027-0009": "Bình sinh sở học giả hà sự,",
+  "viT027-0010": "Sở học tương suy sở đi hành.",
+  "viT027-0011": "Dịch nghĩa:",
+  "viT027-0012": "BÀI NĂM",
+  "viT027-0013": "Thời loạn anh hùng tranh nhau tán loạn,",
+  "viT027-0014": "Ai có thể cùng ta nói chuyện của nhà Nho nhỉ?",
+  "viT027-0015": "Giúp đời ta vốn sẵn có chí của người hiền,",
+  "viT027-0016": "Chọn chúa xấu hổ nhiều vì chưa có cái sáng suốt của bậc trí giả.",
+  "viT027-0017": "Đọc sách Khổng,",
+  "viT027-0018": "Mạnh trước hết phân biệt nghĩa, lợi,",
+  "viT027-0019": "Coi thường thuật của Tô Tần,",
+  "viT027-0020": "Trương Nghi, gạt thuyết hợp tung, liên hoành ra ngoài.",
+  "viT027-0021": "Cái sở học của đời người rút cục là cái để làm gì?",
+  "viT027-0022": "Là cái học sẽ đem ra thi thố ở đời."
+ }
+}

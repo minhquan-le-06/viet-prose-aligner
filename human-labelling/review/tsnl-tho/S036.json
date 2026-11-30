@@ -1,0 +1,236 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S036",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T05:49:16+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS036-0001"
+   ],
+   "pa": [
+    "viS036-0002"
+   ],
+   "dn": [
+    "viS036-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS036-0002"
+   ],
+   "pa": [
+    "viS036-0003"
+   ],
+   "dn": [
+    "viS036-0013"
+   ],
+   "dt": [
+    "viS036-0022"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9411,
+   "dt_post": 0.9725,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS036-0003"
+   ],
+   "pa": [
+    "viS036-0004"
+   ],
+   "dn": [
+    "viS036-0014"
+   ],
+   "dt": [
+    "viS036-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9123,
+   "dt_post": 0.9686,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS036-0004"
+   ],
+   "pa": [
+    "viS036-0005"
+   ],
+   "dn": [
+    "viS036-0015"
+   ],
+   "dt": [
+    "viS036-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9006,
+   "dt_post": 0.9651,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS036-0005"
+   ],
+   "pa": [
+    "viS036-0006"
+   ],
+   "dn": [
+    "viS036-0016"
+   ],
+   "dt": [
+    "viS036-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8999,
+   "dt_post": 0.9647,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS036-0006"
+   ],
+   "pa": [
+    "viS036-0007"
+   ],
+   "dn": [
+    "viS036-0017"
+   ],
+   "dt": [
+    "viS036-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9236,
+   "dt_post": 0.9676,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS036-0007"
+   ],
+   "pa": [
+    "viS036-0008"
+   ],
+   "dn": [
+    "viS036-0018"
+   ],
+   "dt": [
+    "viS036-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9184,
+   "dt_post": 0.9687,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS036-0008"
+   ],
+   "pa": [
+    "viS036-0009"
+   ],
+   "dn": [
+    "viS036-0019"
+   ],
+   "dt": [
+    "viS036-0028"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9135,
+   "dt_post": 0.969,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS036-0009"
+   ],
+   "pa": [
+    "viS036-0010"
+   ],
+   "dn": [
+    "viS036-0020"
+   ],
+   "dt": [
+    "viS036-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9223,
+   "dt_post": 0.9718,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS036-0001",
+  "viS036-0011",
+  "viS036-0021",
+  "viS036-0030"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS036-0001": "柱杖子",
+  "zhS036-0002": "日日杖持在掌中",
+  "zhS036-0003": "忽然如虎又如龍",
+  "zhS036-0004": "拈來卻恐山河碎",
+  "zhS036-0005": "卓起還妨日月籠",
+  "zhS036-0006": "三尺雙林何處有",
+  "zhS036-0007": "六環地藏快難逢",
+  "zhS036-0008": "縱饒世道崎嶇甚",
+  "zhS036-0009": "不奈從前勃窣翁",
+  "viS036-0001": "Phiên âm:",
+  "viS036-0002": "TRỤ TRƯỢNG TỬ",
+  "viS036-0003": "Nhật nhật trượng trì tại chưởng trung,",
+  "viS036-0004": "Hốt nhiên như hổ hựu như long.",
+  "viS036-0005": "Niêm lai khước khủng sơn hà toái,",
+  "viS036-0006": "Trác khởi hoàn phương nhật nguyệt lung.",
+  "viS036-0007": "Tam xích Song Lâm hà xứ hữu?",
+  "viS036-0008": "Lục hoàn Địa Tạng khoái nan phùng.",
+  "viS036-0009": "Túng nhiêu thế đạo kỳ khu thậm.",
+  "viS036-0010": "Bất nại tòng tiền bột tốt ông.",
+  "viS036-0011": "Dịch nghĩa:",
+  "viS036-0012": "CHIẾC GẬY",
+  "viS036-0013": "Ngày ngày cầm chiếc gậy trong tay,",
+  "viS036-0014": "Bỗng nhiên như cọp lại như rồng.",
+  "viS036-0015": "Nâng lên, chỉ sợ non sông vỡ nát,",
+  "viS036-0016": "Dựng thẳng, e rằng mặt trời mặt trăng bị che khuất.",
+  "viS036-0017": "Ba thước Song Lâm, biết tìm chốn nào được?",
+  "viS036-0018": "Sáu vòng Địa Tạng thật khó mà gặp gỡ.",
+  "viS036-0019": "Dẫu cho đường đời gập ghềnh biết mấy,",
+  "viS036-0020": "Chẳng còn ngại gì như ông già trước đây đi lại lật đật.",
+  "viS036-0021": "Dịch thơ:",
+  "viS036-0022": "Ngày lại ngày qua tay vững gậy,",
+  "viS036-0023": "Thoắt nhanh như cọp dẻo như rồng.",
+  "viS036-0024": "Vung lên, sông núi e tan nát,",
+  "viS036-0025": "Dựng dậy, trời trăng sợ mịt mùng.",
+  "viS036-0026": "Ba thước Song Lâm tìm mỏi mắt,",
+  "viS036-0027": "Sáu vòng Địa Tạng kiếm hoài công.",
+  "viS036-0028": "Dầu cho đường tục chông gai mấy,",
+  "viS036-0029": "Lão chẳng như xưa bước ngại ngùng.",
+  "viS036-0030": "Huệ Chi dịch"
+ }
+}

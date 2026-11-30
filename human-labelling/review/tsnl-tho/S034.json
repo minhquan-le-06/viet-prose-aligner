@@ -1,0 +1,236 @@
+{
+ "book": "tsnl-tho",
+ "sec": "S034",
+ "reviewer": "GiaHuy",
+ "updated": "2026-11-27T05:52:07+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhS034-0001"
+   ],
+   "pa": [
+    "viS034-0002"
+   ],
+   "dn": [
+    "viS034-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS034-0002"
+   ],
+   "pa": [
+    "viS034-0003"
+   ],
+   "dn": [
+    "viS034-0013"
+   ],
+   "dt": [
+    "viS034-0022"
+   ],
+   "score": 0.9333,
+   "posterior": 0.9964,
+   "dn_post": 0.9744,
+   "dt_post": 0.9825,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS034-0003"
+   ],
+   "pa": [
+    "viS034-0004"
+   ],
+   "dn": [
+    "viS034-0014"
+   ],
+   "dt": [
+    "viS034-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9675,
+   "dt_post": 0.9803,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS034-0004"
+   ],
+   "pa": [
+    "viS034-0005"
+   ],
+   "dn": [
+    "viS034-0015"
+   ],
+   "dt": [
+    "viS034-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9625,
+   "dt_post": 0.9798,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS034-0005"
+   ],
+   "pa": [
+    "viS034-0006"
+   ],
+   "dn": [
+    "viS034-0016"
+   ],
+   "dt": [
+    "viS034-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9561,
+   "dt_post": 0.9793,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS034-0006"
+   ],
+   "pa": [
+    "viS034-0007"
+   ],
+   "dn": [
+    "viS034-0017"
+   ],
+   "dt": [
+    "viS034-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9313,
+   "dt_post": 0.9768,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS034-0007"
+   ],
+   "pa": [
+    "viS034-0008"
+   ],
+   "dn": [
+    "viS034-0018"
+   ],
+   "dt": [
+    "viS034-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9155,
+   "dt_post": 0.974,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS034-0008"
+   ],
+   "pa": [
+    "viS034-0009"
+   ],
+   "dn": [
+    "viS034-0019"
+   ],
+   "dt": [
+    "viS034-0028"
+   ],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9159,
+   "dt_post": 0.9747,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhS034-0009"
+   ],
+   "pa": [
+    "viS034-0010"
+   ],
+   "dn": [
+    "viS034-0020"
+   ],
+   "dt": [
+    "viS034-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9449,
+   "dt_post": 0.9783,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viS034-0001",
+  "viS034-0011",
+  "viS034-0021",
+  "viS034-0030"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhS034-0001": "勸世進道",
+  "zhS034-0002": "四序循環春復秋",
+  "zhS034-0003": "駸駸已老少年頭",
+  "zhS034-0004": "榮華肯顧一場夢",
+  "zhS034-0005": "歲月空懷萬斛愁",
+  "zhS034-0006": "苦趣輪迴如轉轂",
+  "zhS034-0007": "愛河出沒等浮漚",
+  "zhS034-0008": "逢場亦不摸來鼻",
+  "zhS034-0009": "無限良緣只麼休",
+  "viS034-0001": "Phiên âm:",
+  "viS034-0002": "KHUYẾN THẾ TIẾN ĐẠO",
+  "viS034-0003": "Tứ tự tuần hoàn xuân phục thâu (thu),",
+  "viS034-0004": "Xâm xâm dĩ lão thiếu niên đầu,",
+  "viS034-0005": "Vinh hoa khẳng cố nhất trường mộng,",
+  "viS034-0006": "Tuế nguyệt không hoài vạn hộc sầu.",
+  "viS034-0007": "Khổ thú luân hồi như chuyển cốc,",
+  "viS034-0008": "Ái hà xuất một đẳng phù âu.",
+  "viS034-0009": "Phùng trường diệc bất mô lai tị.",
+  "viS034-0010": "Vô hạn lương duyên chỉ ma hưu.",
+  "viS034-0011": "Dịch nghĩa:",
+  "viS034-0012": "KHUYÊN ĐỜI VÀO ĐẠO",
+  "viS034-0013": "Bốn mùa tuần hoàn, hết xuân lại thu,",
+  "viS034-0014": "Nhanh sầm sập, chả mấy chốc đã già mái đầu con trẻ,",
+  "viS034-0015": "Chẳng chịu ngoái nhìn vinh hoa như một giấc mộng.",
+  "viS034-0016": "Năm tháng luống mang vào lòng muôn hộc sầu.",
+  "viS034-0017": "Nẻo khổ cứ luân hồi như trục bánh xe quay mãi,",
+  "viS034-0018": "Sông yêu chìm nổi như bọt nước bập bênh.",
+  "viS034-0019": "Nếu cứ buông trôi trong mọi thú vui mà không tìm ra điểm bắt đầu,",
+  "viS034-0020": "Thì duyên lành vô hạn chỉ đến thế mà thôi.",
+  "viS034-0021": "Dịch thơ:",
+  "viS034-0022": "Năm tháng xoay vần, xuân đến thu,",
+  "viS034-0023": "Xăm xăm tuổi trẻ đã phơ đầu.",
+  "viS034-0024": "Giàu sang, mắt lóa cơn trường mộng,",
+  "viS034-0025": "Tuổi tác, lòng đong vạn hộc sầu.",
+  "viS034-0026": "Nẻo “khổ” bánh xe luân chuyển khắp,",
+  "viS034-0027": "Sông “yêu”, bọt nước nổi chìm màu.",
+  "viS034-0028": "Mải vui nếu chẳng tìm ra gốc,",
+  "viS034-0029": "Nghìn thuở lương duyên chẳng đến đâu.",
+  "viS034-0030": "Huệ Chi dịch"
+ }
+}

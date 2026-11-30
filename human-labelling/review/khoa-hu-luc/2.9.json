@@ -1,0 +1,349 @@
+{
+ "book": "khoa-hu-luc",
+ "sec": "2.9",
+ "reviewer": "phan1",
+ "updated": "2026-11-30T06:01:52+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.9-0001"
+   ],
+   "vi": [
+    "vi2.9-0001"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  },
+  {
+   "b": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "zh": [
+    "zh2.9-0002"
+   ],
+   "vi": [],
+   "tag": "OMISSION",
+   "op": "tag",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  },
+  {
+   "b": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.9-0003"
+   ],
+   "vi": [
+    "vi2.9-0002"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  },
+  {
+   "b": [
+    3,
+    2,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.9-0004"
+   ],
+   "vi": [
+    "vi2.9-0003a"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  },
+  {
+   "b": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.9-0005"
+   ],
+   "vi": [
+    "vi2.9-0003b"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  },
+  {
+   "b": [
+    5,
+    4,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.9-0006"
+   ],
+   "vi": [
+    "vi2.9-0004"
+   ],
+   "tag": null,
+   "op": "accept",
+   "by": "phan1",
+   "ts": "2026-11-30T04:11:38+00:00"
+  }
+ ],
+ "edits": {
+  "vi2.9-0003a": "Rập đầu khẩn khoản kính lễ đức từ tôn",
+  "vi2.9-0003b": "Nguyện đem công đức đến với chúng sinh,"
+ },
+ "splits": [
+  {
+   "id": "vi2.9-0003",
+   "parts": [
+    "vi2.9-0003a",
+    "vi2.9-0003b"
+   ]
+  }
+ ],
+ "log": [
+  {
+   "ts": "2026-11-30T06:01:52+00:00",
+   "reviewer": "phan1",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [
+     {
+      "b": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.9-0001"
+      ],
+      "vi": [
+       "vi2.9-0001"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     },
+     {
+      "b": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "zh": [
+       "zh2.9-0002"
+      ],
+      "vi": [],
+      "tag": "OMISSION",
+      "op": "tag",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     },
+     {
+      "b": [
+       2,
+       1,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.9-0003"
+      ],
+      "vi": [
+       "vi2.9-0002"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     },
+     {
+      "b": [
+       3,
+       2,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.9-0004"
+      ],
+      "vi": [
+       "vi2.9-0003a"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     },
+     {
+      "b": [
+       4,
+       3,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.9-0005"
+      ],
+      "vi": [
+       "vi2.9-0003b"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     },
+     {
+      "b": [
+       5,
+       4,
+       1,
+       1
+      ],
+      "zh": [
+       "zh2.9-0006"
+      ],
+      "vi": [
+       "vi2.9-0004"
+      ],
+      "tag": null,
+      "op": "accept",
+      "by": "phan1",
+      "ts": "2026-11-30T04:11:38+00:00"
+     }
+    ],
+    "edits": {
+     "vi2.9-0003a": "Rập đầu khẩn khoản kính lễ đức từ tôn",
+     "vi2.9-0003b": "Nguyện đem công đức đến với chúng sinh,"
+    },
+    "splits": [
+     {
+      "id": "vi2.9-0003",
+      "parts": [
+       "vi2.9-0003a",
+       "vi2.9-0003b"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh2.9-0001"
+   ],
+   "vi": [
+    "vi2.9-0001"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.9-0002"
+   ],
+   "vi": [],
+   "type": "1-0",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": "OMISSION",
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.9-0003"
+   ],
+   "vi": [
+    "vi2.9-0002"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.9-0004"
+   ],
+   "vi": [
+    "vi2.9-0003a"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.9-0005"
+   ],
+   "vi": [
+    "vi2.9-0003b"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.9-0006"
+   ],
+   "vi": [
+    "vi2.9-0004"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}

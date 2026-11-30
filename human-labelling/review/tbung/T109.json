@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T109",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:43:27+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT109-0001"
+   ],
+   "pa": [
+    "viT109-0002"
+   ],
+   "dn": [
+    "viT109-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT109-0002"
+   ],
+   "pa": [
+    "viT109-0003"
+   ],
+   "dn": [
+    "viT109-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9326,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT109-0003"
+   ],
+   "pa": [
+    "viT109-0004"
+   ],
+   "dn": [
+    "viT109-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8964,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT109-0004"
+   ],
+   "pa": [
+    "viT109-0005"
+   ],
+   "dn": [
+    "viT109-0015"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.8686,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT109-0005"
+   ],
+   "pa": [
+    "viT109-0006"
+   ],
+   "dn": [
+    "viT109-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.8609,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT109-0006"
+   ],
+   "pa": [
+    "viT109-0007"
+   ],
+   "dn": [
+    "viT109-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.861,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT109-0007"
+   ],
+   "pa": [
+    "viT109-0008"
+   ],
+   "dn": [
+    "viT109-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.8991,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT109-0008"
+   ],
+   "pa": [
+    "viT109-0009"
+   ],
+   "dn": [
+    "viT109-0019"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9899,
+   "dn_post": 0.9391,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT109-0009"
+   ],
+   "pa": [
+    "viT109-0010"
+   ],
+   "dn": [
+    "viT109-0020"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9924,
+   "dn_post": 0.9482,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT109-0001",
+  "viT109-0011"
+ ],
+ "edits": {
+  "viT109-0018": "Đậu trên cây ở trong đài tạ là điềm ứng vào nhà Chu."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:43:25+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT109-0001"
+      ],
+      "pa": [
+       "viT109-0002"
+      ],
+      "dn": [
+       "viT109-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT109-0002"
+      ],
+      "pa": [
+       "viT109-0003"
+      ],
+      "dn": [
+       "viT109-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9326,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT109-0003"
+      ],
+      "pa": [
+       "viT109-0004"
+      ],
+      "dn": [
+       "viT109-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8964,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT109-0004"
+      ],
+      "pa": [
+       "viT109-0005"
+      ],
+      "dn": [
+       "viT109-0015"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.8686,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT109-0005"
+      ],
+      "pa": [
+       "viT109-0006"
+      ],
+      "dn": [
+       "viT109-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.8609,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT109-0006"
+      ],
+      "pa": [
+       "viT109-0007"
+      ],
+      "dn": [
+       "viT109-0017"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.861,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT109-0007"
+      ],
+      "pa": [
+       "viT109-0008"
+      ],
+      "dn": [
+       "viT109-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9942,
+      "dn_post": 0.8991,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT109-0008"
+      ],
+      "pa": [
+       "viT109-0009"
+      ],
+      "dn": [
+       "viT109-0019"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9899,
+      "dn_post": 0.9391,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT109-0009"
+      ],
+      "pa": [
+       "viT109-0010"
+      ],
+      "dn": [
+       "viT109-0020"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.9924,
+      "dn_post": 0.9482,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT109-0001",
+     "viT109-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT109-0001": "烏",
+  "zhT109-0002": "知渠原不墨之徒",
+  "zhT109-0003": "何事全身黑染烏",
+  "zhT109-0004": "雙翼飛來紅日裡",
+  "zhT109-0005": "數聲啼破碧雲衢",
+  "zhT109-0006": "火流尾上祥開武",
+  "zhT109-0007": "木宿臺中兆應朱",
+  "zhT109-0008": "反哺況能明點好",
+  "zhT109-0009": "阿吳視汝愧心無",
+  "viT109-0001": "Phiên âm:",
+  "viT109-0002": "Ô",
+  "viT109-0003": "Tri cừ nguyên bất mặc chi đồ,",
+  "viT109-0004": "hà sự toàn thân hắc nhiễm ô?",
+  "viT109-0005": "Song dục phi lai hồng nhật lý,",
+  "viT109-0006": "Sổ thanh đề phá bích vân cù.",
+  "viT109-0007": "Hỏa lưu vĩ thượng tường khai Vũ,",
+  "viT109-0008": "Mộc túc đài trung triệu ứng Chu.",
+  "viT109-0009": "Phản bộ huống năng minh điểm hảo,",
+  "viT109-0010": "A Ngô thị nhữ quí tâm vô?",
+  "viT109-0011": "Dịch nghĩa:",
+  "viT109-0012": "QUẠ",
+  "viT109-0013": "Biết chúng vốn không phải là bọn đen như mực,",
+  "viT109-0014": "Tại sao toàn thân lại nhuộm mầu đen.",
+  "viT109-0015": "Hai cánh bay tới chỗ mặt trời hồng,",
+  "viT109-0016": "Vài tiếng kêu làm lộ ra con đường mây xanh.",
+  "viT109-0017": "Điểm lửa cháy trên đuôi là điểm mở sự nghiệp của Vũ Vương,",
+  "viT109-0018": "Đậu trên cây ở trong đài tạ là điểm ứng vào nhà Chu.",
+  "viT109-0019": "Huống chi lại biết mớm trả lại, đó là điểm tốt,",
+  "viT109-0020": "Chàng họ Ngô xem mày có thẹn lòng không."
+ }
+}

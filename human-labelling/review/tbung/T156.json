@@ -1,0 +1,202 @@
+{
+ "book": "tbung",
+ "sec": "T156",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:48:56+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT156-0001"
+   ],
+   "pa": [
+    "viT156-0002"
+   ],
+   "dn": [
+    "viT156-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT156-0002"
+   ],
+   "pa": [
+    "viT156-0003"
+   ],
+   "dn": [
+    "viT156-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9091,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT156-0003"
+   ],
+   "pa": [
+    "viT156-0004"
+   ],
+   "dn": [
+    "viT156-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.8968,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT156-0004"
+   ],
+   "pa": [
+    "viT156-0005"
+   ],
+   "dn": [
+    "viT156-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.895,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT156-0005"
+   ],
+   "pa": [
+    "viT156-0006"
+   ],
+   "dn": [
+    "viT156-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9095,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT156-0006"
+   ],
+   "pa": [
+    "viT156-0007"
+   ],
+   "dn": [
+    "viT156-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9294,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT156-0007"
+   ],
+   "pa": [
+    "viT156-0008"
+   ],
+   "dn": [
+    "viT156-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9484,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT156-0008"
+   ],
+   "pa": [
+    "viT156-0009"
+   ],
+   "dn": [
+    "viT156-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9604,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT156-0009"
+   ],
+   "pa": [
+    "viT156-0010"
+   ],
+   "dn": [
+    "viT156-0020"
+   ],
+   "dt": [],
+   "score": 0.9333,
+   "posterior": 0.9964,
+   "dn_post": 0.9683,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT156-0001",
+  "viT156-0011"
+ ],
+ "edits": {
+  "viT156-0010": "Phúc trung năng vận Huệ Thi xư."
+ },
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT156-0001": "其二",
+  "zhT156-0002": "爲緣王事久離居",
+  "zhT156-0003": "黃髮飄然七十餘",
+  "zhT156-0004": "貢獻野雞周史筆",
+  "zhT156-0005": "境分銅柱漢家書",
+  "zhT156-0006": "九眞鄉國千山路",
+  "zhT156-0007": "萬里行程一竹輿",
+  "zhT156-0008": "公館偶同閒日話",
+  "zhT156-0009": "腹中能運惠施車",
+  "viT156-0001": "Phiên âm:",
+  "viT156-0002": "KỲ NHỊ",
+  "viT156-0003": "Vị duyên vương sự cửu ly cư,",
+  "viT156-0004": "Hoàng phát phiêu nhiên thất thập dư.",
+  "viT156-0005": "Cống hiến dã kê Chu sử bút,",
+  "viT156-0006": "Cảnh phân đồng trụ Hán gia thư.",
+  "viT156-0007": "Cửu Chân hương quốc thiên sơn lộ,",
+  "viT156-0008": "Vạn lý hành trình nhất trúc dư.",
+  "viT156-0009": "Công quán ngẫu đồng nhàn nhật thoại,",
+  "viT156-0010": "Phúc trung năng vận Huệ Thi xư (xa).",
+  "viT156-0011": "Dịch nghĩa:",
+  "viT156-0012": "BÀI HAI",
+  "viT156-0013": "Vì việc nhà vua mà phải xa nhà lâu,",
+  "viT156-0014": "Ngài hơn bảy mươi tuổi, tóc vàng phơi phới.",
+  "viT156-0015": "Sử nhà Chu có ghi nước ngài xưa đã cống gà đồng,",
+  "viT156-0016": "Sách nhà Hán còn chép chuyện cột đồng chia biên giới.",
+  "viT156-0017": "Quê hương Cửu Chân của ngài đường xa hơn ngàn núi,",
+  "viT156-0018": "Muôn dặm hành trình ruổi rong một chiếc xe tre.",
+  "viT156-0019": "Ngẫu nhiên rồi rãi ở công quán cùng nhau đàm thoại,",
+  "viT156-0020": "Trong bụng ngài quả là chứa năm xe sách của Huệ Thi."
+ }
+}

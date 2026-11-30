@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T121",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:45:54+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT121-0001"
+   ],
+   "pa": [
+    "viT121-0002"
+   ],
+   "dn": [
+    "viT121-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT121-0002"
+   ],
+   "pa": [
+    "viT121-0003"
+   ],
+   "dn": [
+    "viT121-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9583,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT121-0003"
+   ],
+   "pa": [
+    "viT121-0004"
+   ],
+   "dn": [
+    "viT121-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9547,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT121-0004"
+   ],
+   "pa": [
+    "viT121-0005"
+   ],
+   "dn": [
+    "viT121-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.959,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT121-0005"
+   ],
+   "pa": [
+    "viT121-0006"
+   ],
+   "dn": [
+    "viT121-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9593,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT121-0006"
+   ],
+   "pa": [
+    "viT121-0007"
+   ],
+   "dn": [
+    "viT121-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9586,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT121-0007"
+   ],
+   "pa": [
+    "viT121-0008"
+   ],
+   "dn": [
+    "viT121-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9607,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT121-0008"
+   ],
+   "pa": [
+    "viT121-0009"
+   ],
+   "dn": [
+    "viT121-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9735,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT121-0009"
+   ],
+   "pa": [
+    "viT121-0010"
+   ],
+   "dn": [
+    "viT121-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9847,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT121-0001",
+  "viT121-0011"
+ ],
+ "edits": {
+  "viT121-0013": "Lúc đầu mùa hạ khí trời còn trong trẻo hòa dịu,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:45:50+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT121-0001"
+      ],
+      "pa": [
+       "viT121-0002"
+      ],
+      "dn": [
+       "viT121-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT121-0002"
+      ],
+      "pa": [
+       "viT121-0003"
+      ],
+      "dn": [
+       "viT121-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9583,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT121-0003"
+      ],
+      "pa": [
+       "viT121-0004"
+      ],
+      "dn": [
+       "viT121-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9547,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT121-0004"
+      ],
+      "pa": [
+       "viT121-0005"
+      ],
+      "dn": [
+       "viT121-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.959,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT121-0005"
+      ],
+      "pa": [
+       "viT121-0006"
+      ],
+      "dn": [
+       "viT121-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9593,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT121-0006"
+      ],
+      "pa": [
+       "viT121-0007"
+      ],
+      "dn": [
+       "viT121-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9586,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT121-0007"
+      ],
+      "pa": [
+       "viT121-0008"
+      ],
+      "dn": [
+       "viT121-0018"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9607,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT121-0008"
+      ],
+      "pa": [
+       "viT121-0009"
+      ],
+      "dn": [
+       "viT121-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9735,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT121-0009"
+      ],
+      "pa": [
+       "viT121-0010"
+      ],
+      "dn": [
+       "viT121-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9847,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT121-0001",
+     "viT121-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT121-0001": "荷花",
+  "zhT121-0002": "時惟首夏尚清和",
+  "zhT121-0003": "彼澤之陂花有荷",
+  "zhT121-0004": "西子曉粧紅映水",
+  "zhT121-0005": "太眞新浴白澄波",
+  "zhT121-0006": "風生閣上清香遠",
+  "zhT121-0007": "月滿湖中富貴多",
+  "zhT121-0008": "君子方知君子操",
+  "zhT121-0009": "賞心應唱水仙歌",
+  "viT121-0001": "Phiên âm:",
+  "viT121-0002": "HÀ HOA",
+  "viT121-0003": "Thời duy thủ hạ thượng thanh hòa,",
+  "viT121-0004": "Bỉ trạch chi bi hoa hữu hà.",
+  "viT121-0005": "Tây Tử hiểu trang hồng ánh thủy,",
+  "viT121-0006": "Thái Chân tân dục bạch trừng ba.",
+  "viT121-0007": "Phong sinh các thượng thanh hương viễn,",
+  "viT121-0008": "Nguyệt mãn hồ trung phú quí đa.",
+  "viT121-0009": "Quân tử phương tri quân tử tháo,",
+  "viT121-0010": "Thưởng tâm ưng xướng Thủy tiên ca.",
+  "viT121-0011": "Dịch nghĩa:",
+  "viT121-0012": "HOA SEN",
+  "viT121-0013": "HOA SEN Lúc đầu mùa hạ khí trời còn trong trẻo hòa dịu,",
+  "viT121-0014": "Ở góc đầm kia có hoa gọi là sen.",
+  "viT121-0015": "Tây Thi trang điểm lúc sớm mai, sắc hồng ánh xuống nước,",
+  "viT121-0016": "Thái Chân mới tắm xong, sắc trắng lắng trong làn sóng.",
+  "viT121-0017": "Gió nổi trên gắc, mùi hương thoang thoảng bay xa,",
+  "viT121-0018": "Trăng đầy trong hồ, cảnh phú quí thịnh vượng.",
+  "viT121-0019": "Bậc quân tử mới biết được tiết tháo của người quân tử,",
+  "viT121-0020": "Lòng thưởng thức phải hát lên bài Thủy tiên ca."
+ }
+}

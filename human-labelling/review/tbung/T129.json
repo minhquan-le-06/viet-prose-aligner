@@ -1,0 +1,962 @@
+{
+ "book": "tbung",
+ "sec": "T129",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T12:06:17+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT129-0001"
+   ],
+   "pa": [
+    "viT129-0002"
+   ],
+   "dn": [
+    "viT129-0014"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT129-0002"
+   ],
+   "pa": [
+    "viT129-0003j"
+   ],
+   "dn": [
+    "viT129-0015j"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT129-0003"
+   ],
+   "pa": [
+    "viT129-0005"
+   ],
+   "dn": [
+    "viT129-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9351,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT129-0004"
+   ],
+   "pa": [
+    "viT129-0006"
+   ],
+   "dn": [
+    "viT129-0018"
+   ],
+   "dt": [],
+   "score": 0.9333,
+   "posterior": 0.9938,
+   "dn_post": 0.8905,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT129-0005"
+   ],
+   "pa": [
+    "viT129-0007"
+   ],
+   "dn": [
+    "viT129-0019"
+   ],
+   "dt": [],
+   "score": 0.8,
+   "posterior": 0.9711,
+   "dn_post": 0.85,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT129-0006"
+   ],
+   "pa": [
+    "viT129-0008"
+   ],
+   "dn": [
+    "viT129-0020"
+   ],
+   "dt": [],
+   "score": 0.9231,
+   "posterior": 0.9761,
+   "dn_post": 0.8519,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT129-0007"
+   ],
+   "pa": [
+    "viT129-0009"
+   ],
+   "dn": [
+    "viT129-0021"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.8883,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT129-0008"
+   ],
+   "pa": [
+    "viT129-0010"
+   ],
+   "dn": [
+    "viT129-0022"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9268,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT129-0009"
+   ],
+   "pa": [
+    "viT129-0011"
+   ],
+   "dn": [
+    "viT129-0023"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9938,
+   "dn_post": 0.9557,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT129-0010"
+   ],
+   "pa": [
+    "viT129-0012"
+   ],
+   "dn": [
+    "viT129-0024"
+   ],
+   "dt": [],
+   "score": 0.7143,
+   "posterior": 0.9617,
+   "dn_post": 0.9693,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT129-0001",
+  "viT129-0013"
+ ],
+ "edits": {
+  "viT129-0007": "Nghênh nhân điểu lộng ngu ca thiệt,",
+  "viT129-0008": "Yêu khách hoa khai xán tiếu nhan.",
+  "viT129-0006": "Việt khê độ hác đáo Xuyên San."
+ },
+ "made": {
+  "viT129-0003j": {
+   "text": "(Tại Mã Bình huyện, hữu sơn xuyên quá như thành môn, cố danh)",
+   "from": [
+    "viT129-0003",
+    "viT129-0004"
+   ],
+   "order": [
+    2
+   ]
+  },
+  "viT129-0015j": {
+   "text": "(Ở huyện Mã Bình, có chỗ xuyên qua núi như cửa thành cho nên gọi là Xuyên Sơn)",
+   "from": [
+    "viT129-0015",
+    "viT129-0016"
+   ],
+   "order": [
+    14
+   ]
+  }
+ },
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:33:59+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT129-0001",
+       "zhT129-0002"
+      ],
+      "pa": [
+       "viT129-0002",
+       "viT129-0003",
+       "viT129-0004"
+      ],
+      "dn": [
+       "viT129-0014",
+       "viT129-0015",
+       "viT129-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0003"
+      ],
+      "pa": [
+       "viT129-0005"
+      ],
+      "dn": [
+       "viT129-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9351,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0004"
+      ],
+      "pa": [
+       "viT129-0006"
+      ],
+      "dn": [
+       "viT129-0018"
+      ],
+      "dt": [],
+      "score": 0.9333,
+      "posterior": 0.9938,
+      "dn_post": 0.8905,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0005"
+      ],
+      "pa": [
+       "viT129-0007"
+      ],
+      "dn": [
+       "viT129-0019"
+      ],
+      "dt": [],
+      "score": 0.8,
+      "posterior": 0.9711,
+      "dn_post": 0.85,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0006"
+      ],
+      "pa": [
+       "viT129-0008"
+      ],
+      "dn": [
+       "viT129-0020"
+      ],
+      "dt": [],
+      "score": 0.9231,
+      "posterior": 0.9761,
+      "dn_post": 0.8519,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0007"
+      ],
+      "pa": [
+       "viT129-0009"
+      ],
+      "dn": [
+       "viT129-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8883,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0008"
+      ],
+      "pa": [
+       "viT129-0010"
+      ],
+      "dn": [
+       "viT129-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9268,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0009"
+      ],
+      "pa": [
+       "viT129-0011"
+      ],
+      "dn": [
+       "viT129-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9557,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0010"
+      ],
+      "pa": [
+       "viT129-0012"
+      ],
+      "dn": [
+       "viT129-0024"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9617,
+      "dn_post": 0.9693,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT129-0001",
+     "viT129-0013"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:34:08+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT129-0001",
+       "zhT129-0002"
+      ],
+      "pa": [
+       "viT129-0002",
+       "viT129-0003",
+       "viT129-0004"
+      ],
+      "dn": [
+       "viT129-0014",
+       "viT129-0015",
+       "viT129-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0003"
+      ],
+      "pa": [
+       "viT129-0005"
+      ],
+      "dn": [
+       "viT129-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9351,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0004"
+      ],
+      "pa": [
+       "viT129-0006"
+      ],
+      "dn": [
+       "viT129-0018"
+      ],
+      "dt": [],
+      "score": 0.9333,
+      "posterior": 0.9938,
+      "dn_post": 0.8905,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0005"
+      ],
+      "pa": [
+       "viT129-0007"
+      ],
+      "dn": [
+       "viT129-0019"
+      ],
+      "dt": [],
+      "score": 0.8,
+      "posterior": 0.9711,
+      "dn_post": 0.85,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0006"
+      ],
+      "pa": [
+       "viT129-0008"
+      ],
+      "dn": [
+       "viT129-0020"
+      ],
+      "dt": [],
+      "score": 0.9231,
+      "posterior": 0.9761,
+      "dn_post": 0.8519,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0007"
+      ],
+      "pa": [
+       "viT129-0009"
+      ],
+      "dn": [
+       "viT129-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8883,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0008"
+      ],
+      "pa": [
+       "viT129-0010"
+      ],
+      "dn": [
+       "viT129-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9268,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0009"
+      ],
+      "pa": [
+       "viT129-0011"
+      ],
+      "dn": [
+       "viT129-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9557,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0010"
+      ],
+      "pa": [
+       "viT129-0012"
+      ],
+      "dn": [
+       "viT129-0024"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9617,
+      "dn_post": 0.9693,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT129-0001",
+     "viT129-0013"
+    ],
+    "edits": {
+     "viT129-0007": "Nghênh nhân điểu lộng ngu ca thiệt,"
+    },
+    "made": {},
+    "reviewed": false
+   }
+  },
+  {
+   "op": "split_head",
+   "ts": "2026-11-27T12:03:15+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT129-0001",
+       "zhT129-0002"
+      ],
+      "pa": [
+       "viT129-0002",
+       "viT129-0003",
+       "viT129-0004"
+      ],
+      "dn": [
+       "viT129-0014",
+       "viT129-0015",
+       "viT129-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0003"
+      ],
+      "pa": [
+       "viT129-0005"
+      ],
+      "dn": [
+       "viT129-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9351,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0004"
+      ],
+      "pa": [
+       "viT129-0006"
+      ],
+      "dn": [
+       "viT129-0018"
+      ],
+      "dt": [],
+      "score": 0.9333,
+      "posterior": 0.9938,
+      "dn_post": 0.8905,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0005"
+      ],
+      "pa": [
+       "viT129-0007"
+      ],
+      "dn": [
+       "viT129-0019"
+      ],
+      "dt": [],
+      "score": 0.8,
+      "posterior": 0.9711,
+      "dn_post": 0.85,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0006"
+      ],
+      "pa": [
+       "viT129-0008"
+      ],
+      "dn": [
+       "viT129-0020"
+      ],
+      "dt": [],
+      "score": 0.9231,
+      "posterior": 0.9761,
+      "dn_post": 0.8519,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0007"
+      ],
+      "pa": [
+       "viT129-0009"
+      ],
+      "dn": [
+       "viT129-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8883,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0008"
+      ],
+      "pa": [
+       "viT129-0010"
+      ],
+      "dn": [
+       "viT129-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9268,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0009"
+      ],
+      "pa": [
+       "viT129-0011"
+      ],
+      "dn": [
+       "viT129-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9557,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0010"
+      ],
+      "pa": [
+       "viT129-0012"
+      ],
+      "dn": [
+       "viT129-0024"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9617,
+      "dn_post": 0.9693,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT129-0001",
+     "viT129-0013"
+    ],
+    "edits": {
+     "viT129-0007": "Nghênh nhân điểu lộng ngu ca thiệt,",
+     "viT129-0008": "Yêu khách hoa khai xán tiếu nhan."
+    },
+    "made": {},
+    "reviewed": true
+   }
+  },
+  {
+   "op": "clean_head",
+   "ts": "2026-11-27T12:06:17+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT129-0001"
+      ],
+      "pa": [
+       "viT129-0002"
+      ],
+      "dn": [
+       "viT129-0014"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0002"
+      ],
+      "pa": [
+       "viT129-0003",
+       "viT129-0004"
+      ],
+      "dn": [
+       "viT129-0015",
+       "viT129-0016"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0003"
+      ],
+      "pa": [
+       "viT129-0005"
+      ],
+      "dn": [
+       "viT129-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9351,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0004"
+      ],
+      "pa": [
+       "viT129-0006"
+      ],
+      "dn": [
+       "viT129-0018"
+      ],
+      "dt": [],
+      "score": 0.9333,
+      "posterior": 0.9938,
+      "dn_post": 0.8905,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0005"
+      ],
+      "pa": [
+       "viT129-0007"
+      ],
+      "dn": [
+       "viT129-0019"
+      ],
+      "dt": [],
+      "score": 0.8,
+      "posterior": 0.9711,
+      "dn_post": 0.85,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0006"
+      ],
+      "pa": [
+       "viT129-0008"
+      ],
+      "dn": [
+       "viT129-0020"
+      ],
+      "dt": [],
+      "score": 0.9231,
+      "posterior": 0.9761,
+      "dn_post": 0.8519,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0007"
+      ],
+      "pa": [
+       "viT129-0009"
+      ],
+      "dn": [
+       "viT129-0021"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.8883,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0008"
+      ],
+      "pa": [
+       "viT129-0010"
+      ],
+      "dn": [
+       "viT129-0022"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9268,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0009"
+      ],
+      "pa": [
+       "viT129-0011"
+      ],
+      "dn": [
+       "viT129-0023"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9938,
+      "dn_post": 0.9557,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT129-0010"
+      ],
+      "pa": [
+       "viT129-0012"
+      ],
+      "dn": [
+       "viT129-0024"
+      ],
+      "dt": [],
+      "score": 0.7143,
+      "posterior": 0.9617,
+      "dn_post": 0.9693,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT129-0001",
+     "viT129-0013"
+    ],
+    "edits": {
+     "viT129-0007": "Nghênh nhân điểu lộng ngu ca thiệt,",
+     "viT129-0008": "Yêu khách hoa khai xán tiếu nhan."
+    },
+    "made": {},
+    "reviewed": true
+   }
+  }
+ ],
+ "units": {
+  "zhT129-0001": "題穿山驛",
+  "zhT129-0002": "在馬平縣有山穿過如城門故名",
+  "zhT129-0003": "萬里馳驅原隰間",
+  "zhT129-0004": "越溪渡壑到穿山",
+  "zhT129-0005": "迎人鳥弄娛歌舌",
+  "zhT129-0006": "邀客花開粲笑顏",
+  "zhT129-0007": "命速郵傳行上德",
+  "zhT129-0008": "貢隨輦至達重關",
+  "zhT129-0009": "朝廷有道民無事",
+  "zhT129-0010": "肥馬輕裘任往還",
+  "viT129-0001": "Phiên âm:",
+  "viT129-0002": "ĐỀ XUYÊN SƠN DỊCH",
+  "viT129-0003": "(Tại Mã Bình huyện, hữu sơn xuyên quá",
+  "viT129-0004": "như thành môn, cố danh)",
+  "viT129-0005": "Vạn lý trì khu nguyên thấp gian,",
+  "viT129-0006": "Việt khê độ hác đáo Xuyên San (sơn).",
+  "viT129-0007": "Nghênh nhân điều lộng ngu ca thiệt, Yêu",
+  "viT129-0008": "khách hoa khai xán tiếu nhan.",
+  "viT129-0009": "Mệnh tốc bưu truyền hành thượng đức,",
+  "viT129-0010": "Cống tùy liễn chí đạt trùng quan.",
+  "viT129-0011": "Triều đình hữu đạo dân vô sự,",
+  "viT129-0012": "Phì mã khinh cầu nhậm vãng hoàn.",
+  "viT129-0013": "Dịch nghĩa:",
+  "viT129-0014": "ĐỀ TRẠM XUYÊN SƠN",
+  "viT129-0015": "(Ở huyện Mã Bình, có chỗ xuyên qua núi như cửa",
+  "viT129-0016": "thành cho nên gọi là Xuyên Sơn)",
+  "viT129-0017": "Rong ruổi muôn dặm khắp nơi đồng bằng, nơi thấp trũng,",
+  "viT129-0018": "Vượt suối băng rừng đến trạm Xuyên Sơn.",
+  "viT129-0019": "Đón người, chim ríu rít hót,",
+  "viT129-0020": "Chào khách, hoa hớn hở cười.",
+  "viT129-0021": "Đức lớn lưu hành còn nhanh hơn ngựa trạm truyền mệnh,",
+  "viT129-0022": "Đồ cống theo xe vượt qua tầng tầng cửa ải.",
+  "viT129-0023": "Triều đình có đạo, dân vô sự,",
+  "viT129-0024": "Sứ giả được cưỡi ngựa béo, mặc áo cừu nhẹ thoải mái lại qua."
+ }
+}

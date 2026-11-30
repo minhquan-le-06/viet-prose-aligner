@@ -1,0 +1,433 @@
+{
+ "book": "tbung",
+ "sec": "T079",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT079-0001"
+   ],
+   "pa": [
+    "viT079-0002"
+   ],
+   "dn": [
+    "viT079-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT079-0002"
+   ],
+   "pa": [
+    "viT079-0003"
+   ],
+   "dn": [
+    "viT079-0013"
+   ],
+   "dt": [
+    "viT079-0022"
+   ],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9417,
+   "dt_post": 0.9747,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT079-0003"
+   ],
+   "pa": [
+    "viT079-0004"
+   ],
+   "dn": [
+    "viT079-0014"
+   ],
+   "dt": [
+    "viT079-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9407,
+   "dt_post": 0.972,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT079-0004"
+   ],
+   "pa": [
+    "viT079-0005"
+   ],
+   "dn": [
+    "viT079-0015"
+   ],
+   "dt": [
+    "viT079-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9477,
+   "dt_post": 0.9693,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT079-0005"
+   ],
+   "pa": [
+    "viT079-0006"
+   ],
+   "dn": [
+    "viT079-0016"
+   ],
+   "dt": [
+    "viT079-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9649,
+   "dt_post": 0.9683,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT079-0006"
+   ],
+   "pa": [
+    "viT079-0007"
+   ],
+   "dn": [
+    "viT079-0017"
+   ],
+   "dt": [
+    "viT079-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9568,
+   "dt_post": 0.9685,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT079-0007"
+   ],
+   "pa": [
+    "viT079-0008"
+   ],
+   "dn": [
+    "viT079-0018"
+   ],
+   "dt": [
+    "viT079-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.949,
+   "dt_post": 0.9702,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT079-0008"
+   ],
+   "pa": [
+    "viT079-0009"
+   ],
+   "dn": [
+    "viT079-0019"
+   ],
+   "dt": [
+    "viT079-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9375,
+   "dt_post": 0.9737,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT079-0009"
+   ],
+   "pa": [
+    "viT079-0010"
+   ],
+   "dn": [
+    "viT079-0020"
+   ],
+   "dt": [
+    "viT079-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9347,
+   "dt_post": 0.9775,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT079-0001",
+  "viT079-0011",
+  "viT079-0021",
+  "viT079-0030"
+ ],
+ "edits": {
+  "viT079-0020": "Để may lại được thấy ngày Nghiêu tháng Thuấn thái bình thịnh trị."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT079-0001"
+      ],
+      "pa": [
+       "viT079-0002"
+      ],
+      "dn": [
+       "viT079-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT079-0002"
+      ],
+      "pa": [
+       "viT079-0003"
+      ],
+      "dn": [
+       "viT079-0013"
+      ],
+      "dt": [
+       "viT079-0022"
+      ],
+      "score": 0.8571,
+      "posterior": 0.9925,
+      "dn_post": 0.9417,
+      "dt_post": 0.9747,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT079-0003"
+      ],
+      "pa": [
+       "viT079-0004"
+      ],
+      "dn": [
+       "viT079-0014"
+      ],
+      "dt": [
+       "viT079-0023"
+      ],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9407,
+      "dt_post": 0.972,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT079-0004"
+      ],
+      "pa": [
+       "viT079-0005"
+      ],
+      "dn": [
+       "viT079-0015"
+      ],
+      "dt": [
+       "viT079-0024"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9477,
+      "dt_post": 0.9693,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT079-0005"
+      ],
+      "pa": [
+       "viT079-0006"
+      ],
+      "dn": [
+       "viT079-0016"
+      ],
+      "dt": [
+       "viT079-0025"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9649,
+      "dt_post": 0.9683,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT079-0006"
+      ],
+      "pa": [
+       "viT079-0007"
+      ],
+      "dn": [
+       "viT079-0017"
+      ],
+      "dt": [
+       "viT079-0026"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9568,
+      "dt_post": 0.9685,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT079-0007"
+      ],
+      "pa": [
+       "viT079-0008"
+      ],
+      "dn": [
+       "viT079-0018"
+      ],
+      "dt": [
+       "viT079-0027"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.949,
+      "dt_post": 0.9702,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT079-0008"
+      ],
+      "pa": [
+       "viT079-0009"
+      ],
+      "dn": [
+       "viT079-0019"
+      ],
+      "dt": [
+       "viT079-0028"
+      ],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9375,
+      "dt_post": 0.9737,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT079-0009"
+      ],
+      "pa": [
+       "viT079-0010"
+      ],
+      "dn": [
+       "viT079-0020"
+      ],
+      "dt": [
+       "viT079-0029"
+      ],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9347,
+      "dt_post": 0.9775,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT079-0001",
+     "viT079-0011",
+     "viT079-0021",
+     "viT079-0030"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT079-0001": "行年",
+  "zhT079-0002": "三十行庚今有七",
+  "zhT079-0003": "欣逢甲子元之一",
+  "zhT079-0004": "福隨陽長喜康強",
+  "zhT079-0005": "道與時行那意必",
+  "zhT079-0006": "清以當官利克污",
+  "zhT079-0007": "勤於作德心常逸",
+  "zhT079-0008": "所期斯世治平開",
+  "zhT079-0009": "幸再覩堯天舜日",
+  "viT079-0001": "Phiên âm:",
+  "viT079-0002": "HÀNH NIÊN",
+  "viT079-0003": "Tam thập hành canh kim hựu thất,",
+  "viT079-0004": "Hân phùng Giáp tý nguyên chi nhất.",
+  "viT079-0005": "Phúc tùy dương trưởng hỷ khang cường,",
+  "viT079-0006": "Đạo dữ thời hành na ý tất.",
+  "viT079-0007": "Thanh dĩ đương quan lợi khắc ô,",
+  "viT079-0008": "Cần ư tác đức tâm thường dật.",
+  "viT079-0009": "Sở kỳ tư thế trị bình khai,",
+  "viT079-0010": "Hạnh tái đổ Nghiêu thiên Thuấn nhật.",
+  "viT079-0011": "Dịch nghĩa:",
+  "viT079-0012": "NĂM TRẢI QUA",
+  "viT079-0013": "Năm nay ta ba mươi bảy tuổi,",
+  "viT079-0014": "Mừng gặp năm Giáp tý, năm đầu một giáp.",
+  "viT079-0015": "Phúc theo khí dương lớn lên, mừng được an khang mạnh khỏe,",
+  "viT079-0016": "Đạo theo thời thực hành, không có ý riêng khẳng định lấy được.",
+  "viT079-0017": "Làm quan giữ thanh liêm, vụ lợi thì ô uế,",
+  "viT079-0018": "Tích đức làm chăm chỉ nên tâm được an vui.",
+  "viT079-0019": "Kỳ vọng đời này mở ra cuộc trị bình,",
+  "viT079-0020": "Để may lại được thấy ngày Nghiêu tháng Thuấn thái bình",
+  "viT079-0021": "Dịch thơ:",
+  "viT079-0022": "Năm nay tuổi đã ba mươi bảy,",
+  "viT079-0023": "Giáp tý mở đầu vui biết mấy.",
+  "viT079-0024": "Khí dương càng mạnh, phúc càng to,",
+  "viT079-0025": "Cuộc thế đến đâu, đạo đến đấy.",
+  "viT079-0026": "Làm quan trong sạch tránh tham lam,",
+  "viT079-0027": "Giữ đức chuyên cần, không áy náy.",
+  "viT079-0028": "Trị bình mong mở giữa đời nay,",
+  "viT079-0029": "Ngày Thuấn tháng Nghiêu, may được thấy.",
+  "viT079-0030": "Sơn Nam dịch"
+ }
+}

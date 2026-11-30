@@ -1,0 +1,1 @@
+# triage report - chưa chạy LLM; auto = bead hai phía có posterior đủ ngưỡng (chưa hiệu chỉnh trên gold). Ngưỡng 0.9; auto 1716/3191, human 1475.

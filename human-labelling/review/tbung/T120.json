@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T120",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:35:09+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT120-0001"
+   ],
+   "pa": [
+    "viT120-0002"
+   ],
+   "dn": [
+    "viT120-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT120-0002"
+   ],
+   "pa": [
+    "viT120-0003"
+   ],
+   "dn": [
+    "viT120-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.947,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT120-0003"
+   ],
+   "pa": [
+    "viT120-0004"
+   ],
+   "dn": [
+    "viT120-0014"
+   ],
+   "dt": [],
+   "score": 0.9231,
+   "posterior": 0.9919,
+   "dn_post": 0.932,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT120-0004"
+   ],
+   "pa": [
+    "viT120-0005"
+   ],
+   "dn": [
+    "viT120-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9236,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT120-0005"
+   ],
+   "pa": [
+    "viT120-0006"
+   ],
+   "dn": [
+    "viT120-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9209,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT120-0006"
+   ],
+   "pa": [
+    "viT120-0007"
+   ],
+   "dn": [
+    "viT120-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9216,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT120-0007"
+   ],
+   "pa": [
+    "viT120-0008"
+   ],
+   "dn": [
+    "viT120-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9302,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT120-0008"
+   ],
+   "pa": [
+    "viT120-0009"
+   ],
+   "dn": [
+    "viT120-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9342,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT120-0009"
+   ],
+   "pa": [
+    "viT120-0010"
+   ],
+   "dn": [
+    "viT120-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9362,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT120-0001",
+  "viT120-0011"
+ ],
+ "edits": {
+  "viT120-0004": "Sinh lai chủng chủng dị nhi đồng."
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:35:03+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT120-0001"
+      ],
+      "pa": [
+       "viT120-0002"
+      ],
+      "dn": [
+       "viT120-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT120-0002"
+      ],
+      "pa": [
+       "viT120-0003"
+      ],
+      "dn": [
+       "viT120-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.947,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT120-0003"
+      ],
+      "pa": [
+       "viT120-0004"
+      ],
+      "dn": [
+       "viT120-0014"
+      ],
+      "dt": [],
+      "score": 0.9231,
+      "posterior": 0.9919,
+      "dn_post": 0.932,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT120-0004"
+      ],
+      "pa": [
+       "viT120-0005"
+      ],
+      "dn": [
+       "viT120-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9236,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT120-0005"
+      ],
+      "pa": [
+       "viT120-0006"
+      ],
+      "dn": [
+       "viT120-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9209,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT120-0006"
+      ],
+      "pa": [
+       "viT120-0007"
+      ],
+      "dn": [
+       "viT120-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9216,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT120-0007"
+      ],
+      "pa": [
+       "viT120-0008"
+      ],
+      "dn": [
+       "viT120-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9302,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT120-0008"
+      ],
+      "pa": [
+       "viT120-0009"
+      ],
+      "dn": [
+       "viT120-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9342,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT120-0009"
+      ],
+      "pa": [
+       "viT120-0010"
+      ],
+      "dn": [
+       "viT120-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9362,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT120-0001",
+     "viT120-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT120-0001": "藻",
+  "zhT120-0002": "一似雞蘇一似蓬",
+  "zhT120-0003": "生來種種異而同",
+  "zhT120-0004": "葉浮荇上青鋪水",
+  "zhT120-0005": "莖長蘋邊白起風",
+  "zhT120-0006": "仙指薄於行潦采",
+  "zhT120-0007": "敬心厚可廟庭供",
+  "zhT120-0008": "服章况又施文采",
+  "zhT120-0009": "這裡方知有化工",
+  "viT120-0001": "Phiên âm:",
+  "viT120-0002": "TẢO",
+  "viT120-0003": "Nhất tự kê tô nhất tự bồng,",
+  "viT120-0004": "Sinh lai chủng dị nhi đồng.",
+  "viT120-0005": "Diệp phù hạnh thượng thanh phô thủy,",
+  "viT120-0006": "Hành trưởng tần biên bạch khởi phong.",
+  "viT120-0007": "Tiên chỉ bạc ư hàng lạo thái,",
+  "viT120-0008": "Kính tâm hậu khả miếu đình cung.",
+  "viT120-0009": "Phục chương huống hựu thi văn thái,",
+  "viT120-0010": "Giá lý phương tri hữu hóa công.",
+  "viT120-0011": "Dịch nghĩa:",
+  "viT120-0012": "RAU TẢO",
+  "viT120-0013": "Một giống như loài thủy tô, một giống như cỏ bồng,",
+  "viT120-0014": "Sinh ra mỗi loài tuy khác mà có chỗ giống nhau.",
+  "viT120-0015": "Lá nổi lên trên rau hạnh, màu xanh trải lên mặt nước,",
+  "viT120-0016": "Nhánh lớn bên cạnh rau tần, màu trắng, lay gió.",
+  "viT120-0017": "Ngón tay tiên hái lượm trong vũng nước bên đường,",
+  "viT120-0018": "Lòng kính cân rất mực có thể dâng cúng miêu đình.",
+  "viT120-0019": "Huống chi lại đem hình ảnh rau tảo làm văn thái cho lễ phục.",
+  "viT120-0020": "Điều đó mới biết có bàn tay thợ trời tạo nên."
+ }
+}

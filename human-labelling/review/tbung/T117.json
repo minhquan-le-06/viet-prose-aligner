@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T117",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:45:15+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT117-0001"
+   ],
+   "pa": [
+    "viT117-0002"
+   ],
+   "dn": [
+    "viT117-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT117-0002"
+   ],
+   "pa": [
+    "viT117-0003"
+   ],
+   "dn": [
+    "viT117-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9132,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT117-0003"
+   ],
+   "pa": [
+    "viT117-0004"
+   ],
+   "dn": [
+    "viT117-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9086,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT117-0004"
+   ],
+   "pa": [
+    "viT117-0005"
+   ],
+   "dn": [
+    "viT117-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9229,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT117-0005"
+   ],
+   "pa": [
+    "viT117-0006"
+   ],
+   "dn": [
+    "viT117-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9406,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT117-0006"
+   ],
+   "pa": [
+    "viT117-0007"
+   ],
+   "dn": [
+    "viT117-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9527,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT117-0007"
+   ],
+   "pa": [
+    "viT117-0008"
+   ],
+   "dn": [
+    "viT117-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9587,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT117-0008"
+   ],
+   "pa": [
+    "viT117-0009"
+   ],
+   "dn": [
+    "viT117-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9608,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT117-0009"
+   ],
+   "pa": [
+    "viT117-0010"
+   ],
+   "dn": [
+    "viT117-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9699,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT117-0001",
+  "viT117-0011"
+ ],
+ "edits": {
+  "viT117-0007": "Cù mộc tằng văn xưng lạc đức,"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-27T09:45:14+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT117-0001"
+      ],
+      "pa": [
+       "viT117-0002"
+      ],
+      "dn": [
+       "viT117-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT117-0002"
+      ],
+      "pa": [
+       "viT117-0003"
+      ],
+      "dn": [
+       "viT117-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9132,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT117-0003"
+      ],
+      "pa": [
+       "viT117-0004"
+      ],
+      "dn": [
+       "viT117-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9086,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT117-0004"
+      ],
+      "pa": [
+       "viT117-0005"
+      ],
+      "dn": [
+       "viT117-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9229,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT117-0005"
+      ],
+      "pa": [
+       "viT117-0006"
+      ],
+      "dn": [
+       "viT117-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9406,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT117-0006"
+      ],
+      "pa": [
+       "viT117-0007"
+      ],
+      "dn": [
+       "viT117-0017"
+      ],
+      "dt": [],
+      "score": 0.8571,
+      "posterior": 0.99,
+      "dn_post": 0.9527,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT117-0007"
+      ],
+      "pa": [
+       "viT117-0008"
+      ],
+      "dn": [
+       "viT117-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9943,
+      "dn_post": 0.9587,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT117-0008"
+      ],
+      "pa": [
+       "viT117-0009"
+      ],
+      "dn": [
+       "viT117-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9608,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT117-0009"
+      ],
+      "pa": [
+       "viT117-0010"
+      ],
+      "dn": [
+       "viT117-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9699,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT117-0001",
+     "viT117-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT117-0001": "藟",
+  "zhT117-0002": "葛類原來不一名",
+  "zhT117-0003": "巨瓜本是蔓延生",
+  "zhT117-0004": "花生夏仲爭開艷",
+  "zhT117-0005": "實向秋先早結成",
+  "zhT117-0006": "樛木曾聞稱樂德",
+  "zhT117-0007": "旄丘何至動憂情",
+  "zhT117-0008": "一般物有一般理",
+  "zhT117-0009": "君子須當格致精",
+  "viT117-0001": "Phiên âm:",
+  "viT117-0002": "LŨY",
+  "viT117-0003": "Cát loại nguyên lai bất nhất danh,",
+  "viT117-0004": "Cự qua bản thị mạn diên sinh.",
+  "viT117-0005": "Hoa sinh hạ trọng tranh khai diễm,",
+  "viT117-0006": "Thực hướng thu tiên tảo kết thành.",
+  "viT117-0007": "Cù mộc tầng văn xưng lạc đức,",
+  "viT117-0008": "Mạo khâu hà chí động ưu tình.",
+  "viT117-0009": "Nhất ban vật hữu nhất ban lý,",
+  "viT117-0010": "Quân tử tu đương cách trí tinh.",
+  "viT117-0011": "Dịch nghĩa:",
+  "viT117-0012": "CÂY CÁT LŨY",
+  "viT117-0013": "Loài sắn dây vốn không phải là một tên gọi,",
+  "viT117-0014": "Đến như loại dưa lớn cũng vốn là giống mọc bò lan.",
+  "viT117-0015": "Hoa nở giữa mùa hè, đua nhau phô sắc đẹp,",
+  "viT117-0016": "Quả ra đầu mùa thu, sơm sủa kết thành.",
+  "viT117-0017": "Từng nghe ngợi khen đức vui vẻ trong thơ Cù mộc,",
+  "viT117-0018": "Sao đến nỗi chạnh niềm lo lắng trong thơ Mạo khâu.",
+  "viT117-0019": "Môi giống vật đều có cái lễ riêng của nó,",
+  "viT117-0020": "Bậc quân tử phải nên thấu suốt tinh vi."
+ }
+}

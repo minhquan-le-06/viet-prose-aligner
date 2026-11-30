@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T123",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:46:07+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT123-0001"
+   ],
+   "pa": [
+    "viT123-0002"
+   ],
+   "dn": [
+    "viT123-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT123-0002"
+   ],
+   "pa": [
+    "viT123-0003"
+   ],
+   "dn": [
+    "viT123-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9605,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT123-0003"
+   ],
+   "pa": [
+    "viT123-0004"
+   ],
+   "dn": [
+    "viT123-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9529,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT123-0004"
+   ],
+   "pa": [
+    "viT123-0005"
+   ],
+   "dn": [
+    "viT123-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9531,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT123-0005"
+   ],
+   "pa": [
+    "viT123-0006"
+   ],
+   "dn": [
+    "viT123-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9523,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT123-0006"
+   ],
+   "pa": [
+    "viT123-0007"
+   ],
+   "dn": [
+    "viT123-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.955,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT123-0007"
+   ],
+   "pa": [
+    "viT123-0008"
+   ],
+   "dn": [
+    "viT123-0018"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9657,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT123-0008"
+   ],
+   "pa": [
+    "viT123-0009"
+   ],
+   "dn": [
+    "viT123-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9666,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT123-0009"
+   ],
+   "pa": [
+    "viT123-0010"
+   ],
+   "dn": [
+    "viT123-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9681,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT123-0001",
+  "viT123-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT123-0001": "李",
+  "zhT123-0002": "芳園好向結根生",
+  "zhT123-0003": "紫綺青房惹得名",
+  "zhT123-0004": "縞夜花開鋪雪白",
+  "zhT123-0005": "照鄰實結映星明",
+  "zhT123-0006": "譽騰物二桃其弟",
+  "zhT123-0007": "名亞魁三梅是兄",
+  "zhT123-0008": "擅得中州聲價重",
+  "zhT123-0009": "果珍端可報之瓊",
+  "viT123-0001": "Phiên âm:",
+  "viT123-0002": "LÝ",
+  "viT123-0003": "Phương viên hảo hướng kết căn sinh,",
+  "viT123-0004": "Tử ỷ thanh phòng nhạ đắc danh.",
+  "viT123-0005": "Cảo dạ hoa khai phô tuyết bạch,",
+  "viT123-0006": "Chiếu lân thực kết ánh tinh minh.",
+  "viT123-0007": "Dự đằng vật nhị đào kỳ đệ,",
+  "viT123-0008": "Danh á khôi tam mại thị huynh.",
+  "viT123-0009": "Thiện đắc trung châu thanh giá trọng,",
+  "viT123-0010": "Quả trân đoan khả báo chi quỳnh.",
+  "viT123-0011": "Dịch nghĩa:",
+  "viT123-0012": "CÂY MẬN",
+  "viT123-0013": "Đến khu vườn thơm gốc rễ sinh sôi,",
+  "viT123-0014": "Vóc tía phòng xanh nổi tiếng tăm hay.",
+  "viT123-0015": "Hoa nở đêm thanh phô bày tuyết trắng,",
+  "viT123-0016": "Quả kết soi sang láng giềng, ánh lên sao sáng.",
+  "viT123-0017": "Tiếng tăm lừng lẫy, so hai loài thì đào là em,",
+  "viT123-0018": "Danh vọng á khôi, so ba loài thì mai là anh.",
+  "viT123-0019": "Chiếm được giá trị thanh quý ở miền trung châu,",
+  "viT123-0020": "Thật là quí báu xứng đáng đem ngọc quỳnh đền đáp."
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "book": "khoa-hu-luc",
+ "sec": "2.22",
+ "reviewer": "phan2",
+ "updated": "2026-11-30T07:03:44+00:00",
+ "reviewed": true,
+ "locks": [
+  {
+   "b": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.22-0001"
+   ],
+   "vi": [
+    "vi2.22-0001"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T07:03:43+00:00"
+  },
+  {
+   "b": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.22-0002"
+   ],
+   "vi": [
+    "vi2.22-0002"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T07:03:43+00:00"
+  },
+  {
+   "b": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.22-0003"
+   ],
+   "vi": [
+    "vi2.22-0003"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T07:03:43+00:00"
+  },
+  {
+   "b": [
+    3,
+    3,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.22-0004"
+   ],
+   "vi": [
+    "vi2.22-0004"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T07:03:43+00:00"
+  },
+  {
+   "b": [
+    4,
+    4,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.22-0005"
+   ],
+   "vi": [
+    "vi2.22-0005",
+    "vi2.22-0006"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T07:03:43+00:00"
+  },
+  {
+   "b": [
+    5,
+    6,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.22-0006"
+   ],
+   "vi": [
+    "vi2.22-0007"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T07:03:43+00:00"
+  },
+  {
+   "b": [
+    6,
+    7,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.22-0007"
+   ],
+   "vi": [
+    "vi2.22-0008"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T07:03:43+00:00"
+  },
+  {
+   "b": [
+    7,
+    8,
+    1,
+    2
+   ],
+   "zh": [
+    "zh2.22-0008"
+   ],
+   "vi": [
+    "vi2.22-0009",
+    "vi2.22-0010"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T07:03:43+00:00"
+  },
+  {
+   "b": [
+    8,
+    10,
+    1,
+    1
+   ],
+   "zh": [
+    "zh2.22-0009"
+   ],
+   "vi": [
+    "vi2.22-0011"
+   ],
+   "tag": null,
+   "op": "reviewed",
+   "by": "phan2",
+   "ts": "2026-11-30T07:03:43+00:00"
+  }
+ ],
+ "edits": {},
+ "splits": [],
+ "log": [
+  {
+   "ts": "2026-11-30T07:03:43+00:00",
+   "reviewer": "phan2",
+   "op": "reviewed",
+   "k": 0,
+   "args": {},
+   "at": [
+    0,
+    0
+   ],
+   "reviewed_before": false,
+   "before": {
+    "locks": [],
+    "edits": {},
+    "splits": []
+   }
+  }
+ ],
+ "beads": [
+  {
+   "zh": [
+    "zh2.22-0001"
+   ],
+   "vi": [
+    "vi2.22-0001"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.22-0002"
+   ],
+   "vi": [
+    "vi2.22-0002"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.22-0003"
+   ],
+   "vi": [
+    "vi2.22-0003"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.22-0004"
+   ],
+   "vi": [
+    "vi2.22-0004"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.22-0005"
+   ],
+   "vi": [
+    "vi2.22-0005",
+    "vi2.22-0006"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.22-0006"
+   ],
+   "vi": [
+    "vi2.22-0007"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.22-0007"
+   ],
+   "vi": [
+    "vi2.22-0008"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.22-0008"
+   ],
+   "vi": [
+    "vi2.22-0009",
+    "vi2.22-0010"
+   ],
+   "type": "1-2",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  },
+  {
+   "zh": [
+    "zh2.22-0009"
+   ],
+   "vi": [
+    "vi2.22-0011"
+   ],
+   "type": "1-1",
+   "posterior": 1.0,
+   "locked": true,
+   "tag": null,
+   "junk": false,
+   "summary": false
+  }
+ ]
+}

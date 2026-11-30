@@ -1,0 +1,354 @@
+{
+ "book": "tbung",
+ "sec": "T127",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T08:31:06+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT127-0001"
+   ],
+   "pa": [
+    "viT127-0002"
+   ],
+   "dn": [
+    "viT127-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT127-0002"
+   ],
+   "pa": [
+    "viT127-0003"
+   ],
+   "dn": [
+    "viT127-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.362,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT127-0003"
+   ],
+   "pa": [
+    "viT127-0004"
+   ],
+   "dn": [
+    "viT127-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.2925,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT127-0004"
+   ],
+   "pa": [
+    "viT127-0005"
+   ],
+   "dn": [
+    "viT127-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.2529,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT127-0005"
+   ],
+   "pa": [
+    "viT127-0006"
+   ],
+   "dn": [
+    "viT127-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.2238,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT127-0006"
+   ],
+   "pa": [
+    "viT127-0007"
+   ],
+   "dn": [
+    "viT127-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.1809,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT127-0007"
+   ],
+   "pa": [
+    "viT127-0008"
+   ],
+   "dn": [
+    "viT127-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.1474,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT127-0008"
+   ],
+   "pa": [
+    "viT127-0009"
+   ],
+   "dn": [
+    "viT127-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.1169,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT127-0009"
+   ],
+   "pa": [
+    "viT127-0010"
+   ],
+   "dn": [
+    "viT127-0020"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.0913,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT127-0001",
+  "viT127-0011",
+  "viT127-0021",
+  "viT127-0022",
+  "viT127-0031",
+  "viT127-0032",
+  "viT127-0033",
+  "viT127-0090",
+  "viT127-0091",
+  "viT127-0092",
+  "viT127-0023",
+  "viT127-0024",
+  "viT127-0025",
+  "viT127-0026",
+  "viT127-0027",
+  "viT127-0028",
+  "viT127-0029",
+  "viT127-0030",
+  "viT127-0034",
+  "viT127-0035",
+  "viT127-0036",
+  "viT127-0037",
+  "viT127-0038",
+  "viT127-0039",
+  "viT127-0040",
+  "viT127-0041",
+  "viT127-0042",
+  "viT127-0043",
+  "viT127-0044",
+  "viT127-0045",
+  "viT127-0046",
+  "viT127-0047",
+  "viT127-0048",
+  "viT127-0049",
+  "viT127-0050",
+  "viT127-0051",
+  "viT127-0052",
+  "viT127-0053",
+  "viT127-0054",
+  "viT127-0055",
+  "viT127-0056",
+  "viT127-0057",
+  "viT127-0058",
+  "viT127-0059",
+  "viT127-0060",
+  "viT127-0061",
+  "viT127-0062",
+  "viT127-0063",
+  "viT127-0064",
+  "viT127-0065",
+  "viT127-0066",
+  "viT127-0067",
+  "viT127-0068",
+  "viT127-0069",
+  "viT127-0070",
+  "viT127-0071",
+  "viT127-0072",
+  "viT127-0073",
+  "viT127-0074",
+  "viT127-0075",
+  "viT127-0076",
+  "viT127-0077",
+  "viT127-0078",
+  "viT127-0079",
+  "viT127-0080",
+  "viT127-0081",
+  "viT127-0082",
+  "viT127-0083",
+  "viT127-0084",
+  "viT127-0085",
+  "viT127-0086",
+  "viT127-0087",
+  "viT127-0088",
+  "viT127-0089",
+  "viT127-0093",
+  "viT127-0094",
+  "viT127-0095",
+  "viT127-0096",
+  "viT127-0097"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT127-0001": "檀",
+  "zhT127-0002": "許多物有許多般",
+  "zhT127-0003": "這裡那知樹有檀",
+  "zhT127-0004": "滑澤青皮滋雨潤",
+  "zhT127-0005": "堅貞素節傲霜寒",
+  "zhT127-0006": "材生本是天心厚",
+  "zhT127-0007": "輪琢全歸梓匠觀",
+  "zhT127-0008": "一入葩詩形品藻",
+  "zhT127-0009": "香聲留取後人看",
+  "viT127-0001": "Phiên âm:",
+  "viT127-0002": "ĐÀN",
+  "viT127-0003": "Hứa đa vật hữu hứa đa ban,",
+  "viT127-0004": "Giá lý na tri thụ hữu đàn.",
+  "viT127-0005": "Hoạt trạch thanh bì tư vũ nhuận,",
+  "viT127-0006": "Kiên trinh tố tiết ngạo sương hàn.",
+  "viT127-0007": "Tài sinh bản thị thiên tâm hậu,",
+  "viT127-0008": "Luân trác toàn quy tử tượng quan.",
+  "viT127-0009": "Nhất nhập Ba thi hình phẩm tảo,",
+  "viT127-0010": "Hương thanh lưu thủ hậu nhân khan.",
+  "viT127-0011": "Dịch nghĩa:",
+  "viT127-0012": "CÂY ĐÀN",
+  "viT127-0013": "Trong muôn vật có nhiều loại khác nhau,",
+  "viT127-0014": "Trong đó nào hay loài cây có cây đàn.",
+  "viT127-0015": "Nhựa trơn, da xanh, nhờ có mưa nhuần thấm,",
+  "viT127-0016": "Lõi cứng bền, tiết tháo trắng trong, xem thường sương giá.",
+  "viT127-0017": "Tài chất sinh ra vốn được lòng trời vun đắp,",
+  "viT127-0018": "Đẽo gọt thành bánh xe đều do thợ mộc suy xét.",
+  "viT127-0019": "Một khi đưa vào thơ trong Kinh Thi mà biểu hiện ra văn chương,",
+  "viT127-0020": "Tiếng thơm để lại cho người đời sau soi gương.",
+  "viT127-0021": "THEO MAILINH SỨ HOATHITẠP",
+  "viT127-0022": "(Tập thơ đi sứ của Mai Lĩnh)",
+  "viT127-0023": "Tên tác phẩm do tác giả hoặc Đỗ Uông - người viết Tựa đặt.",
+  "viT127-0024": "Tác phẩm là một tập hợp toàn bộ Thơ đi sứ của Phùng Khắc Khoan gồm khoảng 140 bài.",
+  "viT127-0025": "Trong đó thấy có ba mảng chính: 1.",
+  "viT127-0026": "Bắc sứ đăng trình tự thuật thi. 2.",
+  "viT127-0027": "Vạn thọ thánh tiết khánh hạ thi tập. 3.",
+  "viT127-0028": "Dữ Triều Tiên quốc sứ thần xướng họa thi.",
+  "viT127-0029": "Khi trích tuyển từng mảng một, sẽ thuyết minh rõ hơn.",
+  "viT127-0030": "Để có thể thấy được phần nào cái hay cái đẹp của Thơ đi sứ, xin trước hết phụ tuyển bài Tựa nổi tiếng của Đỗ Uông, viết cho thi tập ngay năm sau (1599), khi Phùng Khắc Khoan đi sứ trở về.",
+  "viT127-0031": "Phu tuyến:",
+  "viT127-0032": "MAI LĨNH SỨ HOA THI TẬP TỰ",
+  "viT127-0033": "(Bài tựa tập thơ đi sứ của Mai Lĩnh)",
+  "viT127-0034": "Đỗ Uông",
+  "viT127-0035": "Được tuyển đi sứ, nhà Nho hay nhà Mặc đều lấy làm vẻ vang.",
+  "viT127-0036": "Người được dự sự tuyển cử ấy không đời nào không có và những tập văn thơ ghi hành trình đi sứ, gián hoặc cũng có, nhưng chưa có tập văn nào cổ động đàn văn học, khoái chá miệng người đọc bằng Mai",
+  "viT127-0037": "Lĩnh sứ hoa thi tập.",
+  "viT127-0038": "Đời xưa Tô Đông Pha tiễn em là Tử Do đi sứ nước Khiết Đan có câu:",
+  "viT127-0039": "“Chẳng từ chối việc đi ngựa bao nhiêu trạm, xông pha gió to tuyết giá, cốt phải làm cho vua Khiết Đan biết Trung Quốc có nhiều nhân tài như phượng hoàng, kỳ lân”.",
+  "viT127-0040": "Trương công mừng người đi sứ nước Tân La về, có câu:",
+  "viT127-0041": "“Vô số sứ giả nhận mệnh vua đi sứ nước ngoài, vẻ vang như ông thật là hiếm có”.",
+  "viT127-0042": "Nay xem Phùng công đi sứ, thấy rõ ông được như hai câu nói trên này.",
+  "viT127-0043": "Ông vốn có tài hào kiệt, đĩnh đạc vào bậc tướng văn tướng võ toàn tài.",
+  "viT127-0044": "Đọc ba trăm bài thơ trong Kinh Thi, đi chuyên đối bốn phương là cái chí bình sinh của ông để đợi thời vận ra tay kinh luân khang tế.",
+  "viT127-0045": "Gặp ngay lúc hoàng triều phục quốc, chính là ngày cống thiên triều.",
+  "viT127-0046": "Giao hiếu hai nước, yên định biên thùy, sứ mệnh rất là quan trọng.",
+  "viT127-0047": "Ông tuổi đã bảy mươi, đường đi muôn dặm, trung phấn kích ở trong tâm, nghĩa hiển hiện ra vẻ mặt.",
+  "viT127-0048": "Sĩ đại phu đều công nhận việc ông đi sứ là hùng tráng và biết nhất định sẽ thành công.",
+  "viT127-0049": "Ngày ông đến Yên Kinh đúng vào dịp Vạn thọ thánh tiết, thơ ông dâng chúc thọ cả thảy hơn ba mươi bài.",
+  "viT127-0050": "Mừng thời nhà Ngu thì nối bài ca Hỷ khởi, tụng đức nhà Chu thì hiệp những vần Nhã",
+  "viT127-0051": "Nam.",
+  "viT127-0052": "Chữ nào câu nào cũng có ý phúng gián nghị luận, rất mực trung ái, thật là người đại trung đại nhã.",
+  "viT127-0053": "Các bài ông đệ lên quan tỏuống Trương công, yết kiến Dương công, lời lẽ sáng sủa, ý tứ sâu xa, dào dạt hiện ra lời nói.",
+  "viT127-0054": "Các bài ông xướng họa qua lại với quốc sứ Triều Tiên là Chi Phong đạo nhân,",
+  "viT127-0055": "Kim Tiêu dật sĩ, một câu ngâm, một bài vịnh, càng làm ra càng kỳ lạ, đáng gọi là người tài có một, hơn cả cổ nhân và dư ba soi sáng đến cả lân quốc vậy.",
+  "viT127-0056": "Tập thơ này của ông, chẳng những thiên hoàng đế lấy làm lạ tài ông, quan tỏuống yêu mến tài ông mà ngay cả những vẻ sáng dư, hương thơm thừa của văn chương ông cũng làm cho sứ lân quốc sinh lòng kính mến.",
+  "viT127-0057": "Sao phúc, kỳ lân, phượng hoàng, ai được trông thấy",
+  "viT127-0058": "Thuật đều lây làm sung sướng.",
+  "viT127-0059": "Ung có lẽ là nhân vật đệ nhất trong nước thế chăng?",
+  "viT127-0060": "Ông do đâu mà được thế, chắc được ở trong công phu hàm dưỡng.",
+  "viT127-0061": "Vì rằng trời định giao trách nhiệm lớn cho người nào tất phải phú cho thật hậu để chịu đựng được nhiều.",
+  "viT127-0062": "Người nào được khí hao nhiên tất phải bồi dưỡng cho sung túc để gánh vác nổi trách nhiệm.",
+  "viT127-0063": "Ông có được đại tài, học lực lại sung túc, đạo đức dầy dặn, nhân nghĩa thấm nhuần, đã đủ bổ ích cho chính trị giáo hóa, ích lợi cho nhân dân.",
+  "viT127-0064": "Thế mà tấm lòng ông lại quang minh, khí độ ông lại quảng đại, lại đủ xoay chuyển kiền khôn, chống đỡ vũ trụ, cho nên ông có thể lùa sóng bể vào nghiên mực, kéo văn tinh đến ngòi bút, thu vẻ xuân của trời đất, nhặt thắng cảnh của non sông, dồn cả vào dưới cái roi ngâm vịnh, cốt để di dưỡng tính tình, bổ ích phong hóa, chẳng phải để phẩm đề phong hoa tuyết nguyệt mà thôi đâu!",
+  "viT127-0065": "Nếu không phải người có công phu dầy dặn, có khí tượng cao cả thì sao có thể được như thế?",
+  "viT127-0066": "Chả xem cây bách ở Ngự sử đài ư?",
+  "viT127-0067": "Đương khi mùa xuân mùa hạ, đua nhau xanh tươi, cây bách cùng các loài cây không khác gì nhau cả.",
+  "viT127-0068": "Đến cuối năm mùa đông giá rét, da đọng nước mưa, sắc ngút trời, thế mới biết cây bách có ruột kiên trinh, vì thế quan Ngự sử như cây bách mới có được công hiệu lớn cứu nước cứu dân.",
+  "viT127-0069": "Lại không thấy cây mai ở Đông Các ư?",
+  "viT127-0070": "Đương mùa giá rét, sương tuyết âm u, mai đã nở hoa trước trăm hoa khác.",
+  "viT127-0071": "Trong lúc tuế hàn, mai bài trừ tàn tuyết, chuyển hồi tin xuân, thế mới biết mai có tiết tháo, vì thế quan Đông Các như cây mai mới có được công dụng điều hòa chính sự, như quả mai điều hòa cho ngon canh vậy.",
+  "viT127-0072": "Ông vốn là người kiên trinh chất phác, nổi tiếng hay tiếng tốt đã lâu, cho nên ông đi sứ, nói những lời trung hậu ôn hòa, toàn vẹn",
+  "viT127-0073": "Thuận được mệnh vua, làm nôi bật được uy nước,",
+  "viT127-0074": "Úng ra làm quan, làm những việc nhân từ, bình dị, cho hậu dân sinh, thọ quốc mạch.",
+  "viT127-0075": "Ông là bậc đại hiền, bậc nhân nhân, văn niên càng kiên trinh, tuổi già càng hăng hái, thật là cây bách cổ thụ trong các loài cây, cây mai có tiếng trong bách hoa chăng?",
+  "viT127-0076": "Tôi biết rõ chức tước danh vị ông xứng với thực, đức trạch đời trước nhà ống, càng lâu càng trưng nghiệm.",
+  "viT127-0077": "Tiên hiền có nói:",
+  "viT127-0078": "“Thơ có luyện hàng trăm lần mới thuần thục, người ta có trải nhiều gian nan mới lão thành”.",
+  "viT127-0079": "Ông thật được như câu nói ấy.",
+  "viT127-0080": "Tôi tư chất lỗ độn, thơ lại vụng về nhưng cũng từng đi sứ, giao thiệp với bạn bè, cây tùng tốt thì cây bách vui, nên phải trịnh trọng có mấy lời viết ra đây để lên đầu tập thơ này vậy.",
+  "viT127-0081": "Ngày tốt tháng tư nhuận năm Quang Hưng thứ hai mươi hai (1599).",
+  "viT127-0082": "Tiến sĩ cập đệ khoa Bính thìn,",
+  "viT127-0083": "Đặc tiến Kim tử Vinh lộc đại phu,",
+  "viT127-0084": "Binh bộ Thượng thư,",
+  "viT127-0085": "Đông Các Đại học sĩ,",
+  "viT127-0086": "Thiếu bảo,",
+  "viT127-0087": "Thông quận công,",
+  "viT127-0088": "Thượng trụ quốc Đỗ Uông, tự",
+  "viT127-0089": "Độn Phu, hiệu Phúc Lâm làm bài tựa này.",
+  "viT127-0090": "Trần Lê Nhân dịch",
+  "viT127-0091": "BẮC SỨ ĐĂNG TRÌNH TỰ THUẬT THI",
+  "viT127-0092": "(Thơ tự thuật trên đường đi sứ sang đất Bắc)",
+  "viT127-0093": "Trong Mai Lĩnh sứ hoa thi tập có cụm thơ Bắc sứ đăng trình tự thuật thi (Thơ tự thuật trên đường đi sứ sang đất Bắc).",
+  "viT127-0094": "Đó là tên có thể do tác giả đặt cho phần thơ tự xướng, tự họa, vịnh cảnh, vịnh vật, xướng họa giao tiếp... trên lộ trình ngàn dặm, từ Nam Quan đến Yên",
+  "viT127-0095": "Kinh hai lượt đi về.",
+  "viT127-0096": "Phần thơ văn này chiếm khoảng hai phần ba tác phẩm đi sứ.",
+  "viT127-0097": "Trích tuyển 12 bài."
+ }
+}

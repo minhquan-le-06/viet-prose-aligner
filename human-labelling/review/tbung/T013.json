@@ -1,0 +1,371 @@
+{
+ "book": "tbung",
+ "sec": "T013",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT013-0001"
+   ],
+   "pa": [
+    "viT013-0002"
+   ],
+   "dn": [
+    "viT013-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT013-0002"
+   ],
+   "pa": [
+    "viT013-0003"
+   ],
+   "dn": [
+    "viT013-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.926,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT013-0003"
+   ],
+   "pa": [
+    "viT013-0004"
+   ],
+   "dn": [
+    "viT013-0014"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9205,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT013-0004"
+   ],
+   "pa": [
+    "viT013-0005"
+   ],
+   "dn": [
+    "viT013-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9265,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT013-0005"
+   ],
+   "pa": [
+    "viT013-0006"
+   ],
+   "dn": [
+    "viT013-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9462,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT013-0006"
+   ],
+   "pa": [
+    "viT013-0007"
+   ],
+   "dn": [
+    "viT013-0017"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9508,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT013-0007"
+   ],
+   "pa": [
+    "viT013-0008"
+   ],
+   "dn": [
+    "viT013-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9506,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT013-0008"
+   ],
+   "pa": [
+    "viT013-0009"
+   ],
+   "dn": [
+    "viT013-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.96,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT013-0009"
+   ],
+   "pa": [
+    "viT013-0010"
+   ],
+   "dn": [
+    "viT013-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9747,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT013-0001",
+  "viT013-0011"
+ ],
+ "edits": {
+  "viT013-0012": "ĐÊM BA MƯƠI TẾT VIẾT BÀY TỎ NỖI LÒNG"
+ },
+ "made": {},
+ "log": [
+  {
+   "op": "edit",
+   "ts": "2026-11-26T17:01:53+00:00",
+   "before": {
+    "rows": [
+     {
+      "zh": [
+       "zhT013-0001"
+      ],
+      "pa": [
+       "viT013-0002"
+      ],
+      "dn": [
+       "viT013-0012"
+      ],
+      "dt": [],
+      "score": 0.0,
+      "posterior": 0.0,
+      "head": true,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT013-0002"
+      ],
+      "pa": [
+       "viT013-0003"
+      ],
+      "dn": [
+       "viT013-0013"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.926,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT013-0003"
+      ],
+      "pa": [
+       "viT013-0004"
+      ],
+      "dn": [
+       "viT013-0014"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9205,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT013-0004"
+      ],
+      "pa": [
+       "viT013-0005"
+      ],
+      "dn": [
+       "viT013-0015"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9265,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT013-0005"
+      ],
+      "pa": [
+       "viT013-0006"
+      ],
+      "dn": [
+       "viT013-0016"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9462,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT013-0006"
+      ],
+      "pa": [
+       "viT013-0007"
+      ],
+      "dn": [
+       "viT013-0017"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9508,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT013-0007"
+      ],
+      "pa": [
+       "viT013-0008"
+      ],
+      "dn": [
+       "viT013-0018"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.9506,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT013-0008"
+      ],
+      "pa": [
+       "viT013-0009"
+      ],
+      "dn": [
+       "viT013-0019"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9944,
+      "dn_post": 0.96,
+      "flag": "",
+      "note": ""
+     },
+     {
+      "zh": [
+       "zhT013-0009"
+      ],
+      "pa": [
+       "viT013-0010"
+      ],
+      "dn": [
+       "viT013-0020"
+      ],
+      "dt": [],
+      "score": 1.0,
+      "posterior": 0.9968,
+      "dn_post": 0.9747,
+      "flag": "",
+      "note": ""
+     }
+    ],
+    "other": [
+     "viT013-0001",
+     "viT013-0011"
+    ],
+    "edits": {},
+    "made": {},
+    "reviewed": false
+   }
+  }
+ ],
+ "units": {
+  "zhT013-0001": "除夕書懷",
+  "zhT013-0002": "待春坐對小書齋",
+  "zhT013-0003": "終夜挑燈約共來",
+  "zhT013-0004": "鬼去何勞催爆竹",
+  "zhT013-0005": "神清獨自好觀梅",
+  "zhT013-0006": "人心直與天心合",
+  "zhT013-0007": "歲事何嫌世事催",
+  "zhT013-0008": "冬去春來風景好",
+  "zhT013-0009": "百花從此向陽開",
+  "viT013-0001": "Phiên âm:",
+  "viT013-0002": "TRỪ TỊCH THƯ HOÀI",
+  "viT013-0003": "Đãi xuân tọa đối tiểu thư trai,",
+  "viT013-0004": "Chung dạ khiêu đăng ước cộng lai.",
+  "viT013-0005": "Quỷ khứ hà lao thôi bộc trúc,",
+  "viT013-0006": "Thần thanh độc tự hiếu quan mai.",
+  "viT013-0007": "Nhân tâm trực dữ thiên tâm hợp,",
+  "viT013-0008": "Tuế sự hà hiềm thế sự thôi.",
+  "viT013-0009": "Đông khứ xuân lai phong cảnh hảo,",
+  "viT013-0010": "Bách hoa tòng thử hướng dương khai.",
+  "viT013-0011": "Dịch nghĩa:",
+  "viT013-0012": "ĐÊM BA MUƠI TẾT VIẾT BÀY TỎ NỖI LÒNG",
+  "viT013-0013": "Ngồi trong phòng sách nhỏ đợi xuân về.",
+  "viT013-0014": "Suốt đêm khêu ngọn đèn luôn để hẹn xuân cùng lại.",
+  "viT013-0015": "Ma quỷ khắc sẽ đi, chả phải phiền đốt pháo đuổi,",
+  "viT013-0016": "Tinh thần thanh sảng, một mình vui xem hoa mai,",
+  "viT013-0017": "Lòng người thẳng ngay đã hòa hợp với thiên tâm,",
+  "viT013-0018": "Việc trong năm quản gì việc đời thúc bách.",
+  "viT013-0019": "Đông qua xuân lại phong cảnh tốt đẹp,",
+  "viT013-0020": "Trăm thứ hoa cũng theo đó mà nở tràn."
+ }
+}

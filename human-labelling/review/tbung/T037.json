@@ -1,0 +1,120 @@
+{
+ "book": "tbung",
+ "sec": "T037",
+ "reviewer": "BackiWa",
+ "updated": "2026-11-26T17:01:53+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT037-0001"
+   ],
+   "pa": [
+    "viT037-0002"
+   ],
+   "dn": [
+    "viT037-0008"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT037-0002"
+   ],
+   "pa": [
+    "viT037-0003"
+   ],
+   "dn": [
+    "viT037-0009"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.9925,
+   "dn_post": 0.9528,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT037-0003"
+   ],
+   "pa": [
+    "viT037-0004"
+   ],
+   "dn": [
+    "viT037-0010"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9942,
+   "dn_post": 0.9501,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT037-0004"
+   ],
+   "pa": [
+    "viT037-0005"
+   ],
+   "dn": [
+    "viT037-0011"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9667,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT037-0005"
+   ],
+   "pa": [
+    "viT037-0006"
+   ],
+   "dn": [
+    "viT037-0012"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.974,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT037-0001",
+  "viT037-0007"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT037-0001": "自激偶成",
+  "zhT037-0002": "丈夫生要千箱富",
+  "zhT037-0003": "不爾榮膺萬戶封",
+  "zhT037-0004": "安有磊落如許質",
+  "zhT037-0005": "肯爲中士與中農",
+  "viT037-0001": "Phiên âm:",
+  "viT037-0002": "TỰ KÍCH NGẪU THÀNH",
+  "viT037-0003": "Trượng phu sinh yếu thiên sương phú,",
+  "viT037-0004": "Bất nhĩ vinh ưng vạn hộ phong.",
+  "viT037-0005": "An hữu lỗi lạc như hử chất,",
+  "viT037-0006": "Khẳng vi trung sĩ dữ trung nông.",
+  "viT037-0007": "Dịch nghĩa:",
+  "viT037-0008": "TỰ KHÍCH LỆ MÌNH BẤT CHỢT THÀNH THƠ",
+  "viT037-0009": "Kẻ trượng phu sinh ở đời nên giàu có hàng ngàn hòm thóc.",
+  "viT037-0010": "Không thế thì cũng nên phấn đấu để có cái vinh được phong tước Vạn hộ hầu.",
+  "viT037-0011": "Đâu có tư chất thông minh lỗi lạc như thế này,",
+  "viT037-0012": "Mà lại chịu làm hạng trung sĩ với hạng trung nông."
+ }
+}

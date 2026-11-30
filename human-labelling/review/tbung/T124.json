@@ -1,0 +1,200 @@
+{
+ "book": "tbung",
+ "sec": "T124",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T09:46:27+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT124-0001"
+   ],
+   "pa": [
+    "viT124-0002"
+   ],
+   "dn": [
+    "viT124-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT124-0002"
+   ],
+   "pa": [
+    "viT124-0003"
+   ],
+   "dn": [
+    "viT124-0013"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9366,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT124-0003"
+   ],
+   "pa": [
+    "viT124-0004"
+   ],
+   "dn": [
+    "viT124-0014"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.923,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT124-0004"
+   ],
+   "pa": [
+    "viT124-0005"
+   ],
+   "dn": [
+    "viT124-0015"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9187,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT124-0005"
+   ],
+   "pa": [
+    "viT124-0006"
+   ],
+   "dn": [
+    "viT124-0016"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9189,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT124-0006"
+   ],
+   "pa": [
+    "viT124-0007"
+   ],
+   "dn": [
+    "viT124-0017"
+   ],
+   "dt": [],
+   "score": 0.8571,
+   "posterior": 0.99,
+   "dn_post": 0.9173,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT124-0007"
+   ],
+   "pa": [
+    "viT124-0008"
+   ],
+   "dn": [
+    "viT124-0018"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9203,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT124-0008"
+   ],
+   "pa": [
+    "viT124-0009"
+   ],
+   "dn": [
+    "viT124-0019"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9359,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT124-0009"
+   ],
+   "pa": [
+    "viT124-0010"
+   ],
+   "dn": [
+    "viT124-0020"
+   ],
+   "dt": [],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9494,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT124-0001",
+  "viT124-0011"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT124-0001": "竹",
+  "zhT124-0002": "好尚淇園植美名",
+  "zhT124-0003": "此君舊譜簡猶青",
+  "zhT124-0004": "高標挺出雲霄迥",
+  "zhT124-0005": "勁節依然霜雪經",
+  "zhT124-0006": "衛武德猶聞後世",
+  "zhT124-0007": "溫公望久注生靈",
+  "zhT124-0008": "春來更喜龍孫長",
+  "zhT124-0009": "繼襲侯封列筍庭",
+  "viT124-0001": "Phiên âm:",
+  "viT124-0002": "TRÚC",
+  "viT124-0003": "Hảo thượng kỳ viên thực mỹ danh,",
+  "viT124-0004": "Thử quân cửu phả giản do thanh.",
+  "viT124-0005": "Cao tiêu đĩnh xuất vân tiêu quýnh,",
+  "viT124-0006": "Kính tiết y nhiên sương tuyết kinh.",
+  "viT124-0007": "Vệ Vũ đức do văn hậu thế,",
+  "viT124-0008": "Ôn công vọng cửu chú sinh linh.",
+  "viT124-0009": "Xuân lai cánh hỷ long tôn trưởng,",
+  "viT124-0010": "Kế tập hầu phong liệt duẩn đình.",
+  "viT124-0011": "Dịch nghĩa:",
+  "viT124-0012": "CÂY TRÚC",
+  "viT124-0013": "Ưa chuộng danh tốt đẹp cây trồng trong vườn bờ sông Kỳ,",
+  "viT124-0014": "Bản phả xưa nay của nhà vua, thể trúc còn xanh.",
+  "viT124-0015": "Nêu cao sừng sững giữa mây trời xa xôi,",
+  "viT124-0016": "Đốt cứng vẫn như thế với tuyết sương từng nếm trải.",
+  "viT124-0017": "Đức của Vũ công nước Vệ còn vọng đến đời sau,",
+  "viT124-0018": "Danh vọng của Ôn công từ lâu đã tưới nhuần xuống dân chúng.",
+  "viT124-0019": "Xuân sang lại càng vui mừng cháu rồng khôn lớn,",
+  "viT124-0020": "Thừa kế nghiệp phong hầu bày ra trên sân như măng mọc."
+ }
+}

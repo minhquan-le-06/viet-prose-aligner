@@ -1,0 +1,236 @@
+{
+ "book": "tbung",
+ "sec": "T090",
+ "reviewer": "baophuc",
+ "updated": "2026-11-27T08:52:35+00:00",
+ "reviewed": true,
+ "rows": [
+  {
+   "zh": [
+    "zhT090-0001"
+   ],
+   "pa": [
+    "viT090-0002"
+   ],
+   "dn": [
+    "viT090-0012"
+   ],
+   "dt": [],
+   "score": 0.0,
+   "posterior": 0.0,
+   "head": true,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT090-0002"
+   ],
+   "pa": [
+    "viT090-0003"
+   ],
+   "dn": [
+    "viT090-0013"
+   ],
+   "dt": [
+    "viT090-0022"
+   ],
+   "score": 0.5714,
+   "posterior": 0.7823,
+   "dn_post": 0.954,
+   "dt_post": 0.987,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT090-0003"
+   ],
+   "pa": [
+    "viT090-0004"
+   ],
+   "dn": [
+    "viT090-0014"
+   ],
+   "dt": [
+    "viT090-0023"
+   ],
+   "score": 1.0,
+   "posterior": 0.991,
+   "dn_post": 0.9518,
+   "dt_post": 0.9863,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT090-0004"
+   ],
+   "pa": [
+    "viT090-0005"
+   ],
+   "dn": [
+    "viT090-0015"
+   ],
+   "dt": [
+    "viT090-0024"
+   ],
+   "score": 1.0,
+   "posterior": 0.9943,
+   "dn_post": 0.9643,
+   "dt_post": 0.9882,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT090-0005"
+   ],
+   "pa": [
+    "viT090-0006"
+   ],
+   "dn": [
+    "viT090-0016"
+   ],
+   "dt": [
+    "viT090-0025"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9836,
+   "dt_post": 0.9882,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT090-0006"
+   ],
+   "pa": [
+    "viT090-0007"
+   ],
+   "dn": [
+    "viT090-0017"
+   ],
+   "dt": [
+    "viT090-0026"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9748,
+   "dt_post": 0.9865,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT090-0007"
+   ],
+   "pa": [
+    "viT090-0008"
+   ],
+   "dn": [
+    "viT090-0018"
+   ],
+   "dt": [
+    "viT090-0027"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9642,
+   "dt_post": 0.9854,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT090-0008"
+   ],
+   "pa": [
+    "viT090-0009"
+   ],
+   "dn": [
+    "viT090-0019"
+   ],
+   "dt": [
+    "viT090-0028"
+   ],
+   "score": 1.0,
+   "posterior": 0.9944,
+   "dn_post": 0.9525,
+   "dt_post": 0.9851,
+   "flag": "",
+   "note": ""
+  },
+  {
+   "zh": [
+    "zhT090-0009"
+   ],
+   "pa": [
+    "viT090-0010"
+   ],
+   "dn": [
+    "viT090-0020"
+   ],
+   "dt": [
+    "viT090-0029"
+   ],
+   "score": 1.0,
+   "posterior": 0.9968,
+   "dn_post": 0.9541,
+   "dt_post": 0.9871,
+   "flag": "",
+   "note": ""
+  }
+ ],
+ "other": [
+  "viT090-0001",
+  "viT090-0011",
+  "viT090-0021",
+  "viT090-0030"
+ ],
+ "edits": {},
+ "made": {},
+ "log": [],
+ "units": {
+  "zhT090-0001": "自賀生男",
+  "zhT090-0002": "六旬老叟鬢鬢鬃",
+  "zhT090-0003": "喜有祥來帝賜男",
+  "zhT090-0004": "骨相瑰奇珠出合",
+  "zhT090-0005": "精神秀異玉生藍",
+  "zhT090-0006": "詩書澤及知予幸",
+  "zhT090-0007": "忠孝名成望汝堪",
+  "zhT090-0008": "兼有乃兄和乃侄",
+  "zhT090-0009": "共聯桂五並槐三",
+  "viT090-0001": "Phien am:",
+  "viT090-0002": "TỰ HẠ SINH NAM",
+  "viT090-0003": "Lục tuần lão tẩu mấn lam xam,",
+  "viT090-0004": "Hỷ hữu tường lai đế tứ nam.",
+  "viT090-0005": "Cốt tướng khôi kỳ châu xuất Hợp,",
+  "viT090-0006": "Tinh thần tú dị ngọc sinh Lam.",
+  "viT090-0007": "Thi thư trạch cập tri dư hạnh,",
+  "viT090-0008": "Trung hiếu danh thành vọng nhữ kham.",
+  "viT090-0009": "Kiêm hữu nãi huynh hòa nãi điệt,",
+  "viT090-0010": "Cộng liên quế ngũ tịnh hòe tam.",
+  "viT090-0011": "Dịch nghĩa:",
+  "viT090-0012": "TỰ MÙNG SINH CON TRAI",
+  "viT090-0013": "Ông già sáu mươi tuổi tóc tai dài rối, đốm bạc,",
+  "viT090-0014": "Mừng điểm lành đến, trời ban cho con trai.",
+  "viT090-0015": "Cốt tướng khôi kỳ như châu lấy ra từ Hợp Phố,",
+  "viT090-0016": "Tinh thần tú dị tựa ngọc sản sinh ở Lam Điền.",
+  "viT090-0017": "Thi thư ân kịp đến, biết ta may mắn,",
+  "viT090-0018": "Trung hiếu danh sẽ thành, mong con gánh vác.",
+  "viT090-0019": "Gồm cả anh (con bác) em (con chú) của con,",
+  "viT090-0020": "Cùng hợp nhau thành đám con trai tài giỏi thành đạt.",
+  "viT090-0021": "Dịch thơ:",
+  "viT090-0022": "Sáu tuần, tóc lão bạc lam nham,",
+  "viT090-0023": "Điềm tốt mừng sinh một chút nam.",
+  "viT090-0024": "Cốt tướng khôi ngô, châu bến Hợp,",
+  "viT090-0025": "Tinh thần sáng sủa, ngọc cầu Lam.",
+  "viT090-0026": "Thi thư ơn nặng cho già hưởng,",
+  "viT090-0027": "Trung hiếu danh thơm đợi trẻ làm.",
+  "viT090-0028": "Thêm đủ cả anh và cháu nó,",
+  "viT090-0029": "Ngát lừng “quế ngũ” với “hòe tam”.",
+  "viT090-0030": "Tham Tuyền dịch"
+ }
+}
