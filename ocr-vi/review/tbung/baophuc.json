@@ -1,0 +1,1040 @@
+{
+ "pdf": "../tbung-ocr/vi/vi.pdf",
+ "items": {
+  "8:3": {
+   "page": 8,
+   "idx": 3,
+   "box": [
+    589.0,
+    569.0,
+    3341.0,
+    698.0
+   ],
+   "merged": "thời để nên công danh mà bỏ quen trung hiếu, vì thế",
+   "text": "thời để nên công danh mà bỏ quên trung hiếu, vì thế",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "8:8": {
+   "page": 8,
+   "idx": 8,
+   "box": [
+    441.0,
+    1514.0,
+    2612.0,
+    1652.0
+   ],
+   "merged": "tắc lòng thành, trời đất xét cho được.",
+   "text": "Một tấc lòng thành, trời đất xét cho được.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "9:9": {
+   "page": 9,
+   "idx": 9,
+   "box": [
+    687.0,
+    1750.0,
+    2245.0,
+    1901.0
+   ],
+   "merged": "Ta dư hà đi báo huyên xuân.",
+   "text": "Ta dư hà dĩ báo huyên xuân.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "14:10": {
+   "page": 14,
+   "idx": 10,
+   "box": [
+    450.0,
+    1905.0,
+    3243.0,
+    2025.0
+   ],
+   "merged": "Đầu sừng đã nghênh ngang đỉnh đạc ở góc trời Nam.",
+   "text": "Đầu sừng đã nghênh ngang đĩnh đạc ở góc trời Nam.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "18:1": {
+   "page": 18,
+   "idx": 1,
+   "box": [
+    154.0,
+    173.0,
+    2148.0,
+    307.0
+   ],
+   "merged": "Hoa cò hướng mặt trời, sinh ý hớn hở,",
+   "text": "Hoa cỏ hướng mặt trời, sinh ý hớn hở,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "25:12": {
+   "page": 25,
+   "idx": 12,
+   "box": [
+    173.0,
+    2763.0,
+    224.0,
+    2845.0
+   ],
+   "merged": "2",
+   "text": "2",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "25:13": {
+   "page": 25,
+   "idx": 13,
+   "box": [
+    240.0,
+    2780.0,
+    3852.0,
+    2900.0
+   ],
+   "merged": "Sách Đại học có viết: “Tri chỉ nhi hậu hữu định, định nhi hậu năng tĩnh, tĩnh",
+   "text": "Sách Đại học có viết: “Tri chỉ nhi hậu hữu định, định nhi hậu năng tĩnh, tĩnh",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "25:14": {
+   "page": 25,
+   "idx": 14,
+   "box": [
+    236.0,
+    2939.0,
+    3856.0,
+    3072.0
+   ],
+   "merged": "nhi hậu năng an, an nhi hậu năng lự, lự nhi hậu năng dắc”, nghĩa là: Biết",
+   "text": "nhi hậu năng an, an nhi hậu năng lự, lự nhi hậu năng đắc”, nghĩa là: Biết",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "25:15": {
+   "page": 25,
+   "idx": 15,
+   "box": [
+    240.0,
+    3098.0,
+    3856.0,
+    3223.0
+   ],
+   "merged": "dược chỗ dừng (đích đến) thì sau (chí) mới định, (chí) định thì sau (tâm) mới",
+   "text": "được chỗ dừng (đích đến) thì sau (chí) mới định, (chí) định thì sau (tâm) mới",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "31:1": {
+   "page": 31,
+   "idx": 1,
+   "box": [
+    1416.0,
+    137.0,
+    1849.0,
+    298.0
+   ],
+   "merged": "KỲ TÚ",
+   "text": "KỲ TỨ",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "33:2": {
+   "page": 33,
+   "idx": 2,
+   "box": [
+    961.0,
+    350.0,
+    2266.0,
+    507.0
+   ],
+   "merged": "BÍCH THỦY NHIỀU LAN",
+   "text": "BÍCH THỦY NHIỄU LAN",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "35:0": {
+   "page": 35,
+   "idx": 0,
+   "box": [
+    0.0,
+    0.0,
+    1467.0,
+    338.0
+   ],
+   "merged": "để thế 2 đặc 10",
+   "text": "",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "43:1": {
+   "page": 43,
+   "idx": 1,
+   "box": [
+    1364.0,
+    123.0,
+    1865.0,
+    285.0
+   ],
+   "merged": "KỶ BÁT",
+   "text": "KỲ BÁT",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "45:2": {
+   "page": 45,
+   "idx": 2,
+   "box": [
+    1072.0,
+    321.0,
+    2509.0,
+    457.0
+   ],
+   "merged": "ĐƯỜNG MÂY NHẸ BUỐC",
+   "text": "ĐƯỜNG MÂY NHẸ BƯỚC",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "47:3": {
+   "page": 47,
+   "idx": 3,
+   "box": [
+    610.0,
+    665.0,
+    2635.0,
+    802.0
+   ],
+   "merged": "Thị tuế ứng Thanh Hoa thí trùng thức)",
+   "text": "Thị tuế ứng Thanh Hoa thí trùng thức)",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "48:2": {
+   "page": 48,
+   "idx": 2,
+   "box": [
+    646.0,
+    437.0,
+    2928.0,
+    587.0
+   ],
+   "merged": "(Bấy giờ là năm Đinh tỵ 1557, tôi 30 tuổi.",
+   "text": "(Bấy giờ là năm Đinh tỵ 1557, tôi 30 tuổi.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "51:1": {
+   "page": 51,
+   "idx": 1,
+   "box": [
+    845.0,
+    164.0,
+    2847.0,
+    308.0
+   ],
+   "merged": "Vùng cao Thiên Lũng sản lừng danh,",
+   "text": "Vùng cao Thiên Lũng sẵn lừng danh,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "60:0": {
+   "page": 60,
+   "idx": 0,
+   "box": [
+    0.0,
+    0.0,
+    585.0,
+    129.0
+   ],
+   "merged": "Phiên âm:",
+   "text": "Phiên âm:",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "64:1": {
+   "page": 64,
+   "idx": 1,
+   "box": [
+    1443.0,
+    240.0,
+    1789.0,
+    375.0
+   ],
+   "merged": "BẠNG",
+   "text": "BẠNG",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "65:1": {
+   "page": 65,
+   "idx": 1,
+   "box": [
+    1517.0,
+    247.0,
+    2069.0,
+    365.0
+   ],
+   "merged": "CON TRAIL",
+   "text": "CON TRAI",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "66:1": {
+   "page": 66,
+   "idx": 1,
+   "box": [
+    826.0,
+    194.0,
+    2399.0,
+    371.0
+   ],
+   "merged": "ĐỀ NGƯ TIỀU ĐỒ (NHỊ THỦ)",
+   "text": "ĐỀ NGƯ TIỀU ĐỒ (NHỊ THỦ)",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "67:1": {
+   "page": 67,
+   "idx": 1,
+   "box": [
+    436.0,
+    206.0,
+    3538.0,
+    360.0
+   ],
+   "merged": "ĐỀ TRANH NGƯỜI ĐÁNH CÁ, NGƯỜI KIẾM CÙI (HAI BÀI)",
+   "text": "ĐỀ TRANH NGƯỜI ĐÁNH CÁ, NGƯỜI KIẾM CỦI (HAI BÀI)",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "68:1": {
+   "page": 68,
+   "idx": 1,
+   "box": [
+    679.0,
+    172.0,
+    2755.0,
+    340.0
+   ],
+   "merged": "NHÀN TRUNG NGẪU HỨNG (TỬ THỦ)",
+   "text": "NHÀN TRUNG NGẪU HỨNG (TỨ THỦ)",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "69:1": {
+   "page": 69,
+   "idx": 1,
+   "box": [
+    542.0,
+    181.0,
+    3429.0,
+    333.0
+   ],
+   "merged": "CHỌT HÚNG LÀM THƠ TRONG LÚC NHÀN (BỐN BÀI)",
+   "text": "CHỢT HỨNG LÀM THƠ TRONG LÚC NHÀN (BỐN BÀI)",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "70:1": {
+   "page": 70,
+   "idx": 1,
+   "box": [
+    1329.0,
+    190.0,
+    1772.0,
+    367.0
+   ],
+   "merged": "KỲ TÚ",
+   "text": "KỲ TỨ",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "71:3": {
+   "page": 71,
+   "idx": 3,
+   "box": [
+    431.0,
+    615.0,
+    3191.0,
+    754.0
+   ],
+   "merged": "Nghèo hay giấu, cùng hay đạt thản nhiên như không.",
+   "text": "Nghèo hay giầu, cùng hay đạt thản nhiên như không.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "73:1": {
+   "page": 73,
+   "idx": 1,
+   "box": [
+    975.0,
+    206.0,
+    2583.0,
+    355.0
+   ],
+   "merged": "MUỜI BÀI THƠ VỊNH LA SƠN",
+   "text": "MUỜI BÀI THƠ VỊNH LA SƠN",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "79:4": {
+   "page": 79,
+   "idx": 4,
+   "box": [
+    439.0,
+    829.0,
+    3747.0,
+    969.0
+   ],
+   "merged": "Phúc theo khí dương lớn lên, mừng được an khang mạnh khóc,",
+   "text": "Phúc theo khí dương lớn lên, mừng được an khang mạnh khỏe,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "81:3": {
+   "page": 81,
+   "idx": 3,
+   "box": [
+    166.0,
+    578.0,
+    2492.0,
+    737.0
+   ],
+   "merged": "Ngày Thuận tháng Nghiêu, may được thấy.",
+   "text": "Ngày Thuấn tháng Nghiêu, may được thấy.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "82:13": {
+   "page": 82,
+   "idx": 13,
+   "box": [
+    0.0,
+    3213.0,
+    1860.0,
+    3365.0
+   ],
+   "merged": "“Gìn mình” ấy “tế tiêu phong” đó,",
+   "text": "“Gìn mình” ấy “tễ tiêu phong” đó,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "83:1": {
+   "page": 83,
+   "idx": 1,
+   "box": [
+    948.0,
+    188.0,
+    2632.0,
+    323.0
+   ],
+   "merged": "THUỐC HÁI NGÀY ĐOAN NGỌ",
+   "text": "THUỐC HÁI NGÀY ĐOAN NGỌ",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "83:4": {
+   "page": 83,
+   "idx": 4,
+   "box": [
+    432.0,
+    817.0,
+    2764.0,
+    969.0
+   ],
+   "merged": "Giữ thân cẩn thận, đó là tẻ thuốc trừ phong,",
+   "text": "Giữ thân cẩn thận, đó là tễ thuốc trừ phong,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "86:13": {
+   "page": 86,
+   "idx": 13,
+   "box": [
+    147.0,
+    2403.0,
+    556.0,
+    2578.0
+   ],
+   "merged": "với taý,",
+   "text": "với ta,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "87:1": {
+   "page": 87,
+   "idx": 1,
+   "box": [
+    636.0,
+    253.0,
+    2561.0,
+    405.0
+   ],
+   "merged": "XÍCH THỔ TRÚ DOANH TRÙ TỊCH",
+   "text": "XÍCH THỔ TRÚ DOANH TRÙ TỊCH",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "88:1": {
+   "page": 88,
+   "idx": 1,
+   "box": [
+    626.0,
+    235.0,
+    2914.0,
+    388.0
+   ],
+   "merged": "BA MUỚI TẾT ĐÓNG Ở DOANH XÍCH THỔ",
+   "text": "BA MUỚI TẾT ĐÓNG Ở DOANH XÍCH THỔ",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "90:3": {
+   "page": 90,
+   "idx": 3,
+   "box": [
+    443.0,
+    725.0,
+    2962.0,
+    856.0
+   ],
+   "merged": "Mặc áo ngắn đi tòng quân, bắt chước người xứa.",
+   "text": "Mặc áo ngắn đi tòng quân, bắt chước người xưa.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "95:10": {
+   "page": 95,
+   "idx": 10,
+   "box": [
+    198.0,
+    2206.0,
+    3836.0,
+    2335.0
+   ],
+   "merged": "Tây đô: kinh đô phía Tây, cũng có tên là thành Tây Giai, hoặc thành An Tôn,",
+   "text": "Tây đô: kinh đô phía Tây, cũng có tên là thành Tây Giai, hoặc thành An Tôn,",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "95:13": {
+   "page": 95,
+   "idx": 13,
+   "box": [
+    168.0,
+    2666.0,
+    223.0,
+    2737.0
+   ],
+   "merged": "2",
+   "text": "2",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "95:14": {
+   "page": 95,
+   "idx": 14,
+   "box": [
+    231.0,
+    2674.0,
+    3845.0,
+    2808.0
+   ],
+   "merged": "Dịch nghĩa hai từ can thành và hao cừu, đều là những từ dùng trong Kinh",
+   "text": "Dịch nghĩa hai từ can thành và hảo cừu, đều là những từ dùng trong Kinh",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "95:20": {
+   "page": 95,
+   "idx": 20,
+   "box": [
+    244.0,
+    3633.0,
+    1569.0,
+    3737.0
+   ],
+   "merged": "tính phục vụ cha con họ Hồ.",
+   "text": "tính phục vụ cha con họ Hồ.",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "101:2": {
+   "page": 101,
+   "idx": 2,
+   "box": [
+    573.0,
+    387.0,
+    2957.0,
+    525.0
+   ],
+   "merged": "(Bấy giờ là năm Canh thin 1580 tôi 53 tuổi.",
+   "text": "(Bấy giờ là năm Canh thìn 1580 tôi 53 tuổi.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "101:8": {
+   "page": 101,
+   "idx": 8,
+   "box": [
+    439.0,
+    1565.0,
+    2505.0,
+    1700.0
+   ],
+   "merged": "Được sùng vinh mới hay ơn vua thật lạ,",
+   "text": "Được sủng vinh mới hay ơn vua thật lạ,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "109:2": {
+   "page": 109,
+   "idx": 2,
+   "box": [
+    816.0,
+    400.0,
+    2503.0,
+    541.0
+   ],
+   "merged": "Lục tuần lão tàu mấn lam xam,",
+   "text": "Lục tuần lão tẩu mấn lam xam,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "115:1": {
+   "page": 115,
+   "idx": 1,
+   "box": [
+    381.0,
+    237.0,
+    3562.0,
+    397.0
+   ],
+   "merged": "NĂM ĐINH DẬU VÂNG MỆNH ĐI SỨ THUẬT LẠI NỒI LÒNG",
+   "text": "NĂM ĐINH DẬU VÂNG MỆNH ĐI SỨ THUẬT LẠI NỖI LÒNG",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "115:12": {
+   "page": 115,
+   "idx": 12,
+   "box": [
+    182.0,
+    2727.0,
+    221.0,
+    2787.0
+   ],
+   "merged": "2",
+   "text": "2",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "115:21": {
+   "page": 115,
+   "idx": 21,
+   "box": [
+    251.0,
+    4008.0,
+    3445.0,
+    4133.0
+   ],
+   "merged": "giả hoa là những bài có nội dung vua sai khiến bể tôi trong Kinh Thi.",
+   "text": "giả hoa là những bài có nội dung vua sai khiến bề tôi trong Kinh Thi.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "116:2": {
+   "page": 116,
+   "idx": 2,
+   "box": [
+    434.0,
+    533.0,
+    3797.0,
+    662.0
+   ],
+   "merged": "đồng thi tập: tập thơ dạy trẻ cách thức làm thơ của Phùng",
+   "text": "Huấn đồng thi tập: tập thơ dạy trẻ cách thức làm thơ của Phùng",
+   "status": "fixed",
+   "applied": true,
+   "flag": ""
+  },
+  "116:1": {
+   "page": 116,
+   "idx": 1,
+   "box": [
+    1521.0,
+    175.0,
+    2425.0,
+    308.0
+   ],
+   "merged": "(Tập thơ dạy trẻ) Huấn",
+   "text": "(Tập thơ dạy trẻ)",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "116:17": {
+   "page": 116,
+   "idx": 17,
+   "box": [
+    168.0,
+    3903.0,
+    3815.0,
+    4031.0
+   ],
+   "merged": "thước hình thể tất phải chứa sắn trong bụng, sau sẽ dùng đến búa rìu.",
+   "text": "thước hình thể tất phải chứa sẵn trong bụng, sau sẽ dùng đến búa rìu.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:4": {
+   "page": 118,
+   "idx": 4,
+   "box": [
+    155.0,
+    746.0,
+    3807.0,
+    889.0
+   ],
+   "merged": "đối, 2 đồng loại đối, 3 liên châu đối, 4 song thanh đối, 5 điệp vận",
+   "text": "đối, 2- đồng loại đối, 3- liên châu đối, 4- song thanh đối, 5- điệp vận",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "118:3": {
+   "page": 118,
+   "idx": 3,
+   "box": [
+    440.0,
+    560.0,
+    3807.0,
+    700.0
+   ],
+   "merged": "Thượng Quan nhà Đường nói: “Thơ có 6 thể đối nhau: 1chính",
+   "text": "Thượng Quan nhà Đường nói: “Thơ có 6 thể đối nhau: 1- chính",
+   "status": "fixed",
+   "applied": true,
+   "flag": ""
+  },
+  "118:5": {
+   "page": 118,
+   "idx": 5,
+   "box": [
+    159.0,
+    940.0,
+    3807.0,
+    1071.0
+   ],
+   "merged": "nghĩ đối”. Lại nói: “Thơ có 8 thể đối nhau: 1đích danh",
+   "text": "đối, 6- song nghĩ đối”. Lại nói: “Thơ có 8 thể đối nhau: 1- đích danh",
+   "status": "fixed",
+   "applied": true,
+   "flag": ""
+  },
+  "118:6": {
+   "page": 118,
+   "idx": 6,
+   "box": [
+    164.0,
+    1125.0,
+    3807.0,
+    1256.0
+   ],
+   "merged": "19 đối, 2 dị loại đối, 3 song thanh đối, 4 điệp vận đối, 5 liên cẩm tháng",
+   "text": "đối, 2- dị loại đối, 3- song thanh đối, 4- điệp vận đối, 5- liên cẩm",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "118:7": {
+   "page": 118,
+   "idx": 7,
+   "box": [
+    164.0,
+    1311.0,
+    3807.0,
+    1441.0
+   ],
+   "merged": "đối, 6song nghĩ đối, 7hồi văn đối, 8cách cú đối”. Lại nói:",
+   "text": "đối, 6- song nghĩ đối, 7- hồi văn đối, 8- cách cú đối”. Lại nói:",
+   "status": "fixed",
+   "applied": true,
+   "flag": ""
+  },
+  "118:8": {
+   "page": 118,
+   "idx": 8,
+   "box": [
+    163.0,
+    1496.0,
+    3811.0,
+    1631.0
+   ],
+   "merged": "“Người đối khéo có tá vận đối”. Su trung kim tập nói: “Phàm làm",
+   "text": "“Người đối khéo có tá vận đối”. Su trung kim tập nói: “Phàm làm",
+   "status": "ok",
+   "applied": true,
+   "flag": ""
+  },
+  "118:9": {
+   "page": 118,
+   "idx": 9,
+   "box": [
+    172.0,
+    1694.0,
+    3811.0,
+    1812.0
+   ],
+   "merged": "thơ, dùng được sự thật vào tự nhãn chữ cốt yếu, thì câu thơ mới",
+   "text": "thơ, dùng được sự thật vào tự nhãn chữ cốt yếu, thì câu thơ mới",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:11": {
+   "page": 118,
+   "idx": 11,
+   "box": [
+    163.0,
+    2057.0,
+    3820.0,
+    2192.0
+   ],
+   "merged": "Phan Phân Chí nói: “Dùng chữ cần chữ có âm hưởng, đấy là chỗ",
+   "text": "Phan Phân Chí nói: “Dùng chữ cần chữ có âm hưởng, đấy là chỗ",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:12": {
+   "page": 118,
+   "idx": 12,
+   "box": [
+    168.0,
+    2255.0,
+    3815.0,
+    2385.0
+   ],
+   "merged": "dụng công”. Lại nói: “Tự nhãn dùng chữ biến ảo, cũng là phép ảo tự, ảo",
+   "text": "dụng công”. Lại nói: “Tự nhãn dùng chữ biến ảo, cũng là phép ảo tự,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "118:13": {
+   "page": 118,
+   "idx": 13,
+   "box": [
+    163.0,
+    2423.0,
+    3815.0,
+    2567.0
+   ],
+   "merged": "cú của Lỗ Trực”. Lại có người dùng chữ mẫu tử để đặt câu, cũng",
+   "text": "ảo cú của Lỗ Trực”. Lại có người dùng chữ mẫu tử để đặt câu, cũng",
+   "status": "fixed",
+   "applied": true,
+   "flag": ""
+  },
+  "118:14": {
+   "page": 118,
+   "idx": 14,
+   "box": [
+    168.0,
+    2626.0,
+    3820.0,
+    2756.0
+   ],
+   "merged": "có người dùng hư tự để đặt câu. lại có người dùng điển trong kinh",
+   "text": "có người dùng hư tự để đặt câu. lại có người dùng điển trong kinh",
+   "status": "ok",
+   "applied": true,
+   "flag": ""
+  },
+  "121:9": {
+   "page": 121,
+   "idx": 9,
+   "box": [
+    819.0,
+    1807.0,
+    2487.0,
+    1939.0
+   ],
+   "merged": "Nhất thanh hà xứ tấu tân thiện.",
+   "text": "Nhất thanh hà xứ tấu tân thiền.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "126:2": {
+   "page": 126,
+   "idx": 2,
+   "box": [
+    0.0,
+    387.0,
+    2169.0,
+    552.0
+   ],
+   "merged": "Hợp hoan háo thường Trường Sinh điện.",
+   "text": "Hợp hoan háo thướng Trường Sinh điện,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "127:11": {
+   "page": 127,
+   "idx": 11,
+   "box": [
+    172.0,
+    2270.0,
+    222.0,
+    2349.0
+   ],
+   "merged": "2",
+   "text": "2",
+   "status": "ok",
+   "applied": true,
+   "flag": "ocr_fallback"
+  },
+  "139:9": {
+   "page": 139,
+   "idx": 9,
+   "box": [
+    754.0,
+    1770.0,
+    2298.0,
+    1896.0
+   ],
+   "merged": "Tử tôn kế xuất đỉnh cao tiêu.",
+   "text": "Tử tôn kế xuất đĩnh cao tiêu.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "141:1": {
+   "page": 141,
+   "idx": 1,
+   "box": [
+    840.0,
+    182.0,
+    2503.0,
+    339.0
+   ],
+   "merged": "Vun trồng sắn có đất phì nhiêu,",
+   "text": "Vun trồng sẵn có đất phì nhiêu,",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "145:1": {
+   "page": 145,
+   "idx": 1,
+   "box": [
+    1568.0,
+    192.0,
+    2072.0,
+    351.0
+   ],
+   "merged": "CÂY VÀI",
+   "text": "CÂY VẢI",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "154:1": {
+   "page": 154,
+   "idx": 1,
+   "box": [
+    1346.0,
+    213.0,
+    1891.0,
+    354.0
+   ],
+   "merged": "THƯ CỤU",
+   "text": "THƯ CƯU",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "156:4": {
+   "page": 156,
+   "idx": 4,
+   "box": [
+    849.0,
+    742.0,
+    2600.0,
+    866.0
+   ],
+   "merged": "Từng cặp theo nhau bãi giỗn đàn.",
+   "text": "Từng cặp theo nhau bãi giỡn đàn.",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  },
+  "159:10": {
+   "page": 159,
+   "idx": 10,
+   "box": [
+    226.0,
+    2053.0,
+    3829.0,
+    2185.0
+   ],
+   "merged": "“hoàng thường nguyên cát” (màu xiêm vàng là điểm rất tốt lành). Ý nói hào",
+   "text": "“hoàng thường nguyên cát” (màu xiêm vàng là điềm rất tốt lành). Ý nói hào",
+   "status": "fixed",
+   "applied": true,
+   "flag": "ocr_disagree"
+  }
+ }
+}
