@@ -141,7 +141,7 @@ def _copied(row: str, pool: str) -> float:
 
 # ---------- prep ----------
 
-def assign_lanes(zt: list[str], rows: list[dict]) -> None:
+def assign_lanes(zt: list[str], rows: list[dict], notes: re.Pattern | None = None) -> None:
     """Set `lane` and `lane_auto` ("old→new" or "") on the Vietnamese rows of one poem, given its Hán rows."""
     for r in rows:
         part = r.get("region_part") if r.get("region_part") in LANES else OTHER
@@ -149,7 +149,7 @@ def assign_lanes(zt: list[str], rows: list[dict]) -> None:
         r["_part"] = part
         r["lane"] = part if r["kind"] == "body" else OTHER
         r["_base"] = r["lane"]
-        if _is_label(t) or (part in ("dn", "dt") and _is_signature(t)):
+        if _is_label(t) or (part in ("dn", "dt") and (_is_signature(t) or (notes and notes.search(t)))):
             r["lane"] = r["_base"] = OTHER
             r["_fixed"] = True
     windows = [" ".join(zt[i:i + k]) for k in (1, 2) for i in range(len(zt) - k + 1)]
@@ -453,10 +453,12 @@ def _units(rows: list[dict], side: str, sec: str) -> list[dict]:
 
 
 def prep(zh_rows: list[dict], vi_rows: list[dict], items: list[str] | None = None,
-         merge: dict[str, str] | None = None) -> dict:
+         merge: dict[str, str] | None = None, skip_parts: tuple[str, ...] = (), notes: str | None = None) -> dict:
     """-> {lines, zh_units, vi_units, issues, items, merged}. Row text is not modified; the input rows are not
     changed. `merge` maps an item_id onto the poem it belongs to (one poem split in two codes)."""
     merge = merge or {}
+    notes = re.compile(notes) if notes else None  # source notes under a translation: never part of it
+    vi_rows = [r for r in vi_rows if r.get("region_part") not in skip_parts]  # e.g. the editors' introduction
     code = lambda r: merge.get(r.get("item_id"), r.get("item_id"))  # noqa: E731
     all_items = sorted({code(r) for r in zh_rows + vi_rows if r.get("item_id")})
     if items:
@@ -485,7 +487,7 @@ def prep(zh_rows: list[dict], vi_rows: list[dict], items: list[str] | None = Non
             k = next(k for k, r in enumerate(verse) if r is first)
             same = [r for r in verse[:k] if len(hv.han_chars(r["text"])) == len(hv.han_chars(first["text"]))]
             verse = (_mixed_metre(zr, first, vr) or same) + verse[k:]
-        assign_lanes([r["text"] for r in verse], vr)
+        assign_lanes([r["text"] for r in verse], vr, notes)
         # a split poem repeats some phiên âm lines under both codes: keep the first
         seen: list[tuple[str, str]] = []
         for r in vr:
@@ -554,9 +556,22 @@ def prep_report(res: dict) -> str:
     return "\n".join(out) + "\n"
 
 
+def tail_rows(rows: list[dict], tail: dict) -> list[dict]:
+    """Lines `0..to_idx` of page `page`, filed under poem `item` after all its other rows. Their boxes belong to
+    the other file's page images, so they are dropped (the review UI shows no crop for them)."""
+    return [{**{k: v for k, v in r.items() if k != "box"}, "item_id": tail["item"], "region_part": tail["part"],
+             "kind": "body", "source_page": r["page"], "seq": 10**6}
+            for r in rows if r["page"] == tail["page"] and r["idx"] <= tail["to_idx"]]
+
+
 def run_prep(vi_path, zh_path, work: Path, out: Path, items: list[str] | None = None,
-             merge: dict[str, str] | None = None) -> str:
-    res = prep(read_jsonl(zh_path), read_jsonl(vi_path), items, merge)
+             merge: dict[str, str] | None = None, skip_parts: tuple[str, ...] = (), notes: str | None = None,
+             vi_tail: dict | None = None) -> str:
+    """`vi_tail`: rows of the last poem that the cut put in another OCR file ({path, page, to_idx, item, part})."""
+    vi_rows = read_jsonl(vi_path)
+    if vi_tail:
+        vi_rows += tail_rows(read_jsonl(vi_tail["path"]), vi_tail)
+    res = prep(read_jsonl(zh_path), vi_rows, items, merge, skip_parts, notes)
     work, out = Path(work), Path(out)
     write_jsonl(work / "01_lines.jsonl", res["lines"])
     write_jsonl(work / "02_units.jsonl", res["zh_units"] + res["vi_units"])
@@ -933,7 +948,20 @@ def align_report(poems: list[dict], beads: list[dict], units: list[dict]) -> str
 
 # ---------- export ----------
 
-EXPORT_HEAD = ["bài", "loại", "Hán", "Phiên âm", "Dịch nghĩa", "Dịch thơ", "nguồn", "ghi chú"]
+EXPORT_HEAD = ["Hán", "Dịch âm", "Dịch nghĩa", "Dịch thơ"]  # the hand-in format: the aligned columns only
+_ADDED_YEAR = re.compile(r"\s*[\[(]\s*(1\d{3})\s*[\])]")  # "[1543]": a year the translator added
+
+
+def corpus_rows(rows: list[dict]) -> list[list[str]]:
+    """Hand-in rows: pairs and heading rows (on their own line, not counted as pairs); Hán (written without spaces) plus at least one Vietnamese column; a bracketed
+    year stays only when the Hán cell has it."""
+    out = []
+    for r in rows:
+        zh = "".join(r["zh"].split())
+        vi = [_ADDED_YEAR.sub(lambda m: m.group(0) if m.group(1) in zh else "", r[k]).strip() for k in LANES]
+        if zh and any(vi):
+            out.append([zh, *vi])
+    return out
 
 
 def collect(work: Path, review: Path | None) -> tuple[list[dict], dict]:
@@ -972,27 +1000,32 @@ def export(book: str, work: Path, review: Path | None, out: Path) -> tuple[Path,
     from .export import read_xlsx, write_xlsx
     rows, info = collect(work, review)
     out = Path(out)
-    table_rows = [[r["sec"], r["kind"], r["zh"], r["pa"], r["dn"], r["dt"], r["source"], r["note"]] for r in rows]
-    write_lines(out / f"{book}_parallel.tsv", ("\t".join(r) for r in [EXPORT_HEAD, *table_rows]))
+    table_rows = corpus_rows(rows)
+    tsv = out / f"{book}_parallel.tsv"
+    write_lines(tsv, ("\t".join(r) for r in table_rows))  # no header: line n is sheet row n + 1
     xlsx = out / f"{book}_parallel.xlsx"
-    verses = [r for r in rows if r["kind"] == "thơ"]
-    stat = [["Chỉ số", "Giá trị"], ["Sách", book], ["Số hàng", len(rows)], ["Hàng mục đề", len(rows) - len(verses)],
+    kept = [r for r in rows if corpus_rows([r])]  # one per TSV line
+    heads = [n for n, r in enumerate(kept, 1) if r["kind"] == "đề"]
+    pairs = corpus_rows([r for r in kept if r["kind"] != "đề"])
+    stat = [["Chỉ số", "Giá trị"], ["Sách", book], ["Số cặp", len(pairs)], ["Số dòng tiêu đề", len(heads)],
             *[[f"Bài {k}", len(info[k])] for k in ("reviewed", "partial", "auto")],
             ["Ghi chú", "Chưa có gold độc lập, chưa có audit"]]
     write_xlsx(xlsx, [("DONG_HANG", [EXPORT_HEAD, *table_rows]), ("THONG_KE", stat)])
     failures = []
-    if len(read_xlsx(xlsx)["DONG_HANG"]) != len(rows) + 1:
-        failures.append("xlsx row count differs from the table")
+    lines = tsv.read_text(encoding="utf-8").split("\n")[:-1]
+    if [(r + [""] * 3)[:4] for r in read_xlsx(xlsx)["DONG_HANG"][1:]] != [ln.split("\t") for ln in lines]:
+        failures.append("xlsx and tsv differ")
     report = [f"# Export {book} (thơ, 4 cột)", "",
               "> **Chưa có gold độc lập, chưa có audit.** Bài `auto` là máy gióng, chưa ai xem; dịch nghĩa / dịch "
               "thơ ghép theo thứ tự dòng, không kiểm bằng nội dung.", "",
-              f"- {len(rows)} hàng, trong đó {len(rows) - len(verses)} hàng mục đề", f"- bài đã duyệt: {len(info['reviewed'])} ({', '.join(info['reviewed']) or '-'})",
+              f"- {len(pairs)} cặp + {len(heads)} dòng tiêu đề; loại {len(rows) - len(table_rows)} hàng thiếu Hán hoặc thiếu mọi cột Việt",
+              f"- bài đã duyệt: {len(info['reviewed'])} ({', '.join(info['reviewed']) or '-'})",
               f"- bài đang duyệt dở: {len(info['partial'])} ({', '.join(info['partial']) or '-'})",
               f"- bài chưa xem (`auto`): {len(info['auto'])}",
               f"- dòng chữ đã sửa tay: {info['edited']}",
               f"- dòng ở làn `khac` (nhãn phần, tên người dịch, dòng lạc; không đưa vào corpus): {info['other']}",
-              *[f"- hàng thơ có ô {label} trống: {sum(1 for r in verses if not r[k])}" for k, label in COLUMNS[:3]],
-              "  (dịch nghĩa để cả khối ở hàng đầu thì các hàng sau của bài cũng tính là trống)",
+              *[f"- cặp có ô {label} trống: {sum(1 for r in pairs if not r[n])}" for n, label in enumerate(EXPORT_HEAD) if n],
               "", "## Kiểm tra tự động", *([f"- THẤT BẠI: {f}" for f in failures] or ["- Tất cả đạt."])]
+    write_lines(out / "dong_tieu_de.txt", map(str, heads))  # TSV line numbers of the heading rows
     (out / "REPORT.md").write_text("\n".join(report) + "\n", encoding="utf-8")
     return out, failures

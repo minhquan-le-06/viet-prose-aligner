@@ -52,6 +52,7 @@ ZH_DATE = re.compile(r"^(?:[一-鿿]{1,6}年)?(?:閏?[〇一二三四五六七�
 ZH_DATE_TAIL = re.compile(r"^(?:閏?[〇一二三四五六七八九十]{0,3}月)?(?:[初〇一二三四五六七八九十]{0,3}日)?。?$")
 ZH_CLOSING = re.compile(r"(?:[茲兹]書|[茲兹]詞|謹表|謹啟|謹啓)。?$")
 
+COLUMN_TOL = 60        # px: Hán lines whose left edges differ by less are in the same column
 FOOTNOTE_GAP = 25      # px at 300 dpi: footnote block starts after a visible gap
 PARA_INDENT = 50       # px at 300 dpi: first-line indent of a Việt paragraph
 PHIEN_AM_MAX = 14      # longest poem block (lines) searched back from "Nghĩa là:"
@@ -68,6 +69,81 @@ def _base(r: dict, side: str) -> dict:
     return {"side": side, "page": r["page"], "idx": r["idx"], "text": _nfc(r["text"]),
             "kind": r["kind"], "flags": r.get("flags", []), "box": r.get("box"),
             "role": None, "reason": None, "sec": None, "para": False, "alone": None}
+
+
+def _layout_rows(raw: list[dict], layout: dict, side: str) -> list[dict]:
+    """Per-line corrections a `layout` declares, applied to the OCR rows (copies) before cleaning:
+    `zh_drop_narrow` drops Hán columns thinner than that (marginal handwriting); `zh_columns` {page: [idx]}
+    are text columns labelled out of the body, listed in reading order, which come before the page's other lines."""
+    narrow = layout.get("zh_drop_narrow") if side == "zh" else None
+    columns = layout.get("zh_columns", {}) if side == "zh" else {}
+    verse = layout.get("zh_verse", {}) if side == "zh" else {}
+    body = layout.get("zh_body", {}) if side == "zh" else {}
+    strip = layout.get("zh_strip") if side == "zh" else None
+    rows = []
+    for r in raw:
+        r = dict(r)
+        if strip:
+            r["text"] = re.sub(strip, "", r["text"])
+        if r["idx"] in verse.get(r["page"], []) and r["text"][-1:] not in "。！？":
+            r["text"] += "。"  # a verse line ends there; the unreviewed column lost its mark
+        if any(r["idx"] in m.get(r["page"], []) for m in (columns, verse, body)):
+            r["kind"] = "body"
+        elif narrow and r["kind"] == "body" and r.get("box") and r["box"][2] - r["box"][0] < narrow:
+            r["kind"] = "noise"
+        rows.append(r)
+    for page, order in columns.items():
+        at = next(k for k, r in enumerate(rows) if r["page"] == page)
+        moved = [next(r for r in rows if (r["page"], r["idx"]) == (page, i)) for i in order]
+        rows = [r for r in rows if r not in moved]
+        rows[at:at] = moved
+    for page in verse:  # the page's text lines again: columns right to left, each column top to bottom
+        at = [k for k, r in enumerate(rows) if r["page"] == page and r["kind"] == "body" and r.get("box")]
+        for k, r in zip(at, _column_order([rows[k] for k in at])):
+            rows[k] = r
+    return rows
+
+
+def _column_order(rows: list[dict]) -> list[dict]:
+    cols: list[list[dict]] = []
+    for r in sorted(rows, key=lambda r: -r["box"][0]):
+        if cols and cols[-1][-1]["box"][0] - r["box"][0] < COLUMN_TOL:
+            cols[-1].append(r)
+        else:
+            cols.append([r])
+    return [r for c in cols for r in sorted(c, key=lambda r: r["box"][1])]
+
+
+def _in(ranges, ln: dict) -> bool:
+    return any(a <= (ln["page"], ln["idx"]) <= b for a, b in ranges)
+
+
+def _vi_layout(live: list[dict], layout: dict, report: dict) -> None:
+    """The explicit per-line lists of a `layout`: markup and glued fragments cut, labels / signatures dropped,
+    phiên âm and verse translation given their own role (kept in 01_lines, not aligned)."""
+    strip, labels = layout.get("vi_strip"), layout.get("vi_labels")
+    trim, drop = layout.get("vi_trim", {}), set(layout.get("vi_drop", []))
+    for ln in live:
+        key = (ln["page"], ln["idx"])
+        if strip:
+            ln["text"] = re.sub(strip, "", ln["text"]).strip()
+        if key in trim:
+            ln["text"], n = re.subn(trim[key], "", ln["text"])
+            if not n:
+                raise SystemExit(f"vi_trim does not match at {key}: {ln['text']}")
+        if not ln["text"]:
+            _drop(ln, "empty")
+        elif key in drop:
+            _drop(ln, "listed")
+        elif labels and re.match(labels, ln["text"]):
+            _drop(ln, "label")
+    for role, ranges in layout.get("vi_ranges", {}).items():
+        for rng in ranges:
+            block = [ln for ln in live if ln["role"] is None and _in([rng], ln)]
+            for ln in block:
+                ln["role"] = role
+            if block:
+                report[role].append((block[0]["page"], len(block), " / ".join(l["text"] for l in block)[:80]))
 
 
 def _drop(line: dict, reason: str) -> None:
@@ -197,20 +273,50 @@ def _phien_am_block(stream: list[dict], j: int) -> list[dict]:
     return []
 
 
-def clean_vi(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list[dict], dict]:
+def _mark_titles(stream: list[dict], titles: dict, inline: tuple = ()) -> None:
+    """Books with a `layout`: the listed title lines open a section and form one unit of their own."""
+    at = {tuple(k): (sid, n) for sid, keys in titles.items() for n, k in enumerate(keys)}
+    seen = set()
+    for ln in stream:
+        hit = at.get((ln["page"], ln["idx"]))
+        if hit:
+            sid, n = hit
+            seen.add((ln["page"], ln["idx"]))
+            if (ln["page"], ln["idx"]) not in inline:  # inline: the title is glued to running text
+                ln["alone"] = "heading_cont" if n else "heading"
+            ln["para"] = not n
+            if not n:
+                ln["marker_sec"] = sid
+    if seen != set(at):
+        raise SystemExit(f"title lines not found: {sorted(set(at) - seen)}")
+
+
+def clean_vi(raw: list[dict], pages: tuple[int, int], starts=None, layout=None) -> tuple[list[dict], dict]:
     lines = [_base(r, "vi") for r in raw]
     lo, hi = pages
     for ln in lines:
         if not lo <= ln["page"] <= hi:
             _drop(ln, "outside_pages")
-        elif ln["kind"] in ("footnote", "header", "page_no"):
+        elif ln["kind"] in ("footnote", "header", "page_no", "noise"):
             _drop(ln, ln["kind"])
         elif not ln["text"]:
             _drop(ln, "empty")
         elif ln["text"] == "HẾT":
             _drop(ln, "end_mark")
     live = [ln for ln in lines if ln["role"] is None]
-    fn_starts = _vi_footnote_zones(live, story=bool(starts))
+    if layout:  # reviewed labels: only the listed zones, no guessing
+        fn_starts = []
+        zones = dict(layout.get("vi_footnotes", []))
+        sign = re.compile(layout["vi_signature"]) if layout.get("vi_signature") else None
+        for ln in live:
+            if ln["page"] in zones and ln["idx"] >= zones[ln["page"]]:
+                if ln["idx"] == zones[ln["page"]]:
+                    fn_starts.append(ln)
+                _drop(ln, "footnote_zone")
+            elif sign and len(ln["text"]) < 60 and sign.search(ln["text"]):
+                _drop(ln, "signature")
+    else:
+        fn_starts = _vi_footnote_zones(live, story=bool(starts))
     stream = [ln for ln in live if ln["role"] is None]
 
     # structure markers; other `heading` lines are body text the OCR mislabelled
@@ -220,7 +326,7 @@ def clean_vi(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list
         stream = [ln for ln in stream if ln["role"] is None]
         _mark_starts(stream, starts, "vi")
     for ln in stream:
-        if starts:
+        if starts or layout:
             break
         if HOI_VI.match(ln["text"]):
             ln["role"] = "hoi"
@@ -228,7 +334,10 @@ def clean_vi(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list
             ln["role"] = "tiet"
 
     report = {"footnote_zones": [(l["page"], l["idx"], l["text"][:50]) for l in fn_starts],
-              "titles": [], "phien_am": [], "warnings": [], "fixes": fixes}
+              "titles": [], "phien_am": [], "dich_tho": [], "warnings": [], "fixes": fixes}
+    if layout:
+        _vi_layout(stream, layout, report)
+        stream = [ln for ln in stream if ln["role"] != "drop"]
 
     # tiết titles: phiên âm couplet, "Nghĩa là:", translated couplet
     for m, ln in enumerate(stream):
@@ -277,13 +386,21 @@ def clean_vi(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list
     _vi_paragraph_starts(stream)
     if starts:
         _vi_story_after(stream, fixes)
-    _assign_sections(stream, report, starts)
+    if layout:
+        _mark_titles(stream, layout["titles"]["vi"])
+        if layout.get("vi_headings_alone"):
+            for ln in stream:
+                if ln["kind"] == "heading" and ln["role"] in ("body", "verse") and not ln["alone"]:
+                    ln["alone"] = "heading"
+    _assign_sections(stream, report, starts or layout)
     return lines, report
 
 
 # ---------------------------------------------------------------- Hán
 
-def clean_zh(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list[dict], dict]:
+def clean_zh(raw: list[dict], pages: tuple[int, int], starts=None, layout=None) -> tuple[list[dict], dict]:
+    if layout:
+        raw = _layout_rows(raw, layout, "zh")
     lines = [_base(r, "zh") for r in raw]
     for ln, r in zip(lines, raw):
         ln["para"] = bool(r.get("para"))
@@ -301,6 +418,10 @@ def clean_zh(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list
             ln["text"] = ZH_PAGE_NO.sub("", ln["text"]).strip()
             if not lo <= ln["page"] <= hi:
                 _drop(ln, "outside_pages")
+            elif layout and _in(layout.get("zh_exclude", []), ln):
+                _drop(ln, "no_vi")
+            elif layout and (ln["page"], ln["idx"]) in layout.get("zh_drop", []):
+                _drop(ln, "listed")
             elif cut_x is not None and ln["box"] and ln["box"][0] <= cut_x:
                 _drop(ln, "jiaokanji")
             elif ln["kind"] in ("noise", "header", "page_no"):
@@ -315,7 +436,7 @@ def clean_zh(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list
             elif ln["kind"] == "body" and ZH_NUM_LINE.match(ln["text"]):
                 _drop(ln, "ocr_page_no")
                 report["junk"]["page_no"].append((ln["page"], ln["idx"], ln["text"]))
-            elif _is_watermark(ln, report):
+            elif not layout and _is_watermark(ln, report):  # reviewed books: 好學 is real text
                 pass
             elif ln["kind"] == "heading" and not starts:
                 t = ln["text"]
@@ -338,8 +459,10 @@ def clean_zh(raw: list[dict], pages: tuple[int, int], starts=None) -> tuple[list
         for ln in stream:
             ln["text"] = fix_zh_text(ln["text"], report["fixes"], (ln["page"], ln["idx"]))
         _mark_starts(stream, starts, "zh")
+    if layout:
+        _mark_titles(stream, layout["titles"]["zh"], layout.get("zh_inline_titles", ()))
     _mark_alone(stream, report)
-    _assign_sections(stream, report, starts)
+    _assign_sections(stream, report, starts or layout)
     return lines, report
 
 
@@ -453,7 +576,7 @@ def _assign_sections(stream: list[dict], report: dict, starts=None) -> None:
                 sections.append(cur)
             if ln["role"] == "tiet":
                 continue
-            if ln["role"] in ("body", "verse", "title", "phien_am", "connective"):
+            if ln["role"] in ("body", "verse", "title", "phien_am", "connective", "dich_tho"):
                 if cur is None:
                     _drop(ln, "before_first_section")
                 else:

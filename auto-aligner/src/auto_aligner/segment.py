@@ -34,7 +34,9 @@ def _break_between(prev: dict, ln: dict) -> bool:
     """Lines flagged `alone` (clean.py: demoted heading, date, closing formula) are units of their own.
     A date broken over several lines (崇康十一年 / 月 / 日) stays one unit; a closing ends its paragraph."""
     a, b = prev.get("alone"), ln.get("alone")
-    if a in ("heading", "closing") or b == "heading":
+    if b == "heading_cont":  # further line of a multi-line title
+        return False
+    if a in ("heading", "heading_cont", "closing") or b == "heading":
         return True
     if a == "date":
         return b != "date"

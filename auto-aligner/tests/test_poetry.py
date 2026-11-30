@@ -164,6 +164,12 @@ def test_missing_blocks_are_flagged():
     assert [b["type"] for b in beads] == ["1-0"] * 3 and {"thieu_pa", "thieu_dn"} <= set(rec["flags"])
 
 
+def test_corpus_rows():
+    row = dict(kind="thơ", zh="元 日", pa="", dn="Năm Bính ngọ [1546], tôi (1546) đi", dt="")
+    rows = [row, {**row, "kind": "đề"}, {**row, "zh": ""}, {**row, "dn": ""}, {**row, "zh": "1546年", "dn": "Năm [1546]"}]
+    assert poetry.corpus_rows(rows) == [["元日", "", "Năm Bính ngọ, tôi đi", ""]] * 2 + [["1546年", "", "Năm [1546]", ""]]
+
+
 def test_cli_prep_align_export(tmp_path):
     write_jsonl(tmp_path / "zh.jsonl", [zh_row(k, t) for k, t in enumerate(ZH)])
     write_jsonl(tmp_path / "vi.jsonl", [vi_row(k, t) for k, t in enumerate(PA)]
@@ -178,7 +184,8 @@ def test_cli_prep_align_export(tmp_path):
     [poem] = read_jsonl(work / "06_poem_rows.jsonl")
     assert len(poem["rows"]) == 3 and poem["flags"] == []
     sheet = read_xlsx(out / "tbung_parallel.xlsx")["DONG_HANG"]
-    assert sheet[0] == poetry.EXPORT_HEAD and sheet[1][1:7] == ["thơ", ZH[0], PA[0], DN[0], "", "auto"]
+    assert sheet[0] == poetry.EXPORT_HEAD and (sheet[1] + [""])[:4] == [ZH[0], PA[0], DN[0], ""]
+    assert (out / "tbung_parallel.tsv").read_text(encoding="utf-8").split("\n")[0] == "\t".join([ZH[0], PA[0], DN[0], ""])
 
     # a reviewed poem overrides the aligner's rows and text
     review = tmp_path / "review"
@@ -220,3 +227,22 @@ def test_preface_before_verses_of_unequal_length():
         r.update(lane="pa", head=True)
     assert poetry.find_preface(zh, [], pa) == (zh, pa)
     assert poetry.find_preface(zh[:1], [], pa) is None  # one row is a note, not a preface
+
+
+def test_tail_rows_go_last_without_box():
+    rows = [{"page": 219, "idx": i, "text": str(i), "kind": "body", "box": [0, 0, 1, 1]} for i in range(3)]
+    out = poetry.tail_rows(rows, {"page": 219, "to_idx": 1, "item": "S040", "part": "dn"})
+    assert [r["text"] for r in out] == ["0", "1"]
+    assert all(r["item_id"] == "S040" and r["region_part"] == "dn" and "box" not in r and r["seq"] > 10**5
+               for r in out)
+
+
+def test_skip_parts_and_source_notes():
+    row = lambda part, text: {"page": 1, "idx": 0, "kind": "body", "text": text, "region_part": part,  # noqa: E731
+                              "item_id": "S000" if part == "intro" else "S001"}
+    zh = [{"page": 1, "idx": 0, "kind": "poem_zh", "text": "見解呈見解", "item_id": "S001"}]
+    vi = [row("intro", "Giới thiệu tác giả"), {**row("pa", "Kiến giải trình kiến giải,"), "idx": 1},
+          {**row("dt", "Tập san Đuốc tuệ"), "idx": 2}]
+    res = poetry.prep(zh, vi, skip_parts=("intro",), notes=r"^Tập san ")
+    assert res["items"] == ["S001"]
+    assert {u["text"]: u["lane"] for u in res["vi_units"]}["Tập san Đuốc tuệ"] == "khac"

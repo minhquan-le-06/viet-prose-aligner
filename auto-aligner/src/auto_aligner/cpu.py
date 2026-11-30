@@ -61,7 +61,8 @@ def cpu_potentials(work, sec: str, overrides: dict | None = None, atoms: dict | 
                                  width=12, max_d=prm["max_d"] if max_d is None else max_d,
                                  ratio=meta.get("ratio", {}).get(sec),
                                  width_vi=(meta.get("width_vi") or {}).get(sec), max_vi=prm["max_vi"],
-                                 max_d_short=prm["max_d_short"], short_zh=prm["short_zh"])
+                                 max_d_short=prm["max_d_short"], short_zh=prm["short_zh"],
+                                 max_zh=prm["max_zh"])  # same bead types as the align run (1 for Hoan Châu Ký)
     B, X = f["beads"], f["X"]
     stale_idx = np.array([u["id"] in stale_mt for u in zh] + [False], dtype=bool)
     cs = np.concatenate([[0], np.cumsum(stale_idx[:-1])])

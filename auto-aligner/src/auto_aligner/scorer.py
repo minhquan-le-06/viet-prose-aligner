@@ -287,6 +287,11 @@ def training_set(secs, results, groups, min_post: float = 0.0):
                 q = index.get((i, j, na, b))
                 if q is not None:
                     neg.add(q)
+            if s.get("anchor") == "vi":  # the Hán side is the elastic one: shifted and mis-started Hán spans
+                for di, da in ((-2, 0), (-1, 0), (1, 0), (2, 0), (-1, 1), (1, -1)):
+                    q = index.get((i + di, j, a + da, b))
+                    if q is not None:
+                        neg.add(q)
         neg -= pos
         rows = sorted(pos) + sorted(neg)
         Xs.append(X[rows])

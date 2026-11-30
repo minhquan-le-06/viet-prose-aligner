@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import scorer
+from . import align, scorer
 from .io import read_jsonl, write_jsonl
 from .signals import NAMES
 
@@ -53,7 +53,7 @@ def summary(rows):
 def run_align(work: Path, secs, null_pot: float, rounds: int, ablation: bool = True,
               merge_pen: float = scorer.MERGE_PEN, cut_relief: float = scorer.CUT_RELIEF,
               quote_w: float = 0.0, type_prior: str = "onehot", null_ctx: tuple | None = None,
-              grid: dict | None = None, swap_p: dict | None = None):
+              grid: dict | None = None, swap_p: dict | None = None, pass2_on: bool = False):
     """swap_p: the proposal-5 keys of scorer.json (swap_thr, swap_k, ..., extra_pot); None / swap_thr None = off."""
     from . import swap
     lock_tails(work, secs)
@@ -73,6 +73,14 @@ def run_align(work: Path, secs, null_pot: float, rounds: int, ablation: bool = T
         if res.get("swaps"):
             swap.annotate(rows, s["sec"], res["swaps"], s["zids"], s["vids"])
     tagged = swap.label_extra(rows, [(r[0], r[4], r[5], r[3]) for r in ranges]) if ranges else 0
+    if secs[0].get("anchor") == "vi":
+        from . import pass2
+        n_swaps += pass2.run(work, rows, model, {s["sec"]: s["ratio"] for s in secs})
+    elif pass2_on:  # Hán-first: re-pair the leftover 1-0 / 0-1 rows regardless of position
+        from . import pass2
+        g = grid or {}
+        n_swaps += pass2.run(work, rows, model, {s["sec"]: s["ratio"] for s in secs}, max_a=g.get("max_zh") or 1,
+                             max_b=g.get("max_vi") or 8, width=12)
     stats.append({"swaps": n_swaps, "vi_extra": tagged, "extra_ranges": [r[:4] for r in ranges]})
     models, abl = {"full": model}, []
     for g in ABLATION if ablation else [g for g in SAVED.values() if g != FULL]:
@@ -208,7 +216,14 @@ def render(work: Path, rows, model, stats, abl, null_pot) -> str:
             " — self-supervision không học được hai chi phí này (dương lấy từ chính đường MAP vốn ít cắt giữa câu).", ""]
 
     tc = Counter(r["type"] for r in rows)
-    out += ["## Kiểu bead (đường MAP)", "", "Hàng = câu Hán (a) × vế Việt (b).", "",
+    vi_anchor = any("zsent" in u for u in units.values())
+    if vi_anchor:
+        cap = sum(len(r["zh"]) == align.MAX_ZH and bool(r["vi"]) for r in rows)
+        long_vi = sum(u["side"] == "vi" and len(u["text"]) > 200 for u in units.values())
+        out += [f"Lấy câu Việt làm chuẩn: hàng chạm trần {align.MAX_ZH} vế Hán: **{cap}** (nên soát); "
+                f"câu Việt dài hơn 200 ký tự: {long_vi}.", ""]
+    out += ["## Kiểu bead (đường MAP)", "",
+            "Hàng = vế Hán (a) × câu Việt (b)." if vi_anchor else "Hàng = câu Hán (a) × vế Việt (b).", "",
             "| kiểu | số | tỉ lệ | posterior TB |", "|---|---|---|---|"]
     for t, n in tc.most_common():
         pm = np.mean([r["posterior"] for r in rows if r["type"] == t])

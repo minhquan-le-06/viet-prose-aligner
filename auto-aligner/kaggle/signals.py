@@ -9,6 +9,7 @@
 # Atoms: Hán sentences (spans 1..3), Việt clauses (spans 1..SPAN_VI).
 EMB_ONLY = True   # --emb-only: reuse mt_vi.jsonl from the input dataset, skip Hy-MT2
 SPAN_ZH, SPAN_VI = 3, 12  # v2 grid: up to 12 Việt clauses per bead (8 = v1 cache; signals.span_vi reads the width)
+CTX = 2  # previous Hán units given to Hy-MT2 as background
 
 # %%
 import subprocess, sys
@@ -29,7 +30,7 @@ zh = [u for u in units if u["side"] == "zh"]
 vi = [u for u in units if u["side"] == "vi"]
 print(src, len(zh), len(vi), torch.cuda.device_count(), torch.__version__)
 
-# %% Hy-MT2 translation, 2 previous units of the same section as background (skipped when EMB_ONLY)
+# %% Hy-MT2 translation, CTX previous units of the same section as background (skipped when EMB_ONLY)
 if EMB_ONLY:
     mp = glob.glob("/kaggle/input/**/mt_vi.jsonl", recursive=True)[0]
     rows = {r["id"]: r["mt_vi"] for r in map(json.loads, open(mp, encoding="utf-8")) }
@@ -49,7 +50,7 @@ else:
 
     def prompt(i: int) -> str:
         u = zh[i]
-        ctx = [zh[j]["text"] for j in (i - 2, i - 1) if j >= 0 and zh[j]["sec"] == u["sec"]]
+        ctx = [zh[j]["text"] for j in range(max(0, i - CTX), i) if zh[j]["sec"] == u["sec"]]
         if ctx:
             body = ("【背景信息】\n" + "".join(ctx) + "\n请结合背景信息将以下文本翻译为越南语，"
                     "注意只需要输出翻译后的结果，不要额外解释，不要翻译背景信息：\n【待翻译文本】\n" + u["text"])

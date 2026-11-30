@@ -397,9 +397,16 @@ def apply(work: Path, tau: float, null_pot: float = -5.0) -> tuple[list[dict], d
     from .signals import NAMES
 
     rows = read_jsonl(work / "05_align.jsonl")
-    raw_rows = read_jsonl(work / "llm_raw.jsonl")
+    raw_path = work / "llm_raw.jsonl"
+    raw_rows = read_jsonl(raw_path) if raw_path.exists() else []  # no LLM round: posterior triage only
     raw = {r["key"]: r["out"] for r in raw_rows}
     engine = raw_rows[0].get("engine") if raw_rows else None
+    if not raw_rows:  # no LLM round yet: auto = a non-null bead the scorer is sure of
+        out = [{**r, "status": "human" if is_null(r) or r.get("tag") == "swap" or r["posterior"] < tau else "auto",
+                "region": None, "judge": None} for r in rows]
+        write_jsonl(work / "06_triage.jsonl", out)
+        return out, {"regions": 0, "parsed": 0, "repaired": 0, "dropped": 0, "changed": 0, "examples": [],
+                     "engine": None}
     regions = find_regions(rows, tau)
 
     secs = signals.load_saved(work / "04_signals.npz")
@@ -496,6 +503,10 @@ def apply(work: Path, tau: float, null_pot: float = -5.0) -> tuple[list[dict], d
 def render_report(work: Path, out: list[dict], stats: dict, tau: float) -> str:
     from collections import Counter
     text = {u["id"]: u["text"] for u in read_jsonl(work / "02_units.jsonl")}
+    if out and out[0].get("judge") is None and not stats["regions"]:  # no LLM round
+        c = Counter(r["status"] for r in out)
+        return ("# triage report - chưa chạy LLM; auto = bead hai phía có posterior đủ ngưỡng (chưa hiệu chỉnh trên gold). "
+                f"Ngưỡng {tau}; auto {c['auto']}/{len(out)}, human {c['human']}.")
     L = ["# triage report", "",
          f"τ_auto = {tau} (chưa hiệu chỉnh trên gold). LLM: `{stats['engine']}`.",
          f"Vùng bất định: {stats['regions']}, trả lời LLM dùng được: {stats['parsed']} "

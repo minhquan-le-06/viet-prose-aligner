@@ -7,9 +7,11 @@ human-labelling.
 """
 from __future__ import annotations
 
+import difflib
 import io
 import json
 import re
+import unicodedata
 import zipfile
 from collections import Counter
 from pathlib import Path
@@ -96,13 +98,72 @@ def _row(sec, zh, vi, units, edits, source, tag, ed) -> dict:
             "zh_parts": [clean_cell(text(x)) for x in zh], "vi_parts": [clean_cell(text(x)) for x in vi]}
 
 
+def _punct(c: str) -> bool:
+    return unicodedata.category(c).startswith("P")
+
+
+def ocr_punct(rows: list[dict], units: dict, lines: Path) -> None:
+    """Hán punctuation as the OCR read it: drop every mark (the model's), put back those of `lines` (OCR lines.jsonl).
+    `rows` must be every covered row in book order, so that the atoms of a unit are all seen together."""
+    ocr = {(r["page"], r["idx"]): r["text"] for r in read_jsonl(lines)}
+    atoms: dict[str, list[tuple[dict, int]]] = {}  # root unit -> its (row, part number), in order
+    for r in rows:
+        r["zh_parts"] = ["".join(c for c in t if not _punct(c)).strip() for t in r["zh_parts"]]
+        for k, uid in enumerate(r["zh"]):
+            atoms.setdefault(_root_id(uid, units), []).append((r, k))
+    for root, where in atoms.items():
+        old, marks = "", []  # the unit's letters, and (letters before the mark, mark)
+        for page, idx, a, b in units[root]["src"]:
+            for c in ocr[(page, idx)][a:b]:
+                if _punct(c):
+                    marks.append((len(old), c))
+                elif not c.isspace():
+                    old += c
+        if not marks:
+            continue
+        new = "".join(r["zh_parts"][k] for r, k in where)
+        ops = difflib.SequenceMatcher(None, old, new, autojunk=False).get_opcodes()
+        put: dict[int, str] = {}
+        for p, c in marks:
+            opening = unicodedata.category(c) in ("Ps", "Pi")  # goes with the letter after it, others with the one before
+            q = p if opening else p - 1
+            hit = next((j1 + min(q - i1, max(j2 - j1 - 1, 0)) for _, i1, i2, j1, j2 in ops if i1 <= q < i2), None)
+            at = (0 if opening else len(new)) if hit is None else hit + (0 if opening else 1)
+            put[at] = put.get(at, "") + c
+        start = 0
+        for n, (r, k) in enumerate(where):
+            t = r["zh_parts"][k]
+            end, last, out = start + len(t), n == len(where) - 1, ""
+            for i in range(len(t) + 1):
+                p = start + i
+                for c in put.get(p, ""):
+                    opening = unicodedata.category(c) in ("Ps", "Pi")
+                    if (opening and (i < len(t) or last)) or (not opening and (i > 0 or p == 0)):
+                        out += c
+                out += t[i:i + 1]
+            r["zh_parts"][k], start = out, end
+    for r in rows:
+        r["zh_text"] = join_side("zh", r["zh_parts"])
+
+
 # ---------------------------------------------------------------- writers
 
-def write_tsv(path: Path, rows: list[dict]) -> None:
+def write_tsv(path: Path, rows: list[dict], sides: tuple = ("zh", "vi")) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as f:
         for r in rows:
-            f.write(f"{r['zh_text']}\t{r['vi_text']}\n")
+            f.write("\t".join(r[f"{s}_text"] for s in sides) + "\n")
+
+
+def write_phien_am(path: Path, rows: list[dict], units: dict, sides: tuple) -> None:
+    """The same rows with a third column, the printed phiên âm of the row's Hán (only for books that have one)."""
+    if not any(u.get("pa") for u in units.values()):
+        return
+    with path.open("w", encoding="utf-8", newline="") as f:
+        for r in rows:
+            roots = dict.fromkeys(_root_id(x, units) for x in r["zh"])
+            pa = " ".join(units[x]["pa"] for x in roots if x in units and units[x].get("pa"))
+            f.write("\t".join([*(r[f"{s}_text"] for s in sides), clean_cell(pa)]) + "\n")
 
 
 def _col(n: int) -> str:
@@ -188,7 +249,7 @@ def read_xlsx(path: Path) -> dict[str, list[list[str]]]:
 
 # ---------------------------------------------------------------- checks
 
-def check(rows: list[dict], info: dict, tsv: Path, xlsx: Path) -> list[str]:
+def check(rows: list[dict], info: dict, tsv: Path, xlsx: Path, head: tuple = HEAD) -> list[str]:
     """Self-checks. Returns the list of failures (empty = all good)."""
     bad = []
     lines = tsv.read_text(encoding="utf-8").split("\n")
@@ -207,8 +268,8 @@ def check(rows: list[dict], info: dict, tsv: Path, xlsx: Path) -> list[str]:
         if x is None or SHEET_STAT not in sheets:
             bad.append(f"xlsx must have sheets {SHEET_ROWS} and {SHEET_STAT}, has {list(sheets)}")
         else:
-            if tuple(x[0]) != HEAD:
-                bad.append(f"xlsx header {x[0]} != {list(HEAD)}")
+            if tuple(x[0]) != head:
+                bad.append(f"xlsx header {x[0]} != {list(head)}")
             xt = [tuple(r + [""] * (2 - len(r))) for r in x[1:]]
             tt = [tuple(ln.split("\t")) for ln in lines]
             if xt != tt:
@@ -224,7 +285,7 @@ def check(rows: list[dict], info: dict, tsv: Path, xlsx: Path) -> list[str]:
             if t != join_side(side, r[f"{side}_parts"]):
                 bad.append(f"pair {k} {r['sec']} {side}: cell is not its atoms joined ({'' if side == 'zh' else 'space'})")
     got: dict[str, dict[str, list[str]]] = {}
-    keep = {id(r) for r in rows + info.get("junk", [])}  # junk rows still cover their units, in bead order
+    keep = {id(r) for r in rows + info.get("junk", []) + info.get("onesided", [])}  # junk rows still cover their units, in bead order
     for r in [r for r in info.get("covered", []) if id(r) in keep] or rows:
         g = got.setdefault(r["sec"], {"zh": [], "vi": []})
         g["zh"] += r["zh"]
@@ -291,7 +352,8 @@ def render_report(book: str, rows: list[dict], info: dict, st: dict, failures: l
     out += ["", "### Nhãn lỗi (từ các khoá trong file review)", ""]
     out += [f"- {t}: {c}" for t, c in sorted(info["tags"].items())] or ["- (chưa có nhãn)"]
     out += ["", f"Văn bản đã sửa tay: {info['edited_atoms']} đơn vị; tách đơn vị: {info['splits']}.",
-            f"Hàng đánh dấu rác (bỏ khỏi TSV/XLSX): {len(info.get('junk', []))}.", ""]
+            f"Hàng đánh dấu rác (bỏ khỏi TSV/XLSX): {len(info.get('junk', []))}.",
+            f"Hàng chỉ có một phía (bỏ khỏi TSV/XLSX, vẫn giữ trong 03_text_sach): {len(info.get('onesided', []))}.", ""]
     return "\n".join(out)
 
 
@@ -305,24 +367,40 @@ def stat_table(book: str, st: dict, info: dict) -> list[list]:
 
 # ---------------------------------------------------------------- entry point
 
-def run(book: str, work: Path, review: Path | None, out: Path) -> tuple[Path, list[str]]:
+def run(book: str, work: Path, review: Path | None, out: Path, vi_first: bool = False,
+        pairs_only: bool = False, ocr_lines: Path | None = None,
+        keep_in_text: Path | None = None) -> tuple[Path, list[str]]:
     from . import poetry
     if poetry.is_poem_work(work):  # four columns, one row per Hán verse line
         return poetry.export(book, work, review, out)
     rows, info = collect(work, review)
+    if ocr_lines:
+        ocr_punct(info["covered"], info["units"], ocr_lines)
+    # the clean texts keep all of the book: one-sided rows, and the junked atoms listed in `keep_in_text`
+    # (real content the reviewer could not align, as opposed to footnotes or duplicate scans)
+    kept = set(json.loads(keep_in_text.read_text(encoding="utf-8"))) if keep_in_text else set()
+    aligned = {id(r) for r in rows}
+    every = [r for r in info["covered"] if id(r) in aligned or kept & set(r["zh"] + r["vi"])]
+    if pairs_only:
+        info["onesided"] = [r for r in rows if not (r["zh_text"] and r["vi_text"])]
+        rows = [r for r in rows if r["zh_text"] and r["vi_text"]]
     tsv, xlsx = out / f"{book}_parallel.tsv", out / f"{book}_parallel.xlsx"
-    write_tsv(tsv, rows)
+    sides, head = (("vi", "zh"), HEAD[::-1]) if vi_first else (("zh", "vi"), HEAD)
+    write_tsv(tsv, rows, sides)
     st = stats(rows, info)
-    write_xlsx(xlsx, [(SHEET_ROWS, [list(HEAD)] + [[r["zh_text"], r["vi_text"]] for r in rows]),
+    write_xlsx(xlsx, [(SHEET_ROWS, [list(head)] + [[r[f"{s}_text"] for s in sides] for r in rows]),
                       (SHEET_STAT, stat_table(book, st, info))])
     text = out / "03_text_sach"
     text.mkdir(parents=True, exist_ok=True)
     ids = {s: [] for s in ("zh", "vi")}
-    for r in rows:
-        for s in ("zh", "vi"):
-            ids[s] += [(r[f"{s}_parts"][k]) for k in range(len(r[f"{s}_parts"]))]
+    for r in every:
+        for s in ("zh", "vi"):  # without the model's marks a clause atom means little: one Hán line per row
+            if id(r) not in aligned and not kept & set(r[s]):
+                continue
+            ids[s] += [r["zh_text"]] if s == "zh" and ocr_lines else r[f"{s}_parts"]
     (text / "han.txt").write_text("".join(t + "\n" for t in ids["zh"] if t), encoding="utf-8")
     (text / "viet.txt").write_text("".join(t + "\n" for t in ids["vi"] if t), encoding="utf-8")
-    failures = check(rows, info, tsv, xlsx)
+    write_phien_am(out / f"{book}_phien_am.tsv", rows, info["units"], sides)
+    failures = check(rows, info, tsv, xlsx, head)
     (out / "REPORT.md").write_text(render_report(book, rows, info, st, failures), encoding="utf-8")
     return out, failures

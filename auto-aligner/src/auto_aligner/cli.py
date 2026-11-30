@@ -18,12 +18,17 @@ def cmd_prep(a: argparse.Namespace) -> None:
     if cfg.get("mode") == "poems":
         from . import poetry
         print(poetry.run_prep(a.vi, a.zh, work, out, items.split(",") if items else None,
-                              cfg.get("merge")).split("\n## ")[0])
+                              cfg.get("merge"), cfg.get("skip_parts", ()), cfg.get("notes"),
+                              cfg.get("vi_tail")).split("\n## ")[0])
         return
     if items:
         raise SystemExit("--items is only for poetry books")
-    vi_lines, vi_rep = clean.clean_vi(read_jsonl(a.vi), cfg["vi_pages"], cfg.get("vi_starts"))
-    zh_lines, zh_rep = clean.clean_zh(read_jsonl(a.zh), cfg["zh_pages"], cfg.get("zh_starts"))
+    if cfg.get("mode") == "vi_anchor":
+        from . import vianchor
+        print(vianchor.run_prep(a.vi, a.zh, work, out, cfg))
+        return
+    vi_lines, vi_rep = clean.clean_vi(read_jsonl(a.vi), cfg["vi_pages"], cfg.get("vi_starts"), cfg.get("layout"))
+    zh_lines, zh_rep = clean.clean_zh(read_jsonl(a.zh), cfg["zh_pages"], cfg.get("zh_starts"), cfg.get("layout"))
 
     if cfg.get("mode") == "stories":
         clean.mark_untranslated_comments(zh_lines, vi_lines, cfg.get("zh_starts"), cfg.get("vi_starts"))
@@ -131,7 +136,15 @@ def render_report(cfg, zh_lines, vi_lines, zh_units, vi_units, zh_rep, vi_rep, v
     out += [f"- p{p} {h}: {t}" for p, h, t in vi_rep["titles"]]
     out += ["", "### Việt: khối phiên âm (bỏ khỏi vế Việt)"]
     out += [f"- p{p} ({n} dòng): {t}" for p, n, t in vi_rep["phien_am"]]
+    if vi_rep.get("dich_tho"):
+        out += ["", "### Việt: khối dịch thơ (bỏ khỏi vế Việt)"]
+        out += [f"- p{p} ({n} dòng): {t}" for p, n, t in vi_rep["dich_tho"]]
     return "\n".join(out) + "\n"
+
+
+def cmd_punct(a: argparse.Namespace) -> None:
+    from . import vianchor
+    print(vianchor.run_punct(a.zh, Path(a.work), book_config(a.book)["zh_pages"]))
 
 
 def cmd_resegment(a: argparse.Namespace) -> None:
@@ -164,6 +177,11 @@ def cmd_signals_local(a: argparse.Namespace) -> None:
     print(f"Han-Viet coverage: {ct}/{t} char types, {ck}/{k} tokens ({ck / k:.2%})")
     print(f"MT: {len(mt)}/{len(zh)} units; embeddings: {'yes' if emb is not None else 'no (emb.npz missing)'}")
     from . import align
+    vi_anchor = bool(zh) and "zsent" in zh[0]  # beads a-1: one Việt unit per row, a = 1..max_zh Hán clauses
+    a.width = a.width or (signals.VI_ANCHOR_WIDTH if vi_anchor else 12)
+    a.max_zh = a.max_zh or (8 if vi_anchor else 1)
+    a.max_vi = a.max_vi or (1 if vi_anchor else 8)
+    a.max_d = a.max_d or (5.0 if vi_anchor else 4.0)
     align.ACTIVE_MAX_ZH = a.max_zh
     secs = signals.build(work, width=a.width, max_d=a.max_d, max_vi=a.max_vi, max_d_short=a.max_d_short,
                          short_zh=a.short_zh, max_d_long=a.max_d_long, long_vi=a.long_vi)
@@ -189,6 +207,8 @@ def cmd_align(a: argparse.Namespace) -> None:
     if (work / "scorer.json").exists():
         meta = json.loads((work / "scorer.json").read_text(encoding="utf-8"))
     meta = {**meta, **signals.load_params(work / "04_signals.npz")}
+    if secs[0].get("anchor") == "vi":  # no Hán-first preference; scorer.json / the command line still win
+        meta = {"merge_pen": 0.0, "cut_relief": 0.0, "type_prior": "smooth", **meta}
     p = scorer.params_from(meta)
     for k in ("null_pot", "merge_pen", "cut_relief", "quote_w", "type_prior", "null_ctx_pot", "null_ctx_thr",
               "swap_thr", "swap_k", "swap_pen", "extra_pot", "null_cut"):
@@ -201,7 +221,7 @@ def cmd_align(a: argparse.Namespace) -> None:
                             merge_pen=p["merge_pen"], cut_relief=p["cut_relief"], quote_w=p["quote_w"],
                             type_prior=p["type_prior"], null_ctx=scorer.null_ctx_of(p),
                             grid={k: p.get(k) for k in ("max_vi", "max_zh", "max_d", "max_d_short", "short_zh", "max_d_long", "long_vi")},
-                            swap_p={k: p[k] for k in swap_keys})
+                            swap_p={k: p[k] for k in swap_keys}, pass2_on=a.pass2)
     s = report.summary(rows)
     print(f"{s['beads']} beads, posterior >= 0.9: {s['ge90']:.1%}, >= 0.95: {s['ge95']:.1%}"
           f" -> {work / '05_align.jsonl'}, {work / 'align_report.md'}")
@@ -267,7 +287,9 @@ def cmd_export(a: argparse.Namespace) -> None:
     from . import export
     work = Path(a.work)
     book = a.book or work.name
-    out, failures = export.run(book, work, Path(a.review) if a.review else None, Path(a.out))
+    out, failures = export.run(book, work, Path(a.review) if a.review else None, Path(a.out),
+                               vi_first=a.vi_first, pairs_only=a.pairs_only, ocr_lines=Path(a.ocr_punct) if a.ocr_punct else None,
+                               keep_in_text=Path(a.keep_in_text) if a.keep_in_text else None)
     print(f"export {book} -> {out}  (REPORT.md, {book}_parallel.tsv/.xlsx, 03_text_sach/)")
     if failures:
         print("!" * 60)
@@ -292,6 +314,11 @@ def main(argv=None) -> None:
                    help="proposal 6: also cut long Việt clauses before thì / rồi / bèn (needs new embeddings)")
     p.add_argument("--items", help="poetry books: comma-separated item_id subset, e.g. T001,T004")
     p.set_defaults(func=cmd_prep)
+    p = sub.add_parser("punct", help="vi-anchor books: punctuate the Hán lines -> 01_punct.jsonl (torch, CPU)")
+    p.add_argument("--book", required=True)
+    p.add_argument("--zh", required=True, help="ocr-zh/out/<book>/lines.jsonl")
+    p.add_argument("--work", required=True)
+    p.set_defaults(func=cmd_punct)
     p = sub.add_parser("resegment", help="re-cut Việt units from 01_lines.jsonl into another folder (proposal 6)")
     p.add_argument("--work", required=True)
     p.add_argument("--out", required=True)
@@ -299,15 +326,15 @@ def main(argv=None) -> None:
     p.set_defaults(func=cmd_resegment)
     p = sub.add_parser("signals-local", help="bead features from units + Kaggle cache -> 04_signals.npz")
     p.add_argument("--work", required=True)
-    p.add_argument("--width", type=float, default=12,
-                   help="band half-width around the diagonal, in sentences (converted to Việt clauses per section)")
-    p.add_argument("--max-zh", type=int, default=1,
-                   help="Hán sentences per bead: 1 = Hán sentence is the row anchor (beads 1-b, 1-0, 0-1)")
-    p.add_argument("--max-d", type=float, default=4.0, help="prune beads with |Gale–Church length d| above this")
+    p.add_argument("--width", type=float, default=None,
+                   help="band half-width around the diagonal, in sentences (default 12; 96 for vi-anchor)")
+    p.add_argument("--max-zh", type=int, default=None,
+                   help="Hán atoms per bead (default 1 = Hán sentence is the row anchor; 8 for vi-anchor books)")
+    p.add_argument("--max-d", type=float, default=None, help="prune beads with |Gale–Church length d| above this")
     p.add_argument("--max-d-short", type=float, default=None,
                    help="looser --max-d for Hán spans of at most --short-zh characters (paraphrased, long Việt)")
     p.add_argument("--short-zh", type=int, default=20)
-    p.add_argument("--max-vi", type=int, default=8, help="Việt clauses per bead (v2 uses 12)")
+    p.add_argument("--max-vi", type=int, default=None, help="Việt atoms per bead (default 8, v2 uses 12; 1 for vi-anchor)")
     p.add_argument("--max-d-long", type=float, default=None,
                    help="looser --max-d for beads of at least --long-vi Việt clauses (expanded translation)")
     p.add_argument("--long-vi", type=int, default=8)
@@ -333,6 +360,8 @@ def main(argv=None) -> None:
     p.add_argument("--extra-pot", type=float, default=None,
                    help="0-1 potential inside a 校勘記 'Việt edition is longer' range (v2: -2; absent = null_pot)")
     p.add_argument("--no-swap", action="store_true", help="turn swap detection and extra_pot off")
+    p.add_argument("--pass2", action="store_true",
+                   help="Hán-first: pair leftover 1-0 / 0-1 rows regardless of position (vi-anchor always does)")
     p.set_defaults(func=cmd_align)
     p = sub.add_parser("triage-requests", help="05_align -> llm_requests.jsonl (judge + region prompts) for Kaggle")
     p.add_argument("--work", required=True)
@@ -367,6 +396,10 @@ def main(argv=None) -> None:
     p.add_argument("--review", help="human-labelling/review/<book>: use reviewed sections (locks, edits, splits)")
     p.add_argument("--out", required=True, help="e.g. out/<book>")
     p.add_argument("--book", help="file prefix MA (default: name of the work dir)")
+    p.add_argument("--vi-first", action="store_true", help="columns Việt | Hán (default Hán | Việt)")
+    p.add_argument("--pairs-only", action="store_true", help="leave rows with an empty side out of the TSV/XLSX")
+    p.add_argument("--ocr-punct", metavar="LINES", help="ocr-zh lines.jsonl: Hán keeps only the OCR's punctuation")
+    p.add_argument("--keep-in-text", metavar="JSON", help="junked atom ids that still belong in 03_text_sach")
     p.set_defaults(func=cmd_export)
     a = ap.parse_args(argv)
     a.func(a)
